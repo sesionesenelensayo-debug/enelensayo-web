@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Estrenos de streaming este fin de semana en Netflix, Prime Video, HBO Max y Disney+",
+    "artista": "Películas y series de estreno",
+    "intro": "Este sábado 28 de noviembre, Netflix, Prime Video, HBO Max y Disney+ ofrecen nuevos contenidos para los espectadores.",
+    "telegraph_url": "https://telegra.ph/Estrenos-de-streaming-este-fin-de-semana-en-Netflix-Prime-Video-HBO-Max-y-Disney-11-28",
+    "url": "https://enelensayomedia.com/notas/estrenos-de-streaming-este-fin-de-semana-en-netflix-prime-video-hbo-ma-1128.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/estrenos-de-streaming-este-fin-de-semana-en-netflix-prime-video-hbo-ma-1128.jpg",
+    "fecha": "2026-11-28T09:33:04.066714",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Cine"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Niurka Marcos traiciona a Ivonne Montero en La Granja VIP",
     "artista": "Niurka Marcos (La Granja VIP)",
     "intro": "En la semana 12 de La Granja VIP 2026, Niurka Marcos ganó el Juego de Salvación el jueves 26 de noviembre y obtuvo el poder de modificar la tabla de nominados en la Gala de Traición del viernes 27.",
@@ -5790,19 +5804,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Esports"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Fans exigen doblaje alternativo para Ryan Gosling en Star Wars: Starfighter",
-    "artista": "Javier Ibarreche",
-    "intro": "El 15 de noviembre de 2026, se reporta que una parte del público mexicano y latino está solicitando que Javier Ibarreche doble a Ryan Gosling en la versión español de 'Star Wars: Starfighter'.",
-    "telegraph_url": "https://telegra.ph/Fans-exigen-doblaje-alternativo-para-Ryan-Gosling-en-Star-Wars-Starfighter-11-17",
-    "url": "https://enelensayomedia.com/notas/fans-exigen-doblaje-alternativo-para-ryan-gosling-en-star-wars-starfig-1117.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/fans-exigen-doblaje-alternativo-para-ryan-gosling-en-star-wars-starfig-1117.jpg",
-    "fecha": "2026-11-17T11:10:51.675707",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Doblaje"
   }
 ]
