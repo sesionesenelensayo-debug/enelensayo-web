@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-28 06:37",
+ "actualizado": "2026-11-28 15:00",
  "campeones": {
   "WWE": [
    {
@@ -372,30 +372,17 @@
  },
  "eventos": [
   {
-   "nombre": "ARENA COLISEO",
+   "nombre": "Sábado",
    "promocion": "CMLL",
    "fecha": "2026-11-28",
    "lugar": "ARENA COLISEO",
    "ciudad": "",
-   "precio": "Boletos →",
-   "campeonatos": [],
-   "fuente": "https://cmll.com/cartelera/",
-   "img": "img/luchas/o-cmll-arena-coliseo.jpg",
-   "credito": "Imagen: CMLL · cmll.com (sitio oficial)",
-   "credito_url": "https://cmll.com/cartelera/"
-  },
-  {
-   "nombre": "WWE Survivor Series 2026",
-   "promocion": "WWE",
-   "fecha": "2026-11-28",
-   "lugar": "",
-   "ciudad": "",
    "precio": "",
    "campeonatos": [],
-   "fuente": "https://www.cronica.com.mx/deportes/2026/06/02/boletos-para-triplemania-34-estos-son-los-precios-y-zonas-para-la-la-lucha-libre-aaa-en-cdmx/",
-   "img": "img/luchas/o-wwe-wwe-survivor-series-2026.jpg",
-   "credito": "Imagen: WWE · cronica.com.mx (sitio oficial)",
-   "credito_url": "https://www.cronica.com.mx/deportes/2026/06/02/boletos-para-triplemania-34-estos-son-los-precios-y-zonas-para-la-la-lucha-libre-aaa-en-cdmx/"
+   "fuente": "https://cmll.com/cartelera/",
+   "img": "img/luchas/o-cmll-sabado.jpg",
+   "credito": "Imagen: CMLL · cmll.com (sitio oficial)",
+   "credito_url": "https://cmll.com/cartelera/"
   },
   {
    "nombre": "Survivor Series: WarGames",
@@ -411,15 +398,15 @@
    "credito_url": "https://sportsbrackets.net/2026/07/29/2026-wwe-ppv-schedule/"
   },
   {
-   "nombre": "ARENA MÉXICO",
+   "nombre": "Domingo Familiar",
    "promocion": "CMLL",
    "fecha": "2026-11-29",
    "lugar": "ARENA MÉXICO",
    "ciudad": "",
-   "precio": "Boletos →",
+   "precio": "",
    "campeonatos": [],
    "fuente": "https://cmll.com/cartelera/",
-   "img": "img/luchas/o-cmll-arena-mexico.jpg",
+   "img": "img/luchas/o-cmll-domingo-familiar.jpg",
    "credito": "Imagen: CMLL · cmll.com (sitio oficial)",
    "credito_url": "https://cmll.com/cartelera/"
   },
@@ -451,17 +438,17 @@
    "credito_url": "https://conciertosenmonterrey.com/cartelera/aew-dynamite-collision-arena-monterrey-2026"
   },
   {
-   "nombre": "ARENA PUEBLA",
+   "nombre": "Lunes Clásico",
    "promocion": "CMLL",
    "fecha": "2026-11-30",
    "lugar": "ARENA PUEBLA",
    "ciudad": "",
-   "precio": "Boletos →",
+   "precio": "",
    "campeonatos": [],
    "fuente": "https://cmll.com/cartelera/",
-   "img": "img/luchas/o-cmll-arena-puebla.jpg",
+   "img": "img/luchas/o-cmll-lunes-clasico.jpg",
    "credito": "Imagen: CMLL · cmll.com (sitio oficial)",
-   "credito_url": "https://cmll.com/cartelera"
+   "credito_url": "https://cmll.com/cartelera/"
   },
   {
    "nombre": "Monday Night RAW",
@@ -486,6 +473,19 @@
    "img": "img/luchas/o-otras-yandel.jpg",
    "credito": "Imagen: Otras · conciertosenmonterrey.com (sitio oficial)",
    "credito_url": "https://conciertosenmonterrey.com/cartelera/aew-dynamite-collision-arena-monterrey-2026"
+  },
+  {
+   "nombre": "NEO GREEN BOYS Audition",
+   "promocion": "NOAH",
+   "fecha": "2026-11-30",
+   "lugar": "",
+   "ciudad": "",
+   "precio": "",
+   "campeonatos": [],
+   "fuente": "https://www.noah.co.jp/",
+   "img": "img/luchas/o-noah-neo-green-boys-audition.jpg",
+   "credito": "Imagen: NOAH · noah.co.jp (sitio oficial)",
+   "credito_url": "https://www.noah.co.jp/"
   },
   {
    "nombre": "Morat",
@@ -699,54 +699,33 @@
    "fuente": "https://wrestlebig.com/wwe-live-events-schedule-2026/"
   },
   {
-   "nombre": "Holiday Live Tour",
-   "promocion": "WWE",
-   "fecha": "2026-12-18",
+   "nombre": "New Year Party!",
+   "promocion": "NJPW",
+   "fecha": "2027-01-02",
    "lugar": "",
    "ciudad": "",
    "precio": "",
    "campeonatos": [],
-   "fuente": "https://wrestlebig.com/wwe-live-events-schedule-2026/"
+   "fuente": "https://wrestlekingdom.njpw.co.jp/en/",
+   "img": "img/luchas/o-njpw-new-year-party.jpg",
+   "credito": "Imagen: NJPW · wrestlekingdom.njpw.co.jp (sitio oficial)",
+   "credito_url": "https://wrestlekingdom.njpw.co.jp/en/"
   },
   {
-   "nombre": "Worlds End",
-   "promocion": "AEW",
-   "fecha": "2026-12-19",
-   "lugar": "Target Center",
-   "ciudad": "Minneapolis, Minnesota",
-   "precio": "",
-   "campeonatos": [
-    "AEW Continental Championship",
-    "Undisputed AEW World Championship"
-   ],
-   "fuente": "https://en.wikipedia.org/wiki/Worlds_End_(2026)",
-   "img": "img/luchas/o-aew-worlds-end.jpg",
-   "credito": "Imagen: AEW · allelitewrestling.com (sitio oficial)",
-   "credito_url": "https://www.allelitewrestling.com/aew-event/aew-worlds-end-2026"
-  },
-  {
-   "nombre": "TEAM 2000X BACKROOMS",
-   "promocion": "NOAH",
-   "fecha": "2026-12-23",
-   "lugar": "",
-   "ciudad": "",
-   "precio": "",
-   "campeonatos": [],
-   "fuente": "https://www.noah.co.jp/",
-   "img": "img/luchas/o-noah-team-2000x-backrooms.jpg",
-   "credito": "Imagen: NOAH · noah.co.jp (sitio oficial)",
-   "credito_url": "https://www.noah.co.jp/"
-  },
-  {
-   "nombre": "WRESTLE KINGDOM 21",
+   "nombre": "WRESTLE KINGDOM 21 in TOKYO DOME",
    "promocion": "NJPW",
    "fecha": "2027-01-04",
    "lugar": "TOKYO DOME",
    "ciudad": "Tokyo",
-   "precio": "",
-   "campeonatos": [],
+   "precio": "Royal Seat Front row ADVANCE ¥230,000 / Royal Seat Second ro",
+   "campeonatos": [
+    "IWGP Junior Heavyweight Championship",
+    "CMLL World Heavyweight Championship",
+    "IWGP Global Heavyweight Championship",
+    "IWGP Heavyweight Championship"
+   ],
    "fuente": "https://wrestlekingdom.njpw.co.jp/en/",
-   "img": "img/luchas/o-njpw-wrestle-kingdom-21.jpg",
+   "img": "img/luchas/o-njpw-wrestle-kingdom-21-in-tokyo-dome.jpg",
    "credito": "Imagen: NJPW · wrestlekingdom.njpw.co.jp (sitio oficial)",
    "credito_url": "https://wrestlekingdom.njpw.co.jp/en/"
   },
