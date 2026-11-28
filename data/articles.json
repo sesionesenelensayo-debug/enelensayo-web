@@ -1,6 +1,20 @@
 [
   {
     "opinion": false,
+    "tipo": "noticia",
+    "titulo": "Beth Gibbons se presenta en el Teatro Metropólitan el 5 de junio de 2027",
+    "artista": "Beth Gibbons",
+    "intro": "La vocalista de Portishead ofrece un concierto único en solitario en la Ciudad de México como parte de su gira Lives Outgrown Latin America 2027.",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/beth-gibbons-se-presenta-en-el-teatro-metropolitan-el-5-de-junio-de-20-1128.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/beth-gibbons-se-presenta-en-el-teatro-metropolitan-el-5-de-junio-de-20-1128.jpg",
+    "fecha": "2026-11-28T12:00:43.434401",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Conciertos"
+  },
+  {
+    "opinion": false,
     "tipo": "reportaje",
     "titulo": "El Lago Chapala: crónica de una leyenda millenaria en el corazón de Jalisco",
     "artista": "el Lago Chapala y sus aparecidos",
@@ -5792,19 +5806,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Esports"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Lucha Kingdom 2026: dos campeonatos cambian de dueños en CMLL-NJPW",
-    "artista": "Lucha Kingdom",
-    "intro": "Lucha Kingdom 2026 se celebró el lunes 16 de noviembre en la Arena México, evento conjunto de CMLL y NJPW que marcó la primera colaboración anual de ambas promotions en México.",
-    "telegraph_url": "https://telegra.ph/Lucha-Kingdom-2026-dos-campeonatos-cambian-de-dueños-en-CMLL-NJPW-11-17",
-    "url": "https://enelensayomedia.com/notas/lucha-kingdom-2026-dos-campeonatos-cambian-de-duenos-en-cmll-njpw-1117.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/lucha-kingdom-2026-dos-campeonatos-cambian-de-duenos-en-cmll-njpw-1117.jpg",
-    "fecha": "2026-11-17T16:49:38.790716",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Luchas"
   }
 ]
