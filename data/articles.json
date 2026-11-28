@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Lucha Libre AAA presenta su campeonato mixto",
+    "artista": "Lucha Libre AAA",
+    "intro": "Lucha Libre AAA presenta un programa especial con el Campeonato Mundial de Parejas Mixtas AAA como combate estelar de la jornada.",
+    "telegraph_url": "https://telegra.ph/Lucha-Libre-AAA-presenta-su-campeonato-mixto-11-28",
+    "url": "https://enelensayomedia.com/notas/lucha-libre-aaa-presenta-su-campeonato-mixto-1128.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/lucha-libre-aaa-presenta-su-campeonato-mixto-1128.jpg",
+    "fecha": "2026-11-28T15:14:08.323321",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reportaje"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Daniela Spalla y Los Ángeles Azules se unen en Mejor de Lejos",
     "artista": "Daniela Spalla",
     "intro": "Se reporta el lanzamiento de una nueva colaboración musical que une a la cantante y compositora Daniela Spalla con Los Ángeles Azules en el sencillo titulado 'Mejor de Lejos'.",
@@ -5796,19 +5810,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Reality"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "El Lago Chapala: entre historia, leyendas y aparecidos",
-    "artista": "el Lago Chapala y sus aparecidos",
-    "intro": "Un cuerpo de agua que guarda secretos ancestrales y relatos de lo sobrenatural.",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/el-lago-chapala-entre-historia-leyendas-y-aparecidos-1117.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/el-lago-chapala-entre-historia-leyendas-y-aparecidos-1117.jpg",
-    "fecha": "2026-11-17T20:09:28.601339",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Historias de terror"
   }
 ]
