@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "¡Llega La noche dorada 2 con ElZeein, peleas y música!",
+    "artista": "ElZeein",
+    "intro": "Prepárate porque hoy se vive la gran fiesta del streaming con ‘La noche dorada 2’, el tremendo evento de boxeo organizado por ElZeein (Andy Merino).",
+    "telegraph_url": "https://telegra.ph/Llega-La-noche-dorada-2-con-ElZeein-peleas-y-música-11-28",
+    "url": "https://enelensayomedia.com/notas/llega-la-noche-dorada-2-con-elzeein-peleas-y-musica-1128.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/llega-la-noche-dorada-2-con-elzeein-peleas-y-musica-1128.jpg",
+    "fecha": "2026-11-28T10:29:24.517501",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Live Streaming"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "VisionQuest concluye con escena postcréditos que enlaza a Avengers: Doomsday",
     "artista": "VisionQuest",
     "intro": "El episodio final de VisionQuest se explicó en detalle y reveló una escena postcréditos donde Doctor Doom, con la voz de Robert Downey Jr., resucita a Wanda Maximoff.",
@@ -5789,19 +5803,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Cultura"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Daniel Boaventura vende su concierto en Auditorio Nacional con Orquesta Sinfónica de Minería",
-    "artista": "Daniel Boaventura",
-    "intro": "Daniel Boaventura encabezó este martes un concierto en el Auditorio Nacional, donde combinó espíritu navideño y música disco acompañado por la Orquesta Sinfónica de Minería.",
-    "telegraph_url": "https://telegra.ph/Daniel-Boaventura-vende-su-concierto-en-Auditorio-Nacional-con-Orquesta-Sinfónica-de-Minería-11-17",
-    "url": "https://enelensayomedia.com/notas/daniel-boaventura-vende-su-concierto-en-auditorio-nacional-con-orquest-1117.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/daniel-boaventura-vende-su-concierto-en-auditorio-nacional-con-orquest-1117.jpg",
-    "fecha": "2026-11-17T14:53:52.481720",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Conciertos"
   }
 ]
