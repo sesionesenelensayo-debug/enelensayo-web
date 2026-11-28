@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "'Josephine: Fragmentos de un crimen' llega a México con Channing Tatum",
+    "artista": "Josephine",
+    "intro": "La película 'Josephine: Fragmentos de un crimen', protagonizada por Channing Tatum, se estrena en cines de México el 10 de diciembre de 2026.",
+    "telegraph_url": "https://telegra.ph/Josephine-Fragmentos-de-un-crimen-llega-a-México-con-Channing-Tatum-11-28",
+    "url": "https://enelensayomedia.com/notas/josephine-fragmentos-de-un-crimen-llega-a-mexico-con-channing-tatum-1128.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/josephine-fragmentos-de-un-crimen-llega-a-mexico-con-channing-tatum-1128.jpg",
+    "fecha": "2026-11-28T17:56:42.393540",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Cine"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Sam Smith prueba las fresas con crema en CDMX",
     "artista": "Sam Smith",
     "intro": "La visita de Sam Smith a la Ciudad de México ha dejado momentos particulares en su recorrido gastronómico.",
@@ -5793,19 +5807,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Videojuegos"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Critican el doblaje de 'Mi amigo el sol' con star talents; LAIKA mantiene elección",
-    "artista": "Mi amigo el sol",
-    "intro": "La película animada 'Mi amigo el sol' se estrena hoy en cines de México distribuida por Cinemex, pero su doblaje latino con star talents como Macarena García…",
-    "telegraph_url": "https://telegra.ph/Critican-el-doblaje-de-Mi-amigo-el-sol-con-star-talents-LAIKA-mantiene-elección-11-18",
-    "url": "https://enelensayomedia.com/notas/critican-el-doblaje-de-mi-amigo-el-sol-con-star-talents-laika-mantiene-1118.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/critican-el-doblaje-de-mi-amigo-el-sol-con-star-talents-laika-mantiene-1118.jpg",
-    "fecha": "2026-11-18T14:12:15.793094",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Doblaje"
   }
 ]
