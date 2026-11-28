@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Estrenos de streaming para diciembre 2026",
+    "artista": "Netflix, HBO Max, Prime Video y Disney+",
+    "intro": "Llegan los estrenos de streaming más esperados para diciembre de 2026 en las principales plataformas.",
+    "telegraph_url": "https://telegra.ph/Estrenos-de-streaming-para-diciembre-2026-11-28",
+    "url": "https://enelensayomedia.com/notas/estrenos-de-streaming-para-diciembre-2026-1128.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/estrenos-de-streaming-para-diciembre-2026-1128.jpg",
+    "fecha": "2026-11-28T16:41:51.680729",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Cine"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Feid confirma conciertos en el Palacio de los Deportes",
     "artista": "Feid",
     "intro": "El artista colombiano Feid ofrecerá dos conciertos en el Palacio de los Deportes de la Ciudad de México como parte de su gira FERXXO – The Green Star Tour 2027.",
@@ -5796,19 +5810,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Chisme internacional"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "La Casa de las Brujas de Salem: crónica de un misterio histórico",
-    "artista": "la Casa de las Brujas de Salem y los juicios de 1692",
-    "intro": "Cómo una aldea puritana se convirtió en el epicentro de la cacería de brujas más famosa de América del Norte.",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/la-casa-de-las-brujas-de-salem-cronica-de-un-misterio-historico-1118.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/la-casa-de-las-brujas-de-salem-cronica-de-un-misterio-historico-1118.jpg",
-    "fecha": "2026-11-18T08:48:15.841018",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Historias de terror"
   }
 ]
