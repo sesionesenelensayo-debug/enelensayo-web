@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Feid confirma conciertos en el Palacio de los Deportes",
+    "artista": "Feid",
+    "intro": "El artista colombiano Feid ofrecerá dos conciertos en el Palacio de los Deportes de la Ciudad de México como parte de su gira FERXXO – The Green Star Tour 2027.",
+    "telegraph_url": "https://telegra.ph/Feid-confirma-conciertos-en-el-Palacio-de-los-Deportes-11-28",
+    "url": "https://enelensayomedia.com/notas/feid-confirma-conciertos-en-el-palacio-de-los-deportes-1128.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/feid-confirma-conciertos-en-el-palacio-de-los-deportes-1128.jpg",
+    "fecha": "2026-11-28T16:30:29.528492",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reportaje"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Bellakath y La Cukis se coronan finalistas de La Mansión VIP",
     "artista": "Bellakath y La Cukis",
     "intro": "Bellakath y La Cukis avanzaron a la final de La Mansión VIP tras la dinámica publicada el 28 de noviembre de 2026, según notas reportadas por medios digitales.",
@@ -5796,19 +5810,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Historias de terror"
-  },
-  {
-    "opinion": true,
-    "tipo": "reportaje",
-    "titulo": "Supergirl de Milly Alcock: el colapso taquillero que confirma el fracaso del DCU",
-    "artista": "Supergirl (Milly Alcock)",
-    "intro": "Warner Bros. invirtió entre 170 y 186 millones en una película que, tras su estreno, recaudó apenas 126,4 millones mundiales…",
-    "telegraph_url": "https://telegra.ph/Supergirl-de-Milly-Alcock-el-colapso-taquillero-que-confirma-el-fracaso-del-DCU-11-18",
-    "url": "https://enelensayomedia.com/notas/supergirl-de-milly-alcock-el-colapso-taquillero-que-confirma-el-fracas-1117.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/supergirl-de-milly-alcock-el-colapso-taquillero-que-confirma-el-fracas-1117.jpg",
-    "fecha": "2026-11-17T21:21:07.367232",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Marvel y DCU"
   }
 ]
