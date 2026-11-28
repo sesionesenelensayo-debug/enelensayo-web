@@ -1,5 +1,19 @@
 [
   {
+    "opinion": true,
+    "tipo": "reportaje",
+    "titulo": "Clayface en China: el espejismo de una mediocre cinta de horror del DCU",
+    "artista": "Clayface",
+    "intro": "La pretendida hazaña de Clayface al superar en su primer día a una producción animada de Disney en China no pasa de ser un espejismo estadístico.",
+    "telegraph_url": "https://telegra.ph/Clayface-en-China-el-espejismo-de-una-mediocre-cinta-de-horror-del-DCU-11-28",
+    "url": "https://enelensayomedia.com/notas/clayface-en-china-el-espejismo-de-una-mediocre-cinta-de-horror-del-dcu-1128.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/clayface-en-china-el-espejismo-de-una-mediocre-cinta-de-horror-del-dcu-1128.jpg",
+    "fecha": "2026-11-28T17:20:59.698778",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Marvel y DCU"
+  },
+  {
     "opinion": false,
     "tipo": "reportaje",
     "titulo": "Las 10 mayores decepciones cinematográficas de 2026: películas que no recuperaron su inversión",
@@ -5793,22 +5807,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Marvel y DCU"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Doña Alegría acusada de comentarios racistas y envuelta en conflictos en La Mansión VIP",
-    "artista": "La Mansión VIP",
-    "intro": "En La Mansión VIP 2, Doña Alegría, madre de Poncho de Nigris, ha sido acusada de lanzar comentarios racistas contra Deiby Ruiz, lo que provocó una reprimanda de HotSpanish.",
-    "telegraph_url": "https://telegra.ph/Doña-Alegría-acusada-de-comentarios-racistas-y-envuelta-en-conflictos-en-La-Mansión-VIP-11-18",
-    "url": "https://enelensayomedia.com/notas/dona-alegria-acusada-de-comentarios-racistas-y-envuelta-en-conflictos-1118.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/dona-alegria-acusada-de-comentarios-racistas-y-envuelta-en-conflictos-1118.jpg",
-    "fecha": "2026-11-18T09:26:26.594380",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Reality",
-    "fecha_original": "2026-11-18T09:26:26.594380",
-    "ultima_actualizacion": "2026-11-21T09:42:49.231571",
-    "actualizada": true
   }
 ]
