@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "LP conquista el Auditorio Nacional en la Ciudad de México",
+    "artista": "LP",
+    "intro": "El domingo 22 de noviembre, la artista LP se presentó en el Auditorio Nacional de la Ciudad de México. El concierto comenzó a las 7:15 de la noche y formó parte de su gira \"All Is Not Lost Tour\".",
+    "telegraph_url": "https://telegra.ph/LP-conquista-el-Auditorio-Nacional-en-la-Ciudad-de-México-11-28",
+    "url": "https://enelensayomedia.com/notas/lp-conquista-el-auditorio-nacional-en-la-ciudad-de-mexico-1128.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/lp-conquista-el-auditorio-nacional-en-la-ciudad-de-mexico-1128.jpg",
+    "fecha": "2026-11-28T10:07:26.680078",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reportaje"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Estrenos de streaming este fin de semana en Netflix, Prime Video, HBO Max y Disney+",
     "artista": "Películas y series de estreno",
     "intro": "Este sábado 28 de noviembre, Netflix, Prime Video, HBO Max y Disney+ ofrecen nuevos contenidos para los espectadores.",
@@ -5790,19 +5804,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Conciertos"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Tencent invierte 1.000 millones de RMB en Golden Spatula, el TFT móvil de China",
-    "artista": "Tencent invierte en TFT China",
-    "intro": "La empresa compromete 140 millones de dólares en tres años para potenciar el juego y sus torneos en el mercado asiático.",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/tencent-invierte-1-000-millones-de-rmb-en-golden-spatula-el-tft-movil-1117.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/tencent-invierte-1-000-millones-de-rmb-en-golden-spatula-el-tft-movil-1117.jpg",
-    "fecha": "2026-11-17T11:16:16.875937",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Esports"
   }
 ]
