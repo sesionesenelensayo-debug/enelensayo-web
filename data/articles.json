@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Midnight Generation detalla la creación y el sonido de su disco Rooted",
+    "artista": "Midnight Generation",
+    "intro": "La banda chihuahuense Midnight Generation consolidó su evolución musical con el lanzamiento de su sexto álbum de estudio, titulado Rooted…",
+    "telegraph_url": "https://telegra.ph/Midnight-Generation-detalla-la-creación-y-el-sonido-de-su-disco-Rooted-11-28",
+    "url": "https://enelensayomedia.com/notas/midnight-generation-detalla-la-creacion-y-el-sonido-de-su-disco-rooted-1128.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/midnight-generation-detalla-la-creacion-y-el-sonido-de-su-disco-rooted-1128.jpg",
+    "fecha": "2026-11-28T10:07:43.535424",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Escena local"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "LP conquista el Auditorio Nacional en la Ciudad de México",
     "artista": "LP",
     "intro": "El domingo 22 de noviembre, la artista LP se presentó en el Auditorio Nacional de la Ciudad de México. El concierto comenzó a las 7:15 de la noche y formó parte de su gira \"All Is Not Lost Tour\".",
@@ -5790,19 +5804,5 @@
     "views": 0,
     "archivo": true,
     "categoria": "Biografía"
-  },
-  {
-    "opinion": false,
-    "tipo": "noticia",
-    "titulo": "Gorillaz define precios por zona para su concierto en CDMX el 11 de diciembre",
-    "artista": "Gorillaz",
-    "intro": "El grupo británico confirmó tarifas que van de 1,215 a 4,191 pesos para su presentación en el Palacio de los Deportes.",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/gorillaz-define-precios-por-zona-para-su-concierto-en-cdmx-el-11-de-di-1117.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/gorillaz-define-precios-por-zona-para-su-concierto-en-cdmx-el-11-de-di-1117.jpg",
-    "fecha": "2026-11-17T12:08:10.504340",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Conciertos"
   }
 ]
