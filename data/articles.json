@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Counter-Strike 2 confirma su presencia en el Esports World Cup 2027 y 2028",
+    "artista": "Counter-Strike 2 en la Esports World Cup 2027 y 2028",
+    "intro": "El popular juego de Valve asegura su participación consecutiva en las próximas ediciones del Esports World Cup con sedes y premios definidos.",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/counter-strike-2-confirma-su-presencia-en-el-esports-world-cup-2027-y-1128.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/counter-strike-2-confirma-su-presencia-en-el-esports-world-cup-2027-y-1128.jpg",
+    "fecha": "2026-11-28T17:30:20.011744",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Esports"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Feid y Snoop Dogg estrenan 'Gracias x Todo' en Día de Acción de Gracias",
     "artista": "Feid y Snoop Dogg",
     "intro": "El jueves 26 de noviembre, Feid y Snoop Dogg lanzaron su colaboración 'Gracias x Todo', coincidendo con la celebración del Día de Acción de Gracias.",
@@ -5793,19 +5807,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "In memoriam"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Premios Esports 2026: CS2, Team Vitality y ZywOo lideran la noche en Miami",
-    "artista": "Esports Awards 2026",
-    "intro": "La ceremonia en el Adrienne Arsht Center reconoció a los principales nombres del competitivo global.",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/premios-esports-2026-cs2-team-vitality-y-zywoo-lideran-la-noche-en-mia-1118.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/premios-esports-2026-cs2-team-vitality-y-zywoo-lideran-la-noche-en-mia-1118.jpg",
-    "fecha": "2026-11-18T10:23:39.476486",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Esports"
   }
 ]
