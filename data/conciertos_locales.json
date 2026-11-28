@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-28 05:00",
+ "actualizado": "2026-11-28 09:00",
  "eventos": [
   {
    "id": "will-of-one|san-luis-potosi||x",
@@ -18825,6 +18825,54 @@
    "tipo": "show",
    "fuente_url": "https://www.facebook.com/FunkClubMx/posts/pfbid02P44xyT5D6qiPGuXNdzmMUtyTXeFhBY4qgTua4V4gTd11DnSBSMEkDtVo4xNqC2Zhl",
    "zona": "Hipódromo Condesa, Cuauhtémoc"
+  },
+  {
+   "id": "jatfrank|morelia||x",
+   "banda": "Jatfrank",
+   "ciudad": "Morelia",
+   "estado": "Michoacán",
+   "lat": 19.706,
+   "lon": -101.195,
+   "recinto": "",
+   "fecha": "",
+   "hora": "",
+   "boletos": "",
+   "precio": "",
+   "genero": "",
+   "fuente": "búsqueda de bandas EEM",
+   "tipo": "banda"
+  },
+  {
+   "id": "cacomixtle|morelia||x",
+   "banda": "cacomixtle",
+   "ciudad": "Morelia",
+   "estado": "Michoacán",
+   "lat": 19.706,
+   "lon": -101.195,
+   "recinto": "",
+   "fecha": "",
+   "hora": "",
+   "boletos": "",
+   "precio": "",
+   "genero": "",
+   "fuente": "búsqueda de bandas EEM",
+   "tipo": "banda"
+  },
+  {
+   "id": "changoonga|morelia||x",
+   "banda": "changoonga",
+   "ciudad": "Morelia",
+   "estado": "Michoacán",
+   "lat": 19.706,
+   "lon": -101.195,
+   "recinto": "",
+   "fecha": "",
+   "hora": "",
+   "boletos": "",
+   "precio": "",
+   "genero": "",
+   "fuente": "búsqueda de bandas EEM",
+   "tipo": "banda"
   }
  ]
 }
