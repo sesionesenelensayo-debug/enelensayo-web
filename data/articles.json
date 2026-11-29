@@ -1,6 +1,20 @@
 [
   {
     "opinion": false,
+    "tipo": "noticia",
+    "titulo": "Kevyn 'Bicolor' teme que los atletas acaben con la comida en La Granja VIP",
+    "artista": "Kevyn 'Bicolor'",
+    "intro": "Durante la asamblea del miércoles 25 de noviembre, el concursante Kevyn 'Bicolor' manifestó su preocupación porque los cuatro atletas invitados para la semana 12 podrían terminar con la comida…",
+    "telegraph_url": "https://telegra.ph/Kevyn-Bicolor-teme-que-los-atletas-acaben-con-la-comida-en-La-Granja-VIP-11-29",
+    "url": "https://enelensayomedia.com/notas/kevyn-bicolor-teme-que-los-atletas-acaben-con-la-comida-en-la-granja-v-1129.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/kevyn-bicolor-teme-que-los-atletas-acaben-con-la-comida-en-la-granja-v-1129.jpg",
+    "fecha": "2026-11-29T11:01:49.044820",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reality"
+  },
+  {
+    "opinion": false,
     "tipo": "reportaje",
     "titulo": "Beatriz Álvarez es nombrada primera representante femenina de ligas europeas",
     "artista": "Beatriz Álvarez",
@@ -5784,19 +5798,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "In memoriam"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "El TFT Vegas Open 2026 recorre México y Brasil con el cinturón del campeón antes de la final en",
-    "artista": "TFT Vegas Open 2026",
-    "intro": "El torneo de Teamfight Tactics llega a Latinoamérica con actividades para jugadores y comunidades antes de la competencia principal en diciembre.",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/el-tft-vegas-open-2026-recorre-mexico-y-brasil-con-el-cinturon-del-cam-1119.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/el-tft-vegas-open-2026-recorre-mexico-y-brasil-con-el-cinturon-del-cam-1119.jpg",
-    "fecha": "2026-11-19T10:26:11.230351",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Esports"
   }
 ]
