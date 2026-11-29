@@ -1,6 +1,20 @@
 [
   {
     "opinion": false,
+    "tipo": "reportaje",
+    "titulo": "Beatriz Álvarez es nombrada primera representante femenina de ligas europeas",
+    "artista": "Beatriz Álvarez",
+    "intro": "La presidenta de la Liga F, Beatriz Álvarez, fue nombrada primera representante femenina de la Plataforma de Ligas Femeninas Miembro en el Consejo de Administración de European Leagues…",
+    "telegraph_url": "https://telegra.ph/Beatriz-Álvarez-es-nombrada-primera-representante-femenina-de-ligas-europeas-11-29",
+    "url": "https://enelensayomedia.com/notas/beatriz-alvarez-es-nombrada-primera-representante-femenina-de-ligas-eu-1129.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/beatriz-alvarez-es-nombrada-primera-representante-femenina-de-ligas-eu-1129.jpg",
+    "fecha": "2026-11-29T10:45:00.371246",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reportaje"
+  },
+  {
+    "opinion": false,
     "tipo": "noticia",
     "titulo": "Bandido y Último Guerrero protagonizan el fin de semana de alarido en CDMX",
     "artista": "Bandido y Último Guerrero",
@@ -5784,19 +5798,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Esports"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Fallece 'Cowboy' Bill Watts, leyenda de la lucha libre a los 87 años",
-    "artista": "Bill Watts",
-    "intro": "WWE confirmó la muerte de Bill Watts, conocido como 'Cowboy', a los 87 años. La noticia fue difundida por su hijo Erik Watts, se reporta que su padre falleció el 17 de noviembre de 2026.",
-    "telegraph_url": "https://telegra.ph/Fallece-Cowboy-Bill-Watts-leyenda-de-la-lucha-libre-a-los-87-años-11-19",
-    "url": "https://enelensayomedia.com/notas/fallece-cowboy-bill-watts-leyenda-de-la-lucha-libre-a-los-87-anos-1119.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/fallece-cowboy-bill-watts-leyenda-de-la-lucha-libre-a-los-87-anos-1119.jpg",
-    "fecha": "2026-11-19T10:20:36.736899",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Luchas"
   }
 ]
