@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "AAA 28 de noviembre: Takuma y Cartwheel clasifican, Mami-Hamburguesa defienden título",
+    "artista": "Lucha Libre AAA",
+    "intro": "El pasado sábado 28 de noviembre, Lucha Libre AAA transmitió un evento en el Gimnasio Olímpico de la Ciudad de México, grabado el 14 de noviembre.",
+    "telegraph_url": "https://telegra.ph/AAA-28-de-noviembre-Takuma-y-Cartwheel-clasifican-Mami-Hamburguesa-defienden-título-11-29",
+    "url": "https://enelensayomedia.com/notas/aaa-28-de-noviembre-takuma-y-cartwheel-clasifican-mami-hamburguesa-def-1129.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/aaa-28-de-noviembre-takuma-y-cartwheel-clasifican-mami-hamburguesa-def-1129.jpg",
+    "fecha": "2026-11-29T13:36:52.584119",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reportaje"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Carlos Amorales expone \"Anteparaíso\" en kurimanzutto",
     "artista": "Carlos Amorales",
     "intro": "El artista multidisciplinario mexicano Carlos Amorales presenta su exposición \"Anteparaíso\" en la galería kurimanzutto, ubicada en la Ciudad de México.",
@@ -5790,22 +5804,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Cultura"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Ginny y Georgia 4",
-    "artista": "Ginny y Georgia",
-    "intro": "Netflix anunció que la temporada 4 de 'Ginny y Georgia' se estrenará el jueves 21 de enero de 2027. La temporada pasó al calendario de 2027 en agosto de 2026.",
-    "telegraph_url": "https://telegra.ph/Ginny-y-Georgia-4-11-19",
-    "url": "https://enelensayomedia.com/notas/ginny-y-georgia-4-1119.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/ginny-y-georgia-4-1119.jpg",
-    "fecha": "2026-11-19T11:10:48.920698",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Televisión",
-    "fecha_original": "2026-11-19T11:10:48.920698",
-    "ultima_actualizacion": "2026-11-20T11:30:36.142771",
-    "actualizada": true
   }
 ]
