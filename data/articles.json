@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "LP abrió su gira en México con concierto lleno en Auditorio Nacional",
+    "artista": "LP",
+    "intro": "LP se presentó el domingo 22 de noviembre de 2026 en el Auditorio Nacional de la Ciudad de México, con el recinto lleno.",
+    "telegraph_url": "https://telegra.ph/LP-abrió-su-gira-en-México-con-concierto-lleno-en-Auditorio-Nacional-11-29",
+    "url": "https://enelensayomedia.com/notas/lp-abrio-su-gira-en-mexico-con-concierto-lleno-en-auditorio-nacional-1129.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/lp-abrio-su-gira-en-mexico-con-concierto-lleno-en-auditorio-nacional-1129.jpg",
+    "fecha": "2026-11-29T13:38:05.712860",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reportaje"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "IShowSpeed apunta al espacio: transmitirá en vivo fuera del planeta",
     "artista": "IShowSpeed",
     "intro": "¡Prepárense para la transmisión más loca de la historia del streaming! IShowSpeed tiene la mira puesta en las estrellas y planea transmitir en vivo directamente desde el espacio exterior.",
@@ -5789,20 +5803,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Marvel y DCU"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Schubert: el prodigio musical que dejó su obra en 31 años",
-    "artista": "Franz Schubert",
-    "intro": "En el video «Franz Schubert: el compositor que murió a los 31 años», el canal En el Ensayo Media explora la breve pero productiva vida del músico austríaco…",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/schubert-el-prodigio-musical-que-dejo-su-obra-en-31-anos-1119.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/schubert-el-prodigio-musical-que-dejo-su-obra-en-31-anos-1119.jpg",
-    "fecha": "2026-11-19T12:07:45.201210",
-    "author": "Oliver Ken",
-    "views": 0,
-    "archivo": true,
-    "categoria": "Biografía"
   }
 ]
