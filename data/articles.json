@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Pedestrian Traffic lanza sencillo 'D.T.A.' con raíces en Ballymun",
+    "artista": "Pedestrian Traffic",
+    "intro": "Pedestrian Traffic presentó el sencillo 'D.T.A.' el 11 de noviembre de 2026, parte de su álbum debut 'Mad Chemistry'.",
+    "telegraph_url": "https://telegra.ph/Pedestrian-Traffic-lanza-sencillo-DTA-con-raíces-en-Ballymun-11-29",
+    "url": "https://enelensayomedia.com/notas/pedestrian-traffic-lanza-sencillo-d-t-a-con-raices-en-ballymun-1129.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/pedestrian-traffic-lanza-sencillo-d-t-a-con-raices-en-ballymun-1129.jpg",
+    "fecha": "2026-11-29T10:10:43.088444",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Escena local"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Murió Mike Love, vocalista de The Beach Boys, a los 85 años",
     "artista": "Mike Love",
     "intro": "El reconocido vocalista y cofundador de The Beach Boys, Mike Love, falleció el sábado 28 de noviembre de 2026 a los 85 años, según confirmó su publicista Katie Altman.",
@@ -5787,19 +5801,5 @@
     "fecha_original": "2026-11-18T21:40:03.994852",
     "ultima_actualizacion": "2026-11-20T08:16:36.119653",
     "actualizada": true
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "FaZe Clan conquista el BLAST R6 Major Osaka 2026",
-    "artista": "FaZe Clan gana el campeonato de Rainbow Six",
-    "intro": "FaZe Clan se coronó campeón en Japón tras derrotar a DarkZero en la gran final y aseguró su lugar en el Six Invitational.",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/faze-clan-conquista-el-blast-r6-major-osaka-2026-1118.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/faze-clan-conquista-el-blast-r6-major-osaka-2026-1118.jpg",
-    "fecha": "2026-11-18T21:32:19.768876",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Esports"
   }
 ]
