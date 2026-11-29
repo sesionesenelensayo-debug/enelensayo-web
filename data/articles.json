@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Penta salva a México en Survivor Series con victoria épica en WarGames",
+    "artista": "Penta",
+    "intro": "Penta se convirtió en el único sobreviviente de Team México al derrotar a Team USA en el Survivor Series 2026 celebrado el sábado 28 de noviembre.",
+    "telegraph_url": "https://telegra.ph/Penta-salva-a-México-en-Survivor-Series-con-victoria-épica-en-WarGames-11-29",
+    "url": "https://enelensayomedia.com/notas/penta-salva-a-mexico-en-survivor-series-con-victoria-epica-en-wargames-1129.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/penta-salva-a-mexico-en-survivor-series-con-victoria-epica-en-wargames-1129.jpg",
+    "fecha": "2026-11-29T15:10:43.730835",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reality"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Denis Villeneuve declara estar profundamente decepcionado por la batalla de taquilla de 'Dune: Parte Tres'",
     "artista": "Denis Villeneuve",
     "intro": "¿Qué ocurre cuando dos gigantes del cine compiten por la misma fecha? Denis Villeneuve, director de la trilogía de Dune…",
@@ -5796,19 +5810,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Conciertos"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Anne Hathaway da a luz a su tercer hijo en Nueva York",
-    "artista": "Anne Hathaway",
-    "intro": "El bebé fue referido cariñosamente como 'buzzer-beater' durante la entrevista en 'Late Night With Seth Meyers'.",
-    "telegraph_url": "https://telegra.ph/Anne-Hathaway-da-a-luz-a-su-tercer-hijo-en-Nueva-York-11-19",
-    "url": "https://enelensayomedia.com/notas/anne-hathaway-da-a-luz-a-su-tercer-hijo-en-nueva-york-1119.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/anne-hathaway-da-a-luz-a-su-tercer-hijo-en-nueva-york-1119.jpg",
-    "fecha": "2026-11-19T13:01:16.377960",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Cultura"
   }
 ]
