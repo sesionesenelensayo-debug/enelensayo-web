@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Salman Rushdie presenta 'La penúltima hora' en la FIL Guadalajara 2026",
+    "artista": "Salman Rushdie",
+    "intro": "El sábado 28 de noviembre, Salman Rushdie presentó su nuevo libro 'La penúltima hora' en la 40.ª Feria Internacional del Libro de Guadalajara.",
+    "telegraph_url": "https://telegra.ph/Salman-Rushdie-presenta-La-penúltima-hora-en-la-FIL-Guadalajara-2026-11-29",
+    "url": "https://enelensayomedia.com/notas/salman-rushdie-presenta-la-penultima-hora-en-la-fil-guadalajara-2026-1129.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/salman-rushdie-presenta-la-penultima-hora-en-la-fil-guadalajara-2026-1129.jpg",
+    "fecha": "2026-11-29T16:32:05.716404",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Cultura"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Penta salva a México en Survivor Series con victoria épica en WarGames",
     "artista": "Penta",
     "intro": "Penta se convirtió en el único sobreviviente de Team México al derrotar a Team USA en el Survivor Series 2026 celebrado el sábado 28 de noviembre.",
@@ -5796,19 +5810,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Luchas"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Concierto de Los Cafres y Los Estrambóticos en el Auditorio Nacional: setlist y telonero para el 19 de noviembre",
-    "artista": "Los Cafres y Los Estrambóticos",
-    "intro": "Esta noche, jueves 19 de noviembre, el Auditorio Nacional de la Ciudad de México recibe a Los Cafres y Los Estrambóticos en una noche de reggae y ska.",
-    "telegraph_url": "https://telegra.ph/Concierto-de-Los-Cafres-y-Los-Estrambóticos-en-el-Auditorio-Nacional-setlist-y-telonero-para-el-19-de-noviembre-11-19",
-    "url": "https://enelensayomedia.com/notas/concierto-de-los-cafres-y-los-estramboticos-en-el-auditorio-nacional-s-1119.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/concierto-de-los-cafres-y-los-estramboticos-en-el-auditorio-nacional-s-1119.jpg",
-    "fecha": "2026-11-19T13:10:35.574759",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Conciertos"
   }
 ]
