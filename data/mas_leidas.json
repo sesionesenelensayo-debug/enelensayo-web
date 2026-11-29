@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-29 07:07",
+ "actualizado": "2026-11-29 10:20",
  "general": [
   {
    "titulo": "Omega Hardcore de Guadalajara revela su lucha contra el abandono y la solidaridad en sus filas",
@@ -22,14 +22,14 @@
    "visitas": 9
   },
   {
-   "titulo": "Muere Bronson Reed, luchador de la WWE, a los 38 años",
-   "url": "https://enelensayomedia.com/notas/muere-bronson-reed-luchador-de-la-wwe-a-los-38-anos-1128.html",
-   "visitas": 8
-  },
-  {
    "titulo": "Cinépolis confirma funciones especiales de 'El Grinch' en diciembre",
    "url": "https://enelensayomedia.com/notas/cinepolis-confirma-funciones-especiales-de-el-grinch-en-diciembre-1124.html",
    "visitas": 8
+  },
+  {
+   "titulo": "Cazzu estrena 'Por Este Amor', tema que fusiona mariachi y tango",
+   "url": "https://enelensayomedia.com/notas/cazzu-estrena-por-este-amor-tema-que-fusiona-mariachi-y-tango-1128.html",
+   "visitas": 7
   }
  ],
  "categorias": {
@@ -99,18 +99,6 @@
     "visitas": 5
    }
   ],
-  "in memoriam": [
-   {
-    "titulo": "Muere Bronson Reed, luchador de la WWE, a los 38 años",
-    "url": "https://enelensayomedia.com/notas/muere-bronson-reed-luchador-de-la-wwe-a-los-38-anos-1128.html",
-    "visitas": 8
-   },
-   {
-    "titulo": "Un marinero muere tras hundimiento del buque Med Emre cerca de Ibiza",
-    "url": "https://enelensayomedia.com/notas/un-marinero-muere-tras-hundimiento-del-buque-med-emre-cerca-de-ibiza-1126.html",
-    "visitas": 4
-   }
-  ],
   "cultura": [
    {
     "titulo": "Cinépolis confirma funciones especiales de 'El Grinch' en diciembre",
@@ -118,8 +106,8 @@
     "visitas": 8
    },
    {
-    "titulo": "Keanu Reeves sorprende en CDMX con visita inesperada para firmar su nuevo libro",
-    "url": "https://enelensayomedia.com/notas/keanu-reeves-sorprende-en-cdmx-con-visita-inesperada-para-firmar-su-nu-1125.html",
+    "titulo": "Harry Potter vuelve",
+    "url": "https://enelensayomedia.com/notas/harry-potter-vuelve-1129.html",
     "visitas": 4
    }
   ],
@@ -191,6 +179,28 @@
     "visitas": 5
    }
   ],
+  "chisme": [
+   {
+    "titulo": "Derbez y Mariana Bo enfrentan rumores de ruptura escandalosa",
+    "url": "https://enelensayomedia.com/notas/derbez-y-mariana-bo-enfrentan-rumores-de-ruptura-escandalosa-1126.html",
+    "visitas": 6
+   },
+   {
+    "titulo": "Roca Rey y Tana Rivera: una llamada de madrugada para cerrar las heridas",
+    "url": "https://enelensayomedia.com/notas/roca-rey-y-tana-rivera-una-llamada-de-madrugada-para-cerrar-las-herida-1125.html",
+    "visitas": 6
+   },
+   {
+    "titulo": "Hijo de Eugenio Derbez enfrenta nueva denuncia por violación de menor de 15 años",
+    "url": "https://enelensayomedia.com/notas/hijo-de-eugenio-derbez-enfrenta-nueva-denuncia-por-violacion-de-menor-1127.html",
+    "visitas": 5
+   },
+   {
+    "titulo": "Yeferson Cossio y Carolina Gómez confirman su ruptura tras cuatro años",
+    "url": "https://enelensayomedia.com/notas/yeferson-cossio-y-carolina-gomez-confirman-su-ruptura-tras-cuatro-anos-1125.html",
+    "visitas": 5
+   }
+  ],
   "streaming": [
    {
     "titulo": "Itatí López y Anahí Ríos enfrentan polémica en La Mansión VIP 2",
@@ -200,6 +210,11 @@
    {
     "titulo": "Confunden a streamer con Samuel García",
     "url": "https://enelensayomedia.com/notas/confunden-a-streamer-con-samuel-garcia-1127.html",
+    "visitas": 5
+   },
+   {
+    "titulo": "Plex entrevista a Sánchez y Feijóo en YouTube antes de las elecciones 29N",
+    "url": "https://enelensayomedia.com/notas/plex-entrevista-a-sanchez-y-feijoo-en-youtube-antes-de-las-elecciones-1125.html",
     "visitas": 5
    },
    {
@@ -227,28 +242,6 @@
    {
     "titulo": "El CEIP San Agustín canta 'Nuestra voz será vuestro silencio' este 25 de noviembre",
     "url": "https://enelensayomedia.com/notas/el-ceip-san-agustin-canta-nuestra-voz-sera-vuestro-silencio-este-25-de-1125.html",
-    "visitas": 4
-   }
-  ],
-  "chisme": [
-   {
-    "titulo": "Roca Rey y Tana Rivera: una llamada de madrugada para cerrar las heridas",
-    "url": "https://enelensayomedia.com/notas/roca-rey-y-tana-rivera-una-llamada-de-madrugada-para-cerrar-las-herida-1125.html",
-    "visitas": 6
-   },
-   {
-    "titulo": "Hijo de Eugenio Derbez enfrenta nueva denuncia por violación de menor de 15 años",
-    "url": "https://enelensayomedia.com/notas/hijo-de-eugenio-derbez-enfrenta-nueva-denuncia-por-violacion-de-menor-1127.html",
-    "visitas": 5
-   },
-   {
-    "titulo": "Yeferson Cossio y Carolina Gómez confirman su ruptura tras cuatro años",
-    "url": "https://enelensayomedia.com/notas/yeferson-cossio-y-carolina-gomez-confirman-su-ruptura-tras-cuatro-anos-1125.html",
-    "visitas": 5
-   },
-   {
-    "titulo": "Silvana Prince publica reflexión tras acusaciones contra Vadhir Derbez",
-    "url": "https://enelensayomedia.com/notas/silvana-prince-publica-reflexion-tras-acusaciones-contra-vadhir-derbez-1125.html",
     "visitas": 4
    }
   ],
@@ -288,6 +281,18 @@
     "visitas": 5
    }
   ],
+  "cine": [
+   {
+    "titulo": "Netflix estrena hoy 56 contenidos en guía de Espinof para 25 de noviembre",
+    "url": "https://enelensayomedia.com/notas/netflix-estrena-hoy-56-contenidos-en-guia-de-espinof-para-25-de-noviem-1125.html",
+    "visitas": 5
+   },
+   {
+    "titulo": "Estrenos de streaming para diciembre 2026",
+    "url": "https://enelensayomedia.com/notas/estrenos-de-streaming-para-diciembre-2026-1128.html",
+    "visitas": 4
+   }
+  ],
   "esports": [
    {
     "titulo": "Mundial Sub-17 Qatar 2026: 48 selecciones, 104 partidos y el reto de la seguridad",
@@ -295,17 +300,17 @@
     "visitas": 5
    }
   ],
-  "cine": [
-   {
-    "titulo": "Estrenos de streaming para diciembre 2026",
-    "url": "https://enelensayomedia.com/notas/estrenos-de-streaming-para-diciembre-2026-1128.html",
-    "visitas": 4
-   }
-  ],
   "escena local": [
    {
     "titulo": "Midnight Generation detalla la creación y el sonido de su disco Rooted",
     "url": "https://enelensayomedia.com/notas/midnight-generation-detalla-la-creacion-y-el-sonido-de-su-disco-rooted-1128.html",
+    "visitas": 4
+   }
+  ],
+  "in memoriam": [
+   {
+    "titulo": "Un marinero muere tras hundimiento del buque Med Emre cerca de Ibiza",
+    "url": "https://enelensayomedia.com/notas/un-marinero-muere-tras-hundimiento-del-buque-med-emre-cerca-de-ibiza-1126.html",
     "visitas": 4
    }
   ]
