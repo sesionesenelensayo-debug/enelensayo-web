@@ -1,6 +1,20 @@
 [
   {
     "opinion": false,
+    "tipo": "noticia",
+    "titulo": "Bandido y Último Guerrero protagonizan el fin de semana de alarido en CDMX",
+    "artista": "Bandido y Último Guerrero",
+    "intro": "Este fin de semana la Arena Coliseo y la Arena México se convierten en el epicentro del espectáculo de lucha libre, con Bandido y Último Guerrero como figuras centrales.",
+    "telegraph_url": "https://telegra.ph/Bandido-y-Último-Guerrero-protagonizan-el-fin-de-semana-de-alarido-en-CDMX-11-29",
+    "url": "https://enelensayomedia.com/notas/bandido-y-ultimo-guerrero-protagonizan-el-fin-de-semana-de-alarido-en-1129.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/bandido-y-ultimo-guerrero-protagonizan-el-fin-de-semana-de-alarido-en-1129.jpg",
+    "fecha": "2026-11-29T10:25:37.121147",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Música"
+  },
+  {
+    "opinion": false,
     "tipo": "reportaje",
     "titulo": "Gera MX en el Pepsi Center: detalles del Rich Vago$ Fest",
     "artista": "Gera MX",
@@ -5144,20 +5158,6 @@
     "fecha_original": "2026-11-20T12:07:55.043164",
     "ultima_actualizacion": "2026-11-24T11:59:42.579671",
     "actualizada": true
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Top 10 semanal: lo más escuchado en México y en el mundo (20 de noviembre)",
-    "artista": "Top 10 semanal",
-    "intro": "Como en los viejos conteos de MTV, aquí está la cuenta regresiva de la semana. En México manda «Suzuki (from GTAVI: The Album)» de Fuerza Regida; en el mundo, «BbY WOW» de KAROL G.",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/top-10-semanal-lo-mas-escuchado-en-mexico-y-en-el-mundo-20-de-noviembr-1120.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/top-10-semanal-lo-mas-escuchado-en-mexico-y-en-el-mundo-20-de-noviembr-1120.jpg",
-    "fecha": "2026-11-20T12:05:14.086704",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Música"
   },
   {
     "opinion": false,
