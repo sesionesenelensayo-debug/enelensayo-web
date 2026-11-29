@@ -2,16 +2,16 @@
   {
     "opinion": false,
     "tipo": "reportaje",
-    "titulo": "LP abrió su gira en México con concierto lleno en Auditorio Nacional",
-    "artista": "LP",
-    "intro": "LP se presentó el domingo 22 de noviembre de 2026 en el Auditorio Nacional de la Ciudad de México, con el recinto lleno.",
-    "telegraph_url": "https://telegra.ph/LP-abrió-su-gira-en-México-con-concierto-lleno-en-Auditorio-Nacional-11-29",
-    "url": "https://enelensayomedia.com/notas/lp-abrio-su-gira-en-mexico-con-concierto-lleno-en-auditorio-nacional-1129.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/lp-abrio-su-gira-en-mexico-con-concierto-lleno-en-auditorio-nacional-1129.jpg",
-    "fecha": "2026-11-29T13:38:05.712860",
+    "titulo": "Alina Lozano suena para La Casa de los Famosos Colombia",
+    "artista": "Alina Lozano",
+    "intro": "¿Podrá la actriz Alina Lozano convertirse en una de las próximas habitantes de la televisión colombiana?",
+    "telegraph_url": "https://telegra.ph/Alina-Lozano-suena-para-La-Casa-de-los-Famosos-Colombia-11-29",
+    "url": "https://enelensayomedia.com/notas/alina-lozano-suena-para-la-casa-de-los-famosos-colombia-1129.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/alina-lozano-suena-para-la-casa-de-los-famosos-colombia-1129.jpg",
+    "fecha": "2026-11-29T13:38:39.837324",
     "author": "Oliver Ken",
     "views": 0,
-    "categoria": "Conciertos"
+    "categoria": "Reality"
   },
   {
     "opinion": false,
@@ -5789,19 +5789,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Reality"
-  },
-  {
-    "opinion": true,
-    "tipo": "reportaje",
-    "titulo": "El caos en DC: Gunn y Safran abandonan, el DCU se desmorona",
-    "artista": "Batman",
-    "intro": "La noticia de hoy no es un rumor: James Gunn y Peter Safran anunciaron su salida de DC Studios el 1 de diciembre de 2026…",
-    "telegraph_url": "https://telegra.ph/El-caos-en-DC-Gunn-y-Safran-abandonan-el-DCU-se-desmorona-11-19",
-    "url": "https://enelensayomedia.com/notas/el-caos-en-dc-gunn-y-safran-abandonan-el-dcu-se-desmorona-1119.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/el-caos-en-dc-gunn-y-safran-abandonan-el-dcu-se-desmorona-1119.jpg",
-    "fecha": "2026-11-19T12:18:15.409755",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Marvel y DCU"
   }
 ]
