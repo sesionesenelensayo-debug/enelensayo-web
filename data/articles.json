@@ -1,6 +1,23 @@
 [
   {
     "opinion": false,
+    "tipo": "reportaje",
+    "titulo": "Harry Potter vuelve",
+    "artista": "Harry Potter",
+    "intro": "Harry Potter regresa en Navidad con una nueva adaptación de la primera novela en la plataforma HBO Max.",
+    "telegraph_url": "https://telegra.ph/Harry-Potter-vuelve-11-29",
+    "url": "https://enelensayomedia.com/notas/harry-potter-vuelve-1129.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/harry-potter-vuelve-1129.jpg",
+    "fecha": "2026-11-29T11:14:16.790666",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Cultura",
+    "fecha_original": "2026-11-29T09:04:26.645765",
+    "ultima_actualizacion": "2026-11-29T11:14:16.790666",
+    "actualizada": true
+  },
+  {
+    "opinion": false,
     "tipo": "noticia",
     "titulo": "Kevyn 'Bicolor' teme que los atletas acaben con la comida en La Granja VIP",
     "artista": "Kevyn 'Bicolor'",
@@ -152,20 +169,6 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Música"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Harry Potter vuelve",
-    "artista": "Harry Potter",
-    "intro": "Harry Potter regresa en Navidad con una nueva adaptación de la primera novela en la plataforma HBO Max.",
-    "telegraph_url": "https://telegra.ph/Harry-Potter-vuelve-11-29",
-    "url": "https://enelensayomedia.com/notas/harry-potter-vuelve-1129.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/harry-potter-vuelve-1129.jpg",
-    "fecha": "2026-11-29T09:04:26.645765",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Cultura"
   },
   {
     "opinion": false,
