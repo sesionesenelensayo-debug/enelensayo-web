@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Ricardo Mendoza defiende actuación humana frente a IA en doblaje mexicano",
+    "artista": "Ricardo Mendoza",
+    "intro": "El actor Ricardo Mendoza, conocido como 'El Coyote', reiteró en una entrevista a TV4 Noticias Guanajuato que la inteligencia artificial no puede reemplazar la sensibilidad y las intenciones…",
+    "telegraph_url": "https://telegra.ph/Ricardo-Mendoza-defiende-actuación-humana-frente-a-IA-en-doblaje-mexicano-11-29",
+    "url": "https://enelensayomedia.com/notas/ricardo-mendoza-defiende-actuacion-humana-frente-a-ia-en-doblaje-mexic-1128.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/ricardo-mendoza-defiende-actuacion-humana-frente-a-ia-en-doblaje-mexic-1128.jpg",
+    "fecha": "2026-11-28T18:42:48.799190",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reportaje"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Stephen Baldwin abandona Hollywood para dedicarse al cristianismo evangélico",
     "artista": "Stephen Baldwin",
     "intro": "El actor de 60 años dejó su carrera por una vida terrenal y compromiso con la fe.",
@@ -5791,20 +5805,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Reality"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Bruce Lee murió por edema cerebral: el misterio tras su fallecimiento",
-    "artista": "Bruce Lee",
-    "intro": "Se explica que su fallecimiento no fue causado por un golpe ni por armas de fuego, sino por un edema cerebral, un tema que rodeado de misterio y alimentó diversos mitos.",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/bruce-lee-murio-por-edema-cerebral-el-misterio-tras-su-fallecimiento-1118.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/bruce-lee-murio-por-edema-cerebral-el-misterio-tras-su-fallecimiento-1118.jpg",
-    "fecha": "2026-11-18T19:02:32.755150",
-    "author": "Oliver Ken",
-    "views": 0,
-    "archivo": true,
-    "categoria": "Misterio"
   }
 ]
