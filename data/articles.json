@@ -1,6 +1,20 @@
 [
   {
     "opinion": false,
+    "tipo": "noticia",
+    "titulo": "Hayley Williams en CDMX",
+    "artista": "Hayley Williams",
+    "intro": "Hayley Williams se presentó el jueves 26 de noviembre de 2026 en el Auditorio Nacional de la CDMX con 'The Hayley Williams Show', su gira como solista.",
+    "telegraph_url": "https://telegra.ph/Hayley-Williams-en-CDMX-11-29",
+    "url": "https://enelensayomedia.com/notas/hayley-williams-en-cdmx-1129.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/hayley-williams-en-cdmx-1129.jpg",
+    "fecha": "2026-11-29T08:43:42.160067",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Música"
+  },
+  {
+    "opinion": false,
     "tipo": "reportaje",
     "titulo": "Anuel AA estrena 'Real Hasta La Muerte 2' con guiño a Don Omar en su cumpleaños 34",
     "artista": "Anuel AA",
@@ -5308,23 +5322,6 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Cultura"
-  },
-  {
-    "opinion": false,
-    "tipo": "noticia",
-    "titulo": "Intocable anuncia Texicano Tour 2027 con cierre en Monterrey",
-    "artista": "Intocable",
-    "intro": "La gira de 21 fechas inicia en Chicago el 20 de febrero y concluirá en Monterrey el 6 de noviembre.",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/intocable-anuncia-texicano-tour-2027-con-cierre-en-monterrey-1119.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/intocable-anuncia-texicano-tour-2027-con-cierre-en-monterrey-1119.jpg",
-    "fecha": "2026-11-20T07:50:36.373079",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Música",
-    "fecha_original": "2026-11-19T11:55:44.843796",
-    "ultima_actualizacion": "2026-11-22T11:08:10.612075",
-    "actualizada": true
   },
   {
     "opinion": false,
