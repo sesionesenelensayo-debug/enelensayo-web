@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-29 04:32",
+ "actualizado": "2026-11-29 09:01",
  "eventos": [
   {
    "id": "will-of-one|san-luis-potosi||x",
@@ -16991,6 +16991,38 @@
    "tipo": "show",
    "fuente_url": "https://www.facebook.com/BizarroCafe/posts/pfbid0oWuosEgdxzSn3tKXVA1xdnunVdqHmUmw7H3RhHP2nfH8RL9tLY5U8xAgAsBvbtksl",
    "zona": "Roma Norte, Coyoacán"
+  },
+  {
+   "id": "nicotinx|guadalajara||x",
+   "banda": "NICOTINX",
+   "ciudad": "Guadalajara",
+   "estado": "Jalisco",
+   "lat": 20.6597,
+   "lon": -103.3496,
+   "recinto": "",
+   "fecha": "",
+   "hora": "",
+   "boletos": "",
+   "precio": "",
+   "genero": "",
+   "fuente": "búsqueda de bandas EEM",
+   "tipo": "banda"
+  },
+  {
+   "id": "adios-celeste|guadalajara||x",
+   "banda": "Adiós Celeste",
+   "ciudad": "Guadalajara",
+   "estado": "Jalisco",
+   "lat": 20.6597,
+   "lon": -103.3496,
+   "recinto": "",
+   "fecha": "",
+   "hora": "",
+   "boletos": "",
+   "precio": "",
+   "genero": "",
+   "fuente": "búsqueda de bandas EEM",
+   "tipo": "banda"
   }
  ]
 }
