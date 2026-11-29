@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "David Fincher asegura que la IA no perjudicará la industria del cine",
+    "artista": "David Fincher",
+    "intro": "El director David Fincher rechazó el miedo a que la inteligencia artificial amenace al cine, afirmando que esta herramienta complementa y potencia la creación artística.",
+    "telegraph_url": "https://telegra.ph/David-Fincher-asegura-que-la-IA-no-perjudicará-la-industria-del-cine-11-29",
+    "url": "https://enelensayomedia.com/notas/david-fincher-asegura-que-la-ia-no-perjudicara-la-industria-del-cine-1129.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/david-fincher-asegura-que-la-ia-no-perjudicara-la-industria-del-cine-1129.jpg",
+    "fecha": "2026-11-29T11:40:46.092969",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Cine"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Harry Potter vuelve",
     "artista": "Harry Potter",
     "intro": "Harry Potter regresa en Navidad con una nueva adaptación de la primera novela en la plataforma HBO Max.",
@@ -5787,19 +5801,5 @@
     "fecha_original": "2026-11-19T11:10:48.920698",
     "ultima_actualizacion": "2026-11-20T11:30:36.142771",
     "actualizada": true
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Franz Schubert: el compositor que murió a los 31 años",
-    "artista": "Franz Schubert: el compositor que murió a los 31 años",
-    "intro": "Franz Schubert falleció a los 31 años en 1828, dejando un legado musical que sigue sorprendiendo.",
-    "telegraph_url": "https://telegra.ph/Franz-Schubert-el-compositor-que-murió-a-los-31-años-11-19",
-    "url": "https://enelensayomedia.com/notas/franz-schubert-el-compositor-que-murio-a-los-31-anos-1119.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/franz-schubert-el-compositor-que-murio-a-los-31-anos-1119.jpg",
-    "fecha": "2026-11-19T11:06:32.969493",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "In memoriam"
   }
 ]
