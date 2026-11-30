@@ -1,5 +1,19 @@
 [
   {
+    "opinion": true,
+    "tipo": "reportaje",
+    "titulo": "La Sirenita 2023: ¿Cambiar a una pelirroja por diversidad? La polémica de Disney",
+    "artista": "Ariel, la pelirroja de La Sirenita, reemplazada en el live action de 2023",
+    "intro": "La decisión de Disney de recibir a Halle Bailey como Ariel desencadenó críticas por romper con el canon original.",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/la-sirenita-2023-cambiar-a-una-pelirroja-por-diversidad-la-polemica-de-1130.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/la-sirenita-2023-cambiar-a-una-pelirroja-por-diversidad-la-polemica-de-1130.jpg",
+    "fecha": "2026-11-30T12:45:51.478642",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Agenda woke"
+  },
+  {
     "opinion": false,
     "tipo": "reportaje",
     "titulo": "Menudo celebra 50 años con concierto en el Metropólitan",
@@ -5798,19 +5812,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Reportaje"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "LaCobraaa lidera crecimiento en Kick con +14 542 seguidores",
-    "artista": "LaCobraaa",
-    "intro": "El 19 de noviembre de 2026, LaCobraaa fue el streamer que más creció en Kick, sumando 14.542 nuevos seguidores.",
-    "telegraph_url": "https://telegra.ph/LaCobraaa-lidera-crecimiento-en-Kick-con-14-542-seguidores-11-20",
-    "url": "https://enelensayomedia.com/notas/lacobraaa-lidera-crecimiento-en-kick-con-14-542-seguidores-1120.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/lacobraaa-lidera-crecimiento-en-kick-con-14-542-seguidores-1120.jpg",
-    "fecha": "2026-11-20T11:07:29.927275",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Streaming"
   }
 ]
