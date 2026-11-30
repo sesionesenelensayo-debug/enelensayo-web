@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "La IA y el doblaje mexicano: Ricardo Mendoza y Emilio Treviño alertan sobre la amenaza",
+    "artista": "Futuro del doblaje",
+    "intro": "El 30 de noviembre de 2026, Ricardo Mendoza defiende la actuación humana frente a la inteligencia artificial en el doblaje mexicano…",
+    "telegraph_url": "https://telegra.ph/La-IA-y-el-doblaje-mexicano-Ricardo-Mendoza-y-Emilio-Treviño-alertan-sobre-la-amenaza-11-30",
+    "url": "https://enelensayomedia.com/notas/la-ia-y-el-doblaje-mexicano-ricardo-mendoza-y-emilio-trevino-alertan-s-1130.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/la-ia-y-el-doblaje-mexicano-ricardo-mendoza-y-emilio-trevino-alertan-s-1130.jpg",
+    "fecha": "2026-11-30T10:35:15.634786",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reportaje"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "UCAM Esports y Tan'i Esports se coronan campeones en la final del Circuito Tormenta 2026",
     "artista": "UCAM Esports y Tan\"i Esports",
     "intro": "Dos equipos españoles lideran la clasificación general al culminar la novena parada del circuito en Madrid in Game.",
@@ -5797,19 +5811,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "In memoriam"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Disney estrena el tráiler de 'Ice Age: En ebullición' con Scrat y el Mundo Perdido",
-    "artista": "Ice Age: En ebullición",
-    "intro": "La sexta entrega de la saga animada llega a cines el 5 de febrero de 2027 con volcanes y dinosaurios.",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/disney-estrena-el-trailer-de-ice-age-en-ebullicion-con-scrat-y-el-mund-1120.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/disney-estrena-el-trailer-de-ice-age-en-ebullicion-con-scrat-y-el-mund-1120.jpg",
-    "fecha": "2026-11-20T09:08:34.417238",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Chisme internacional"
   }
 ]
