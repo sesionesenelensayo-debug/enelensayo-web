@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "¡Byking rompe el internet! De la gloria en el streaming al romance",
+    "artista": "Byking",
+    "intro": "¡El mundo del streaming está que arde y el protagonista absoluto es Byking! Con apenas 22 años, este crack chileno no para de romperla…",
+    "telegraph_url": "https://telegra.ph/Byking-rompe-el-internet-De-la-gloria-en-el-streaming-al-romance-11-30",
+    "url": "https://enelensayomedia.com/notas/byking-rompe-el-internet-de-la-gloria-en-el-streaming-al-romance-1130.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/byking-rompe-el-internet-de-la-gloria-en-el-streaming-al-romance-1130.jpg",
+    "fecha": "2026-11-30T10:57:40.299949",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Live Streaming"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "La Casa de los Azulejos: 500 años de historia y leyendas en el corazón de México",
     "artista": "la Casa de los Azulejos y sus fantasmas",
     "intro": "Descubre la evolución de este emblemático edificio y las historias que ha albergado a lo largo de los siglos.",
@@ -5797,19 +5811,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Conciertos"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Mural en San Salvador homenajea a El Komanche con inspiración en GTA VI",
-    "artista": "El Komanche",
-    "intro": "El artista urbano salvadoreño Efraín Orellana, conocido como TNT Graffiti, pintó un mural en el bulevar Constitución de San Salvador inspirado en GTA VI, en honor al creador de contenido El Komanche.",
-    "telegraph_url": "https://telegra.ph/Mural-en-San-Salvador-homenajea-a-El-Komanche-con-inspiración-en-GTA-VI-11-20",
-    "url": "https://enelensayomedia.com/notas/mural-en-san-salvador-homenajea-a-el-komanche-con-inspiracion-en-gta-v-1120.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/mural-en-san-salvador-homenajea-a-el-komanche-con-inspiracion-en-gta-v-1120.jpg",
-    "fecha": "2026-11-20T10:03:08.783721",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Streaming"
   }
 ]
