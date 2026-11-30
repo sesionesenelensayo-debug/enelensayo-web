@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Gloria Trevi invita a Majo Aguilar al Auditorio Nacional",
+    "artista": "Gloria Trevi y Majo Aguilar",
+    "intro": "El sábado 28 de noviembre de 2026, Gloria Trevi ofreció un concierto en el Auditorio Nacional de la Ciudad de México ante unas 10 mil personas.",
+    "telegraph_url": "https://telegra.ph/Gloria-Trevi-invita-a-Majo-Aguilar-al-Auditorio-Nacional-11-30",
+    "url": "https://enelensayomedia.com/notas/gloria-trevi-invita-a-majo-aguilar-al-auditorio-nacional-1130.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/gloria-trevi-invita-a-majo-aguilar-al-auditorio-nacional-1130.jpg",
+    "fecha": "2026-11-30T10:27:55.878466",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reportaje"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Floor Jansen publica el videoclip de 'Reversed Polarity', cuarto sencillo de 'Hytress'",
     "artista": "Floor Jansen",
     "intro": "La cantante neerlandesa Floor Jansen lanzó el videoclip de 'Reversed Polarity', el cuarto sencillo de su próximo álbum en solitario. El álbum 'Hytress' llegará el 15 de enero de 2027.",
@@ -5803,19 +5817,5 @@
     "fecha_original": "2026-11-19T11:49:36.810031",
     "ultima_actualizacion": "2026-11-20T08:41:36.911852",
     "actualizada": true
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Estrenos de series y películas en Netflix, Disney+, Prime Video y HBO Max este jueves",
-    "artista": "Fuente de streaming",
-    "intro": "Hoy jueves 20 de noviembre de 2026, las plataformas de streaming presentan nuevos contenidos.",
-    "telegraph_url": "https://telegra.ph/Estrenos-de-series-y-películas-en-Netflix-Disney-Prime-Video-y-HBO-Max-este-jueves-11-20",
-    "url": "https://enelensayomedia.com/notas/estrenos-de-series-y-peliculas-en-netflix-disney-prime-video-y-hbo-max-1120.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/estrenos-de-series-y-peliculas-en-netflix-disney-prime-video-y-hbo-max-1120.jpg",
-    "fecha": "2026-11-20T08:37:44.094880",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Cultura"
   }
 ]
