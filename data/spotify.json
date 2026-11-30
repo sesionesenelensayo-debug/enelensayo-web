@@ -3,121 +3,121 @@
   {
    "n": 1,
    "nombre": "Bruno Mars",
-   "valor": 122746605,
+   "valor": 122525982,
    "url": "https://open.spotify.com/artist/0du5cEVh5yTK9QJze8zA0C"
   },
   {
    "n": 2,
    "nombre": "The Weeknd",
-   "valor": 117609668,
+   "valor": 116954535,
    "url": "https://open.spotify.com/artist/1Xyo4u8uXC1ZmMpatF05PJ"
   },
   {
    "n": 3,
-   "nombre": "Rihanna",
-   "valor": 115618255,
-   "url": "https://open.spotify.com/artist/5pKCCKE2ajJHZ9KAiaK11H"
+   "nombre": "Justin Bieber",
+   "valor": 116191079,
+   "url": "https://open.spotify.com/artist/1uNFoZAHBGtllmzznpCI3s"
   },
   {
    "n": 4,
-   "nombre": "Justin Bieber",
-   "valor": 115570662,
-   "url": "https://open.spotify.com/artist/1uNFoZAHBGtllmzznpCI3s"
+   "nombre": "Rihanna",
+   "valor": 114550654,
+   "url": "https://open.spotify.com/artist/5pKCCKE2ajJHZ9KAiaK11H"
   },
   {
    "n": 5,
    "nombre": "Ariana Grande",
-   "valor": 101343902,
+   "valor": 102485493,
    "url": "https://open.spotify.com/artist/66CXWjxzNUsdJxJ2JdwvnR"
   },
   {
    "n": 6,
    "nombre": "Lady Gaga",
-   "valor": 98856327,
+   "valor": 96869137,
    "url": "https://open.spotify.com/artist/1HY2Jd0NmPuamShAr6KMms"
   },
   {
    "n": 7,
    "nombre": "Taylor Swift",
-   "valor": 95976559,
+   "valor": 95890473,
    "url": "https://open.spotify.com/artist/06HL4z0CvFAxyc27GXpf02"
   },
   {
    "n": 8,
    "nombre": "Drake",
-   "valor": 94055252,
+   "valor": 93942005,
    "url": "https://open.spotify.com/artist/3TVXtAsR1Inumwj472S9r4"
   },
   {
    "n": 9,
    "nombre": "Coldplay",
-   "valor": 90196105,
+   "valor": 90462835,
    "url": "https://open.spotify.com/artist/4gzpq5DPGxSnKTe4SA8HAU"
   },
   {
    "n": 10,
    "nombre": "Bad Bunny",
-   "valor": 89710060,
+   "valor": 89558752,
    "url": "https://open.spotify.com/artist/4q3ewBCX7sLwd24euuV69X"
   },
   {
    "n": 11,
    "nombre": "Katy Perry",
-   "valor": 85507206,
+   "valor": 85078163,
    "url": "https://open.spotify.com/artist/6jJ0s89eD6GaHleKKya26X"
   },
   {
    "n": 12,
-   "nombre": "Michael Jackson",
-   "valor": 85231263,
-   "url": "https://open.spotify.com/artist/3fMbdgg4jU18AjLCKBhRSm"
-  },
-  {
-   "n": 13,
    "nombre": "Ed Sheeran",
-   "valor": 84286869,
+   "valor": 84998703,
    "url": "https://open.spotify.com/artist/6eUKZXaKkcviH0Ku9w2n3V"
   },
   {
-   "n": 14,
+   "n": 13,
    "nombre": "Shakira",
-   "valor": 82829071,
+   "valor": 82074301,
    "url": "https://open.spotify.com/artist/0EmeFodog0BfCgMzAIvKQp"
+  },
+  {
+   "n": 14,
+   "nombre": "Michael Jackson",
+   "valor": 82010522,
+   "url": "https://open.spotify.com/artist/3fMbdgg4jU18AjLCKBhRSm"
   },
   {
    "n": 15,
    "nombre": "David Guetta",
-   "valor": 79207757,
+   "valor": 78963122,
    "url": "https://open.spotify.com/artist/1Cs0zKBU1kc0i8ypK3B9ai"
   },
   {
    "n": 16,
-   "nombre": "Billie Eilish",
-   "valor": 77776041,
-   "url": "https://open.spotify.com/artist/6qqNVTkY8uBg9cP3Jd7DAH"
-  },
-  {
-   "n": 17,
    "nombre": "SZA",
-   "valor": 77119133,
+   "valor": 77470801,
    "url": "https://open.spotify.com/artist/7tYKF4w9nC0nq9CsPZTHyP"
   },
   {
+   "n": 17,
+   "nombre": "Sia",
+   "valor": 77380859,
+   "url": "https://open.spotify.com/artist/5WUlDfRSoLAfcVSX1WnrxN"
+  },
+  {
    "n": 18,
-   "nombre": "Maroon 5",
-   "valor": 76525661,
-   "url": "https://open.spotify.com/artist/04gDigrS5kc9YWfZHwBETP"
+   "nombre": "Billie Eilish",
+   "valor": 77227235,
+   "url": "https://open.spotify.com/artist/6qqNVTkY8uBg9cP3Jd7DAH"
   },
   {
    "n": 19,
-   "nombre": "Sia",
-   "valor": 76320920,
-   "url": "https://open.spotify.com/artist/5WUlDfRSoLAfcVSX1WnrxN"
+   "nombre": "Maroon 5",
+   "valor": 76507349,
+   "url": "https://open.spotify.com/artist/04gDigrS5kc9YWfZHwBETP"
   },
   {
    "n": 20,
    "nombre": "Olivia Rodrigo",
-   "valor": 74811085,
+   "valor": 74719525,
    "url": "https://open.spotify.com/artist/1McMsnEElThX1knmY4oliG"
   }
  ],
@@ -244,5 +244,5 @@
   }
  ],
  "fuente": "Spotify vía kworb.net",
- "actualizado": "2026-11-29 17:33"
+ "actualizado": "2026-11-29 19:34"
 }
