@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "10 lesionados al caer lona durante baile en Medellín de Bravo",
+    "artista": "Medellín de Bravo",
+    "intro": "Al menos 10 personas resultaron lesionadas al caerse una lona durante un baile en el municipio de Medellín de Bravo, Veracruz.",
+    "telegraph_url": "https://telegra.ph/10-lesionados-al-caer-lona-durante-baile-en-Medellín-de-Bravo-11-30",
+    "url": "https://enelensayomedia.com/notas/10-lesionados-al-caer-lona-durante-baile-en-medellin-de-bravo-1130.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/10-lesionados-al-caer-lona-durante-baile-en-medellin-de-bravo-1130.jpg",
+    "fecha": "2026-11-30T15:26:46.060414",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reportaje"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Rumor: Una nueva película de Deadpool",
     "artista": "Deadpool",
     "intro": "El universo del entretenimiento sigue generando expectativas constantes entre los seguidores del cine de superhéroes y las grandes franquicias de la industria actual.",
@@ -5800,20 +5814,5 @@
     "fecha_original": "2026-11-20T11:07:33.919914",
     "ultima_actualizacion": "2026-11-23T10:53:03.456020",
     "actualizada": true
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Roberto Parada: actor chileno cuya vida marcó la dictadura",
-    "artista": "Roberto Parada",
-    "intro": "El video del canal En el Ensayo Media relata la vida y legado del actor, director y docente chileno Roberto Parada, quien acumuló más de medio siglo de trayectoria.",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/roberto-parada-actor-chileno-cuya-vida-marco-la-dictadura-1120.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/roberto-parada-actor-chileno-cuya-vida-marco-la-dictadura-1120.jpg",
-    "fecha": "2026-11-20T11:42:44.612058",
-    "author": "Oliver Ken",
-    "views": 0,
-    "archivo": true,
-    "categoria": "Biografía"
   }
 ]
