@@ -1,6 +1,20 @@
 [
   {
     "opinion": false,
+    "tipo": "noticia",
+    "titulo": "Mon Laferte anuncia gira 'Femme Fatale Tour 2027' con concierto en CDMX el 22 de mayo",
+    "artista": "Mon Laferte",
+    "intro": "La artista chilena presentará su nueva obra musical en México con fechas confirmadas en Ciudad de México y Guadalajara.",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/mon-laferte-anuncia-gira-femme-fatale-tour-2027-con-concierto-en-cdmx-1130.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/mon-laferte-anuncia-gira-femme-fatale-tour-2027-con-concierto-en-cdmx-1130.jpg",
+    "fecha": "2026-11-30T11:09:46.609320",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Conciertos"
+  },
+  {
+    "opinion": false,
     "tipo": "reportaje",
     "titulo": "La Arrolladora Banda El Limón estrena su sencillo \"Último Aviso\"",
     "artista": "Banda El Limón",
@@ -5797,19 +5811,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Doblaje"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Robert Downey Jr. voz de Doctor Doom en post-créditos de 'VisionQuest'",
-    "artista": "VisionQuest",
-    "intro": "Robert Downey Jr. sí es la voz de Doctor Doom en 'VisionQuest': Wanda reaparece a un mes de 'Doomsday'.",
-    "telegraph_url": "https://telegra.ph/Robert-Downey-Jr-voz-de-Doctor-Doom-en-post-créditos-de-VisionQuest-11-20",
-    "url": "https://enelensayomedia.com/notas/robert-downey-jr-voz-de-doctor-doom-en-post-creditos-de-visionquest-1120.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/robert-downey-jr-voz-de-doctor-doom-en-post-creditos-de-visionquest-1120.jpg",
-    "fecha": "2026-11-20T10:31:28.631965",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Marvel y DCU"
   }
 ]
