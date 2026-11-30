@@ -1,5 +1,19 @@
 [
   {
+    "opinion": true,
+    "tipo": "reportaje",
+    "titulo": "Clayface supera a Supergirl, pero el DCU sigue en el fracaso",
+    "artista": "Clayface",
+    "intro": "Clayface logró superar a Supergirl en taquilla y consolidarse como la segunda película más taquillera del DCU…",
+    "telegraph_url": "https://telegra.ph/Clayface-supera-a-Supergirl-pero-el-DCU-sigue-en-el-fracaso-11-30",
+    "url": "https://enelensayomedia.com/notas/clayface-supera-a-supergirl-pero-el-dcu-sigue-en-el-fracaso-1129.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/clayface-supera-a-supergirl-pero-el-dcu-sigue-en-el-fracaso-1129.jpg",
+    "fecha": "2026-11-29T19:55:38.050464",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Marvel y DCU"
+  },
+  {
     "opinion": false,
     "tipo": "reportaje",
     "titulo": "The Eminence in Shadow: Phantom Echoes llega el 13 de mayo de 2027",
@@ -5799,19 +5813,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Videojuegos"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "GTA 6 arrasa en streaming: rompe récord histórico",
-    "artista": "Varios streamers",
-    "intro": "¡Una locura total en el mundo del streaming! El lanzamiento de GTA 6 acaba de reventar todos los marcadores históricos de audiencia en directo.",
-    "telegraph_url": "https://telegra.ph/GTA-6-arrasa-en-streaming-rompe-récord-histórico-11-19",
-    "url": "https://enelensayomedia.com/notas/gta-6-arrasa-en-streaming-rompe-record-historico-1119.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/gta-6-arrasa-en-streaming-rompe-record-historico-1119.jpg",
-    "fecha": "2026-11-19T15:04:11.549479",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Streaming"
   }
 ]
