@@ -1,6 +1,20 @@
 [
   {
     "opinion": false,
+    "tipo": "reportaje",
+    "titulo": "Documental 'You Can See Everything' de A24 sale en digital el 24‑noviembre",
+    "artista": "You Can See Everything",
+    "intro": "El 24 de noviembre de 2026 el documental You Can See Everything, codirigido por Nathan Fielder y Lance Oppenheim, se puso a la venta y renta en plataformas digitales.",
+    "telegraph_url": "https://telegra.ph/Documental-You-Can-See-Everything-de-A24-sale-en-digital-el-24noviembre-11-30",
+    "url": "https://enelensayomedia.com/notas/documental-you-can-see-everything-de-a24-sale-en-digital-el-24noviembr-1130.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/documental-you-can-see-everything-de-a24-sale-en-digital-el-24noviembr-1130.jpg",
+    "fecha": "2026-11-30T11:23:04.021955",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Televisión"
+  },
+  {
+    "opinion": false,
     "tipo": "noticia",
     "titulo": "Mon Laferte anuncia gira 'Femme Fatale Tour 2027' con concierto en CDMX el 22 de mayo",
     "artista": "Mon Laferte",
@@ -5797,19 +5811,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Reality"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Alex Montiel responde a críticas por doblajes: 'Es pura porquería de trabajo'",
-    "artista": "Alex Montiel",
-    "intro": "Alex Montiel, creador de contenido conocido como 'El Escorpión Dorado', respondió a críticas recibidas por sus doblajes en redes sociales.",
-    "telegraph_url": "https://telegra.ph/Alex-Montiel-responde-a-críticas-por-doblajes-Es-pura-porquería-de-trabajo-11-20",
-    "url": "https://enelensayomedia.com/notas/alex-montiel-responde-a-criticas-por-doblajes-es-pura-porqueria-de-tra-1120.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/alex-montiel-responde-a-criticas-por-doblajes-es-pura-porqueria-de-tra-1120.jpg",
-    "fecha": "2026-11-20T10:37:10.355597",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Doblaje"
   }
 ]
