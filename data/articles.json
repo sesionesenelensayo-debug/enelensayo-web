@@ -2,6 +2,21 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "MITO vs REALIDAD: ¿Cortés conquistó solo a los aztecas?",
+    "artista": "Hernán Cortés",
+    "intro": "En el video «MITO vs REALIDAD: ¿Cortés conquistó solo a los aztecas?», el canal En el Ensayo Media analiza el mito de que Hernán Cortés conquistó el Imperio Azteca únicamente con un puñado…",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/mito-vs-realidad-cortes-conquisto-solo-a-los-aztecas-1130.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/mito-vs-realidad-cortes-conquisto-solo-a-los-aztecas-1130.jpg",
+    "fecha": "2026-11-30T11:38:39.453381",
+    "author": "Oliver Ken",
+    "views": 0,
+    "archivo": true,
+    "categoria": "Cultura"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Documental 'You Can See Everything' de A24 sale en digital el 24‑noviembre",
     "artista": "You Can See Everything",
     "intro": "El 24 de noviembre de 2026 el documental You Can See Everything, codirigido por Nathan Fielder y Lance Oppenheim, se puso a la venta y renta en plataformas digitales.",
@@ -5797,19 +5812,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Esports"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Taylor Hale retoma el control frente a fans de 'Big Brother'",
-    "artista": "Big Brother / Gran Hermano",
-    "intro": "Taylor Hale, ganadora de 'Big Brother 24' y primera mujer negra en lograrlo, apareció en el episodio del 19 de noviembre de 2026 del pódcast 'The Viall Files', de Nick Viall…",
-    "telegraph_url": "https://telegra.ph/Taylor-Hale-retoma-el-control-frente-a-fans-de-Big-Brother-11-20",
-    "url": "https://enelensayomedia.com/notas/taylor-hale-retoma-el-control-frente-a-fans-de-big-brother-1120.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/taylor-hale-retoma-el-control-frente-a-fans-de-big-brother-1120.jpg",
-    "fecha": "2026-11-20T10:52:21.049510",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Reality"
   }
 ]
