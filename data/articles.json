@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Roca Rey corta dos orejas y salva un coso frío en La Luz",
+    "artista": "Andrés Roca Rey",
+    "intro": "Andrés Roca Rey derrotó a tres toros en la Plaza de Toros La Luz de León el sábado 28 de noviembre, coronándose mejor torero de la tarde con dos orejas y el rabo del sexto, 'Trascendente'.",
+    "telegraph_url": "https://telegra.ph/Roca-Rey-corta-dos-orejas-y-salva-un-coso-frío-en-La-Luz-11-30",
+    "url": "https://enelensayomedia.com/notas/roca-rey-corta-dos-orejas-y-salva-un-coso-frio-en-la-luz-1129.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/roca-rey-corta-dos-orejas-y-salva-un-coso-frio-en-la-luz-1129.jpg",
+    "fecha": "2026-11-29T18:06:50.804236",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Chisme"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "IShowSpeed apunta al espacio: transmitirá en vivo fuera del planeta",
     "artista": "IShowSpeed",
     "intro": "¡Prepárense para la transmisión más loca de la historia del streaming! IShowSpeed tiene la mira puesta en las estrellas y planea transmitir en vivo directamente desde el espacio exterior.",
@@ -5801,19 +5815,5 @@
     "fecha_original": "2026-11-19T12:56:30.250384",
     "ultima_actualizacion": "2026-11-19T14:25:36.151537",
     "actualizada": true
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Will Smith enfrenta demanda por presunta agresión sexual",
-    "artista": "Will Smith",
-    "intro": "Will Smith enfrenta una demanda presentada por Bilaal Salaam, excolaborador y examigo del actor…",
-    "telegraph_url": "https://telegra.ph/Will-Smith-enfrenta-demanda-por-presunta-agresión-sexual-11-19",
-    "url": "https://enelensayomedia.com/notas/will-smith-enfrenta-demanda-por-presunta-agresion-sexual-1119.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/will-smith-enfrenta-demanda-por-presunta-agresion-sexual-1119.jpg",
-    "fecha": "2026-11-19T14:17:09.330684",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Reportaje"
   }
 ]
