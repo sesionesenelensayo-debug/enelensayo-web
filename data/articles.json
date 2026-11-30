@@ -1,5 +1,19 @@
 [
   {
+    "opinion": false,
+    "tipo": "reportaje",
+    "titulo": "Fool Night estrena en Netflix con 12 episodios; doblaje latino sin confirmar",
+    "artista": "Fool Night",
+    "intro": "Netflix estrenó mundialmente la serie anime Fool Night el jueves 26 de noviembre de 2026 con sus 12 episodios completos. La producción de los estudios Sunrise y Shaft adapta el manga de Kasumi Yasuda.",
+    "telegraph_url": "https://telegra.ph/Fool-Night-estrena-en-Netflix-con-12-episodios-doblaje-latino-sin-confirmar-11-30",
+    "url": "https://enelensayomedia.com/notas/fool-night-estrena-en-netflix-con-12-episodios-doblaje-latino-sin-conf-1129.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/fool-night-estrena-en-netflix-con-12-episodios-doblaje-latino-sin-conf-1129.jpg",
+    "fecha": "2026-11-29T20:54:08.670697",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reportaje"
+  },
+  {
     "opinion": true,
     "tipo": "reportaje",
     "titulo": "Clayface supera a Supergirl, pero el DCU sigue en el fracaso",
@@ -5799,19 +5813,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Reality"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Capcom revela a Boat Man en tráiler de Mega Man: Dual Override",
-    "artista": "Mega Man",
-    "intro": "Capcom presentó a Boat Man, el sexto Robot Master confirmado en Mega Man: Dual Override, mediante un tráiler publicado el 18 de noviembre de 2026.",
-    "telegraph_url": "https://telegra.ph/Capcom-revela-a-Boat-Man-en-tráiler-de-Mega-Man-Dual-Override-11-19",
-    "url": "https://enelensayomedia.com/notas/capcom-revela-a-boat-man-en-trailer-de-mega-man-dual-override-1119.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/capcom-revela-a-boat-man-en-trailer-de-mega-man-dual-override-1119.jpg",
-    "fecha": "2026-11-19T15:04:48.962751",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Videojuegos"
   }
 ]
