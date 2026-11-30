@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Menudo celebra 50 años con concierto en el Metropólitan",
+    "artista": "Menudo",
+    "intro": "El icónico grupo puertorriqueño Menudo marcará medio siglo de trayectoria con un espectáculo en el Teatro Metropólitan de la Ciudad de México.",
+    "telegraph_url": "https://telegra.ph/Menudo-celebra-50-años-con-concierto-en-el-Metropólitan-11-30",
+    "url": "https://enelensayomedia.com/notas/menudo-celebra-50-anos-con-concierto-en-el-metropolitan-1130.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/menudo-celebra-50-anos-con-concierto-en-el-metropolitan-1130.jpg",
+    "fecha": "2026-11-30T12:04:24.609236",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reportaje"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "MITO vs REALIDAD: ¿Cortés conquistó solo a los aztecas?",
     "artista": "Hernán Cortés",
     "intro": "En el video «MITO vs REALIDAD: ¿Cortés conquistó solo a los aztecas?», el canal En el Ensayo Media analiza el mito de que Hernán Cortés conquistó el Imperio Azteca únicamente con un puñado…",
@@ -5798,19 +5812,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Streaming"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Esports Nations Cup 2027: Argentina asegura sus plazas y se expande el torneo",
-    "artista": "Esports Nations Cup 2027",
-    "intro": "La Esports Foundation confirmó la postergación y el nuevo calendario de la Esports Nations Cup 2027, protegiendo las plazas conseguidas por Argentina.",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/esports-nations-cup-2027-argentina-asegura-sus-plazas-y-se-expande-el-1120.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/esports-nations-cup-2027-argentina-asegura-sus-plazas-y-se-expande-el-1120.jpg",
-    "fecha": "2026-11-20T11:06:12.949251",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Esports"
   }
 ]
