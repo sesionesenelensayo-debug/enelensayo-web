@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-29 14:01",
+ "actualizado": "2026-11-29 19:01",
  "eventos": [
   {
    "id": "will-of-one|san-luis-potosi||x",
@@ -17111,6 +17111,38 @@
    "estado": "Querétaro",
    "lat": 20.5888,
    "lon": -100.3899,
+   "recinto": "",
+   "fecha": "",
+   "hora": "",
+   "boletos": "",
+   "precio": "",
+   "genero": "",
+   "fuente": "búsqueda de bandas EEM",
+   "tipo": "banda"
+  },
+  {
+   "id": "sierra-leon|leon||x",
+   "banda": "Sierra León",
+   "ciudad": "León",
+   "estado": "Guanajuato",
+   "lat": 21.125,
+   "lon": -101.686,
+   "recinto": "",
+   "fecha": "",
+   "hora": "",
+   "boletos": "",
+   "precio": "",
+   "genero": "",
+   "fuente": "búsqueda de bandas EEM",
+   "tipo": "banda"
+  },
+  {
+   "id": "adios-cometa|leon||x",
+   "banda": "Adiós Cometa",
+   "ciudad": "León",
+   "estado": "Guanajuato",
+   "lat": 21.125,
+   "lon": -101.686,
    "recinto": "",
    "fecha": "",
    "hora": "",
