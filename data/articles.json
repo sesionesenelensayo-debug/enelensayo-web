@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "La Arrolladora Banda El Limón estrena su sencillo \"Último Aviso\"",
+    "artista": "Banda El Limón",
+    "intro": "La Arrolladora Banda El Limón de René Camacho estrenó el sencillo \"Último Aviso\" en plataformas digitales de México y Estados Unidos.",
+    "telegraph_url": "https://telegra.ph/La-Arrolladora-Banda-El-Limón-estrena-su-sencillo-Último-Aviso-11-30",
+    "url": "https://enelensayomedia.com/notas/la-arrolladora-banda-el-limon-estrena-su-sencillo-ultimo-aviso-1130.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/la-arrolladora-banda-el-limon-estrena-su-sencillo-ultimo-aviso-1130.jpg",
+    "fecha": "2026-11-30T11:06:53.128672",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Escena local"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Adiós a Joe: eliminación y tensión en Exatlón México",
     "artista": "Exatlón México 2026",
     "intro": "El domingo 29 de noviembre de 2026, la décima temporada de Exatlón México vivió uno de sus momentos más tensos con la eliminación de José Ochoa…",
@@ -5797,19 +5811,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Marvel y DCU"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "CMLL y NFL realizan con éxito 'Noche de Cascos y Máscaras' en la Arena México",
-    "artista": "CMLL y NFL",
-    "intro": "El miércoles 18 de noviembre, la Arena México fue el escenario de la función especial 'Noche de Cascos y Máscaras', organizada conjuntamente por CMLL y NFL.",
-    "telegraph_url": "https://telegra.ph/CMLL-y-NFL-realizan-con-éxito-Noche-de-Cascos-y-Máscaras-en-la-Arena-México-11-20",
-    "url": "https://enelensayomedia.com/notas/cmll-y-nfl-realizan-con-exito-noche-de-cascos-y-mascaras-en-la-arena-m-1120.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/cmll-y-nfl-realizan-con-exito-noche-de-cascos-y-mascaras-en-la-arena-m-1120.jpg",
-    "fecha": "2026-11-20T10:15:26.639844",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Luchas"
   }
 ]
