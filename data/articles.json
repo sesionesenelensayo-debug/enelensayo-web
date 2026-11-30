@@ -2,6 +2,21 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Thriller de Michael Jackson cumple 44 años: datos inéditos del álbum",
+    "artista": "Michael Jackson",
+    "intro": "En el video de En el Ensayo Media se conmemora el 44.º aniversario del álbum Thriller de Michael Jackson, ofreciendo datos poco conocidos sobre su lanzamiento, producción, presupuesto…",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/thriller-de-michael-jackson-cumple-44-anos-datos-ineditos-del-album-1129.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/thriller-de-michael-jackson-cumple-44-anos-datos-ineditos-del-album-1129.jpg",
+    "fecha": "2026-11-29T18:27:40.480218",
+    "author": "Oliver Ken",
+    "views": 0,
+    "archivo": true,
+    "categoria": "Música"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Roca Rey corta dos orejas y salva un coso frío en La Luz",
     "artista": "Andrés Roca Rey",
     "intro": "Andrés Roca Rey derrotó a tres toros en la Plaza de Toros La Luz de León el sábado 28 de noviembre, coronándose mejor torero de la tarde con dos orejas y el rabo del sexto, 'Trascendente'.",
@@ -5798,22 +5813,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Chisme"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Godzilla Minus Zero supera los 100 millones de dólares en taquilla mundial",
-    "artista": "Godzilla Minus Zero",
-    "intro": "La producción de Toho dirigida por Takashi Yamazaki, Godzilla Minus Zero, ha superado la barrera de los 100 millones de dólares en recaudación global tras apenas dos semanas en los cines.",
-    "telegraph_url": "https://telegra.ph/Godzilla-Minus-Zero-supera-los-100-millones-de-dólares-en-taquilla-mundial-11-19",
-    "url": "https://enelensayomedia.com/notas/godzilla-minus-zero-supera-los-100-millones-de-dolares-en-taquilla-mun-1119.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/godzilla-minus-zero-supera-los-100-millones-de-dolares-en-taquilla-mun-1119.jpg",
-    "fecha": "2026-11-19T14:25:36.151537",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Cine",
-    "fecha_original": "2026-11-19T12:56:30.250384",
-    "ultima_actualizacion": "2026-11-19T14:25:36.151537",
-    "actualizada": true
   }
 ]

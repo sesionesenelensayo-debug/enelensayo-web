@@ -1,44 +1,45 @@
 {
- "Reportaje": {
+ "Música": {
   "shorts": [
    {
     "id": "xRbwlu3fQoI",
-    "titulo": "«Thriller» de Michael Jackson cumpliría 44 años con su legado de 30 millones de copias vendidas",
+    "titulo": "Thriller de Michael Jackson cumple 44 años: datos inéditos del álbum",
     "fecha": "2026-11-29",
-    "nota": "https://enelensayomedia.com/notas/thriller-de-michael-jackson-cumpliria-44-anos-con-su-legado-de-30-mill-1129.html"
+    "nota": "https://enelensayomedia.com/notas/thriller-de-michael-jackson-cumple-44-anos-datos-ineditos-del-album-1129.html"
    },
    {
-    "id": "FDNA5_OusJQ",
-    "titulo": "Tina Turner nació el 26 de noviembre de 1939, cumpliría 87 años hoy",
-    "fecha": "2026-11-26",
-    "nota": "https://enelensayomedia.com/notas/tina-turner-nacio-el-26-de-noviembre-de-1939-cumpliria-87-anos-hoy-1126.html"
+    "id": "vEOqYHY7n34",
+    "titulo": "Gerardo Masana, fundador de Les Luthiers, fallece en 1973",
+    "fecha": "2026-11-23",
+    "nota": "https://enelensayomedia.com/notas/gerardo-masana-fundador-de-les-luthiers-fallece-en-1973-1123.html"
    },
    {
-    "id": "l4D0bQCPpLc",
-    "titulo": "Inés Gómez Mont liberada tras fianza migratoria en Florida",
-    "fecha": "2026-11-24",
-    "nota": "https://enelensayomedia.com/notas/ines-gomez-mont-liberada-tras-fianza-migratoria-en-florida-1124.html"
-   },
-   {
-    "id": "VpF0VS-J_p0",
-    "titulo": "Steven Van Zandt: el guitarrista que debutó como actor",
-    "fecha": "2026-11-22",
-    "nota": "https://enelensayomedia.com/notas/steven-van-zandt-el-guitarrista-que-debuto-como-actor-1122.html"
-   },
-   {
-    "id": "n-AvDpgsOQQ",
-    "titulo": "Luis de Llano es arrestado por incumplir sentencia en caso con Sasha Sokol",
+    "id": "4r-MBFITTpA",
+    "titulo": "El cartel del Coachella 2026 revela datos sorprendentes sobre sus artistas",
     "fecha": "2026-11-21",
-    "nota": "https://enelensayomedia.com/notas/luis-de-llano-es-arrestado-por-incumplir-sentencia-en-caso-con-sasha-s-1121.html"
+    "nota": "https://enelensayomedia.com/notas/el-cartel-del-coachella-2026-revela-datos-sorprendentes-sobre-sus-arti-1121.html"
    },
    {
-    "id": "fkD6JBW3H3U",
-    "titulo": "Julieta Venegas: 5 curiosidades de la artista más creativa",
+    "id": "8J0ttUAb6KQ",
+    "titulo": "Doggy Style: el álbum que definió el hip hop de la costa",
     "fecha": "2026-11-20",
-    "nota": "https://enelensayomedia.com/notas/julieta-venegas-5-curiosidades-de-la-artista-mas-creativa-1120.html"
+    "nota": "https://enelensayomedia.com/notas/doggy-style-el-album-que-definio-el-hip-hop-de-la-costa-1120.html"
    }
   ],
-  "longs": []
+  "longs": [
+   {
+    "id": "4W6RKUnp8Og",
+    "titulo": "La enfermera que salvó a Frusciante y redefinió a RHCP",
+    "fecha": "2026-11-22",
+    "nota": "https://enelensayomedia.com/notas/la-enfermera-que-salvo-a-frusciante-y-redefinio-a-rhcp-1122.html"
+   },
+   {
+    "id": "FlVQyTTLggA",
+    "titulo": "Pearl Jam: la gira que salvó al grupo del colapso en 1994",
+    "fecha": "2026-11-20",
+    "nota": "https://enelensayomedia.com/notas/pearl-jam-la-gira-que-salvo-al-grupo-del-colapso-en-1994-1120.html"
+   }
+  ]
  },
  "Datos curiosos": {
   "shorts": [
@@ -111,6 +112,41 @@
    }
   ]
  },
+ "Reportaje": {
+  "shorts": [
+   {
+    "id": "FDNA5_OusJQ",
+    "titulo": "Tina Turner nació el 26 de noviembre de 1939, cumpliría 87 años hoy",
+    "fecha": "2026-11-26",
+    "nota": "https://enelensayomedia.com/notas/tina-turner-nacio-el-26-de-noviembre-de-1939-cumpliria-87-anos-hoy-1126.html"
+   },
+   {
+    "id": "l4D0bQCPpLc",
+    "titulo": "Inés Gómez Mont liberada tras fianza migratoria en Florida",
+    "fecha": "2026-11-24",
+    "nota": "https://enelensayomedia.com/notas/ines-gomez-mont-liberada-tras-fianza-migratoria-en-florida-1124.html"
+   },
+   {
+    "id": "VpF0VS-J_p0",
+    "titulo": "Steven Van Zandt: el guitarrista que debutó como actor",
+    "fecha": "2026-11-22",
+    "nota": "https://enelensayomedia.com/notas/steven-van-zandt-el-guitarrista-que-debuto-como-actor-1122.html"
+   },
+   {
+    "id": "n-AvDpgsOQQ",
+    "titulo": "Luis de Llano es arrestado por incumplir sentencia en caso con Sasha Sokol",
+    "fecha": "2026-11-21",
+    "nota": "https://enelensayomedia.com/notas/luis-de-llano-es-arrestado-por-incumplir-sentencia-en-caso-con-sasha-s-1121.html"
+   },
+   {
+    "id": "fkD6JBW3H3U",
+    "titulo": "Julieta Venegas: 5 curiosidades de la artista más creativa",
+    "fecha": "2026-11-20",
+    "nota": "https://enelensayomedia.com/notas/julieta-venegas-5-curiosidades-de-la-artista-mas-creativa-1120.html"
+   }
+  ],
+  "longs": []
+ },
  "Terror y misterio": {
   "shorts": [],
   "longs": [
@@ -160,42 +196,6 @@
     "titulo": "Julián Gil responde a Marjorie de Sousa sobre la custodia de su hijo Matías",
     "fecha": "2026-11-22",
     "nota": "https://enelensayomedia.com/notas/julian-gil-responde-a-marjorie-de-sousa-sobre-la-custodia-de-su-hijo-m-1122.html"
-   }
-  ]
- },
- "Música": {
-  "shorts": [
-   {
-    "id": "vEOqYHY7n34",
-    "titulo": "Gerardo Masana, fundador de Les Luthiers, fallece en 1973",
-    "fecha": "2026-11-23",
-    "nota": "https://enelensayomedia.com/notas/gerardo-masana-fundador-de-les-luthiers-fallece-en-1973-1123.html"
-   },
-   {
-    "id": "4r-MBFITTpA",
-    "titulo": "El cartel del Coachella 2026 revela datos sorprendentes sobre sus artistas",
-    "fecha": "2026-11-21",
-    "nota": "https://enelensayomedia.com/notas/el-cartel-del-coachella-2026-revela-datos-sorprendentes-sobre-sus-arti-1121.html"
-   },
-   {
-    "id": "8J0ttUAb6KQ",
-    "titulo": "Doggy Style: el álbum que definió el hip hop de la costa",
-    "fecha": "2026-11-20",
-    "nota": "https://enelensayomedia.com/notas/doggy-style-el-album-que-definio-el-hip-hop-de-la-costa-1120.html"
-   }
-  ],
-  "longs": [
-   {
-    "id": "4W6RKUnp8Og",
-    "titulo": "La enfermera que salvó a Frusciante y redefinió a RHCP",
-    "fecha": "2026-11-22",
-    "nota": "https://enelensayomedia.com/notas/la-enfermera-que-salvo-a-frusciante-y-redefinio-a-rhcp-1122.html"
-   },
-   {
-    "id": "FlVQyTTLggA",
-    "titulo": "Pearl Jam: la gira que salvó al grupo del colapso en 1994",
-    "fecha": "2026-11-20",
-    "nota": "https://enelensayomedia.com/notas/pearl-jam-la-gira-que-salvo-al-grupo-del-colapso-en-1994-1120.html"
    }
   ]
  },
