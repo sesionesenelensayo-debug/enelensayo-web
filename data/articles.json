@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "El Sanatorio Waverly Hills: 6.000 muertos y el misterio del túnel de la muerte",
+    "artista": "el Hospital Psiquiátrico de Waverly Hills",
+    "intro": "Historia de un hospital de tuberculosis que convirtió su pasado trágico en leyenda paranormal.",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/el-sanatorio-waverly-hills-6-000-muertos-y-el-misterio-del-tunel-de-la-1129.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/el-sanatorio-waverly-hills-6-000-muertos-y-el-misterio-del-tunel-de-la-1129.jpg",
+    "fecha": "2026-11-29T20:57:10.423351",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Historias de terror"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Fool Night estrena en Netflix con 12 episodios; doblaje latino sin confirmar",
     "artista": "Fool Night",
     "intro": "Netflix estrenó mundialmente la serie anime Fool Night el jueves 26 de noviembre de 2026 con sus 12 episodios completos. La producción de los estudios Sunrise y Shaft adapta el manga de Kasumi Yasuda.",
@@ -11,7 +25,7 @@
     "fecha": "2026-11-29T20:54:08.670697",
     "author": "Oliver Ken",
     "views": 0,
-    "categoria": "Reportaje"
+    "categoria": "Doblaje"
   },
   {
     "opinion": true,
@@ -5799,19 +5813,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Chisme internacional"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "HotSpanish rechaza comparaciones con 'La Casa de los Famosos México'",
-    "artista": "La Casa de los Famosos México",
-    "intro": "El 19 de noviembre de 2026, Roberto González (HotSpanish) rechazó en transmisión en vivo que La Mansión VIP 2 se compare con La Casa de los Famosos México…",
-    "telegraph_url": "https://telegra.ph/HotSpanish-rechaza-comparaciones-con-La-Casa-de-los-Famosos-México-11-19",
-    "url": "https://enelensayomedia.com/notas/hotspanish-rechaza-comparaciones-con-la-casa-de-los-famosos-mexico-1119.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/hotspanish-rechaza-comparaciones-con-la-casa-de-los-famosos-mexico-1119.jpg",
-    "fecha": "2026-11-19T15:45:41.085393",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Reality"
   }
 ]
