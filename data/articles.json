@@ -1,6 +1,20 @@
 [
   {
     "opinion": false,
+    "tipo": "reportaje",
+    "titulo": "Team Heretics confirma su presencia y actividades en GAMERGY Madrid",
+    "artista": "Team Heretics en Gamergy Madrid",
+    "intro": "Team Heretics detalla su agenda competitiva, torneos abiertos y experiencias exclusivas para los fans en la próxima edición de GAMERGY Madrid.",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/team-heretics-confirma-su-presencia-y-actividades-en-gamergy-madrid-1201.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/team-heretics-confirma-su-presencia-y-actividades-en-gamergy-madrid-1201.jpg",
+    "fecha": "2026-12-01T13:14:35.924227",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Esports"
+  },
+  {
+    "opinion": false,
     "tipo": "noticia",
     "titulo": "Hombres G anuncia concierto en Querétaro para marzo de 2027",
     "artista": "Hombres G",
@@ -5812,19 +5826,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Marvel y DCU"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Hechicero busca revancha ante Zack Sabre Jr. en Wrestle Kingdom 21",
-    "artista": "Hechicero",
-    "intro": "El enmascarado mexicano Hechicero apunta al escenario más grande de Japón para saldar cuentas pendientes tras perder el Campeonato Mundial Completo del CMLL.",
-    "telegraph_url": "https://telegra.ph/Hechicero-busca-revancha-ante-Zack-Sabre-Jr-en-Wrestle-Kingdom-21-11-21",
-    "url": "https://enelensayomedia.com/notas/hechicero-busca-revancha-ante-zack-sabre-jr-en-wrestle-kingdom-21-1121.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/hechicero-busca-revancha-ante-zack-sabre-jr-en-wrestle-kingdom-21-1121.jpg",
-    "fecha": "2026-11-21T10:30:23.920971",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Luchas"
   }
 ]
