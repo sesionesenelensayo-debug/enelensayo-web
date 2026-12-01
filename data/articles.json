@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "El Cascanueces celebra 25 años en el Auditorio Nacional con 240 artistas",
+    "artista": "El Cascanueces",
+    "intro": "El Cascanueces, el icónico ballet de Chaikovski, regresa al Auditorio Nacional de la Ciudad de México del 18 al 23 de diciembre de 2026 para celebrar su 25 aniversario en este recinto.",
+    "telegraph_url": "https://telegra.ph/El-Cascanueces-celebra-25-años-en-el-Auditorio-Nacional-con-240-artistas-12-01",
+    "url": "https://enelensayomedia.com/notas/el-cascanueces-celebra-25-anos-en-el-auditorio-nacional-con-240-artist-1201.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/el-cascanueces-celebra-25-anos-en-el-auditorio-nacional-con-240-artist-1201.jpg",
+    "fecha": "2026-12-01T15:12:32.118170",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reportaje"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "El episodio final de 'Outlander: Blood of My Blood' cierra temporada 2 con misterio",
     "artista": "Outlander: Blood of My Blood",
     "intro": "El episodio 10 de la temporada 2 de 'Outlander: Blood of My Blood', titulado 'Twelfth Night'…",
@@ -5811,20 +5825,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Doblaje"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Los videojuegos peor calificados según reportes en noviembre 2026",
-    "artista": "Metacritic",
-    "intro": "En el video publicado por el canal En el Ensayo Media, se analizan los videojuegos peor calificados por la crítica en el último año, según los datos de Metacritic.",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/los-videojuegos-peor-calificados-segun-reportes-en-noviembre-2026-1121.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/los-videojuegos-peor-calificados-segun-reportes-en-noviembre-2026-1121.jpg",
-    "fecha": "2026-11-21T11:35:00.991575",
-    "author": "Oliver Ken",
-    "views": 0,
-    "archivo": true,
-    "categoria": "Videojuegos"
   }
 ]
