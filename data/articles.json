@@ -1,5 +1,19 @@
 [
   {
+    "opinion": true,
+    "tipo": "reportaje",
+    "titulo": "Gunn y Safran se van, el DCU se desmorona",
+    "artista": "James Gunn y Peter Safran",
+    "intro": "James Gunn y Peter Safran anunciaron su salida el 9 de noviembre de 2026, dejando un legado de fracasos contables y creativos.",
+    "telegraph_url": "https://telegra.ph/Gunn-y-Safran-se-van-el-DCU-se-desmorona-12-01",
+    "url": "https://enelensayomedia.com/notas/gunn-y-safran-se-van-el-dcu-se-desmorona-1201.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/gunn-y-safran-se-van-el-dcu-se-desmorona-1201.jpg",
+    "fecha": "2026-12-01T14:19:46.287000",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Marvel y DCU"
+  },
+  {
     "opinion": false,
     "tipo": "reportaje",
     "titulo": "Cate Blanchett y los rumores de relación con Ridley Scott en 'Robin Hood'",
@@ -5812,19 +5826,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Televisión"
-  },
-  {
-    "opinion": true,
-    "tipo": "reportaje",
-    "titulo": "Afterlife with Archie: cambian a Verónica y la redacción pregunta para qué",
-    "artista": "Afterlife with Archie",
-    "intro": "Cinedot anunció el reparto de la nueva serie «Afterlife with Archie» y el casting de Verónica Lodge cambia la etnia con la que el personaje se dibujó en el cómic desde los años cuarenta.",
-    "telegraph_url": "https://telegra.ph/Afterlife-with-Archie-cambian-a-Verónica-y-la-redacción-pregunta-para-qué-11-21",
-    "url": "https://enelensayomedia.com/notas/afterlife-with-archie-cambian-a-veronica-y-la-redaccion-pregunta-para-1121.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/afterlife-with-archie-cambian-a-veronica-y-la-redaccion-pregunta-para-1121.jpg",
-    "fecha": "2026-11-21T11:16:33.516367",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Reportaje"
   }
 ]
