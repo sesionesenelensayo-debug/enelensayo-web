@@ -2,6 +2,23 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Fallece Michael Caine, actor británico, a los 93 años",
+    "artista": "Michael Caine",
+    "intro": "El actor británico Michael Caine murió a los 93 años el martes 1 de diciembre de 2026, según informó su familia.",
+    "telegraph_url": "https://telegra.ph/Fallece-Michael-Caine-actor-británico-a-los-93-años-12-01",
+    "url": "https://enelensayomedia.com/notas/fallece-michael-caine-actor-britanico-a-los-93-anos-1201.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/fallece-michael-caine-actor-britanico-a-los-93-anos-1201.jpg",
+    "fecha": "2026-12-01T12:05:03.534549",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "In memoriam",
+    "fecha_original": "2026-12-01T11:56:45.465526",
+    "ultima_actualizacion": "2026-12-01T12:05:03.534549",
+    "actualizada": true
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Fuerza Regida demanda a Sony Music para terminar su contrato de distribución",
     "artista": "Fuerza Regida",
     "intro": "Fuerza Regida busca quedar libre de su acuerdo de distribución con Sony Music Entertainment US Latin tras interponer una demanda formal en el Tribunal Federal del Distrito Central de California.",
@@ -82,20 +99,6 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Streaming"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Fallece Michael Caine, actor británico, a los 93 años",
-    "artista": "Michael Caine",
-    "intro": "El actor británico Michael Caine murió a los 93 años el martes 1 de diciembre de 2026, según informó su familia.",
-    "telegraph_url": "https://telegra.ph/Fallece-Michael-Caine-actor-británico-a-los-93-años-12-01",
-    "url": "https://enelensayomedia.com/notas/fallece-michael-caine-actor-britanico-a-los-93-anos-1201.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/fallece-michael-caine-actor-britanico-a-los-93-anos-1201.jpg",
-    "fecha": "2026-12-01T11:56:45.465526",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "In memoriam"
   },
   {
     "opinion": false,
