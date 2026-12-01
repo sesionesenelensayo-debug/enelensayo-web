@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Juan Pablo Talavera denuncia presuntos abusos en clínica y genera alerta en redes",
+    "artista": "Juan Pablo Talavera",
+    "intro": "¿Qué pasó con Juan Pablo Talavera? El creador de contenido mexicano publicó mensajes que parecen despedidas en Instagram entre la noche del 30 de noviembre y la madrugada del 1 de diciembre…",
+    "telegraph_url": "https://telegra.ph/Juan-Pablo-Talavera-denuncia-presuntos-abusos-en-clínica-y-genera-alerta-en-redes-12-01",
+    "url": "https://enelensayomedia.com/notas/juan-pablo-talavera-denuncia-presuntos-abusos-en-clinica-y-genera-aler-1201.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/juan-pablo-talavera-denuncia-presuntos-abusos-en-clinica-y-genera-aler-1201.jpg",
+    "fecha": "2026-12-01T13:41:06.967070",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Live Streaming"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Team Heretics confirma su presencia y actividades en GAMERGY Madrid",
     "artista": "Team Heretics en Gamergy Madrid",
     "intro": "Team Heretics detalla su agenda competitiva, torneos abiertos y experiencias exclusivas para los fans en la próxima edición de GAMERGY Madrid.",
@@ -5812,19 +5826,5 @@
     "fecha_original": "2026-11-21T11:02:57.613046",
     "ultima_actualizacion": "2026-11-24T11:17:19.608006",
     "actualizada": true
-  },
-  {
-    "opinion": true,
-    "tipo": "reportaje",
-    "titulo": "Aaron Pierre y el futuro incierto de John Stewart en el DCU",
-    "artista": "Aaron Pierre",
-    "intro": "Aaron Pierre, actor que dio vida a John Stewart en la serie Lanterns de HBO, dejó claro que su carrera en el DCU se limita a dos proyectos…",
-    "telegraph_url": "https://telegra.ph/Aaron-Pierre-y-el-futuro-incierto-de-John-Stewart-en-el-DCU-11-21",
-    "url": "https://enelensayomedia.com/notas/aaron-pierre-y-el-futuro-incierto-de-john-stewart-en-el-dcu-1121.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/aaron-pierre-y-el-futuro-incierto-de-john-stewart-en-el-dcu-1121.jpg",
-    "fecha": "2026-11-21T10:31:27.315549",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Marvel y DCU"
   }
 ]
