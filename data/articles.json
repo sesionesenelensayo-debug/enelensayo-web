@@ -1,6 +1,20 @@
 [
   {
     "opinion": false,
+    "tipo": "reportaje",
+    "titulo": "Fallece Michael Caine, actor británico, a los 93 años",
+    "artista": "Michael Caine",
+    "intro": "El actor británico Michael Caine murió a los 93 años el martes 1 de diciembre de 2026, según informó su familia.",
+    "telegraph_url": "https://telegra.ph/Fallece-Michael-Caine-actor-británico-a-los-93-años-12-01",
+    "url": "https://enelensayomedia.com/notas/fallece-michael-caine-actor-britanico-a-los-93-anos-1201.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/fallece-michael-caine-actor-britanico-a-los-93-anos-1201.jpg",
+    "fecha": "2026-12-01T11:56:45.465526",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "In memoriam"
+  },
+  {
+    "opinion": false,
     "tipo": "noticia",
     "titulo": "Emmanuel y Mijares anuncian su concierto número 86 en el Auditorio Nacional para 2027",
     "artista": "Emmanuel y Mijares",
@@ -5804,19 +5818,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Chisme internacional"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Edurne y David de Gea confirman su separación tras 16 años",
-    "artista": "Edurne",
-    "intro": "Se ha confirmado la ruptura de Edurne García Almagro y David de Gea, una relación que duró dieciséis años.",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/edurne-y-david-de-gea-confirman-su-separacion-tras-16-anos-1121.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/edurne-y-david-de-gea-confirman-su-separacion-tras-16-anos-1121.jpg",
-    "fecha": "2026-11-21T09:06:34.370494",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Chisme"
   }
 ]
