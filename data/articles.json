@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Estreno del episodio 5 de 'The Chosen' temporada 6: horarios en Latinoamérica",
+    "artista": "The Chosen",
+    "intro": "El capítulo 5 de la temporada 6 de 'The Chosen' se estrenó el domingo 29 de noviembre de 2026, con horarios diferenciados por zona horaria en México, América Latina y Estados Unidos.",
+    "telegraph_url": "https://telegra.ph/Estreno-del-episodio-5-de-The-Chosen-temporada-6-horarios-en-Latinoamérica-12-01",
+    "url": "https://enelensayomedia.com/notas/estreno-del-episodio-5-de-the-chosen-temporada-6-horarios-en-latinoame-1201.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/estreno-del-episodio-5-de-the-chosen-temporada-6-horarios-en-latinoame-1201.jpg",
+    "fecha": "2026-12-01T14:05:26.424788",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reportaje"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Mono Osuna es eliminado de La Granja VIP tras duelo definitivo",
     "artista": "Niurka",
     "intro": "El domingo 29 de noviembre de 2026, Mario 'Mono' Osuna se convirtió en el eliminado número 12 de La Granja VIP al no reunir los votos necesarios.",
@@ -5812,22 +5826,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Reality"
-  },
-  {
-    "opinion": true,
-    "tipo": "noticia",
-    "titulo": "Intocable anuncia el Texicano Tour 2027: fechas, sedes y boletos",
-    "artista": "Intocable",
-    "intro": "La agrupación originaria de Texas, liderada por Ricky Muñoz, recorrerá Estados Unidos, México y Puerto Rico con su nueva gira internacional.",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/intocable-anuncia-el-texicano-tour-2027-fechas-sedes-y-boletos-1121.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/intocable-anuncia-el-texicano-tour-2027-fechas-sedes-y-boletos-1121.jpg",
-    "fecha": "2026-11-21T11:02:57.613046",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Conciertos",
-    "fecha_original": "2026-11-21T11:02:57.613046",
-    "ultima_actualizacion": "2026-11-24T11:17:19.608006",
-    "actualizada": true
   }
 ]
