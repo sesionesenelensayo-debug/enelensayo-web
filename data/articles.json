@@ -1,6 +1,20 @@
 [
   {
     "opinion": false,
+    "tipo": "noticia",
+    "titulo": "Hombres G anuncia concierto en Querétaro para marzo de 2027",
+    "artista": "Hombres G",
+    "intro": "La banda española Hombres G realizará un concierto el 18 de marzo de 2027 en el Autódromo de Querétaro.",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/hombres-g-anuncia-concierto-en-queretaro-para-marzo-de-2027-1201.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/hombres-g-anuncia-concierto-en-queretaro-para-marzo-de-2027-1201.jpg",
+    "fecha": "2026-12-01T11:59:08.627265",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Conciertos"
+  },
+  {
+    "opinion": false,
     "tipo": "reportaje",
     "titulo": "WestCOL es quien más crece en Kick: +5 499 seguidores",
     "artista": "WestCOL",
@@ -5804,19 +5818,5 @@
     "fecha_original": "2026-11-21T09:19:40.034375",
     "ultima_actualizacion": "2026-11-24T12:18:30.367919",
     "actualizada": true
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Jennifer Lawrence clasifica su peor beso en pantalla: Chris Pratt",
-    "artista": "Jennifer Lawrence",
-    "intro": "En el programa de entrevistas emitido el jueves 19 de noviembre, Jennifer Lawrence ordenó sus besos en pantalla de mejor a peor, con la presencia de Josh Hutcherson.",
-    "telegraph_url": "https://telegra.ph/Jennifer-Lawrence-clasifica-su-peor-beso-en-pantalla-Chris-Pratt-11-21",
-    "url": "https://enelensayomedia.com/notas/jennifer-lawrence-clasifica-su-peor-beso-en-pantalla-chris-pratt-1121.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/jennifer-lawrence-clasifica-su-peor-beso-en-pantalla-chris-pratt-1121.jpg",
-    "fecha": "2026-11-21T09:18:28.354222",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Cine"
   }
 ]
