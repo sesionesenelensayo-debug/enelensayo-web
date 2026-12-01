@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "El caso Enfield Poltergeist: 1977-1979, el misterio de la casa donde una niña parece comunicars",
+    "artista": "el caso Enfield Poltergeist",
+    "intro": "Una madre y sus hijas testiguieron muebles voladores, voces y fenómenos que llevaron a investigadores y una película.",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/el-caso-enfield-poltergeist-1977-1979-el-misterio-de-la-casa-donde-una-1130.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/el-caso-enfield-poltergeist-1977-1979-el-misterio-de-la-casa-donde-una-1130.jpg",
+    "fecha": "2026-11-30T21:15:53.941732",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Historias de terror"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Familia Eastwood: Clint, a los 96, «está bien y disfruta su tiempo libre»",
     "artista": "Clint Eastwood",
     "intro": "La familia de Clint Eastwood ofreció una actualización sobre el estado del actor y director a sus 96 años.",
@@ -5801,19 +5815,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Esports"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Dimash Qudaibergen abre el Dimensions Tour en el Palacio de los Deportes",
-    "artista": "Dimash Qudaibergen",
-    "intro": "Esta noche Dimash Qudaibergen presenta el primer concierto de su Dimensions Tour en el Palacio de los Deportes de la Ciudad de México.",
-    "telegraph_url": "https://telegra.ph/Dimash-Qudaibergen-abre-el-Dimensions-Tour-en-el-Palacio-de-los-Deportes-11-21",
-    "url": "https://enelensayomedia.com/notas/dimash-qudaibergen-abre-el-dimensions-tour-en-el-palacio-de-los-deport-1120.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/dimash-qudaibergen-abre-el-dimensions-tour-en-el-palacio-de-los-deport-1120.jpg",
-    "fecha": "2026-11-20T20:45:06.561609",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Conciertos"
   }
 ]
