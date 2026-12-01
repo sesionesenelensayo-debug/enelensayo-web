@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Semana IR! 2026: Conciertos en la CDMX",
+    "artista": "Indie Rocks!",
+    "intro": "La cartelera de Indie Rocks! en la Ciudad de México presenta su programación para los próximos siete días en el marco de la celebración de sus 20 años con la Semana IR! 2026.",
+    "telegraph_url": "https://telegra.ph/Semana-IR-2026-Conciertos-en-la-CDMX-12-01",
+    "url": "https://enelensayomedia.com/notas/semana-ir-2026-conciertos-en-la-cdmx-1201.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/semana-ir-2026-conciertos-en-la-cdmx-1201.jpg",
+    "fecha": "2026-12-01T12:08:14.371596",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reportaje"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Fallece Michael Caine, actor británico, a los 93 años",
     "artista": "Michael Caine",
     "intro": "El actor británico Michael Caine murió a los 93 años el martes 1 de diciembre de 2026, según informó su familia.",
@@ -5806,19 +5820,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Doblaje"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "IlloJuan borra GTA 6 por error ante medio millón de espectadores",
-    "artista": "IlloJuan",
-    "intro": "El 18 de noviembre, IlloJuan, el streamer español de Málaga, lanzó en vivo el estreno de GTA 6 a la medianoche española.",
-    "telegraph_url": "https://telegra.ph/IlloJuan-borra-GTA-6-por-error-ante-medio-millón-de-espectadores-11-21",
-    "url": "https://enelensayomedia.com/notas/illojuan-borra-gta-6-por-error-ante-medio-millon-de-espectadores-1121.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/illojuan-borra-gta-6-por-error-ante-medio-millon-de-espectadores-1121.jpg",
-    "fecha": "2026-11-21T10:06:48.809163",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Streaming"
   }
 ]
