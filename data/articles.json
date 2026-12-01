@@ -2,6 +2,23 @@
   {
     "opinion": false,
     "tipo": "noticia",
+    "titulo": "Hombres G anuncia concierto en Querétaro para marzo de 2027",
+    "artista": "Hombres G",
+    "intro": "La banda española Hombres G realizará un concierto el 18 de marzo de 2027 en el Autódromo de Querétaro.",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/hombres-g-anuncia-concierto-en-queretaro-para-marzo-de-2027-1201.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/hombres-g-anuncia-concierto-en-queretaro-para-marzo-de-2027-1201.jpg",
+    "fecha": "2026-12-01T12:45:31.815969",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Conciertos",
+    "fecha_original": "2026-12-01T11:59:08.627265",
+    "ultima_actualizacion": "2026-12-01T12:45:31.815969",
+    "actualizada": true
+  },
+  {
+    "opinion": false,
+    "tipo": "noticia",
     "titulo": "Emmanuel y Mijares anuncian su concierto número 86 en el Auditorio Nacional para 2027",
     "artista": "Emmanuel y Mijares",
     "intro": "El dúo regresará al Auditorio Nacional el 23 de abril de 2027 con su espectáculo TWO’R AMIGOS.",
@@ -116,20 +133,6 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Doblaje"
-  },
-  {
-    "opinion": false,
-    "tipo": "noticia",
-    "titulo": "Hombres G anuncia concierto en Querétaro para marzo de 2027",
-    "artista": "Hombres G",
-    "intro": "La banda española Hombres G realizará un concierto el 18 de marzo de 2027 en el Autódromo de Querétaro.",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/hombres-g-anuncia-concierto-en-queretaro-para-marzo-de-2027-1201.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/hombres-g-anuncia-concierto-en-queretaro-para-marzo-de-2027-1201.jpg",
-    "fecha": "2026-12-01T11:59:08.627265",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Conciertos"
   },
   {
     "opinion": false,
