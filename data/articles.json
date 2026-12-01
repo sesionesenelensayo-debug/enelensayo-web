@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "La Mansión VIP 2 busca extenderse una semana bajo condición",
+    "artista": "HotSpanish",
+    "intro": "El productor HotSpanish planteó extender el reality show La Mansión VIP 2 siete días más de lo previsto. La gran final estaba programada originalmente para el 8 de diciembre.",
+    "telegraph_url": "https://telegra.ph/La-Mansión-VIP-2-busca-extenderse-una-semana-bajo-condición-12-01",
+    "url": "https://enelensayomedia.com/notas/la-mansion-vip-2-busca-extenderse-una-semana-bajo-condicion-1201.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/la-mansion-vip-2-busca-extenderse-una-semana-bajo-condicion-1201.jpg",
+    "fecha": "2026-12-01T12:00:54.569738",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reality"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Premios Nacionales de Doblaje 2026: Manolo García y Camilo García ganan el Atril de Oro",
     "artista": "Premios Nacionales de Doblaje 2026",
     "intro": "La VIII edición de los Premios Nacionales de Doblaje entregó sus máximos galardones a los actores Manolo García y Camilo García este sábado 28 de noviembre de 2026 en el Teatro Filarmónica de Oviedo.",
@@ -5801,19 +5815,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "In memoriam"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Coral Island llega a Nintendo Switch 2 el 7 de diciembre con la actualización 'Kids Grow Up'",
-    "artista": "Coral Island",
-    "intro": "Coral Island debuta en Nintendo Switch 2 el 7 de diciembre de 2026, acompañado de la actualización gratuita 1.4 'Kids Grow Up'.",
-    "telegraph_url": "https://telegra.ph/Coral-Island-llega-a-Nintendo-Switch-2-el-7-de-diciembre-con-la-actualización-Kids-Grow-Up-11-21",
-    "url": "https://enelensayomedia.com/notas/coral-island-llega-a-nintendo-switch-2-el-7-de-diciembre-con-la-actual-1121.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/coral-island-llega-a-nintendo-switch-2-el-7-de-diciembre-con-la-actual-1121.jpg",
-    "fecha": "2026-11-21T09:26:08.003472",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Videojuegos"
   }
 ]
