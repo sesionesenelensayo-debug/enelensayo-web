@@ -1,6 +1,20 @@
 [
   {
     "opinion": false,
+    "tipo": "noticia",
+    "titulo": "Emmanuel y Mijares anuncian su concierto número 86 en el Auditorio Nacional para 2027",
+    "artista": "Emmanuel y Mijares",
+    "intro": "El dúo regresará al Auditorio Nacional el 23 de abril de 2027 con su espectáculo TWO’R AMIGOS.",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/emmanuel-y-mijares-anuncian-su-concierto-numero-86-en-el-auditorio-nac-1201.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/emmanuel-y-mijares-anuncian-su-concierto-numero-86-en-el-auditorio-nac-1201.jpg",
+    "fecha": "2026-12-01T11:56:11.791086",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Conciertos"
+  },
+  {
+    "opinion": false,
     "tipo": "reportaje",
     "titulo": "La Arrolladora Banda El Limón estrena 'Último Aviso' con video musical",
     "artista": "La Arrolladora Banda El Limón",
@@ -5804,19 +5818,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Chisme"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Maná concierto en el Estadio GNP Seguros 2026: boletos y horarios",
-    "artista": "Maná",
-    "intro": "Maná tocará en el Estadio GNP Seguros de la Ciudad de México el 17 de diciembre de 2026, según reportes que citan a Ocesa.",
-    "telegraph_url": "https://telegra.ph/Maná-concierto-en-el-Estadio-GNP-Seguros-2026-boletos-y-horarios-11-21",
-    "url": "https://enelensayomedia.com/notas/mana-concierto-en-el-estadio-gnp-seguros-2026-boletos-y-horarios-1121.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/mana-concierto-en-el-estadio-gnp-seguros-2026-boletos-y-horarios-1121.jpg",
-    "fecha": "2026-11-21T08:32:02.630466",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Conciertos"
   }
 ]

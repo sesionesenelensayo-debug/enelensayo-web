@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-01 11:55",
+ "actualizado": "2026-12-01 11:56",
  "destacado": {
   "pelicula": "Wildwood: El bosque salvaje",
   "estudio": "LAIKA Studios",
@@ -112,6 +112,17 @@
    ],
    "estado": "polémica",
    "resumen": "El doblaje latino de Dragon Ball Super tuvo cambios en el personaje de Beerus, lo que avivó teorías y generó polémica entre los fans.",
+   "anio": "2026",
+   "auto": true
+  },
+  {
+   "pelicula": "Los Diarios de la Boticaria",
+   "star_talents": [
+    "Desireé González",
+    "Diego Becerril"
+   ],
+   "estado": "anunciado",
+   "resumen": "Azteca 7 entrevista EN EXCLUSIVA a Desireé González y Diego Becerril, actores de doblaje de Los Diarios de la Boticaria, anime de Crunchyroll",
    "anio": "2026",
    "auto": true
   }
