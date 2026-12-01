@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Exatlón México 2026: Rojos y Azules disputan la Villa 360 este lunes 30 de noviembre",
+    "artista": "Exatlón",
+    "intro": "Este lunes 30 de noviembre, en el arranque de la semana 15, los equipos Rojo y Azul se enfrentan en el duelo por la Villa 360 a las 18:30 horas por Azteca UNO.",
+    "telegraph_url": "https://telegra.ph/Exatlón-México-2026-Rojos-y-Azules-disputan-la-Villa-360-este-lunes-30-de-noviembre-12-01",
+    "url": "https://enelensayomedia.com/notas/exatlon-mexico-2026-rojos-y-azules-disputan-la-villa-360-este-lunes-30-1130.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/exatlon-mexico-2026-rojos-y-azules-disputan-la-villa-360-este-lunes-30-1130.jpg",
+    "fecha": "2026-11-30T19:34:36.882907",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reality"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Mike Máquina del Mal en shock por goleada de Argentina en Mundial Sub 17",
     "artista": "Argentina",
     "intro": "El streamer mexicano Miguel Bedean, conocido como 'Mike Máquina del Mal', reaccionó con un discurso cargado de amargura tras la goleada 4-1 de Argentina sobre México en el Mundial Sub 17.",
@@ -5800,19 +5814,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Streaming"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "GTA 6 se lanza y supera récords de ventas y recaudación",
-    "artista": "Rockstar Games",
-    "intro": "Rockstar Games confirmó el lanzamiento de Grand Theft Auto VI el 19 de noviembre de 2026…",
-    "telegraph_url": "https://telegra.ph/GTA-6-se-lanza-y-supera-récords-de-ventas-y-recaudación-11-20",
-    "url": "https://enelensayomedia.com/notas/gta-6-se-lanza-y-supera-records-de-ventas-y-recaudacion-1120.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/gta-6-se-lanza-y-supera-records-de-ventas-y-recaudacion-1120.jpg",
-    "fecha": "2026-11-20T17:36:59.475145",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Videojuegos"
   }
 ]
