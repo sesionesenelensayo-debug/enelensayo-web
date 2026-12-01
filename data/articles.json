@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "La Arrolladora Banda El Limón estrena 'Último Aviso' con video musical",
+    "artista": "La Arrolladora Banda El Limón",
+    "intro": "La Arrolladora Banda El Limón de René Camacho lanzó su nuevo sencillo 'Último Aviso' el 27 de noviembre de 2026.",
+    "telegraph_url": "https://telegra.ph/La-Arrolladora-Banda-El-Limón-estrena-Último-Aviso-con-video-musical-12-01",
+    "url": "https://enelensayomedia.com/notas/la-arrolladora-banda-el-limon-estrena-ultimo-aviso-con-video-musical-1201.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/la-arrolladora-banda-el-limon-estrena-ultimo-aviso-con-video-musical-1201.jpg",
+    "fecha": "2026-12-01T11:55:50.945791",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Escena local"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Christian Grand lanza su EP 'Destellos en la Noche' con 1,189,279 reproducciones",
     "artista": "Christian Grand",
     "intro": "Christian Grand, artista mexicano y exgerente de la Orquesta Filarmónica Mexiquense, presenta su EP 'Destellos en la Noche'…",
@@ -5804,20 +5818,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Conciertos"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Pearl Jam: El caso de Manuel Blanco Romasanta, el primer asesino serial de España",
-    "artista": "Pearl Jam",
-    "intro": "En el video del canal En el Ensayo Media se aborda la historia de Manuel Blanco Romasanta, considerado el primer asesino en serie documentado en España.",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/pearl-jam-el-caso-de-manuel-blanco-romasanta-el-primer-asesino-serial-1120.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/pearl-jam-el-caso-de-manuel-blanco-romasanta-el-primer-asesino-serial-1120.jpg",
-    "fecha": "2026-11-20T22:33:51.815307",
-    "author": "Oliver Ken",
-    "views": 0,
-    "archivo": true,
-    "categoria": "Misterio"
   }
 ]
