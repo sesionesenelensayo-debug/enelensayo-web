@@ -1,6 +1,20 @@
 [
   {
     "opinion": false,
+    "tipo": "reportaje",
+    "titulo": "Premios Nacionales de Doblaje 2026: Manolo García y Camilo García ganan el Atril de Oro",
+    "artista": "Premios Nacionales de Doblaje 2026",
+    "intro": "La VIII edición de los Premios Nacionales de Doblaje entregó sus máximos galardones a los actores Manolo García y Camilo García este sábado 28 de noviembre de 2026 en el Teatro Filarmónica de Oviedo.",
+    "telegraph_url": "https://telegra.ph/Premios-Nacionales-de-Doblaje-2026-Manolo-García-y-Camilo-García-ganan-el-Atril-de-Oro-12-01",
+    "url": "https://enelensayomedia.com/notas/premios-nacionales-de-doblaje-2026-manolo-garcia-y-camilo-garcia-ganan-1201.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/premios-nacionales-de-doblaje-2026-manolo-garcia-y-camilo-garcia-ganan-1201.jpg",
+    "fecha": "2026-12-01T11:59:53.393481",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reportaje"
+  },
+  {
+    "opinion": false,
     "tipo": "noticia",
     "titulo": "Hombres G anuncia concierto en Querétaro para marzo de 2027",
     "artista": "Hombres G",
@@ -5801,22 +5815,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Videojuegos"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "La eShop pone nueva fecha a The Wolf Among Us Remastered en Nintendo Switch",
-    "artista": "The Wolf Among Us Remastered",
-    "intro": "La Nintendo Switch eShop muestra el 29 de noviembre de 2026 como fecha de lanzamiento de The Wolf Among Us Remastered en Switch, según reportes que señalan un listado en la tienda digital.",
-    "telegraph_url": "https://telegra.ph/La-eShop-pone-nueva-fecha-a-The-Wolf-Among-Us-Remastered-en-Nintendo-Switch-11-21",
-    "url": "https://enelensayomedia.com/notas/la-eshop-pone-nueva-fecha-a-the-wolf-among-us-remastered-en-nintendo-s-1121.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/la-eshop-pone-nueva-fecha-a-the-wolf-among-us-remastered-en-nintendo-s-1121.jpg",
-    "fecha": "2026-11-21T09:19:40.034375",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Videojuegos",
-    "fecha_original": "2026-11-21T09:19:40.034375",
-    "ultima_actualizacion": "2026-11-24T12:18:30.367919",
-    "actualizada": true
   }
 ]
