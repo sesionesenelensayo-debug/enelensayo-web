@@ -1,5 +1,19 @@
 [
   {
+    "opinion": true,
+    "tipo": "reportaje",
+    "titulo": "Stan califica The Batman: Parte II de 'increíble' pero el DCU se ahoga en ambición vacía",
+    "artista": "The Batman: Parte II",
+    "intro": "Sebastian Stan, el nuevo rostro de la dualidad corrupta en The Batman: Parte II, prometió una película 'increíblemente asustadora' en una entrevista del 29 de noviembre de 2026.",
+    "telegraph_url": "https://telegra.ph/Stan-califica-The-Batman-Parte-II-de-increíble-pero-el-DCU-se-ahoga-en-ambición-vacía-12-01",
+    "url": "https://enelensayomedia.com/notas/stan-califica-the-batman-parte-ii-de-increible-pero-el-dcu-se-ahoga-en-1201.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/stan-califica-the-batman-parte-ii-de-increible-pero-el-dcu-se-ahoga-en-1201.jpg",
+    "fecha": "2026-12-01T12:10:19.003142",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Marvel y DCU"
+  },
+  {
     "opinion": false,
     "tipo": "reportaje",
     "titulo": "Semana IR! 2026: Conciertos en la CDMX",
@@ -5806,19 +5820,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Luchas"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Carlos Segundo califica de 'simple mercadotecnia' la contratación de 'star talents' en el doblaje",
-    "artista": "Carlos Segundo",
-    "intro": "El actor de doblaje Carlos Segundo, conocido por ser la voz de Piccolo en Dragon Ball y de Severus Snape en Harry Potter…",
-    "telegraph_url": "https://telegra.ph/Carlos-Segundo-califica-de-simple-mercadotecnia-la-contratación-de-star-talents-en-el-doblaje-11-21",
-    "url": "https://enelensayomedia.com/notas/carlos-segundo-califica-de-simple-mercadotecnia-la-contratacion-de-sta-1121.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/carlos-segundo-califica-de-simple-mercadotecnia-la-contratacion-de-sta-1121.jpg",
-    "fecha": "2026-11-21T10:29:02.451105",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Doblaje"
   }
 ]
