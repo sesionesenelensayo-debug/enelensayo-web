@@ -1,6 +1,20 @@
 [
   {
     "opinion": false,
+    "tipo": "noticia",
+    "titulo": "Farruko concierto en el Palacio de los Deportes CDMX el 20 de marzo de 2027",
+    "artista": "Farruko",
+    "intro": "Farruko presentará su Resurge Tour 2027 en el Palacio de los Deportes de la Ciudad de México el sábado 20 de marzo de 2027.",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/farruko-concierto-en-el-palacio-de-los-deportes-cdmx-el-20-de-marzo-de-1202.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/farruko-concierto-en-el-palacio-de-los-deportes-cdmx-el-20-de-marzo-de-1202.jpg",
+    "fecha": "2026-12-02T11:12:01.790127",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Conciertos"
+  },
+  {
+    "opinion": false,
     "tipo": "reportaje",
     "titulo": "Policías y Ladrones estrena el sencillo “Tu Voz”",
     "artista": "Policías y Ladrones",
@@ -5813,19 +5827,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Reportaje"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Streamer paga para jugar GTA 6 y termina estafado con 500 dólares",
-    "artista": "Desconocido",
-    "intro": "Un streamer reveló que pagó 500 dólares a alguien para que jugara GTA 6 por él, con el fin de ponerse al día con otros streamers, y que terminó siendo estafado.",
-    "telegraph_url": "https://telegra.ph/Streamer-paga-para-jugar-GTA-6-y-termina-estafado-con-500-dólares-11-21",
-    "url": "https://enelensayomedia.com/notas/streamer-paga-para-jugar-gta-6-y-termina-estafado-con-500-dolares-1121.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/streamer-paga-para-jugar-gta-6-y-termina-estafado-con-500-dolares-1121.jpg",
-    "fecha": "2026-11-21T13:47:10.293417",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Streaming"
   }
 ]

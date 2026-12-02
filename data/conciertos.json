@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-02 08:47",
+ "actualizado": "2026-12-02 11:17",
  "eventos": [],
  "api": false,
  "ticketmaster": {
@@ -109,6 +109,12 @@
  ],
  "noticias": [
   {
+   "titulo": "¡Power Trip anuncia gira con Nails y 200 Stab Wounds! Y ya trabaja en un nuevo disco",
+   "fuente": "LifeBoxset",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBZWHhQTFdnWFkxdVlEaFpSWklBbjRlcEpBOGlwbVNEVXlGdTMtMFNqQmk4ZWJlTkxiR1BBUGduVDBrdFZsWHF4ZURkZGI0dUVvLTAtT2ZmTEw5c0hBcHpMVEk1eUxYSEFWdVJfdVQ1NWsxTWdISE1j?oc=5",
+   "fecha": "2026-12-02 14:40"
+  },
+  {
    "titulo": "¡A perrear! Farruko ofrecerá concierto en el Palacio de los Deportes",
    "fuente": "Dónde Ir",
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPak1IcC0yc0VqdFlVTVpMbUVORDlGQlVzN3RrellTVDBCWkg3aVBydUtnT3FLRk4yQXdqenFqZE9HQkcyNXNzUGVjSVpYelduRmdPT3NhR19rMFQzeE5nLWlWYzQ3bGladFFtX1IwdXhiTmxtMXhJcjRac3lxLXRWbzRkVkdJR2hOdVBpamx1dm5MbHN3Q2tSNHB5NWpfWWdUUnF6cA?oc=5",
@@ -157,12 +163,6 @@
    "fecha": "2026-11-28 12:30"
   },
   {
-   "titulo": "Serie Fiesta Mexicana | San Diego Padres",
-   "fuente": "MLB.com",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0yNE9FMFNoNll5eGRKZnE0OFRKc2lFVkJyd0o5SElrX2IydEZyWkFDaWh4Tmo2ejd3MDY0OGlFNGQ0SWh0emtwRmI5NWZiT2dlY09qS0tkUmozRklVNGhmMjdEMWRlTENKOElMUTV2dmo?oc=5",
-   "fecha": "2026-11-27 19:51"
-  },
-  {
    "titulo": "Ticketmaster reporta demanda de 2.2 millones de boletos para la NFL en México",
    "fuente": "sdpnoticias",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMW9yMzhPM2thc3JMZnJBZlVMVTlYX1RteWFGdG5MU1lSNGxkQUFZdm1nVmlHbk82TDFPM0RRS1ZGMlBEZzE4UUR1X0RON2ROeF9fb081NG9JaEdqT2tncnhXOEdyb25aQ2wyVUFjWXRNb2JpeklpZTNMd0N2cVlZWldLZ2FQZjBTSUVxMnZiR3lfV2ZOa2czS3E5V0ViTkNLb3VoOV9mMDFDNHdEWUVybGlDSFM?oc=5",
@@ -187,10 +187,10 @@
    "fecha": "2026-11-26 21:24"
   },
   {
-   "titulo": "Jueves 2x1 Ticketmaster: Estos son los conciertos válidos en la promoción de HOY 26 de noviembre",
-   "fuente": "Reporte Indigo",
-   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOSmtHNTR5blpEM0pUOEZMMllWTUxWeGNhQmpWQnJIc2FmZVhhbXJUOWx1cHc1S2QzcTFUdVVjeE9yNnY3cDF1Z2M0WTBBYzdOQUpEVnZPNkdjd19LUHFtdzk3ckJ4cmxXVUdQQnd5Q2hDa0phRUdLR0Z1R3k2clFOcnNwRGozV0dkRm8tZ2RvN1o4NVpPbFdNeGdpUVNTR3VZTnFqZThLMFBpN1gzRnBEc1l1UmRMNmhPckExR0t0VUw1d0IyZ3ZyaEdJLTVfd0tNdVFtZGdHWk9UYlhTMkp0aGdYNFo?oc=5",
-   "fecha": "2026-11-26 13:40"
+   "titulo": "Mon Laferte dará concierto en el Estadio GNP por primera vez; cuándo es la preventa de boletos",
+   "fuente": "Telediario",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOd3VlVGFVWWFudUVSUE1XTl94STBfdGVQVGx4aFNsMDltcmM0WFA1VFV0TlNPU3l1OG9OLVQxSmtVdGJ1ekxTT0duRF92cENIY0h2WmlPb1QtbFZiR2Y3WmQyNlVoZjQ2a3ZvTXU4eE1MSS1ETDBtdFZmNVpSSWlWY1gwS2lXUW9Xa0tfUC1MZGtydWU5cm1JOVVrT1ZtZ9IBngFBVV95cUxNLXM1VnhydDdUUXYzYjZ4TU9aZ21jOEZoNFJTeERtUkYwUVI2MHczcDN4WU1SYmlVSEdxVmEwZHdDOUJpeXk0RmdiaGVvc1hhQWRTampKRktpLXJSczZlenhTTW9UNUY4TVcxUEd6bzBNUHBMTnRlekZaVGdsb2RXOFBVR1VvV2NfTEYzYzU1dnRqb29mSTVqQzFSUjJNdw?oc=5",
+   "fecha": "2026-11-25 21:24"
   }
  ]
 }
