@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "El Cascanueces celebra 25 años en el Auditorio Nacional",
+    "artista": "El Cascanueces",
+    "intro": "El Cascanueces, el icónico ballet de Chaikovski, regresa al Auditorio Nacional para celebrar 25 años de presentaciones en este recinto.",
+    "telegraph_url": "https://telegra.ph/El-Cascanueces-celebra-25-años-en-el-Auditorio-Nacional-12-02",
+    "url": "https://enelensayomedia.com/notas/el-cascanueces-celebra-25-anos-en-el-auditorio-nacional-1202.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/el-cascanueces-celebra-25-anos-en-el-auditorio-nacional-1202.jpg",
+    "fecha": "2026-12-02T08:48:23.739542",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reportaje"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "El descubrimiento de Tutankamón y la leyenda de la maldición",
     "artista": "la maldición de la tumba de Tutankamón",
     "intro": "La historia de la famosa tumba del faraón y cómo surgió la conmemoración de una maldición.",
@@ -5819,19 +5833,5 @@
     "fecha_original": "2026-11-21T09:22:50.147259",
     "ultima_actualizacion": "2026-11-21T13:42:27.347704",
     "actualizada": true
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "SEGA lanza descuentos de Black Friday en Sonic Racing: CrossWorlds y otros títulos",
-    "artista": "SEGA",
-    "intro": "SEGA anunció descuentos de hasta 40% en juegos como Sonic Racing: CrossWorlds y Sonic Frontiers para el Black Friday 2026.",
-    "telegraph_url": "https://telegra.ph/SEGA-lanza-descuentos-de-Black-Friday-en-Sonic-Racing-CrossWorlds-y-otros-títulos-11-21",
-    "url": "https://enelensayomedia.com/notas/sega-lanza-descuentos-de-black-friday-en-sonic-racing-crossworlds-y-ot-1121.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/sega-lanza-descuentos-de-black-friday-en-sonic-racing-crossworlds-y-ot-1121.jpg",
-    "fecha": "2026-11-21T13:40:37.434159",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Videojuegos"
   }
 ]
