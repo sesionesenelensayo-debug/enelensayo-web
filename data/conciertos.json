@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-02 11:17",
+ "actualizado": "2026-12-02 13:26",
  "eventos": [],
  "api": false,
  "ticketmaster": {
@@ -109,6 +109,24 @@
  ],
  "noticias": [
   {
+   "titulo": "¡Babymonster viene a México y esto debes saber del concierto!",
+   "fuente": "Dónde Ir",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdzk5VTMwOGYxNmR0UWFtT1ZNUXpkVUVkVnJZQ3JvN0FxQ1ktemdYa3NMYnZNeGU4c1pwbndUZEM0dnhEOUJ5WGVBUDFVeXUyMG1BLUg0RDdqY191NGJWWUxvQmhwR3p3MERRcFVmUWZEQThRVmI4MlJUWmRPZ3ZycV96dGtMRHpnZVdnRTJXOEJBX0FWaEM4Wk9TWWVMNXhGd2Jya0ZvaWsyZFdEbnc?oc=5",
+   "fecha": "2026-12-02 19:02"
+  },
+  {
+   "titulo": "Kenia Os anuncia su Estadio GNP ¡Así puedes verla en concierto!",
+   "fuente": "Dónde Ir",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPX1ZRWmxaMEhFdnpYV3I1NU1RbUVxMlRSYy1mdFRJa0lMSDRpdmZjeF93U28zZ2IyY0tjbXNqWTJDQ0RuUEFfZ1pkcWFlcFBkYnpYdzdqeTcwdGVua1JzQ21IbDlSbGN6bkQxamJlVDhkeVotYnVWb1JCRUJlM2dyYkk3b0t5WTBJbUR6MGVpZFRLenE2SHVaOGduMWJVOWs3eWJF?oc=5",
+   "fecha": "2026-12-02 17:20"
+  },
+  {
+   "titulo": "Kenia OS y BABYMONSTER anuncian conciertos en CDMX para 2027",
+   "fuente": "Acento 21",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQMThBNXVwaVZBU21yckpfd0NmMXVvSWtjMDNjVmw4SzJXTmlHLUFLQUtuMjIwVmVNOFI2MXpsbkxzZUk4dXhhY0Y5LUdYZXNrU3loMzUzcW4zNWl1MmlNWWtESHhiMDZHM2ZVcjBFLU9YeTVLVHE1ZVE2VWJvUVBrekF4SWo?oc=5",
+   "fecha": "2026-12-02 17:19"
+  },
+  {
    "titulo": "¡Power Trip anuncia gira con Nails y 200 Stab Wounds! Y ya trabaja en un nuevo disco",
    "fuente": "LifeBoxset",
    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBZWHhQTFdnWFkxdVlEaFpSWklBbjRlcEpBOGlwbVNEVXlGdTMtMFNqQmk4ZWJlTkxiR1BBUGduVDBrdFZsWHF4ZURkZGI0dUVvLTAtT2ZmTEw5c0hBcHpMVEk1eUxYSEFWdVJfdVQ1NWsxTWdISE1j?oc=5",
@@ -173,24 +191,6 @@
    "fuente": "N+",
    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQaURWeVFhZjBBbW9haThUc1U5bG9nNF9CanBJTjhIUm1xY2xQVGhVNzd5RzBueEh5UVRJRkNQeVk4R0lnLTdNSE91RU10RzRZUXphRFBQbHRfR1JHSVBVZ2tjV0lQMFVmNjJLSkw2azgwS1FEeWpOdEdMcUtRTFRlaGxQNmR6SzhFTlNhbjM5UkxhNFRYczZoYXNPYVlUd2pIWE1jLUhNa3V1RWdubHNhVVZ1VlJ1bTJoaktuRk5ZenV2YUJ5TWJsLTJpUGxxT3BUVXozS05CY0I?oc=5",
    "fecha": "2026-11-26 22:48"
-  },
-  {
-   "titulo": "Precios de los boletos para Mon Laferte en el Estadio GNP Seguros de la CDMX",
-   "fuente": "Infobae",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQeGtSWDc5QTJRM2FHZGxjX2lWQUhnazhybGFkWlA5cGR0by1nV09UWjhkazZFa1paR1B5VE9pMHBYU3FUeXVILUdZXzllTkh3cGw3QWVrRUVrNTJISUU2dFFHVGF0c1lxRUVoM0pEV284T2FCUmo3QWVmQ1doOFNnWEZZdXpNWkZrOGZMemJYYU9EMWUtdWhtRUotdHdhT2tpakVRMTFnZW1iUjY0Nm5UT3RES2w2aC1NU3FJ0gHWAUFVX3lxTE91RGs4ejEwMThmYW5pZ3VKZUd1ZndPbkI2dWl5eWlLWkQ5TnA1ZE9WRG1aU0V4RnpienRlNFNFTWtjYTZCYzJCV2R4eklqVHRMb29oT3FaM3ZfcS16V0JqSTN6WnpuWFhHOWNKaFdZZ0xqZXpwU3U1bHY5a1IyX0tDbVZxSjVUVXNfTnl5QXRXNlRMMkpxMmlMU01aZGJTendhbkJwQ3paVndJdjUzMlBUX2ZzRkJZaTUtcXFGYWV4d1VTT2FCcmVSQS1INXprYlo1OUZKdEE?oc=5",
-   "fecha": "2026-11-26 21:33"
-  },
-  {
-   "titulo": "Banda MS llega a El Salvador, anuncian fecha y precios de entradas para el concierto",
-   "fuente": "elsalvador.com",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRHFab3BxNmJPN2NmMTNSejJOMjRkb1pHNkFoN1pJdTh0QU4tcTduR2xQbmNiUFI0bjY5WGkxbmEwdnc4SDRNbjdWcktFWTkyRTl0SlVEejNFT2VSdkVqNW52X1BqbzM2TDBSYW12Sy05Q3NlbURYM3RWa3FObnhfYmxlTjBzcTNvazJFWDVMM1VWcG5KS3hv?oc=5",
-   "fecha": "2026-11-26 21:24"
-  },
-  {
-   "titulo": "Mon Laferte dará concierto en el Estadio GNP por primera vez; cuándo es la preventa de boletos",
-   "fuente": "Telediario",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOd3VlVGFVWWFudUVSUE1XTl94STBfdGVQVGx4aFNsMDltcmM0WFA1VFV0TlNPU3l1OG9OLVQxSmtVdGJ1ekxTT0duRF92cENIY0h2WmlPb1QtbFZiR2Y3WmQyNlVoZjQ2a3ZvTXU4eE1MSS1ETDBtdFZmNVpSSWlWY1gwS2lXUW9Xa0tfUC1MZGtydWU5cm1JOVVrT1ZtZ9IBngFBVV95cUxNLXM1VnhydDdUUXYzYjZ4TU9aZ21jOEZoNFJTeERtUkYwUVI2MHczcDN4WU1SYmlVSEdxVmEwZHdDOUJpeXk0RmdiaGVvc1hhQWRTampKRktpLXJSczZlenhTTW9UNUY4TVcxUEd6bzBNUHBMTnRlekZaVGdsb2RXOFBVR1VvV2NfTEYzYzU1dnRqb29mSTVqQzFSUjJNdw?oc=5",
-   "fecha": "2026-11-25 21:24"
   }
  ]
 }
