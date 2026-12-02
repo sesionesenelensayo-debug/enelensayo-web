@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Netflix y Retiro dos Artistas inauguran estudio de doblaje en Río de Janeiro",
+    "artista": "Retiro Dos Artistas y Netflix",
+    "intro": "Netflix y el Retiro dos Artistas inauguraron el estudio de doblaje 'Vozes do Retiro' el lunes 30 de noviembre de 2026, ubicado en la ciudad de Río de Janeiro.",
+    "telegraph_url": "https://telegra.ph/Netflix-y-Retiro-dos-Artistas-inauguran-estudio-de-doblaje-en-Río-de-Janeiro-12-02",
+    "url": "https://enelensayomedia.com/notas/netflix-y-retiro-dos-artistas-inauguran-estudio-de-doblaje-en-rio-de-j-1201.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/netflix-y-retiro-dos-artistas-inauguran-estudio-de-doblaje-en-rio-de-j-1201.jpg",
+    "fecha": "2026-12-01T23:19:24.117135",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reportaje"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "PP y Vox suman 184 escaños y perfilan exterior: fronteras, Marruecos y Mercosur",
     "artista": "El futuro de la política exterior española",
     "intro": "El bloque PP-Vox alcanzó 184 escaños en las elecciones del 29 de noviembre, superando la mayoría absoluta de 176.",
@@ -5814,20 +5828,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Videojuegos"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Sara García: la Abuelita de México y su legado en el cine y el chocolate",
-    "artista": "Sara García",
-    "intro": "Nacida en Orizaba en 1892, destacó en el cine mudo y en la época de oro del cine mexicano, y su rostro se convirtió en la imagen del chocolate Abuelita.",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/sara-garcia-la-abuelita-de-mexico-y-su-legado-en-el-cine-y-el-chocolat-1121.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/sara-garcia-la-abuelita-de-mexico-y-su-legado-en-el-cine-y-el-chocolat-1121.jpg",
-    "fecha": "2026-11-21T13:32:31.982323",
-    "author": "Oliver Ken",
-    "views": 0,
-    "archivo": true,
-    "categoria": "Cine"
   }
 ]
