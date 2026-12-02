@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Ozzy Osbourne fallece a los 76 años tras su última actuación en julio de 2025",
+    "artista": "Ozzy Osbourne",
+    "intro": "Ozzy Osbourne, pionero del heavy metal y vocalista de Black Sabbath, falleció el 22 de julio de 2025 a causa de un infarto agudo de miocardio…",
+    "telegraph_url": "https://telegra.ph/Ozzy-Osbourne-fallece-a-los-76-años-tras-su-última-actuación-en-julio-de-2025-12-02",
+    "url": "https://enelensayomedia.com/notas/ozzy-osbourne-fallece-a-los-76-anos-tras-su-ultima-actuacion-en-julio-1202.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/ozzy-osbourne-fallece-a-los-76-anos-tras-su-ultima-actuacion-en-julio-1202.jpg",
+    "fecha": "2026-12-02T13:02:38.371929",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "In memoriam"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Juan Pablo Talavera denuncia presuntos abusos en clínica y genera alerta en redes",
     "artista": "Juan Pablo Talavera",
     "intro": "¿Qué pasó con Juan Pablo Talavera? El creador de contenido mexicano publicó mensajes que parecen despedidas en Instagram entre la noche del 30 de noviembre y la madrugada del 1 de diciembre…",
@@ -5818,20 +5832,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Doblaje"
-  },
-  {
-    "opinion": false,
-    "tipo": "entrevista",
-    "titulo": "Tebin Ramos revela el proceso creativo detrás de 'Fuego' y su enfoque colaborativo en el ensayo",
-    "artista": "Tebin Ramos",
-    "intro": "Tebin Ramos comparte su proceso creativo en la producción de su álbum Resonar, destacando cómo 'Fuego' pasó de ser una promoción a convertirse en su canción más conectada con la comunidad LGBT+.",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/tebin-ramos-revela-el-proceso-creativo-detras-de-fuego-y-su-enfoque-co-1121.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/tebin-ramos-revela-el-proceso-creativo-detras-de-fuego-y-su-enfoque-co-1121.jpg",
-    "fecha": "2026-11-21T18:33:07.254233",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Entrevista",
-    "periodico": true
   }
 ]
