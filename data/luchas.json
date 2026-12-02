@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-02 00:51",
+ "actualizado": "2026-12-02 06:58",
  "campeones": {
   "WWE": [
    {
@@ -389,7 +389,7 @@
    "promocion": "CMLL",
    "fecha": "2026-12-03",
    "lugar": "ARENA COLISEO",
-   "ciudad": "",
+   "ciudad": "Ciudad De México",
    "precio": "",
    "campeonatos": [],
    "fuente": "https://cmll.com/cartelera/",
@@ -402,7 +402,7 @@
    "promocion": "CMLL",
    "fecha": "2026-12-04",
    "lugar": "ARENA MÉXICO",
-   "ciudad": "",
+   "ciudad": "Ciudad De México",
    "precio": "",
    "campeonatos": [],
    "fuente": "https://cmll.com/cartelera/",
@@ -424,6 +424,19 @@
    "credito_url": "https://www.allelitewrestling.com/aew-events?lang=es"
   },
   {
+   "nombre": "Sábados de lucha libre CMLL",
+   "promocion": "CMLL",
+   "fecha": "2026-12-05",
+   "lugar": "Arena Coliseo",
+   "ciudad": "Ciudad De México",
+   "precio": "",
+   "campeonatos": [],
+   "fuente": "https://www.ticketmaster.com.mx/lucha-libre-cmll-boletos/artist/1156538",
+   "img": "img/luchas/o-cmll-sabados-de-lucha-libre-cmll.jpg",
+   "credito": "Imagen: CMLL · ticketmaster.com.mx (sitio oficial)",
+   "credito_url": "https://www.ticketmaster.com.mx/lucha-libre-cmll-boletos/artist/1156538"
+  },
+  {
    "nombre": "AEW Collision: San Antonio",
    "promocion": "AEW",
    "fecha": "2026-12-05",
@@ -435,6 +448,58 @@
    "img": "img/luchas/o-aew-aew-collision-san-antonio.jpg",
    "credito": "Imagen: AEW · allelitewrestling.com (sitio oficial)",
    "credito_url": "https://www.allelitewrestling.com/aew-events?lang=es"
+  },
+  {
+   "nombre": "Domingo Familiar de Lucha Libre CMLL",
+   "promocion": "CMLL",
+   "fecha": "2026-12-06",
+   "lugar": "Arena México",
+   "ciudad": "Ciudad De México",
+   "precio": "",
+   "campeonatos": [],
+   "fuente": "https://www.ticketmaster.com.mx/lucha-libre-cmll-boletos/artist/1156538",
+   "img": "img/luchas/o-cmll-domingo-familiar-de-lucha-libre-cmll.jpg",
+   "credito": "Imagen: CMLL · ticketmaster.com.mx (sitio oficial)",
+   "credito_url": "https://www.ticketmaster.com.mx/lucha-libre-cmll-boletos/artist/1156538"
+  },
+  {
+   "nombre": "Lucha Libre CMLL",
+   "promocion": "CMLL",
+   "fecha": "2026-12-07",
+   "lugar": "Arena Puebla",
+   "ciudad": "Puebla",
+   "precio": "",
+   "campeonatos": [],
+   "fuente": "https://www.ticketmaster.com.mx/lucha-libre-cmll-boletos/artist/1156538",
+   "img": "img/luchas/o-cmll-lucha-libre-cmll.jpg",
+   "credito": "Imagen: CMLL · ticketmaster.com.mx (sitio oficial)",
+   "credito_url": "https://www.ticketmaster.com.mx/lucha-libre-cmll-boletos/artist/1156538"
+  },
+  {
+   "nombre": "Martes Populares de Lucha Libre CMLL",
+   "promocion": "CMLL",
+   "fecha": "2026-12-08",
+   "lugar": "Arena México",
+   "ciudad": "Ciudad De México",
+   "precio": "",
+   "campeonatos": [],
+   "fuente": "https://www.ticketmaster.com.mx/lucha-libre-cmll-boletos/artist/1156538",
+   "img": "img/luchas/o-cmll-martes-populares-de-lucha-libre-cmll.jpg",
+   "credito": "Imagen: CMLL · ticketmaster.com.mx (sitio oficial)",
+   "credito_url": "https://www.ticketmaster.com.mx/lucha-libre-cmll-boletos/artist/1156538"
+  },
+  {
+   "nombre": "Martes de Glamour, Lucha libre CMLL",
+   "promocion": "CMLL",
+   "fecha": "2026-12-08",
+   "lugar": "Arena Coliseo de Guadalajara",
+   "ciudad": "Guadalajara",
+   "precio": "",
+   "campeonatos": [],
+   "fuente": "https://www.ticketmaster.com.mx/lucha-libre-cmll-boletos/artist/1156538",
+   "img": "img/luchas/o-cmll-martes-de-glamour-lucha-libre-cmll.jpg",
+   "credito": "Imagen: CMLL · ticketmaster.com.mx (sitio oficial)",
+   "credito_url": "https://www.ticketmaster.com.mx/lucha-libre-cmll-boletos/artist/1156538"
   },
   {
    "nombre": "AEW Dynamite/Collision: Winter Is Coming Arena",
@@ -451,14 +516,56 @@
    "credito_url": "https://www.allelitewrestling.com/aew-events?lang=es"
   },
   {
-   "nombre": "Wrestlepalooza: Perth",
-   "promocion": "WWE",
-   "fecha": "2026-12-12",
-   "lugar": "RAC Arena",
-   "ciudad": "Perth, Australia",
+   "nombre": "Lucha Libre CMLL",
+   "promocion": "CMLL",
+   "fecha": "2026-12-10",
+   "lugar": "Arena Coliseo",
+   "ciudad": "Ciudad De México",
    "precio": "",
    "campeonatos": [],
-   "fuente": "https://wrestleseek.com/upcoming-ples/"
+   "fuente": "https://www.ticketmaster.com.mx/lucha-libre-cmll-boletos/artist/1156538",
+   "img": "img/luchas/o-cmll-lucha-libre-cmll.jpg",
+   "credito": "Imagen: CMLL · ticketmaster.com.mx (sitio oficial)",
+   "credito_url": "https://www.ticketmaster.com.mx/lucha-libre-cmll-boletos/artist/1156538"
+  },
+  {
+   "nombre": "Viernes Espectacular de Lucha Libre CMLL",
+   "promocion": "CMLL",
+   "fecha": "2026-12-11",
+   "lugar": "Arena México",
+   "ciudad": "Ciudad De México",
+   "precio": "",
+   "campeonatos": [],
+   "fuente": "https://www.ticketmaster.com.mx/lucha-libre-cmll-boletos/artist/1156538",
+   "img": "img/luchas/o-cmll-viernes-espectacular-de-lucha-libre-cmll.jpg",
+   "credito": "Imagen: CMLL · ticketmaster.com.mx (sitio oficial)",
+   "credito_url": "https://www.ticketmaster.com.mx/lucha-libre-cmll-boletos/artist/1156538"
+  },
+  {
+   "nombre": "Sábados de lucha libre CMLL",
+   "promocion": "CMLL",
+   "fecha": "2026-12-12",
+   "lugar": "Arena Coliseo",
+   "ciudad": "Ciudad De México",
+   "precio": "",
+   "campeonatos": [],
+   "fuente": "https://www.ticketmaster.com.mx/lucha-libre-cmll-boletos/artist/1156538",
+   "img": "img/luchas/o-cmll-sabados-de-lucha-libre-cmll.jpg",
+   "credito": "Imagen: CMLL · ticketmaster.com.mx (sitio oficial)",
+   "credito_url": "https://www.ticketmaster.com.mx/lucha-libre-cmll-boletos/artist/1156538"
+  },
+  {
+   "nombre": "Domingo Familiar de Lucha Libre CMLL",
+   "promocion": "CMLL",
+   "fecha": "2026-12-13",
+   "lugar": "Arena México",
+   "ciudad": "Ciudad De México",
+   "precio": "",
+   "campeonatos": [],
+   "fuente": "https://www.ticketmaster.com.mx/lucha-libre-cmll-boletos/artist/1156538",
+   "img": "img/luchas/o-cmll-domingo-familiar-de-lucha-libre-cmll.jpg",
+   "credito": "Imagen: CMLL · ticketmaster.com.mx (sitio oficial)",
+   "credito_url": "https://www.ticketmaster.com.mx/lucha-libre-cmll-boletos/artist/1156538"
   },
   {
    "nombre": "ROH HonorClub Taping",
@@ -474,6 +581,45 @@
    "credito_url": "https://www.allelitewrestling.com/events"
   },
   {
+   "nombre": "Lucha Libre CMLL",
+   "promocion": "CMLL",
+   "fecha": "2026-12-14",
+   "lugar": "Arena Puebla",
+   "ciudad": "Puebla",
+   "precio": "",
+   "campeonatos": [],
+   "fuente": "https://www.ticketmaster.com.mx/lucha-libre-cmll-boletos/artist/1156538",
+   "img": "img/luchas/o-cmll-lucha-libre-cmll.jpg",
+   "credito": "Imagen: CMLL · ticketmaster.com.mx (sitio oficial)",
+   "credito_url": "https://www.ticketmaster.com.mx/lucha-libre-cmll-boletos/artist/1156538"
+  },
+  {
+   "nombre": "Martes Populares de Lucha Libre CMLL",
+   "promocion": "CMLL",
+   "fecha": "2026-12-15",
+   "lugar": "Arena México",
+   "ciudad": "Ciudad De México",
+   "precio": "",
+   "campeonatos": [],
+   "fuente": "https://www.ticketmaster.com.mx/lucha-libre-cmll-boletos/artist/1156538",
+   "img": "img/luchas/o-cmll-martes-populares-de-lucha-libre-cmll.jpg",
+   "credito": "Imagen: CMLL · ticketmaster.com.mx (sitio oficial)",
+   "credito_url": "https://www.ticketmaster.com.mx/lucha-libre-cmll-boletos/artist/1156538"
+  },
+  {
+   "nombre": "Martes de Glamour, Lucha libre CMLL",
+   "promocion": "CMLL",
+   "fecha": "2026-12-15",
+   "lugar": "Arena Coliseo de Guadalajara",
+   "ciudad": "Guadalajara",
+   "precio": "",
+   "campeonatos": [],
+   "fuente": "https://www.ticketmaster.com.mx/lucha-libre-cmll-boletos/artist/1156538",
+   "img": "img/luchas/o-cmll-martes-de-glamour-lucha-libre-cmll.jpg",
+   "credito": "Imagen: CMLL · ticketmaster.com.mx (sitio oficial)",
+   "credito_url": "https://www.ticketmaster.com.mx/lucha-libre-cmll-boletos/artist/1156538"
+  },
+  {
    "nombre": "AEW Dynamite/Collision: Oklahoma City",
    "promocion": "AEW",
    "fecha": "2026-12-16",
@@ -487,20 +633,43 @@
    "credito_url": "https://www.allelitewrestling.com/aew-events?lang=es"
   },
   {
-   "nombre": "Worlds End",
-   "promocion": "All Elite Wrestling",
-   "fecha": "2026-12-19",
-   "lugar": "Target Center",
-   "ciudad": "Minneapolis",
+   "nombre": "Lucha Libre CMLL",
+   "promocion": "CMLL",
+   "fecha": "2026-12-17",
+   "lugar": "Arena Coliseo",
+   "ciudad": "Ciudad De México",
    "precio": "",
-   "campeonatos": [
-    "AEW Continental Championship",
-    "Undisputed AEW World Championship"
-   ],
-   "fuente": "https://en.wikipedia.org/wiki/Worlds_End_(2026)",
-   "img": "img/luchas/o-all-elite-wrestling-worlds-end.jpg",
-   "credito": "Imagen: All Elite Wrestling · en.wikipedia.org (sitio oficial)",
-   "credito_url": "https://en.wikipedia.org/wiki/Worlds_End_(2026)"
+   "campeonatos": [],
+   "fuente": "https://www.ticketmaster.com.mx/lucha-libre-cmll-boletos/artist/1156538",
+   "img": "img/luchas/o-cmll-lucha-libre-cmll.jpg",
+   "credito": "Imagen: CMLL · ticketmaster.com.mx (sitio oficial)",
+   "credito_url": "https://www.ticketmaster.com.mx/lucha-libre-cmll-boletos/artist/1156538"
+  },
+  {
+   "nombre": "Viernes Espectacular de Lucha Libre CMLL",
+   "promocion": "CMLL",
+   "fecha": "2026-12-18",
+   "lugar": "Arena México",
+   "ciudad": "Ciudad De México",
+   "precio": "",
+   "campeonatos": [],
+   "fuente": "https://www.ticketmaster.com.mx/lucha-libre-cmll-boletos/artist/1156538",
+   "img": "img/luchas/o-cmll-viernes-espectacular-de-lucha-libre-cmll.jpg",
+   "credito": "Imagen: CMLL · ticketmaster.com.mx (sitio oficial)",
+   "credito_url": "https://www.ticketmaster.com.mx/lucha-libre-cmll-boletos/artist/1156538"
+  },
+  {
+   "nombre": "Sábados de lucha libre CMLL",
+   "promocion": "CMLL",
+   "fecha": "2026-12-19",
+   "lugar": "Arena Coliseo",
+   "ciudad": "Ciudad De México",
+   "precio": "",
+   "campeonatos": [],
+   "fuente": "https://www.ticketmaster.com.mx/lucha-libre-cmll-boletos/artist/1156538",
+   "img": "img/luchas/o-cmll-sabados-de-lucha-libre-cmll.jpg",
+   "credito": "Imagen: CMLL · ticketmaster.com.mx (sitio oficial)",
+   "credito_url": "https://www.ticketmaster.com.mx/lucha-libre-cmll-boletos/artist/1156538"
   },
   {
    "nombre": "AEW: Worlds End",
@@ -514,6 +683,45 @@
    "img": "img/luchas/o-aew-aew-worlds-end.jpg",
    "credito": "Imagen: AEW · allelitewrestling.com (sitio oficial)",
    "credito_url": "https://www.allelitewrestling.com/aew-event/aew-worlds-end-2026"
+  },
+  {
+   "nombre": "Domingo Familiar de Lucha Libre CMLL",
+   "promocion": "CMLL",
+   "fecha": "2026-12-20",
+   "lugar": "Arena México",
+   "ciudad": "Ciudad De México",
+   "precio": "",
+   "campeonatos": [],
+   "fuente": "https://www.ticketmaster.com.mx/lucha-libre-cmll-boletos/artist/1156538",
+   "img": "img/luchas/o-cmll-domingo-familiar-de-lucha-libre-cmll.jpg",
+   "credito": "Imagen: CMLL · ticketmaster.com.mx (sitio oficial)",
+   "credito_url": "https://www.ticketmaster.com.mx/lucha-libre-cmll-boletos/artist/1156538"
+  },
+  {
+   "nombre": "Lucha Libre CMLL",
+   "promocion": "CMLL",
+   "fecha": "2026-12-21",
+   "lugar": "Arena Puebla",
+   "ciudad": "Puebla",
+   "precio": "",
+   "campeonatos": [],
+   "fuente": "https://www.ticketmaster.com.mx/lucha-libre-cmll-boletos/artist/1156538",
+   "img": "img/luchas/o-cmll-lucha-libre-cmll.jpg",
+   "credito": "Imagen: CMLL · ticketmaster.com.mx (sitio oficial)",
+   "credito_url": "https://www.ticketmaster.com.mx/lucha-libre-cmll-boletos/artist/1156538"
+  },
+  {
+   "nombre": "Martes Populares de Lucha Libre CMLL",
+   "promocion": "CMLL",
+   "fecha": "2026-12-22",
+   "lugar": "Arena México",
+   "ciudad": "Ciudad De México",
+   "precio": "",
+   "campeonatos": [],
+   "fuente": "https://www.ticketmaster.com.mx/lucha-libre-cmll-boletos/artist/1156538",
+   "img": "img/luchas/o-cmll-martes-populares-de-lucha-libre-cmll.jpg",
+   "credito": "Imagen: CMLL · ticketmaster.com.mx (sitio oficial)",
+   "credito_url": "https://www.ticketmaster.com.mx/lucha-libre-cmll-boletos/artist/1156538"
   },
   {
    "nombre": "AEW Dynamite/Collision: Holiday Bash",
@@ -542,14 +750,19 @@
    "credito_url": "https://wrestlekingdom.njpw.co.jp/en/"
   },
   {
-   "nombre": "WRESTLE KINGDOM 21",
+   "nombre": "Wrestle Kingdom 21",
    "promocion": "NJPW",
    "fecha": "2027-01-04",
-   "lugar": "TOKYO DOME",
+   "lugar": "Tokyo Dome",
    "ciudad": "Tokyo",
-   "precio": "Arena A ADVANCE ¥28,500 EVENT DAY ¥29,000",
-   "campeonatos": [],
-   "fuente": "https://wrestlekingdom.njpw.co.jp/en/",
+   "precio": "",
+   "campeonatos": [
+    "IWGP Junior Heavyweight Championship",
+    "CMLL World Heavyweight Championship",
+    "IWGP Global Heavyweight Championship",
+    "IWGP Heavyweight Championship"
+   ],
+   "fuente": "https://en.wikipedia.org/wiki/Wrestle_Kingdom_21",
    "img": "img/luchas/o-njpw-wrestle-kingdom-21.jpg",
    "credito": "Imagen: NJPW · wrestlekingdom.njpw.co.jp (sitio oficial)",
    "credito_url": "https://wrestlekingdom.njpw.co.jp/en/"
@@ -579,32 +792,6 @@
    "img": "img/luchas/o-aew-aew-collision-arlington.jpg",
    "credito": "Imagen: AEW · allelitewrestling.com (sitio oficial)",
    "credito_url": "https://www.allelitewrestling.com/aew-events"
-  },
-  {
-   "nombre": "Royal Rumble 2027",
-   "promocion": "WWE",
-   "fecha": "2027-02-06",
-   "lugar": "State Farm Stadium",
-   "ciudad": "Glendale, AZ",
-   "precio": "",
-   "campeonatos": [],
-   "fuente": "https://wrestleseek.com/upcoming-ples/",
-   "img": "img/luchas/o-wwe-royal-rumble-2027.jpg",
-   "credito": "Imagen: WWE · wrestleseek.com (sitio oficial)",
-   "credito_url": "https://wrestleseek.com/upcoming-ples/"
-  },
-  {
-   "nombre": "Elimination Chamber 2027",
-   "promocion": "WWE",
-   "fecha": "2027-02-27",
-   "lugar": "Prudential Center",
-   "ciudad": "Newark, NJ",
-   "precio": "",
-   "campeonatos": [],
-   "fuente": "https://wrestleseek.com/upcoming-ples/",
-   "img": "img/luchas/o-wwe-elimination-chamber-2027.jpg",
-   "credito": "Imagen: WWE · wrestleseek.com (sitio oficial)",
-   "credito_url": "https://wrestleseek.com/upcoming-ples/"
   }
  ],
  "fuentes": "Campeones: Wikipedia. Funciones: páginas oficiales y de boletos citadas en cada tarjeta. Fotos: Wikimedia Commons (licencias libres) y sitios oficiales, con crédito en cada imagen."
