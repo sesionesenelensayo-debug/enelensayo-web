@@ -2,6 +2,21 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "5 curiosidades de Ozzy Osbourne",
+    "artista": "Ozzy Osbourne",
+    "intro": "El canal En el Ensayo Media publicó un video de un minuto titulado “5 curiosidades de Ozzy Osbourne”, en el que se enumeran datos breves sobre la vida y carrera del legendario cantante británico.",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/5-curiosidades-de-ozzy-osbourne-1202.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/5-curiosidades-de-ozzy-osbourne-1202.jpg",
+    "fecha": "2026-12-02T13:50:59.929799",
+    "author": "Oliver Ken",
+    "views": 0,
+    "archivo": true,
+    "categoria": "Datos curiosos"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Ozzy Osbourne fallece a los 76 años tras su última actuación en julio de 2025",
     "artista": "Ozzy Osbourne",
     "intro": "Ozzy Osbourne, pionero del heavy metal y vocalista de Black Sabbath, falleció el 22 de julio de 2025 a causa de un infarto agudo de miocardio…",
@@ -5818,19 +5833,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Reportaje"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Blue Exorcist vuelve a Netflix con temporada 1 y doblaje original",
-    "artista": "Blue Exorcist",
-    "intro": "Blue Exorcist regresó a Netflix en octubre de 2026 con su primera temporada y doblaje original incluido, según reportes de What's on Netflix.",
-    "telegraph_url": "https://telegra.ph/Blue-Exorcist-vuelve-a-Netflix-con-temporada-1-y-doblaje-original-11-22",
-    "url": "https://enelensayomedia.com/notas/blue-exorcist-vuelve-a-netflix-con-temporada-1-y-doblaje-original-1121.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/blue-exorcist-vuelve-a-netflix-con-temporada-1-y-doblaje-original-1121.jpg",
-    "fecha": "2026-11-21T19:20:11.210952",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Doblaje"
   }
 ]
