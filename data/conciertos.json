@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-02 06:17",
+ "actualizado": "2026-12-02 08:47",
  "eventos": [],
  "api": false,
  "ticketmaster": {
@@ -109,16 +109,40 @@
  ],
  "noticias": [
   {
+   "titulo": "¡A perrear! Farruko ofrecerá concierto en el Palacio de los Deportes",
+   "fuente": "Dónde Ir",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPak1IcC0yc0VqdFlVTVpMbUVORDlGQlVzN3RrellTVDBCWkg3aVBydUtnT3FLRk4yQXdqenFqZE9HQkcyNXNzUGVjSVpYelduRmdPT3NhR19rMFQzeE5nLWlWYzQ3bGladFFtX1IwdXhiTmxtMXhJcjRac3lxLXRWbzRkVkdJR2hOdVBpamx1dm5MbHN3Q2tSNHB5NWpfWWdUUnF6cA?oc=5",
+   "fecha": "2026-12-01 17:47"
+  },
+  {
    "titulo": "Emmanuel y Mijares anuncian su concierto número 86 en el Auditorio Nacional para 2027",
    "fuente": "El Demócrata",
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOYVQ1UXFKNFF2S0V4T0NObFNTTDJ2YjllZm1paW9wYlRXbmF4aTRtcUxBMl9OYVFvdTA3VFcxZnhQSFlMLTIxcG91T3lnUDJYZmU1bllKelhkb3kwWURqZUIyT0N1ai1hM1ZsRURLdTVQRW5XUnpweGJDcFhaTFhnaW1uY0VBNWhobW15UHRhVk9zTm40Q0xVUmJadEZVRlpPVFlQb0RsTGVjZS1aMERkczlMdjR6aHJzYmRpdTNR?oc=5",
    "fecha": "2026-12-01 00:48"
   },
   {
-   "titulo": "Paulo Londra anuncia concierto en el Estadio GNP Seguros de CdMx; fecha, preventa y precios de boletos",
-   "fuente": "Milenio",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQOVZmakVTNmpDakEzelhaRDh0bF9sOXRaZElGQjdlSDhZWS1YVUFtRzJLNmkzNkc1ZmdlakI0ZVpBVGRqaTZBRGdzbTV0ejQ1cjRUbzdWNmNTWGlPUS1MUW9qVkxaQVRadFN5Wmg5Q1JTcDZyZnRmdjc5NjVTV3VhSlhqdXRSTFVlRnFkZ3Z5QlpVanNKZEl5Y0c5NWZWTlExRlRKcVlsWlJCX0U2OFM4NNIBsAFBVV95cUxPRmNNN3RIVnlDQjN6MzN0dS1fNTRNVnBSYkRvdUhJU29VRWhvSnF1N0NXbjVUMXRkNlNRRzY2MkppMlZ5V3E3THc0MmRkOVpoWjdmcjJuRFJLSzQ1MWZQcFdKdmNnTm5WNjJFT1NRdDRYUW5oOWpfOTFhSThIRXRraGZUQ0k1dXEtRjRMU3ZOVndQLTFSbTdIbENpLTVBcG56UFVETzRlZDNCcHoycC10Tg?oc=5",
-   "fecha": "2026-11-30 20:57"
+   "titulo": "¡El León! Paulo Londra rugirá en el Estadio GNP con concierto masivo",
+   "fuente": "Dónde Ir",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONXIwd2dwQjMxbmpYRmhjYTZ2RnJ4UzBjblRjamthNXZaaW5VcjhEMndNSVdtMGNBN0xCa1E1bVB3Y2FfTGZqSXZ2R3JMdDgzXzRzOFNTSG5aT0tkcFJ4VWRmU3ZfNDI5eldGU3RvVko5bXNyYmoxVnhUUVU3Tk42MkNBckREdUx0amZPaU51Ri1HRUUzcHg3UXJ6WnBkZHgtTGlZYQ?oc=5",
+   "fecha": "2026-11-30 21:37"
+  },
+  {
+   "titulo": "¡Caifanes tiene dos noches en Monterrey! Fechas y boletos para diciembre",
+   "fuente": "LifeBoxset",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTkVKTDNGdmlSb2IySWZjeUFDWEluenBlZ09CaTRNWlhxUFhwb21uTF8tcXU3M3NPWDB3bk9mbXFmTG5NbjhPeGdYNzRleVhHV0dfOUxWUC01aHZaaWJXd3M4S0RLX0p1UWszaUxsNlNaNTJQR2tUV3NSbkRuM1IwRTlMRURHbmhkcTBNSA?oc=5",
+   "fecha": "2026-11-30 15:52"
+  },
+  {
+   "titulo": "KATSEYE aplaza su segundo concierto en CDMX y los boletos siguen vigentes",
+   "fuente": "fomoera.com",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5SS3dCWHVIWmFFcV9NWGpkQmVaSVZSRjNnUkp2dU10UGFZTkZXV0VFMlZXd09Vc1ZVOEdjRDBJYmE2eU1pOG8yVk1OcUtKSk9xOFYyUS1SMThLaUNRNFA1MEl3NUVyM293VGRreg?oc=5",
+   "fecha": "2026-11-30 01:14"
+  },
+  {
+   "titulo": "Cambio de última hora para Mon Laferte en el Estadio Nacional de Chile: anuncian nueva fecha para comprar entradas",
+   "fuente": "ADN Radio",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPU0owdU1FRThZcE9CRjhfQTFBQnFJMlVBUnZtYWZ5LUtQMEpWc0hKem5GRVdCS1ZGdVpWeE1LWktiSmtFN3JlOHlqVU9EelM3Um9pQ18xbXJqY294bnp2WTFsSzd1ZHpweHJPR1JqWTNKZ0laSW9fSTN0ZDJCNHAtNnM1TklzVjNPSzFsRUxvTFljeHFmU0hBUFZFdVVLaXNZS2gzOF8tRnpCNmN2WEl1dldqb05hZjRHTkVFd1p1N2ZzQWlVV2FfSi1kenBMRFMzaDNCZVBoY19JckZILUpMSGcxVdIB9wFBVV95cUxPaTVFREJBb2VPSDVDSzRZVmZWTWpHZmdGTndhNHRQSGNaUDJWcUdoeU8zQmRoWHpKbGFQNHFNUndaMjcyV1hJczB5LTAzSjlmMm5yRXR1eU9DbnFnSWZFc05tYXZ0NE5vTG1UVV9PdlpIcHdQc1dSR19yZ3BrV1BtOXBRb2FWYlJsUElPTGYya2VzbWdSOGxOQlc1TkZBYWhlVW5ZbmZMcno3X2tZMlI0YVhkY1hINUJhRGJZTDJxQ3BvS1FTb3VfaDdvVmJ0QmFDY3FBRUhvQ0k4YVpvVE1jVlgteHR1bU00SXBqRTdqWEtnWXN3MUhj?oc=5",
+   "fecha": "2026-11-29 18:06"
   },
   {
    "titulo": "¡HUNTR/X en México! KPop Demon Hunters anuncia gira mundial y emociona a sus fans.",
@@ -127,22 +151,46 @@
    "fecha": "2026-11-28 22:39"
   },
   {
-   "titulo": "Mon Laferte dará concierto en el Estadio GNP por primera vez; cuándo es la preventa de boletos",
-   "fuente": "Telediario",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOd3VlVGFVWWFudUVSUE1XTl94STBfdGVQVGx4aFNsMDltcmM0WFA1VFV0TlNPU3l1OG9OLVQxSmtVdGJ1ekxTT0duRF92cENIY0h2WmlPb1QtbFZiR2Y3WmQyNlVoZjQ2a3ZvTXU4eE1MSS1ETDBtdFZmNVpSSWlWY1gwS2lXUW9Xa0tfUC1MZGtydWU5cm1JOVVrT1ZtZ9IBngFBVV95cUxNLXM1VnhydDdUUXYzYjZ4TU9aZ21jOEZoNFJTeERtUkYwUVI2MHczcDN4WU1SYmlVSEdxVmEwZHdDOUJpeXk0RmdiaGVvc1hhQWRTampKRktpLXJSczZlenhTTW9UNUY4TVcxUEd6bzBNUHBMTnRlekZaVGdsb2RXOFBVR1VvV2NfTEYzYzU1dnRqb29mSTVqQzFSUjJNdw?oc=5",
-   "fecha": "2026-11-25 21:24"
+   "titulo": "Beth Gibbons llega al Teatro Metropólitan en 2027",
+   "fuente": "Bizarro FM",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE41djNCa3Jaa21MOU9ncW43Rjl6dmZkTU9WS19WS09qWG80azZUSGlaSUFldWtFYXRRazBGQW9GQTY1dlFYcTdQTGFKQVpyUWw2OUZUanZrbGtkT1hockFZ?oc=5",
+   "fecha": "2026-11-28 12:30"
   },
   {
-   "titulo": "Vans Warped Tour México 2027: anuncian fecha de preventa de boletos para el festival",
-   "fuente": "Excélsior",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUEZkbFdMUTlUbFI5bHZVem1EOFYzaTZLZmNncG1zTEJYVVlxUFVzakdlZGVRRzZXM0szRmhmWE9DYXZYbmtCSjZEOGRibUJ2VGExWnlxSGItMldIcXpra1N0bkRDNlFkc0xSMUI0WHF2eGNTbDVLT1VVX3V3VzU5a19aVlFjS3dOa2FrTG00SDlKdmYySFZwaXVDZWNyVXdTUGZCLUlJOVl6OGVBY1p4Y1RtRElyS0XSAbwBQVVfeXFMTXowT2Y0TnFoZEp5aEhFUkhwdFJ6WTlZdHFhQWhPOTZ1ZUY5a1pQV21qR25LeXZXNUdLMWZ2dmVyUGttUkRXeFU4Tk5TQ0JHcnpfdXhTeVQzNGZPbGFLT2VPdHB5N0VnVXJGb0tuc0VKczNpUXJMZ2dJOFkzeERYMm9XTm1lSlQxSHFUc3FGYXl6cTNpRVJlSnNyUEczSXYtM1k5WnVWVXpYWU5iTHZSUnAxS0RMU09COWc0bTA?oc=5",
-   "fecha": "2026-11-25 18:06"
+   "titulo": "Serie Fiesta Mexicana | San Diego Padres",
+   "fuente": "MLB.com",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0yNE9FMFNoNll5eGRKZnE0OFRKc2lFVkJyd0o5SElrX2IydEZyWkFDaWh4Tmo2ejd3MDY0OGlFNGQ0SWh0emtwRmI5NWZiT2dlY09qS0tkUmozRklVNGhmMjdEMWRlTENKOElMUTV2dmo?oc=5",
+   "fecha": "2026-11-27 19:51"
   },
   {
-   "titulo": "¡Loco X volver! Maluma confirma concierto en Querétaro para 2027",
-   "fuente": "Telediario",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVElWbERGTmpWU0hibUlCRVV2WlNaU3RKZjNvUHphRzZoYTU4ZEUyV1owRlEwRWZZVTkzbmFKMnB1c0lZTmt1RTV4T3JIQ1lwNkJmWnZBay1lTllrMFg4TEo0T2hUdHdJMnlGaFRoRGFWVU9jRFlqSlA0TkZoeGN5NkFsekdUXzA2ZkI2ZEV1cEzSAZABQVVfeXFMT0o5b2JtYk5YT2k5Y1dIM1h0aDI0ZWVNWGpYUjctb0Z6Y3AzMTBEbFhEdFc0R09ISThzMlFaOVQ4RU56Z2tESlFFa21sQk5ZbGNtRUdKeVVJSGRLZlpuRFF5TGZaOVFoNDRtdFNnWkN6YVBEREN2QjF4cy1haXZ5RGFVeTBOTHgxU0kyTmFsN0J2?oc=5",
-   "fecha": "2026-11-24 00:17"
+   "titulo": "Ticketmaster reporta demanda de 2.2 millones de boletos para la NFL en México",
+   "fuente": "sdpnoticias",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMW9yMzhPM2thc3JMZnJBZlVMVTlYX1RteWFGdG5MU1lSNGxkQUFZdm1nVmlHbk82TDFPM0RRS1ZGMlBEZzE4UUR1X0RON2ROeF9fb081NG9JaEdqT2tncnhXOEdyb25aQ2wyVUFjWXRNb2JpeklpZTNMd0N2cVlZWldLZ2FQZjBTSUVxMnZiR3lfV2ZOa2czS3E5V0ViTkNLb3VoOV9mMDFDNHdEWUVybGlDSFM?oc=5",
+   "fecha": "2026-11-27 01:30"
+  },
+  {
+   "titulo": "Precios Pal Norte 2027: Boletos, Fases y Costo de Abonos Tras Revelación del Cartel",
+   "fuente": "N+",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQaURWeVFhZjBBbW9haThUc1U5bG9nNF9CanBJTjhIUm1xY2xQVGhVNzd5RzBueEh5UVRJRkNQeVk4R0lnLTdNSE91RU10RzRZUXphRFBQbHRfR1JHSVBVZ2tjV0lQMFVmNjJLSkw2azgwS1FEeWpOdEdMcUtRTFRlaGxQNmR6SzhFTlNhbjM5UkxhNFRYczZoYXNPYVlUd2pIWE1jLUhNa3V1RWdubHNhVVZ1VlJ1bTJoaktuRk5ZenV2YUJ5TWJsLTJpUGxxT3BUVXozS05CY0I?oc=5",
+   "fecha": "2026-11-26 22:48"
+  },
+  {
+   "titulo": "Precios de los boletos para Mon Laferte en el Estadio GNP Seguros de la CDMX",
+   "fuente": "Infobae",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQeGtSWDc5QTJRM2FHZGxjX2lWQUhnazhybGFkWlA5cGR0by1nV09UWjhkazZFa1paR1B5VE9pMHBYU3FUeXVILUdZXzllTkh3cGw3QWVrRUVrNTJISUU2dFFHVGF0c1lxRUVoM0pEV284T2FCUmo3QWVmQ1doOFNnWEZZdXpNWkZrOGZMemJYYU9EMWUtdWhtRUotdHdhT2tpakVRMTFnZW1iUjY0Nm5UT3RES2w2aC1NU3FJ0gHWAUFVX3lxTE91RGs4ejEwMThmYW5pZ3VKZUd1ZndPbkI2dWl5eWlLWkQ5TnA1ZE9WRG1aU0V4RnpienRlNFNFTWtjYTZCYzJCV2R4eklqVHRMb29oT3FaM3ZfcS16V0JqSTN6WnpuWFhHOWNKaFdZZ0xqZXpwU3U1bHY5a1IyX0tDbVZxSjVUVXNfTnl5QXRXNlRMMkpxMmlMU01aZGJTendhbkJwQ3paVndJdjUzMlBUX2ZzRkJZaTUtcXFGYWV4d1VTT2FCcmVSQS1INXprYlo1OUZKdEE?oc=5",
+   "fecha": "2026-11-26 21:33"
+  },
+  {
+   "titulo": "Banda MS llega a El Salvador, anuncian fecha y precios de entradas para el concierto",
+   "fuente": "elsalvador.com",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRHFab3BxNmJPN2NmMTNSejJOMjRkb1pHNkFoN1pJdTh0QU4tcTduR2xQbmNiUFI0bjY5WGkxbmEwdnc4SDRNbjdWcktFWTkyRTl0SlVEejNFT2VSdkVqNW52X1BqbzM2TDBSYW12Sy05Q3NlbURYM3RWa3FObnhfYmxlTjBzcTNvazJFWDVMM1VWcG5KS3hv?oc=5",
+   "fecha": "2026-11-26 21:24"
+  },
+  {
+   "titulo": "Jueves 2x1 Ticketmaster: Estos son los conciertos válidos en la promoción de HOY 26 de noviembre",
+   "fuente": "Reporte Indigo",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOSmtHNTR5blpEM0pUOEZMMllWTUxWeGNhQmpWQnJIc2FmZVhhbXJUOWx1cHc1S2QzcTFUdVVjeE9yNnY3cDF1Z2M0WTBBYzdOQUpEVnZPNkdjd19LUHFtdzk3ckJ4cmxXVUdQQnd5Q2hDa0phRUdLR0Z1R3k2clFOcnNwRGozV0dkRm8tZ2RvN1o4NVpPbFdNeGdpUVNTR3VZTnFqZThLMFBpN1gzRnBEc1l1UmRMNmhPckExR0t0VUw1d0IyZ3ZyaEdJLTVfd0tNdVFtZGdHWk9UYlhTMkp0aGdYNFo?oc=5",
+   "fecha": "2026-11-26 13:40"
   }
  ]
 }

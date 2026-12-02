@@ -1,11 +1,6 @@
 {
- "actualizado": "2026-12-02 05:35",
+ "actualizado": "2026-12-02 08:47",
  "general": [
-  {
-   "titulo": "Omega Hardcore de Guadalajara revela su lucha contra el abandono y la solidaridad en sus filas",
-   "url": "https://enelensayomedia.com/notas/omega-hardcore-de-guadalajara-revela-su-lucha-contra-el-abandono-y-la-1126.html",
-   "visitas": 21
-  },
   {
    "titulo": "Rita Piris y 'Tango Vivo SXXI' registran el tango contemporáneo con palabras que importan",
    "url": "https://enelensayomedia.com/notas/rita-piris-y-tango-vivo-sxxi-registran-el-tango-contemporaneo-con-pala-1127.html",
@@ -27,6 +22,11 @@
    "visitas": 8
   },
   {
+   "titulo": "Derbez y Mariana Bo enfrentan rumores de ruptura escandalosa",
+   "url": "https://enelensayomedia.com/notas/derbez-y-mariana-bo-enfrentan-rumores-de-ruptura-escandalosa-1126.html",
+   "visitas": 8
+  },
+  {
    "titulo": "Tina Turner nació el 26 de noviembre de 1939, cumpliría 87 años hoy",
    "url": "https://enelensayomedia.com/notas/tina-turner-nacio-el-26-de-noviembre-de-1939-cumpliria-87-anos-hoy-1126.html",
    "visitas": 8
@@ -34,11 +34,6 @@
  ],
  "categorias": {
   "música": [
-   {
-    "titulo": "Omega Hardcore de Guadalajara revela su lucha contra el abandono y la solidaridad en sus filas",
-    "url": "https://enelensayomedia.com/notas/omega-hardcore-de-guadalajara-revela-su-lucha-contra-el-abandono-y-la-1126.html",
-    "visitas": 21
-   },
    {
     "titulo": "Rita Piris y 'Tango Vivo SXXI' registran el tango contemporáneo con palabras que importan",
     "url": "https://enelensayomedia.com/notas/rita-piris-y-tango-vivo-sxxi-registran-el-tango-contemporaneo-con-pala-1127.html",
@@ -52,6 +47,11 @@
    {
     "titulo": "Christian Grand lanza su EP 'Destellos en la Noche' con 1,189,279 reproducciones",
     "url": "https://enelensayomedia.com/notas/christian-grand-lanza-su-ep-destellos-en-la-noche-con-1-189-279-reprod-1201.html",
+    "visitas": 7
+   },
+   {
+    "titulo": "Aria Vega anuncia su álbum debut 'COSTEÑITA' tras el Latin Grammy",
+    "url": "https://enelensayomedia.com/notas/aria-vega-anuncia-su-album-debut-costenita-tras-el-latin-grammy-1130.html",
     "visitas": 7
    }
   ],
@@ -92,43 +92,14 @@
     "titulo": "Fallece a los 88 años Gustavo Meza, director y dramaturgo chileno",
     "url": "https://enelensayomedia.com/notas/fallece-a-los-88-anos-gustavo-meza-director-y-dramaturgo-chileno-1128.html",
     "visitas": 5
-   },
-   {
-    "titulo": "Un marinero muere tras hundimiento del buque Med Emre cerca de Ibiza",
-    "url": "https://enelensayomedia.com/notas/un-marinero-muere-tras-hundimiento-del-buque-med-emre-cerca-de-ibiza-1126.html",
-    "visitas": 5
-   }
-  ],
-  "reportaje": [
-   {
-    "titulo": "Tina Turner nació el 26 de noviembre de 1939, cumpliría 87 años hoy",
-    "url": "https://enelensayomedia.com/notas/tina-turner-nacio-el-26-de-noviembre-de-1939-cumpliria-87-anos-hoy-1126.html",
-    "visitas": 8
-   }
-  ],
-  "streaming": [
-   {
-    "titulo": "Itatí López y Anahí Ríos enfrentan polémica en La Mansión VIP 2",
-    "url": "https://enelensayomedia.com/notas/itati-lopez-y-anahi-rios-enfrentan-polemica-en-la-mansion-vip-2-1126.html",
-    "visitas": 7
-   },
-   {
-    "titulo": "Confunden a streamer con Samuel García",
-    "url": "https://enelensayomedia.com/notas/confunden-a-streamer-con-samuel-garcia-1127.html",
-    "visitas": 6
-   },
-   {
-    "titulo": "Mike Máquina del Mal en shock por goleada de Argentina en Mundial Sub 17",
-    "url": "https://enelensayomedia.com/notas/mike-maquina-del-mal-en-shock-por-goleada-de-argentina-en-mundial-sub-1130.html",
-    "visitas": 5
-   },
-   {
-    "titulo": "Juan Pablo Talavera denuncia presuntos abusos en clínica y genera alerta en redes",
-    "url": "https://enelensayomedia.com/notas/juan-pablo-talavera-denuncia-presuntos-abusos-en-clinica-y-genera-aler-1201.html",
-    "visitas": 4
    }
   ],
   "chisme": [
+   {
+    "titulo": "Derbez y Mariana Bo enfrentan rumores de ruptura escandalosa",
+    "url": "https://enelensayomedia.com/notas/derbez-y-mariana-bo-enfrentan-rumores-de-ruptura-escandalosa-1126.html",
+    "visitas": 8
+   },
    {
     "titulo": "Yeferson Cossio y Carolina Gómez confirman su ruptura tras cuatro años",
     "url": "https://enelensayomedia.com/notas/yeferson-cossio-y-carolina-gomez-confirman-su-ruptura-tras-cuatro-anos-1125.html",
@@ -143,11 +114,57 @@
     "titulo": "Hijo de Eugenio Derbez enfrenta nueva denuncia por violación de menor de 15 años",
     "url": "https://enelensayomedia.com/notas/hijo-de-eugenio-derbez-enfrenta-nueva-denuncia-por-violacion-de-menor-1127.html",
     "visitas": 6
+   }
+  ],
+  "reportaje": [
+   {
+    "titulo": "Tina Turner nació el 26 de noviembre de 1939, cumpliría 87 años hoy",
+    "url": "https://enelensayomedia.com/notas/tina-turner-nacio-el-26-de-noviembre-de-1939-cumpliria-87-anos-hoy-1126.html",
+    "visitas": 8
+   }
+  ],
+  "marvel y dcu": [
+   {
+    "titulo": "Clayface en China: el espejismo de una mediocre cinta de horror del DCU",
+    "url": "https://enelensayomedia.com/notas/clayface-en-china-el-espejismo-de-una-mediocre-cinta-de-horror-del-dcu-1128.html",
+    "visitas": 7
    },
    {
-    "titulo": "Silvana Prince publica reflexión tras acusaciones contra Vadhir Derbez",
-    "url": "https://enelensayomedia.com/notas/silvana-prince-publica-reflexion-tras-acusaciones-contra-vadhir-derbez-1125.html",
+    "titulo": "Rumor: Charlie Cox podría ser el próximo villano de Apple TV según insiders",
+    "url": "https://enelensayomedia.com/notas/rumor-charlie-cox-podria-ser-el-proximo-villano-de-apple-tv-segun-insi-1128.html",
     "visitas": 6
+   },
+   {
+    "titulo": "Regreso de Downey Jr.",
+    "url": "https://enelensayomedia.com/notas/regreso-de-downey-jr-1126.html",
+    "visitas": 6
+   },
+   {
+    "titulo": "Spider-Man: Brand New Day se reestrena en diciembre con versión extendida",
+    "url": "https://enelensayomedia.com/notas/spider-man-brand-new-day-se-reestrena-en-diciembre-con-version-extendi-1125.html",
+    "visitas": 6
+   }
+  ],
+  "streaming": [
+   {
+    "titulo": "Itatí López y Anahí Ríos enfrentan polémica en La Mansión VIP 2",
+    "url": "https://enelensayomedia.com/notas/itati-lopez-y-anahi-rios-enfrentan-polemica-en-la-mansion-vip-2-1126.html",
+    "visitas": 7
+   },
+   {
+    "titulo": "Confunden a streamer con Samuel García",
+    "url": "https://enelensayomedia.com/notas/confunden-a-streamer-con-samuel-garcia-1127.html",
+    "visitas": 6
+   },
+   {
+    "titulo": "Plex entrevista a Sánchez y Feijóo en YouTube antes de las elecciones 29N",
+    "url": "https://enelensayomedia.com/notas/plex-entrevista-a-sanchez-y-feijoo-en-youtube-antes-de-las-elecciones-1125.html",
+    "visitas": 6
+   },
+   {
+    "titulo": "Mike Máquina del Mal en shock por goleada de Argentina en Mundial Sub 17",
+    "url": "https://enelensayomedia.com/notas/mike-maquina-del-mal-en-shock-por-goleada-de-argentina-en-mundial-sub-1130.html",
+    "visitas": 5
    }
   ],
   "doblaje": [
@@ -184,28 +201,6 @@
     "visitas": 5
    }
   ],
-  "marvel y dcu": [
-   {
-    "titulo": "Rumor: Charlie Cox podría ser el próximo villano de Apple TV según insiders",
-    "url": "https://enelensayomedia.com/notas/rumor-charlie-cox-podria-ser-el-proximo-villano-de-apple-tv-segun-insi-1128.html",
-    "visitas": 6
-   },
-   {
-    "titulo": "Regreso de Downey Jr.",
-    "url": "https://enelensayomedia.com/notas/regreso-de-downey-jr-1126.html",
-    "visitas": 6
-   },
-   {
-    "titulo": "Spider-Man: Brand New Day se reestrena en diciembre con versión extendida",
-    "url": "https://enelensayomedia.com/notas/spider-man-brand-new-day-se-reestrena-en-diciembre-con-version-extendi-1125.html",
-    "visitas": 6
-   },
-   {
-    "titulo": "Rumor: Marvel Studios desarrollaría una nueva película de Deadpool",
-    "url": "https://enelensayomedia.com/notas/rumor-marvel-studios-desarrollaria-una-nueva-pelicula-de-deadpool-1127.html",
-    "visitas": 5
-   }
-  ],
   "agenda woke": [
    {
     "titulo": "Por qué los latinoamericanos no se identifican con categorías raciales estadounidenses",
@@ -235,23 +230,6 @@
     "visitas": 5
    }
   ],
-  "conciertos": [
-   {
-    "titulo": "Babasónicos toca este miércoles en el Palacio de los Deportes",
-    "url": "https://enelensayomedia.com/notas/babasonicos-toca-este-miercoles-en-el-palacio-de-los-deportes-1125.html",
-    "visitas": 6
-   },
-   {
-    "titulo": "Menudo celebra 50 años con concierto en el Metropólitan",
-    "url": "https://enelensayomedia.com/notas/menudo-celebra-50-anos-con-concierto-en-el-metropolitan-1130.html",
-    "visitas": 5
-   },
-   {
-    "titulo": "Nacho Vegas presenta 'Vidas semipreciosas' en el Teatro Metropólitan",
-    "url": "https://enelensayomedia.com/notas/nacho-vegas-presenta-vidas-semipreciosas-en-el-teatro-metropolitan-1127.html",
-    "visitas": 5
-   }
-  ],
   "internacional": [
    {
     "titulo": "Timberlake y Fallon cantan 'Cha Cha Slide' en adelanto de Acción de Gracias de NBC",
@@ -271,6 +249,30 @@
     "visitas": 5
    }
   ],
+  "conciertos": [
+   {
+    "titulo": "Menudo celebra 50 años con concierto en el Metropólitan",
+    "url": "https://enelensayomedia.com/notas/menudo-celebra-50-anos-con-concierto-en-el-metropolitan-1130.html",
+    "visitas": 5
+   },
+   {
+    "titulo": "LP conquista el Auditorio Nacional en la Ciudad de México",
+    "url": "https://enelensayomedia.com/notas/lp-conquista-el-auditorio-nacional-en-la-ciudad-de-mexico-1128.html",
+    "visitas": 5
+   }
+  ],
+  "escena local": [
+   {
+    "titulo": "La Arrolladora Banda El Limón estrena su sencillo \"Último Aviso\"",
+    "url": "https://enelensayomedia.com/notas/la-arrolladora-banda-el-limon-estrena-su-sencillo-ultimo-aviso-1130.html",
+    "visitas": 5
+   },
+   {
+    "titulo": "Midnight Generation detalla la creación y el sonido de su disco Rooted",
+    "url": "https://enelensayomedia.com/notas/midnight-generation-detalla-la-creacion-y-el-sonido-de-su-disco-rooted-1128.html",
+    "visitas": 5
+   }
+  ],
   "cine": [
    {
     "titulo": "Estrenos de streaming para diciembre 2026",
@@ -278,15 +280,8 @@
     "visitas": 5
    },
    {
-    "titulo": "Netflix estrena hoy 56 contenidos en guía de Espinof para 25 de noviembre",
-    "url": "https://enelensayomedia.com/notas/netflix-estrena-hoy-56-contenidos-en-guia-de-espinof-para-25-de-noviem-1125.html",
-    "visitas": 5
-   }
-  ],
-  "luchas": [
-   {
-    "titulo": "Hechicero y Bárbaro Cavernario disputarán la Leyenda Azul",
-    "url": "https://enelensayomedia.com/notas/hechicero-y-barbaro-cavernario-disputaran-la-leyenda-azul-1126.html",
+    "titulo": "Netflix revela su cartelera de diciembre 2026: estrenos y eventos",
+    "url": "https://enelensayomedia.com/notas/netflix-revela-su-cartelera-de-diciembre-2026-estrenos-y-eventos-1128.html",
     "visitas": 5
    }
   ]
