@@ -1,5 +1,19 @@
 [
   {
+    "opinion": false,
+    "tipo": "reportaje",
+    "titulo": "Sara Heras advierte sobre el impacto de la IA en el doblaje profesional",
+    "artista": "Sara Heras",
+    "intro": "Sara Heras, reconocida voz de Campanilla, la Sirenita y Ariana Grande, alertó el 2 de diciembre de 2026 sobre el uso de inteligencia artificial en proyectos de doblaje.",
+    "telegraph_url": "https://telegra.ph/Sara-Heras-advierte-sobre-el-impacto-de-la-IA-en-el-doblaje-profesional-12-02",
+    "url": "https://enelensayomedia.com/notas/sara-heras-advierte-sobre-el-impacto-de-la-ia-en-el-doblaje-profesiona-1202.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/sara-heras-advierte-sobre-el-impacto-de-la-ia-en-el-doblaje-profesiona-1202.jpg",
+    "fecha": "2026-12-02T12:30:38.397507",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reportaje"
+  },
+  {
     "opinion": true,
     "tipo": "reportaje",
     "titulo": "Rumor: John Stewart aparece con traje verde en arte de 'Superman: Man of Tomorrow'",
@@ -5816,19 +5830,5 @@
     "views": 0,
     "categoria": "Entrevista",
     "periodico": true
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Rumor: Wanda Maximoff podría regresar en 'Avengers: Doomsday' según postcréditos de 'VisionQuest'",
-    "artista": "VisionQuest",
-    "intro": "El postcréditos de 'VisionQuest', emitido el 10 de noviembre de 2026, revive a Wanda Maximoff / Bruja Escarlata entre los escombros del Monte Wundagore.",
-    "telegraph_url": "https://telegra.ph/Rumor-Wanda-Maximoff-podría-regresar-en-Avengers-Doomsday-según-postcréditos-de-VisionQuest-11-21",
-    "url": "https://enelensayomedia.com/notas/rumor-wanda-maximoff-podria-regresar-en-avengers-doomsday-segun-postcr-1121.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/rumor-wanda-maximoff-podria-regresar-en-avengers-doomsday-segun-postcr-1121.jpg",
-    "fecha": "2026-11-21T16:54:19.125214",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Marvel y DCU"
   }
 ]
