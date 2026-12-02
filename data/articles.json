@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Eslabón Armado toca el Teatro Metropólitan este 2 de diciembre",
+    "artista": "Eslabón Armado",
+    "intro": "El mexicano-americano Eslabón Armado llega al Teatro Metropólitan de la Ciudad de México este 2 de diciembre con su gira Amor Nocturno.",
+    "telegraph_url": "https://telegra.ph/Eslabón-Armado-toca-el-Teatro-Metropólitan-este-2-de-diciembre-12-02",
+    "url": "https://enelensayomedia.com/notas/eslabon-armado-toca-el-teatro-metropolitan-este-2-de-diciembre-1202.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/eslabon-armado-toca-el-teatro-metropolitan-este-2-de-diciembre-1202.jpg",
+    "fecha": "2026-12-02T11:56:23.964574",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reportaje"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Real Sociedad vs Real Madrid: hora, canales y clave del partido por LaLiga 2026-27",
     "artista": "Dónde ver EN VIVO Real Sociedad vs. Real Madrid por LaLiga: hora, canales de TV y streamin",
     "intro": "El miércoles 2 de diciembre se juega la Jornada 23 de LaLiga en el Estadio de Anoeta con transmisión en Sky Sports y streaming en México.",
@@ -5813,19 +5827,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Doblaje"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Cuarteto de Nos se presenta esta noche en Palacio de los Deportes",
-    "artista": "Cuarteto de Nos",
-    "intro": "El sábado 21 de noviembre de 2026, a las 20:00 horas, el Cuarteto de Nos se subestá en el Palacio de los Deportes de la Ciudad de México.",
-    "telegraph_url": "https://telegra.ph/Cuarteto-de-Nos-se-presenta-esta-noche-en-Palacio-de-los-Deportes-11-21",
-    "url": "https://enelensayomedia.com/notas/cuarteto-de-nos-se-presenta-esta-noche-en-palacio-de-los-deportes-1121.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/cuarteto-de-nos-se-presenta-esta-noche-en-palacio-de-los-deportes-1121.jpg",
-    "fecha": "2026-11-21T16:22:22.014619",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Conciertos"
   }
 ]
