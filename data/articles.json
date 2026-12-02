@@ -1,6 +1,20 @@
 [
   {
     "opinion": false,
+    "tipo": "reportaje",
+    "titulo": "Gears of War: E-Day: la reescritura del canon y la política del repentismo",
+    "artista": "Gears of War: E-Day",
+    "intro": "Gears of War: E-Day no es solo un videojuego; es un frente abierto en la guerra cultural que las grandes plataformas imponen sobre el canon.",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/gears-of-war-e-day-la-reescritura-del-canon-y-la-politica-del-repentis-1202.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/gears-of-war-e-day-la-reescritura-del-canon-y-la-politica-del-repentis-1202.jpg",
+    "fecha": "2026-12-02T11:19:41.564354",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Videojuegos"
+  },
+  {
+    "opinion": false,
     "tipo": "noticia",
     "titulo": "Farruko concierto en el Palacio de los Deportes CDMX el 20 de marzo de 2027",
     "artista": "Farruko",
@@ -5813,19 +5827,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Marvel y DCU"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Luis de Llano es arrestado por incumplir sentencia en caso con Sasha Sokol",
-    "artista": "Luis de Llano",
-    "intro": "Luis de Llano, productor de televisión y de Timbiriche, fue arrestado por un juzgado por incumplir su sentencia en el caso con Sasha Sokol, según reportes.",
-    "telegraph_url": "https://telegra.ph/Luis-de-Llano-es-arrestado-por-incumplir-sentencia-en-caso-con-Sasha-Sokol-11-21",
-    "url": "https://enelensayomedia.com/notas/luis-de-llano-es-arrestado-por-incumplir-sentencia-en-caso-con-sasha-s-1121.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/luis-de-llano-es-arrestado-por-incumplir-sentencia-en-caso-con-sasha-s-1121.jpg",
-    "fecha": "2026-11-21T14:15:11.357712",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Reportaje"
   }
 ]
