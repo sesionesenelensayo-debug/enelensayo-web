@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Nacen dos nuevos lobos huargos tras 13.000 años de extinción",
+    "artista": "Game of Thrones",
+    "intro": "El 1 de diciembre de 2026, Colossal Biosciences anunció el nacimiento de dos cachorros de lobo huargo modificado genéticamente, Baer y Ghost, 13.000 años después de la extinción de la especie.",
+    "telegraph_url": "https://telegra.ph/Nacen-dos-nuevos-lobos-huargos-tras-13000-años-de-extinción-12-02",
+    "url": "https://enelensayomedia.com/notas/nacen-dos-nuevos-lobos-huargos-tras-13-000-anos-de-extincion-1202.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/nacen-dos-nuevos-lobos-huargos-tras-13-000-anos-de-extincion-1202.jpg",
+    "fecha": "2026-12-02T17:43:09.853440",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Televisión"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Mbappé defiende a Ester Expósito de ataques misóginos de influencer",
     "artista": "Ester Expósito",
     "intro": "El 1 de diciembre de 2026, Kylian Mbappé respondió en X a las críticas misóginas del streamer El Xokas contra su novia, Ester Expósito.",
@@ -5820,19 +5834,5 @@
     "fecha_original": "2026-11-22T09:04:05.093257",
     "ultima_actualizacion": "2026-11-25T10:40:22.676594",
     "actualizada": true
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Lupita D'Alessio en Auditorio Nacional",
-    "artista": "Lupita D’Alessio",
-    "intro": "Lupita D'Alessio celebrará 55 años de carrera con un concierto en el Auditorio Nacional de la Ciudad de México el 26 de febrero de 2027.",
-    "telegraph_url": "https://telegra.ph/Lupita-DAlessio-en-Auditorio-Nacional-11-22",
-    "url": "https://enelensayomedia.com/notas/lupita-d-alessio-en-auditorio-nacional-1122.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/lupita-d-alessio-en-auditorio-nacional-1122.jpg",
-    "fecha": "2026-11-22T08:37:19.804884",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Conciertos"
   }
 ]
