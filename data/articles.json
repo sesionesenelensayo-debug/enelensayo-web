@@ -1,6 +1,23 @@
 [
   {
     "opinion": false,
+    "tipo": "noticia",
+    "titulo": "Farruko concierto en el Palacio de los Deportes CDMX el 20 de marzo de 2027",
+    "artista": "Farruko",
+    "intro": "Farruko presentará su Resurge Tour 2027 en el Palacio de los Deportes de la Ciudad de México el sábado 20 de marzo de 2027.",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/farruko-concierto-en-el-palacio-de-los-deportes-cdmx-el-20-de-marzo-de-1202.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/farruko-concierto-en-el-palacio-de-los-deportes-cdmx-el-20-de-marzo-de-1202.jpg",
+    "fecha": "2026-12-02T11:57:13.733956",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Conciertos",
+    "fecha_original": "2026-12-02T11:12:01.790127",
+    "ultima_actualizacion": "2026-12-02T11:57:13.733956",
+    "actualizada": true
+  },
+  {
+    "opinion": false,
     "tipo": "reportaje",
     "titulo": "Eslabón Armado toca el Teatro Metropólitan este 2 de diciembre",
     "artista": "Eslabón Armado",
@@ -11,7 +28,7 @@
     "fecha": "2026-12-02T11:56:23.964574",
     "author": "Oliver Ken",
     "views": 0,
-    "categoria": "Reportaje"
+    "categoria": "Conciertos"
   },
   {
     "opinion": false,
@@ -40,20 +57,6 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Videojuegos"
-  },
-  {
-    "opinion": false,
-    "tipo": "noticia",
-    "titulo": "Farruko concierto en el Palacio de los Deportes CDMX el 20 de marzo de 2027",
-    "artista": "Farruko",
-    "intro": "Farruko presentará su Resurge Tour 2027 en el Palacio de los Deportes de la Ciudad de México el sábado 20 de marzo de 2027.",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/farruko-concierto-en-el-palacio-de-los-deportes-cdmx-el-20-de-marzo-de-1202.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/farruko-concierto-en-el-palacio-de-los-deportes-cdmx-el-20-de-marzo-de-1202.jpg",
-    "fecha": "2026-12-02T11:12:01.790127",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Conciertos"
   },
   {
     "opinion": false,
