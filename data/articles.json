@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Mbappé defiende a Ester Expósito de ataques misóginos de influencer",
+    "artista": "Ester Expósito",
+    "intro": "El 1 de diciembre de 2026, Kylian Mbappé respondió en X a las críticas misóginas del streamer El Xokas contra su novia, Ester Expósito.",
+    "telegraph_url": "https://telegra.ph/Mbappé-defiende-a-Ester-Expósito-de-ataques-misóginos-de-influencer-12-02",
+    "url": "https://enelensayomedia.com/notas/mbappe-defiende-a-ester-exposito-de-ataques-misoginos-de-influencer-1202.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/mbappe-defiende-a-ester-exposito-de-ataques-misoginos-de-influencer-1202.jpg",
+    "fecha": "2026-12-02T17:33:53.088933",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Live Streaming"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Locutora alquila su voz a IA y gana US$4.500 mensuales",
     "artista": "IA en doblaje",
     "intro": "Una locutora estadounidense genera ingresos pasivos al permitir que su voz sea usada en modelos de inteligencia artificial.",
@@ -5820,20 +5834,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Conciertos"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Bad Bunny y Sexy Red en la banda sonora de GTA VI",
-    "artista": "Bad Bunny",
-    "intro": "El canal En el Ensayo Media informa que Bad Bunny y Sexy Red integran la banda sonora de Grand Theft Auto 6.",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/bad-bunny-y-sexy-red-en-la-banda-sonora-de-gta-vi-1121.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/bad-bunny-y-sexy-red-en-la-banda-sonora-de-gta-vi-1121.jpg",
-    "fecha": "2026-11-21T22:04:28.418470",
-    "author": "Oliver Ken",
-    "views": 0,
-    "archivo": true,
-    "categoria": "Videojuegos"
   }
 ]
