@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-01 18:28",
+ "actualizado": "2026-12-01 20:46",
  "eventos": [],
  "api": false,
  "ticketmaster": {
@@ -109,6 +109,12 @@
  ],
  "noticias": [
   {
+   "titulo": "Conciertos en CDMX durante diciembre 2026: Todos los artistas que se presentarán en la capital",
+   "fuente": "Récord",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOQTF3Y0o0QUFhSlFFOGZjWUlSR2NCMGEyeVVPSERBWDh1MHlxRkhVamlJanNtOWdaWGhXUXJyZVVRODF3U3lBM2lmbVVMbkJ2SXdwN3RuSlBaQ2pPMW1CbWxiOUxHS043LXZDREJCeTB3al8xSXVGellwdTZCQXlXb052X3N3RVJZTXJlbzFQRGI0T0JzM0cxa1UzdjA5TDZBWTBHcHJBTElVRmhXLW5wWnFtR19xZm5VLUF0cldHNzU2SkMtRXZkMkNiX2NzN2VYTWYyQUtQc2Y4TG9uT19vM0xn?oc=5",
+   "fecha": "2026-12-01 19:12"
+  },
+  {
    "titulo": "¡A perrear! Farruko ofrecerá concierto en el Palacio de los Deportes",
    "fuente": "Dónde Ir",
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPak1IcC0yc0VqdFlVTVpMbUVORDlGQlVzN3RrellTVDBCWkg3aVBydUtnT3FLRk4yQXdqenFqZE9HQkcyNXNzUGVjSVpYelduRmdPT3NhR19rMFQzeE5nLWlWYzQ3bGladFFtX1IwdXhiTmxtMXhJcjRac3lxLXRWbzRkVkdJR2hOdVBpamx1dm5MbHN3Q2tSNHB5NWpfWWdUUnF6cA?oc=5",
@@ -133,22 +139,16 @@
    "fecha": "2026-11-30 20:55"
   },
   {
-   "titulo": "¡Caifanes tiene dos noches en Monterrey! Fechas y boletos para diciembre",
-   "fuente": "LifeBoxset",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTkVKTDNGdmlSb2IySWZjeUFDWEluenBlZ09CaTRNWlhxUFhwb21uTF8tcXU3M3NPWDB3bk9mbXFmTG5NbjhPeGdYNzRleVhHV0dfOUxWUC01aHZaaWJXd3M4S0RLX0p1UWszaUxsNlNaNTJQR2tUV3NSbkRuM1IwRTlMRURHbmhkcTBNSA?oc=5",
-   "fecha": "2026-11-30 15:52"
+   "titulo": "Avenged Sevenfold llega por primera vez a Guadalajara 💀",
+   "fuente": "Setlist.me",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQXzVrOFIyYjVFR0h6ZUdVRWdiSXFXWDE4Sm1Rb2swSVRJcko1NGZnd0xjY3BHX3NHam9senh6NUdDNlhINnMtdm41NUVJck1wcXhvYTFZaGlTUVBQOExNcG1TWURQTXE5cmdsOWNISVptTnAtMWhOYzBVVkZfcWFGNQ?oc=5",
+   "fecha": "2026-11-30 15:39"
   },
   {
    "titulo": "KATSEYE aplaza su segundo concierto en CDMX y los boletos siguen vigentes",
    "fuente": "fomoera.com",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5SS3dCWHVIWmFFcV9NWGpkQmVaSVZSRjNnUkp2dU10UGFZTkZXV0VFMlZXd09Vc1ZVOEdjRDBJYmE2eU1pOG8yVk1OcUtKSk9xOFYyUS1SMThLaUNRNFA1MEl3NUVyM293VGRreg?oc=5",
    "fecha": "2026-11-30 01:14"
-  },
-  {
-   "titulo": "Cambio de última hora para Mon Laferte en el Estadio Nacional de Chile: anuncian nueva fecha para comprar entradas",
-   "fuente": "ADN Radio",
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPU0owdU1FRThZcE9CRjhfQTFBQnFJMlVBUnZtYWZ5LUtQMEpWc0hKem5GRVdCS1ZGdVpWeE1LWktiSmtFN3JlOHlqVU9EelM3Um9pQ18xbXJqY294bnp2WTFsSzd1ZHpweHJPR1JqWTNKZ0laSW9fSTN0ZDJCNHAtNnM1TklzVjNPSzFsRUxvTFljeHFmU0hBUFZFdVVLaXNZS2gzOF8tRnpCNmN2WEl1dldqb05hZjRHTkVFd1p1N2ZzQWlVV2FfSi1kenBMRFMzaDNCZVBoY19JckZILUpMSGcxVdIB9wFBVV95cUxPaTVFREJBb2VPSDVDSzRZVmZWTWpHZmdGTndhNHRQSGNaUDJWcUdoeU8zQmRoWHpKbGFQNHFNUndaMjcyV1hJczB5LTAzSjlmMm5yRXR1eU9DbnFnSWZFc05tYXZ0NE5vTG1UVV9PdlpIcHdQc1dSR19yZ3BrV1BtOXBRb2FWYlJsUElPTGYya2VzbWdSOGxOQlc1TkZBYWhlVW5ZbmZMcno3X2tZMlI0YVhkY1hINUJhRGJZTDJxQ3BvS1FTb3VfaDdvVmJ0QmFDY3FBRUhvQ0k4YVpvVE1jVlgteHR1bU00SXBqRTdqWEtnWXN3MUhj?oc=5",
-   "fecha": "2026-11-29 18:06"
   },
   {
    "titulo": "Beth Gibbons llega al Teatro Metropólitan en 2027",
@@ -169,12 +169,6 @@
    "fecha": "2026-11-26 21:33"
   },
   {
-   "titulo": "Banda MS llega a El Salvador, anuncian fecha y precios de entradas para el concierto",
-   "fuente": "elsalvador.com",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRHFab3BxNmJPN2NmMTNSejJOMjRkb1pHNkFoN1pJdTh0QU4tcTduR2xQbmNiUFI0bjY5WGkxbmEwdnc4SDRNbjdWcktFWTkyRTl0SlVEejNFT2VSdkVqNW52X1BqbzM2TDBSYW12Sy05Q3NlbURYM3RWa3FObnhfYmxlTjBzcTNvazJFWDVMM1VWcG5KS3hv?oc=5",
-   "fecha": "2026-11-26 21:24"
-  },
-  {
    "titulo": "Jueves 2x1 Ticketmaster: Estos son los conciertos válidos en la promoción de HOY 26 de noviembre",
    "fuente": "Reporte Indigo",
    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOSmtHNTR5blpEM0pUOEZMMllWTUxWeGNhQmpWQnJIc2FmZVhhbXJUOWx1cHc1S2QzcTFUdVVjeE9yNnY3cDF1Z2M0WTBBYzdOQUpEVnZPNkdjd19LUHFtdzk3ckJ4cmxXVUdQQnd5Q2hDa0phRUdLR0Z1R3k2clFOcnNwRGozV0dkRm8tZ2RvN1o4NVpPbFdNeGdpUVNTR3VZTnFqZThLMFBpN1gzRnBEc1l1UmRMNmhPckExR0t0VUw1d0IyZ3ZyaEdJLTVfd0tNdVFtZGdHWk9UYlhTMkp0aGdYNFo?oc=5",
@@ -191,6 +185,12 @@
    "fuente": "Excélsior",
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUEZkbFdMUTlUbFI5bHZVem1EOFYzaTZLZmNncG1zTEJYVVlxUFVzakdlZGVRRzZXM0szRmhmWE9DYXZYbmtCSjZEOGRibUJ2VGExWnlxSGItMldIcXpra1N0bkRDNlFkc0xSMUI0WHF2eGNTbDVLT1VVX3V3VzU5a19aVlFjS3dOa2FrTG00SDlKdmYySFZwaXVDZWNyVXdTUGZCLUlJOVl6OGVBY1p4Y1RtRElyS0XSAbwBQVVfeXFMTXowT2Y0TnFoZEp5aEhFUkhwdFJ6WTlZdHFhQWhPOTZ1ZUY5a1pQV21qR25LeXZXNUdLMWZ2dmVyUGttUkRXeFU4Tk5TQ0JHcnpfdXhTeVQzNGZPbGFLT2VPdHB5N0VnVXJGb0tuc0VKczNpUXJMZ2dJOFkzeERYMm9XTm1lSlQxSHFUc3FGYXl6cTNpRVJlSnNyUEczSXYtM1k5WnVWVXpYWU5iTHZSUnAxS0RMU09COWc0bTA?oc=5",
    "fecha": "2026-11-25 18:06"
+  },
+  {
+   "titulo": "Tecate Pa’l Norte 2027 revela su cartel por día: Travis Scott, Charli XCX y Caifanes encabezan la edición del XV aniversario",
+   "fuente": "Infobae",
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNR09GVzRnbHppTGJZNUZYSFA3UWZwLXc1RXJsU0JuS1pFUDc0czVTZDVVS3p1akMtbmxlOTc4eU5ZdWtmbXBBeHFtbnBQOTVqTC1DTU9mOUNqTmZ4YmJBc3JnUDdzR0QxaWF4TTJ5cGwyWHNwWThHQjdFSHlZSWdQMjVMWW5zRW4yTkd1QWNRY1JIT1k4WXFZTjFFcUNXdl9fcGpOQ3UtREczUVhhdUtwMUp5ZXowc1MydGlWa25sLTJpSnpJamN6czdnZExlalhjdWpOM0ZEckZxUkNTRkdPQVJxLTdLYkNLWW42V29ydGJMUmpGSlBz0gGSAkFVX3lxTE9FdXVuS2Y1SGZBd1p4UC00SHdfa2dKU1RQdzVjbDNJVV91ajQxeWxHR3dCSlU3Z3pQSzBwUUI4c0lwdjFhUEszWDIxTk4xZUxodzdNNVVkaGFrbnJvQmtrSm1HUVg2bDlkaHl2R08zRFo4Y1hoZVhLd1FncjI0NXNaVkR0QnVCTmRYVEVWRlAyaGd3RUVqaXFWT043ZTYtbi1tREVpVGtBOG1UQnAtWnAzclEydGNTMFIzSFRkOWdSMG5WelMwdFpLUW11aklEWlFDWVdRQzl5TDZyeFhWQTVCVlloMFNuQXNyS0dZQVlkTnlHWVZrM1VDeGRwLVFVMEVpckd6dU9sZ1BZdG9yV1dXS0E?oc=5",
+   "fecha": "2026-11-24 17:59"
   }
  ]
 }
