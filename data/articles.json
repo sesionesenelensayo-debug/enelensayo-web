@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Detective Conan llega por primera vez a la televisión en México",
+    "artista": "Detective Conan",
+    "intro": "El canal especializado en anime Senpai TV iniciará transmisiones en México con el estreno de Detective Conan.",
+    "telegraph_url": "https://telegra.ph/Detective-Conan-llega-por-primera-vez-a-la-televisión-en-México-12-03",
+    "url": "https://enelensayomedia.com/notas/detective-conan-llega-por-primera-vez-a-la-television-en-mexico-1203.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/detective-conan-llega-por-primera-vez-a-la-television-en-mexico-1203.jpg",
+    "fecha": "2026-12-03T17:31:40.164427",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reportaje"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "David Jason niega acusaciones de abuso sexual y denuncia un 'juicio por internet'",
     "artista": "David Jason",
     "intro": "El actor de 86 años, conocido por 'Only Fools and Horses', responde a rumores difundidos en redes sociales.",
@@ -5809,19 +5823,5 @@
     "views": 0,
     "archivo": true,
     "categoria": "Datos curiosos"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Donnie Wahlberg comparte su 'lista de reproducción' tras bautismo y colaboración con música cri",
-    "artista": "Donnie Wahlberg y su lista de reproducción",
-    "intro": "El actor y cantante de New Kids on the Block reveló su nueva fe en Cristo mediante videos y un remix con Forrest Frank.",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/donnie-wahlberg-comparte-su-lista-de-reproduccion-tras-bautismo-y-cola-1122.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/donnie-wahlberg-comparte-su-lista-de-reproduccion-tras-bautismo-y-cola-1122.jpg",
-    "fecha": "2026-11-22T20:22:19.026979",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Chisme internacional"
   }
 ]
