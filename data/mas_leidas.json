@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-03 13:55",
+ "actualizado": "2026-12-03 17:11",
  "general": [
   {
    "titulo": "Rita Piris y 'Tango Vivo SXXI' registran el tango contemporáneo con palabras que importan",
@@ -9,11 +9,6 @@
   {
    "titulo": "Muere Warren Buffett, magnate financiero y líder de Berkshire Hathaway, a los 96 años",
    "url": "https://enelensayomedia.com/notas/muere-warren-buffett-magnate-financiero-y-lider-de-berkshire-hathaway-1201.html",
-   "visitas": 11
-  },
-  {
-   "titulo": "Manelyk pone a prueba a Yann Lobo y le lanza fuerte reclamo en La Granja VIP",
-   "url": "https://enelensayomedia.com/notas/manelyk-pone-a-prueba-a-yann-lobo-y-le-lanza-fuerte-reclamo-en-la-gran-1126.html",
    "visitas": 11
   },
   {
@@ -30,6 +25,11 @@
    "titulo": "Cazzu estrena 'Por Este Amor', tema que fusiona mariachi y tango",
    "url": "https://enelensayomedia.com/notas/cazzu-estrena-por-este-amor-tema-que-fusiona-mariachi-y-tango-1128.html",
    "visitas": 9
+  },
+  {
+   "titulo": "Christian Grand lanza su EP 'Destellos en la Noche' con 1,189,279 reproducciones",
+   "url": "https://enelensayomedia.com/notas/christian-grand-lanza-su-ep-destellos-en-la-noche-con-1-189-279-reprod-1201.html",
+   "visitas": 8
   }
  ],
  "categorias": {
@@ -52,7 +52,7 @@
    {
     "titulo": "Aria Vega anuncia su álbum debut 'COSTEÑITA' tras el Latin Grammy",
     "url": "https://enelensayomedia.com/notas/aria-vega-anuncia-su-album-debut-costenita-tras-el-latin-grammy-1130.html",
-    "visitas": 7
+    "visitas": 8
    }
   ],
   "in memoriam": [
@@ -79,11 +79,6 @@
   ],
   "reality": [
    {
-    "titulo": "Manelyk pone a prueba a Yann Lobo y le lanza fuerte reclamo en La Granja VIP",
-    "url": "https://enelensayomedia.com/notas/manelyk-pone-a-prueba-a-yann-lobo-y-le-lanza-fuerte-reclamo-en-la-gran-1126.html",
-    "visitas": 11
-   },
-   {
     "titulo": "Chuy Lizárraga en La Mansión VIP 2 pone ambiente con banda sinaloense",
     "url": "https://enelensayomedia.com/notas/chuy-lizarraga-en-la-mansion-vip-2-pone-ambiente-con-banda-sinaloense-1128.html",
     "visitas": 8
@@ -97,17 +92,10 @@
     "titulo": "Penta salva a México en Survivor Series con victoria épica en WarGames",
     "url": "https://enelensayomedia.com/notas/penta-salva-a-mexico-en-survivor-series-con-victoria-epica-en-wargames-1129.html",
     "visitas": 6
-   }
-  ],
-  "cultura": [
-   {
-    "titulo": "Salman Rushdie presenta 'La penúltima hora' en la FIL Guadalajara 2026",
-    "url": "https://enelensayomedia.com/notas/salman-rushdie-presenta-la-penultima-hora-en-la-fil-guadalajara-2026-1129.html",
-    "visitas": 8
    },
    {
-    "titulo": "Carlos Amorales expone \"Anteparaíso\" en kurimanzutto",
-    "url": "https://enelensayomedia.com/notas/carlos-amorales-expone-anteparaiso-en-kurimanzutto-1129.html",
+    "titulo": "Luis Chaparro admite infidelidad y pide disculpas en pódcast",
+    "url": "https://enelensayomedia.com/notas/luis-chaparro-admite-infidelidad-y-pide-disculpas-en-podcast-1128.html",
     "visitas": 6
    }
   ],
@@ -128,8 +116,8 @@
     "visitas": 6
    },
    {
-    "titulo": "Acusan a Salvador Zerboni de agresión a niñera y vecino en CDMX",
-    "url": "https://enelensayomedia.com/notas/acusan-a-salvador-zerboni-de-agresion-a-ninera-y-vecino-en-cdmx-1130.html",
+    "titulo": "Atacan en plena presentación a cantante de Doble Blindaje; recibe 7 disparos",
+    "url": "https://enelensayomedia.com/notas/atacan-en-plena-presentacion-a-cantante-de-doble-blindaje-recibe-7-dis-1126.html",
     "visitas": 5
    }
   ],
@@ -138,6 +126,28 @@
     "titulo": "Tina Turner nació el 26 de noviembre de 1939, cumpliría 87 años hoy",
     "url": "https://enelensayomedia.com/notas/tina-turner-nacio-el-26-de-noviembre-de-1939-cumpliria-87-anos-hoy-1126.html",
     "visitas": 8
+   }
+  ],
+  "conciertos": [
+   {
+    "titulo": "El Cascanueces celebra 25 años en el Auditorio Nacional",
+    "url": "https://enelensayomedia.com/notas/el-cascanueces-celebra-25-anos-en-el-auditorio-nacional-1202.html",
+    "visitas": 7
+   },
+   {
+    "titulo": "Menudo celebra 50 años con concierto en el Metropólitan",
+    "url": "https://enelensayomedia.com/notas/menudo-celebra-50-anos-con-concierto-en-el-metropolitan-1130.html",
+    "visitas": 6
+   },
+   {
+    "titulo": "Gera MX en el Pepsi Center: detalles del Rich Vago$ Fest",
+    "url": "https://enelensayomedia.com/notas/gera-mx-en-el-pepsi-center-detalles-del-rich-vago-fest-1129.html",
+    "visitas": 5
+   },
+   {
+    "titulo": "LP conquista el Auditorio Nacional en la Ciudad de México",
+    "url": "https://enelensayomedia.com/notas/lp-conquista-el-auditorio-nacional-en-la-ciudad-de-mexico-1128.html",
+    "visitas": 5
    }
   ],
   "marvel y dcu": [
@@ -155,6 +165,28 @@
     "titulo": "Rumor: Marvel Studios desarrollaría una nueva película de Deadpool",
     "url": "https://enelensayomedia.com/notas/rumor-marvel-studios-desarrollaria-una-nueva-pelicula-de-deadpool-1127.html",
     "visitas": 5
+   }
+  ],
+  "videojuegos": [
+   {
+    "titulo": "No Man's Sky recibe QSSR en PS5, mejora imagen como 'la noche y el día'",
+    "url": "https://enelensayomedia.com/notas/no-man-s-sky-recibe-qssr-en-ps5-mejora-imagen-como-la-noche-y-el-dia-1130.html",
+    "visitas": 6
+   },
+   {
+    "titulo": "The Eminence in Shadow: Phantom Echoes anuncia su fecha de lanzamiento",
+    "url": "https://enelensayomedia.com/notas/the-eminence-in-shadow-phantom-echoes-anuncia-su-fecha-de-lanzamiento-1130.html",
+    "visitas": 6
+   },
+   {
+    "titulo": "Sea of Sorrow, DLC gratuito de Hollow Knight: Silksong, llega el 11 de diciembre",
+    "url": "https://enelensayomedia.com/notas/sea-of-sorrow-dlc-gratuito-de-hollow-knight-silksong-llega-el-11-de-di-1129.html",
+    "visitas": 6
+   },
+   {
+    "titulo": "Sony anuncia juegos de diciembre para PlayStation Plus",
+    "url": "https://enelensayomedia.com/notas/sony-anuncia-juegos-de-diciembre-para-playstation-plus-1126.html",
+    "visitas": 6
    }
   ],
   "televisión": [
@@ -181,58 +213,38 @@
     "visitas": 5
    },
    {
+    "titulo": "Fool Night estrena en Netflix con 12 episodios; doblaje latino sin confirmar",
+    "url": "https://enelensayomedia.com/notas/fool-night-estrena-en-netflix-con-12-episodios-doblaje-latino-sin-conf-1129.html",
+    "visitas": 5
+   },
+   {
     "titulo": "Crunchyroll confirma redoblaje en 'Dragon Ball Super: Beerus' episodio 2",
     "url": "https://enelensayomedia.com/notas/crunchyroll-confirma-redoblaje-en-dragon-ball-super-beerus-episodio-2-1129.html",
     "visitas": 5
+   }
+  ],
+  "escena local": [
+   {
+    "titulo": "La Arrolladora Banda El Limón estrena su sencillo \"Último Aviso\"",
+    "url": "https://enelensayomedia.com/notas/la-arrolladora-banda-el-limon-estrena-su-sencillo-ultimo-aviso-1130.html",
+    "visitas": 6
    },
    {
-    "titulo": "Ricardo Mendoza defiende actuación humana frente a IA en doblaje mexicano",
-    "url": "https://enelensayomedia.com/notas/ricardo-mendoza-defiende-actuacion-humana-frente-a-ia-en-doblaje-mexic-1128.html",
+    "titulo": "Pedestrian Traffic lanza sencillo 'D.T.A.' con raíces en Ballymun",
+    "url": "https://enelensayomedia.com/notas/pedestrian-traffic-lanza-sencillo-d-t-a-con-raices-en-ballymun-1129.html",
+    "visitas": 5
+   },
+   {
+    "titulo": "Midnight Generation detalla la creación y el sonido de su disco Rooted",
+    "url": "https://enelensayomedia.com/notas/midnight-generation-detalla-la-creacion-y-el-sonido-de-su-disco-rooted-1128.html",
     "visitas": 5
    }
   ],
-  "conciertos": [
+  "cultura": [
    {
-    "titulo": "Menudo celebra 50 años con concierto en el Metropólitan",
-    "url": "https://enelensayomedia.com/notas/menudo-celebra-50-anos-con-concierto-en-el-metropolitan-1130.html",
+    "titulo": "Carlos Amorales expone \"Anteparaíso\" en kurimanzutto",
+    "url": "https://enelensayomedia.com/notas/carlos-amorales-expone-anteparaiso-en-kurimanzutto-1129.html",
     "visitas": 6
-   },
-   {
-    "titulo": "Gera MX en el Pepsi Center: detalles del Rich Vago$ Fest",
-    "url": "https://enelensayomedia.com/notas/gera-mx-en-el-pepsi-center-detalles-del-rich-vago-fest-1129.html",
-    "visitas": 5
-   },
-   {
-    "titulo": "LP conquista el Auditorio Nacional en la Ciudad de México",
-    "url": "https://enelensayomedia.com/notas/lp-conquista-el-auditorio-nacional-en-la-ciudad-de-mexico-1128.html",
-    "visitas": 5
-   },
-   {
-    "titulo": "Nacho Vegas presenta 'Vidas semipreciosas' en el Teatro Metropólitan",
-    "url": "https://enelensayomedia.com/notas/nacho-vegas-presenta-vidas-semipreciosas-en-el-teatro-metropolitan-1127.html",
-    "visitas": 5
-   }
-  ],
-  "videojuegos": [
-   {
-    "titulo": "The Eminence in Shadow: Phantom Echoes anuncia su fecha de lanzamiento",
-    "url": "https://enelensayomedia.com/notas/the-eminence-in-shadow-phantom-echoes-anuncia-su-fecha-de-lanzamiento-1130.html",
-    "visitas": 6
-   },
-   {
-    "titulo": "Sea of Sorrow, DLC gratuito de Hollow Knight: Silksong, llega el 11 de diciembre",
-    "url": "https://enelensayomedia.com/notas/sea-of-sorrow-dlc-gratuito-de-hollow-knight-silksong-llega-el-11-de-di-1129.html",
-    "visitas": 6
-   },
-   {
-    "titulo": "Sony anuncia juegos de diciembre para PlayStation Plus",
-    "url": "https://enelensayomedia.com/notas/sony-anuncia-juegos-de-diciembre-para-playstation-plus-1126.html",
-    "visitas": 6
-   },
-   {
-    "titulo": "No Man's Sky recibe QSSR en PS5, mejora imagen como 'la noche y el día'",
-    "url": "https://enelensayomedia.com/notas/no-man-s-sky-recibe-qssr-en-ps5-mejora-imagen-como-la-noche-y-el-dia-1130.html",
-    "visitas": 5
    }
   ],
   "agenda woke": [
@@ -249,25 +261,8 @@
     "visitas": 6
    },
    {
-    "titulo": "Ibai Llanos denuncia dificultad para vivir en Madrid a los 30 años",
-    "url": "https://enelensayomedia.com/notas/ibai-llanos-denuncia-dificultad-para-vivir-en-madrid-a-los-30-anos-1129.html",
-    "visitas": 5
-   }
-  ],
-  "escena local": [
-   {
-    "titulo": "La Arrolladora Banda El Limón estrena su sencillo \"Último Aviso\"",
-    "url": "https://enelensayomedia.com/notas/la-arrolladora-banda-el-limon-estrena-su-sencillo-ultimo-aviso-1130.html",
-    "visitas": 5
-   },
-   {
-    "titulo": "Pedestrian Traffic lanza sencillo 'D.T.A.' con raíces en Ballymun",
-    "url": "https://enelensayomedia.com/notas/pedestrian-traffic-lanza-sencillo-d-t-a-con-raices-en-ballymun-1129.html",
-    "visitas": 5
-   },
-   {
-    "titulo": "Midnight Generation detalla la creación y el sonido de su disco Rooted",
-    "url": "https://enelensayomedia.com/notas/midnight-generation-detalla-la-creacion-y-el-sonido-de-su-disco-rooted-1128.html",
+    "titulo": "Mike Máquina del Mal en shock por goleada de Argentina en Mundial Sub 17",
+    "url": "https://enelensayomedia.com/notas/mike-maquina-del-mal-en-shock-por-goleada-de-argentina-en-mundial-sub-1130.html",
     "visitas": 5
    }
   ],

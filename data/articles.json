@@ -1,5 +1,19 @@
 [
   {
+    "opinion": false,
+    "tipo": "reportaje",
+    "titulo": "David Jason niega acusaciones de abuso sexual y denuncia un 'juicio por internet'",
+    "artista": "David Jason",
+    "intro": "El actor de 86 años, conocido por 'Only Fools and Horses', responde a rumores difundidos en redes sociales.",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/david-jason-niega-acusaciones-de-abuso-sexual-y-denuncia-un-juicio-por-1203.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/david-jason-niega-acusaciones-de-abuso-sexual-y-denuncia-un-juicio-por-1203.jpg",
+    "fecha": "2026-12-03T17:04:58.072790",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Chisme internacional"
+  },
+  {
     "opinion": true,
     "tipo": "reportaje",
     "titulo": "Grant Gustin abandona The Flash para un nuevo reto en 'Diplomatic Immunity'",
@@ -5809,19 +5823,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Chisme internacional"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Rihanna: 5 curiosidades de la artista barbadense",
-    "artista": "Rihanna",
-    "intro": "Rihanna no soñaba con ser cantante; quería estudiar en el extranjero y salir de Barbados. Antes de su primer contrato, vivió meses en casa del productor Evan Rogers, grabando canciones no publicadas.",
-    "telegraph_url": "https://telegra.ph/Rihanna-5-curiosidades-de-la-artista-barbadense-11-23",
-    "url": "https://enelensayomedia.com/notas/rihanna-5-curiosidades-de-la-artista-barbadense-1122.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/rihanna-5-curiosidades-de-la-artista-barbadense-1122.jpg",
-    "fecha": "2026-11-22T20:17:42.333719",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Reportaje"
   }
 ]
