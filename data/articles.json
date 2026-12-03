@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "CMLL ofrece cartelera de cinco combates en la Arena Coliseo este jueves",
+    "artista": "CMLL",
+    "intro": "CMLL presenta una cartelera de cinco combates en la Arena Coliseo este jueves 3 de diciembre a las 19:00 horas.",
+    "telegraph_url": "https://telegra.ph/CMLL-ofrece-cartelera-de-cinco-combates-en-la-Arena-Coliseo-este-jueves-12-03",
+    "url": "https://enelensayomedia.com/notas/cmll-ofrece-cartelera-de-cinco-combates-en-la-arena-coliseo-este-jueve-1203.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/cmll-ofrece-cartelera-de-cinco-combates-en-la-arena-coliseo-este-jueve-1203.jpg",
+    "fecha": "2026-12-03T13:44:30.646545",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reportaje"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Shawn Mendes y Bruna Marquezine reciben al Papa León XIV en Vaticano",
     "artista": "Shawn Mendes y Bruna Marquezine",
     "intro": "La pareja fue acogida por el pontífice durante una audiencia general en el Aula Pablo VI.",
@@ -5809,19 +5823,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Doblaje"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Oobah: Scams for a Better Tomorrow llega a HBO Max con un sérum de lágrimas de niños",
-    "artista": "Oobah: Scams for a Better Tomorrow",
-    "intro": "HBO Max estrena hoy Oobah: Scams for a Better Tomorrow, una serie docu-comedia de cinco episodios protagonizada por Oobah Butler.",
-    "telegraph_url": "https://telegra.ph/Oobah-Scams-for-a-Better-Tomorrow-llega-a-HBO-Max-con-un-sérum-de-lágrimas-de-niños-11-22",
-    "url": "https://enelensayomedia.com/notas/oobah-scams-for-a-better-tomorrow-llega-a-hbo-max-con-un-serum-de-lagr-1122.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/oobah-scams-for-a-better-tomorrow-llega-a-hbo-max-con-un-serum-de-lagr-1122.jpg",
-    "fecha": "2026-11-22T17:46:08.382040",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Televisión"
   }
 ]
