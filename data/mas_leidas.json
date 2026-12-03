@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-02 19:19",
+ "actualizado": "2026-12-02 23:03",
  "general": [
   {
    "titulo": "Omega Hardcore de Guadalajara revela su lucha contra el abandono y la solidaridad en sus filas",
@@ -12,24 +12,24 @@
    "visitas": 13
   },
   {
+   "titulo": "Muere Warren Buffett, magnate financiero y líder de Berkshire Hathaway, a los 96 años",
+   "url": "https://enelensayomedia.com/notas/muere-warren-buffett-magnate-financiero-y-lider-de-berkshire-hathaway-1201.html",
+   "visitas": 11
+  },
+  {
    "titulo": "Manelyk pone a prueba a Yann Lobo y le lanza fuerte reclamo en La Granja VIP",
    "url": "https://enelensayomedia.com/notas/manelyk-pone-a-prueba-a-yann-lobo-y-le-lanza-fuerte-reclamo-en-la-gran-1126.html",
    "visitas": 11
   },
   {
-   "titulo": "Muere Bronson Reed, luchador de la WWE, a los 38 años",
-   "url": "https://enelensayomedia.com/notas/muere-bronson-reed-luchador-de-la-wwe-a-los-38-anos-1128.html",
+   "titulo": "Fallece Michael Caine, actor británico, a los 93 años",
+   "url": "https://enelensayomedia.com/notas/fallece-michael-caine-actor-britanico-a-los-93-anos-1201.html",
    "visitas": 10
   },
   {
-   "titulo": "Cazzu estrena 'Por Este Amor', tema que fusiona mariachi y tango",
-   "url": "https://enelensayomedia.com/notas/cazzu-estrena-por-este-amor-tema-que-fusiona-mariachi-y-tango-1128.html",
-   "visitas": 9
-  },
-  {
-   "titulo": "Christian Grand lanza su EP 'Destellos en la Noche' con 1,189,279 reproducciones",
-   "url": "https://enelensayomedia.com/notas/christian-grand-lanza-su-ep-destellos-en-la-noche-con-1-189-279-reprod-1201.html",
-   "visitas": 8
+   "titulo": "Muere Bronson Reed, luchador de la WWE, a los 38 años",
+   "url": "https://enelensayomedia.com/notas/muere-bronson-reed-luchador-de-la-wwe-a-los-38-anos-1128.html",
+   "visitas": 10
   }
  ],
  "categorias": {
@@ -55,6 +55,28 @@
     "visitas": 8
    }
   ],
+  "in memoriam": [
+   {
+    "titulo": "Muere Warren Buffett, magnate financiero y líder de Berkshire Hathaway, a los 96 años",
+    "url": "https://enelensayomedia.com/notas/muere-warren-buffett-magnate-financiero-y-lider-de-berkshire-hathaway-1201.html",
+    "visitas": 11
+   },
+   {
+    "titulo": "Fallece Michael Caine, actor británico, a los 93 años",
+    "url": "https://enelensayomedia.com/notas/fallece-michael-caine-actor-britanico-a-los-93-anos-1201.html",
+    "visitas": 10
+   },
+   {
+    "titulo": "Muere Bronson Reed, luchador de la WWE, a los 38 años",
+    "url": "https://enelensayomedia.com/notas/muere-bronson-reed-luchador-de-la-wwe-a-los-38-anos-1128.html",
+    "visitas": 10
+   },
+   {
+    "titulo": "Ozzy Osbourne fallece a los 76 años tras su última actuación en julio de 2025",
+    "url": "https://enelensayomedia.com/notas/ozzy-osbourne-fallece-a-los-76-anos-tras-su-ultima-actuacion-en-julio-1202.html",
+    "visitas": 6
+   }
+  ],
   "reality": [
    {
     "titulo": "Manelyk pone a prueba a Yann Lobo y le lanza fuerte reclamo en La Granja VIP",
@@ -77,28 +99,6 @@
     "visitas": 6
    }
   ],
-  "in memoriam": [
-   {
-    "titulo": "Muere Bronson Reed, luchador de la WWE, a los 38 años",
-    "url": "https://enelensayomedia.com/notas/muere-bronson-reed-luchador-de-la-wwe-a-los-38-anos-1128.html",
-    "visitas": 10
-   },
-   {
-    "titulo": "Ozzy Osbourne fallece a los 76 años tras su última actuación en julio de 2025",
-    "url": "https://enelensayomedia.com/notas/ozzy-osbourne-fallece-a-los-76-anos-tras-su-ultima-actuacion-en-julio-1202.html",
-    "visitas": 6
-   },
-   {
-    "titulo": "Muere Warren Buffett, magnate financiero y líder de Berkshire Hathaway, a los 96 años",
-    "url": "https://enelensayomedia.com/notas/muere-warren-buffett-magnate-financiero-y-lider-de-berkshire-hathaway-1201.html",
-    "visitas": 6
-   },
-   {
-    "titulo": "Fallece a los 88 años Gustavo Meza, director y dramaturgo chileno",
-    "url": "https://enelensayomedia.com/notas/fallece-a-los-88-anos-gustavo-meza-director-y-dramaturgo-chileno-1128.html",
-    "visitas": 5
-   }
-  ],
   "chisme": [
    {
     "titulo": "Derbez y Mariana Bo enfrentan rumores de ruptura escandalosa",
@@ -108,6 +108,11 @@
    {
     "titulo": "Eiza González vive momentos de pánico en la pista de la F1",
     "url": "https://enelensayomedia.com/notas/eiza-gonzalez-vive-momentos-de-panico-en-la-pista-de-la-f1-1127.html",
+    "visitas": 6
+   },
+   {
+    "titulo": "Hijo de Eugenio Derbez enfrenta nueva denuncia por violación de menor de 15 años",
+    "url": "https://enelensayomedia.com/notas/hijo-de-eugenio-derbez-enfrenta-nueva-denuncia-por-violacion-de-menor-1127.html",
     "visitas": 6
    },
    {
@@ -157,6 +162,11 @@
     "visitas": 6
    },
    {
+    "titulo": "Regreso de Downey Jr.",
+    "url": "https://enelensayomedia.com/notas/regreso-de-downey-jr-1126.html",
+    "visitas": 6
+   },
+   {
     "titulo": "Rumor: Marvel Studios desarrollaría una nueva película de Deadpool",
     "url": "https://enelensayomedia.com/notas/rumor-marvel-studios-desarrollaria-una-nueva-pelicula-de-deadpool-1127.html",
     "visitas": 5
@@ -167,11 +177,6 @@
     "titulo": "Itatí López y Anahí Ríos enfrentan polémica en La Mansión VIP 2",
     "url": "https://enelensayomedia.com/notas/itati-lopez-y-anahi-rios-enfrentan-polemica-en-la-mansion-vip-2-1126.html",
     "visitas": 7
-   },
-   {
-    "titulo": "Confunden a streamer con Samuel García",
-    "url": "https://enelensayomedia.com/notas/confunden-a-streamer-con-samuel-garcia-1127.html",
-    "visitas": 6
    },
    {
     "titulo": "Mike Máquina del Mal en shock por goleada de Argentina en Mundial Sub 17",
@@ -191,18 +196,13 @@
     "visitas": 6
    },
    {
-    "titulo": "LaConve - Animex anuncia la FanParty 2026 en Cintermex",
-    "url": "https://enelensayomedia.com/notas/laconve-animex-anuncia-la-fanparty-2026-en-cintermex-1126.html",
-    "visitas": 6
-   },
-   {
-    "titulo": "Boruto aterriza en Netflix con doblaje al castellano",
-    "url": "https://enelensayomedia.com/notas/boruto-aterriza-en-netflix-con-doblaje-al-castellano-1125.html",
-    "visitas": 6
-   },
-   {
     "titulo": "Premios Nacionales de Doblaje 2026: Manolo García y Camilo García ganan el Atril de Oro",
     "url": "https://enelensayomedia.com/notas/premios-nacionales-de-doblaje-2026-manolo-garcia-y-camilo-garcia-ganan-1201.html",
+    "visitas": 5
+   },
+   {
+    "titulo": "Ricardo Mendoza defiende actuación humana frente a IA en doblaje mexicano",
+    "url": "https://enelensayomedia.com/notas/ricardo-mendoza-defiende-actuacion-humana-frente-a-ia-en-doblaje-mexic-1128.html",
     "visitas": 5
    }
   ],
@@ -223,8 +223,8 @@
     "visitas": 6
    },
    {
-    "titulo": "No Man's Sky recibe QSSR en PS5, mejora imagen como 'la noche y el día'",
-    "url": "https://enelensayomedia.com/notas/no-man-s-sky-recibe-qssr-en-ps5-mejora-imagen-como-la-noche-y-el-dia-1130.html",
+    "titulo": "Retail Hell llega a PS5, Xbox Series X|S y Nintendo Switch",
+    "url": "https://enelensayomedia.com/notas/retail-hell-llega-a-ps5-xbox-series-x-s-y-nintendo-switch-1127.html",
     "visitas": 5
    }
   ],
@@ -263,6 +263,11 @@
    {
     "titulo": "La Arrolladora Banda El Limón estrena su sencillo \"Último Aviso\"",
     "url": "https://enelensayomedia.com/notas/la-arrolladora-banda-el-limon-estrena-su-sencillo-ultimo-aviso-1130.html",
+    "visitas": 5
+   },
+   {
+    "titulo": "Pedestrian Traffic lanza sencillo 'D.T.A.' con raíces en Ballymun",
+    "url": "https://enelensayomedia.com/notas/pedestrian-traffic-lanza-sencillo-d-t-a-con-raices-en-ballymun-1129.html",
     "visitas": 5
    },
    {
