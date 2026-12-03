@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Nolan defiende 'Digger' pese al fracaso en taquilla",
+    "artista": "Christopher Nolan",
+    "intro": "Christopher Nolan, presidente del Directors Guild of America, defendió la película 'Digger' durante un evento del gremio en Los Ángeles, moderando una conversación con su director…",
+    "telegraph_url": "https://telegra.ph/Nolan-defiende-Digger-pese-al-fracaso-en-taquilla-12-03",
+    "url": "https://enelensayomedia.com/notas/nolan-defiende-digger-pese-al-fracaso-en-taquilla-1203.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/nolan-defiende-digger-pese-al-fracaso-en-taquilla-1203.jpg",
+    "fecha": "2026-12-03T08:30:55.905854",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Cine"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Aislinn Derbez y Mauricio Ochmann se besan en público durante concierto de Yuri",
     "artista": "Aislinn Derbez y Mauricio Ochmann",
     "intro": "Aislinn Derbez y Mauricio Ochmann han sorprendido a todos al sellar una noche inolvidable con un efusivo beso en público durante el concierto de Yuri en el Auditorio Nacional de la Ciudad de México.",
@@ -5825,20 +5839,5 @@
     "views": 0,
     "archivo": true,
     "categoria": "Biografía"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Julián Gil responde a Marjorie de Sousa sobre la custodia de su hijo Matías",
-    "artista": "Julián Gil",
-    "intro": "En el video publicado por el canal En el Ensayo Media, Marjorie de Sousa y Julián Gil intercambian declaraciones sobre la custodia de su hijo Matías.",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/julian-gil-responde-a-marjorie-de-sousa-sobre-la-custodia-de-su-hijo-m-1122.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/julian-gil-responde-a-marjorie-de-sousa-sobre-la-custodia-de-su-hijo-m-1122.jpg",
-    "fecha": "2026-11-22T11:48:01.023242",
-    "author": "Oliver Ken",
-    "views": 0,
-    "archivo": true,
-    "categoria": "Chisme"
   }
 ]
