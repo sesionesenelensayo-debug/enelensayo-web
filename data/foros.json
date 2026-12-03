@@ -486,6 +486,16 @@
    "auto": true
   },
   {
+   "nombre": "Foro Hilvana",
+   "ciudad": "Ciudad de México",
+   "estado": "Distrito Federal",
+   "zona": "Buenavista",
+   "lat": 19.4381714,
+   "lon": -99.1498419,
+   "genero": "Foro con música en vivo",
+   "auto": true
+  },
+  {
    "nombre": "La Burra Blanca",
    "ciudad": "Ciudad de México",
    "estado": "Distrito Federal",
@@ -717,6 +727,26 @@
    "lon": -99.2130153,
    "genero": "Foro con música en vivo",
    "url": "https://www.tecatecomuna.com/",
+   "auto": true
+  },
+  {
+   "nombre": "Foro La Paz",
+   "ciudad": "Ciudad de México",
+   "estado": "Distrito Federal",
+   "zona": "San Ángel",
+   "lat": 19.3467516,
+   "lon": -99.1885071,
+   "genero": "Foro con música en vivo",
+   "auto": true
+  },
+  {
+   "nombre": "La Flor del Son",
+   "ciudad": "Ciudad de México",
+   "estado": "Distrito Federal",
+   "zona": "Roma Norte",
+   "lat": 19.4234954,
+   "lon": -99.1568435,
+   "genero": "Foro con música en vivo",
    "auto": true
   }
  ],
