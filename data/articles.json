@@ -1,6 +1,20 @@
 [
   {
     "opinion": false,
+    "tipo": "entrevista",
+    "titulo": "Karla Sofía Gascón confiesa venganza y amenazas en entrevista",
+    "artista": "Karla Sofía Gascón",
+    "intro": "Karla Sofía Gascón declaró en esRadio que «cagarme en la madre de todos los que hicieron cosas contra mí» y afirmó que «el conde de Montecristo comienza su venganza».",
+    "telegraph_url": "https://telegra.ph/Karla-Sofía-Gascón-confiesa-venganza-y-amenazas-en-entrevista-12-03",
+    "url": "https://enelensayomedia.com/notas/karla-sofia-gascon-confiesa-venganza-y-amenazas-en-entrevista-1203.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/karla-sofia-gascon-confiesa-venganza-y-amenazas-en-entrevista-1203.jpg",
+    "fecha": "2026-12-03T13:26:44.270933",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Chisme"
+  },
+  {
+    "opinion": false,
     "tipo": "reportaje",
     "titulo": "Ryan Gosling estrella en primer tráiler de 'Star Wars: Starfighter'",
     "artista": "Ryan Gosling",
@@ -5812,19 +5826,5 @@
     "fecha_original": "2026-11-22T16:55:54.179502",
     "ultima_actualizacion": "2026-11-24T10:58:21.855033",
     "actualizada": true
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Moisés Peñaloza no olvida el pleito con Yahir en La Casa de los Famosos México",
-    "artista": "Moisés Peñaloza y Yahir",
-    "intro": "Moisés Peñaloza reveló en una entrevista reciente que aún no olvida el conflicto con Yahir durante su participación en La Casa de los Famosos México.",
-    "telegraph_url": "https://telegra.ph/Moisés-Peñaloza-no-olvida-el-pleito-con-Yahir-en-La-Casa-de-los-Famosos-México-11-22",
-    "url": "https://enelensayomedia.com/notas/moises-penaloza-no-olvida-el-pleito-con-yahir-en-la-casa-de-los-famoso-1122.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/moises-penaloza-no-olvida-el-pleito-con-yahir-en-la-casa-de-los-famoso-1122.jpg",
-    "fecha": "2026-11-22T16:03:48.333492",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Reality"
   }
 ]
