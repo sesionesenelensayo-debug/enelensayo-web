@@ -1,6 +1,20 @@
 [
   {
     "opinion": false,
+    "tipo": "noticia",
+    "titulo": "Lucerito Mijares y Yuri cantan 'Ya te olvidé' en el Auditorio Nacional",
+    "artista": "Yuri",
+    "intro": "Lucerito Mijares y Yuri tocaron juntas la canción 'Ya te olvidé' en el Auditorio Nacional de la Ciudad de México.",
+    "telegraph_url": "https://telegra.ph/Lucerito-Mijares-y-Yuri-cantan-Ya-te-olvidé-en-el-Auditorio-Nacional-12-03",
+    "url": "https://enelensayomedia.com/notas/lucerito-mijares-y-yuri-cantan-ya-te-olvide-en-el-auditorio-nacional-1203.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/lucerito-mijares-y-yuri-cantan-ya-te-olvide-en-el-auditorio-nacional-1203.jpg",
+    "fecha": "2026-12-03T10:22:50.233175",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Música"
+  },
+  {
+    "opinion": false,
     "tipo": "reportaje",
     "titulo": "Yolanda Andrade anuncia que dejó su tratamiento contra la ELA",
     "artista": "Yolanda Andrade",
@@ -5355,20 +5369,6 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Agenda woke"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Eduin Caz apoya a Ballesteros y revela que Grupo Firme dejó corridos en presentaciones",
-    "artista": "Eduin Caz",
-    "intro": "Eduin Caz, vocalista de Grupo Firme, se pronunció sobre el arresto de Gabito Ballesteros y la suspensión de su concierto en Querétaro.",
-    "telegraph_url": "https://telegra.ph/Eduin-Caz-apoya-a-Ballesteros-y-revela-que-Grupo-Firme-dejó-corridos-en-presentaciones-11-23",
-    "url": "https://enelensayomedia.com/notas/eduin-caz-apoya-a-ballesteros-y-revela-que-grupo-firme-dejo-corridos-e-1123.html",
-    "imagen_url": "https://enelensayomedia.com/img/prensa/cara_059a7c015943.jpg",
-    "fecha": "2026-11-23T13:08:03.027908",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Música"
   },
   {
     "opinion": false,
