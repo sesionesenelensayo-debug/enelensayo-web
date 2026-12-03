@@ -2,6 +2,22 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Elm Sun lanza su disco 'Yin' con sonido estéreo y fuzz distorsionado",
+    "artista": "Elm Sun",
+    "intro": "Elm Sun, quinteto de Staten Island, Nueva York, forma su grupo desde 2022 y ya presenta su primer disco 'Yin'.",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/elm-sun-lanza-su-disco-yin-con-sonido-estereo-y-fuzz-distorsionado-1203.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/elm-sun-lanza-su-disco-yin-con-sonido-estereo-y-fuzz-distorsionado-1203.jpg",
+    "fecha": "2026-12-03T06:36:03.376009",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Música",
+    "escena_local": true,
+    "portada_parcial": true
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Muere Michael Caine a los 93 años, según reporte de En el Ensayo Media",
     "artista": "Michael Caine",
     "intro": "El video destaca su trayectoria de nueve décadas en el cine, con más de 130 películas, y su legado en la industria.",
@@ -5824,22 +5840,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "In memoriam"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Reencuentro emotivo de Brianda, Masad, Ximena y Janet tras el reality",
-    "artista": "La Casa de los Famosos México",
-    "intro": "Brianda, Masad Altamimi, Ximena Herrera y Janet García tuvieron un emotivo reencuentro tras La Casa de Los Famosos México…",
-    "telegraph_url": "https://telegra.ph/Reencuentro-emotivo-de-Brianda-Masad-Ximena-y-Janet-tras-el-reality-11-22",
-    "url": "https://enelensayomedia.com/notas/reencuentro-emotivo-de-brianda-masad-ximena-y-janet-tras-el-reality-1122.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/reencuentro-emotivo-de-brianda-masad-ximena-y-janet-tras-el-reality-1122.jpg",
-    "fecha": "2026-11-22T11:05:27.281009",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Reality",
-    "fecha_original": "2026-11-22T11:05:27.281009",
-    "ultima_actualizacion": "2026-11-24T16:23:54.307413",
-    "actualizada": true
   }
 ]
