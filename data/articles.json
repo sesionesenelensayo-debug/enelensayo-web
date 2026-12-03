@@ -1,6 +1,20 @@
 [
   {
     "opinion": false,
+    "tipo": "noticia",
+    "titulo": "Backstreet Boys anuncian conciertos en el Estadio GNP para 2027",
+    "artista": "Backstreet Boys",
+    "intro": "La agrupación estadounidense confirmó dos presentaciones exclusivas en la Ciudad de México como parte de su gira para 2027.",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/backstreet-boys-anuncian-conciertos-en-el-estadio-gnp-para-2027-1203.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/backstreet-boys-anuncian-conciertos-en-el-estadio-gnp-para-2027-1203.jpg",
+    "fecha": "2026-12-03T11:58:03.345390",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Conciertos"
+  },
+  {
+    "opinion": false,
     "tipo": "reportaje",
     "titulo": "OG suspenderá su división de Counter-Strike 2 por resultados decepcionantes",
     "artista": "OG Esports y CS2",
@@ -5814,19 +5828,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Luchas"
-  },
-  {
-    "opinion": true,
-    "tipo": "reportaje",
-    "titulo": "Man of Tomorrow: el DCU se ahonda en la oscuridad con un Superman caído",
-    "artista": "Man of Tomorrow",
-    "intro": "Las filtraciones de noviembre de 2026 revelan un Superman 'muy castigado' en Man of Tomorrow, una secuela que ya muestra los primeros signos de una narrativa desesperada por la gracia.",
-    "telegraph_url": "https://telegra.ph/Man-of-Tomorrow-el-DCU-se-ahonda-en-la-oscuridad-con-un-Superman-caído-11-22",
-    "url": "https://enelensayomedia.com/notas/man-of-tomorrow-el-dcu-se-ahonda-en-la-oscuridad-con-un-superman-caido-1122.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/man-of-tomorrow-el-dcu-se-ahonda-en-la-oscuridad-con-un-superman-caido-1122.jpg",
-    "fecha": "2026-11-22T12:48:47.816377",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Marvel y DCU"
   }
 ]
