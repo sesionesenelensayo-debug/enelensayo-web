@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Laurita Fernández desmiente separación de Matías Busquet por infidelidad",
+    "artista": "Laurita Fernández",
+    "intro": "Laurita Fernández desmintió categóricamente los rumores de separación de Matías Busquet por una supuesta infidelidad.",
+    "telegraph_url": "https://telegra.ph/Laurita-Fernández-desmiente-separación-de-Matías-Busquet-por-infidelidad-12-03",
+    "url": "https://enelensayomedia.com/notas/laurita-fernandez-desmiente-separacion-de-matias-busquet-por-infidelid-1203.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/laurita-fernandez-desmiente-separacion-de-matias-busquet-por-infidelid-1203.jpg",
+    "fecha": "2026-12-03T09:40:28.419882",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Chisme"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Aitana destaca entre las artistas más escuchadas de Spotify Wrapped 2026",
     "artista": "Aitana",
     "intro": "El 2 de diciembre de 2026 se publicaron los datos oficiales de Spotify Wrapped 2026 para España y el mundo.",
@@ -5816,22 +5830,5 @@
     "nota_dia": true,
     "ultima_hora": true,
     "categoria": "Reportaje"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Los Juegos del Hambre supera taquilla a La Odisea de Nolan en preestrenos",
-    "artista": "Los Juegos del Hambre",
-    "intro": "La nueva película de Los Juegos del Hambre, 'Amanecer en la cosecha', lideró la taquilla con 56 millones de dólares en su estreno en EE. UU.",
-    "telegraph_url": "https://telegra.ph/Los-Juegos-del-Hambre-supera-taquilla-a-La-Odisea-de-Nolan-en-preestrenos-11-22",
-    "url": "https://enelensayomedia.com/notas/los-juegos-del-hambre-supera-taquilla-a-la-odisea-de-nolan-en-preestre-1122.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/los-juegos-del-hambre-supera-taquilla-a-la-odisea-de-nolan-en-preestre-1122.jpg",
-    "fecha": "2026-11-22T12:38:29.557358",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Cine",
-    "fecha_original": "2026-11-22T09:44:33.534994",
-    "ultima_actualizacion": "2026-11-25T10:12:24.549648",
-    "actualizada": true
   }
 ]
