@@ -1,6 +1,21 @@
 [
   {
     "opinion": false,
+    "tipo": "reportaje",
+    "titulo": "Arleth Terán, actriz de telenovelas, cumple 50 años de vida el 3 de diciembre",
+    "artista": "Arleth Terán",
+    "intro": "El 3 de diciembre de 2026, Arleth Terán completa 50 años de vida. La actriz mexicana, reconocida por sus papeles de villanas en telenovelas…",
+    "telegraph_url": "https://telegra.ph/Arleth-Terán-actriz-de-telenovelas-cumple-50-años-de-vida-el-3-de-diciembre-12-03",
+    "url": "https://enelensayomedia.com/notas/arleth-teran-actriz-de-telenovelas-cumple-50-anos-de-vida-el-3-de-dici-1203.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/arleth-teran-actriz-de-telenovelas-cumple-50-anos-de-vida-el-3-de-dici-1203.jpg",
+    "fecha": "2026-12-03T12:31:37.624084",
+    "author": "Oliver Ken",
+    "views": 0,
+    "nota_dia": true,
+    "categoria": "Reportaje"
+  },
+  {
+    "opinion": false,
     "tipo": "noticia",
     "titulo": "Backstreet Boys anuncian conciertos en el Estadio GNP para 2027",
     "artista": "Backstreet Boys",
@@ -5814,19 +5829,5 @@
     "fecha_original": "2026-11-22T14:15:01.127722",
     "ultima_actualizacion": "2026-11-22T14:15:06.113743",
     "actualizada": true
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Los Perros del Mal retoman el Campeonato Mundial de Tríos en AAA",
-    "artista": "Perros del Mal, Grande Americano, Rey Fénix y La Parka",
-    "intro": "En el evento estelar de AAA emitido en FOX el 21 de noviembre de 2026, Los Perros del Mal (Daga, Ángel y Berto) retuvieron el Campeonato Mundial de Tríos de AAA ante El Grande Americano…",
-    "telegraph_url": "https://telegra.ph/Los-Perros-del-Mal-retoman-el-Campeonato-Mundial-de-Tríos-en-AAA-11-22",
-    "url": "https://enelensayomedia.com/notas/los-perros-del-mal-retoman-el-campeonato-mundial-de-trios-en-aaa-1122.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/los-perros-del-mal-retoman-el-campeonato-mundial-de-trios-en-aaa-1122.jpg",
-    "fecha": "2026-11-22T13:45:25.820556",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Luchas"
   }
 ]
