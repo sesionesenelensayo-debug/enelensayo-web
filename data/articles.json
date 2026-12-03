@@ -2,6 +2,23 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "El descubrimiento de Tutankamón y la leyenda de la maldición",
+    "artista": "la maldición de la tumba de Tutankamón",
+    "intro": "La historia de la famosa tumba del faraón y cómo surgió la conmemoración de una maldición.",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/el-descubrimiento-de-tutankamon-y-la-leyenda-de-la-maldicion-1202.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/el-descubrimiento-de-tutankamon-y-la-leyenda-de-la-maldicion-1202.jpg",
+    "fecha": "2026-12-02T20:34:49.725379",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Historias de terror",
+    "fecha_original": "2026-12-02T08:38:27.786339",
+    "ultima_actualizacion": "2026-12-02T20:34:49.725379",
+    "actualizada": true
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Mbappé defiende a Ester Expósito de ataques misóginos de influencer",
     "artista": "Ester Expósito",
     "intro": "El 1 de diciembre de 2026, Kylian Mbappé respondió en X a las críticas misóginas del streamer El Xokas contra su novia, Ester Expósito.",
@@ -302,20 +319,6 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Conciertos"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "El descubrimiento de Tutankamón y la leyenda de la maldición",
-    "artista": "la maldición de la tumba de Tutankamón",
-    "intro": "La historia de la famosa tumba del faraón y cómo surgió la conmemoración de una maldición.",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/el-descubrimiento-de-tutankamon-y-la-leyenda-de-la-maldicion-1202.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/el-descubrimiento-de-tutankamon-y-la-leyenda-de-la-maldicion-1202.jpg",
-    "fecha": "2026-12-02T08:38:27.786339",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Historias de terror"
   },
   {
     "opinion": false,
