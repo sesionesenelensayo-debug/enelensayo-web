@@ -1,6 +1,20 @@
 [
   {
     "opinion": false,
+    "tipo": "reportaje",
+    "titulo": "OG suspenderá su división de Counter-Strike 2 por resultados decepcionantes",
+    "artista": "OG Esports y CS2",
+    "intro": "La organización rescinde contratos y pausa operaciones en CS2 tras fallar en clasificatorias y recortes económicos.",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/og-suspendera-su-division-de-counter-strike-2-por-resultados-decepcion-1203.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/og-suspendera-su-division-de-counter-strike-2-por-resultados-decepcion-1203.jpg",
+    "fecha": "2026-12-03T10:44:24.893179",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Esports"
+  },
+  {
+    "opinion": false,
     "tipo": "noticia",
     "titulo": "Lucerito Mijares y Yuri cantan 'Ya te olvidé' en el Auditorio Nacional",
     "artista": "Yuri",
@@ -5814,19 +5828,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Marvel y DCU"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Nominados de La Mansión VIP 2: ¿quién se eliminó el 22 de noviembre?",
-    "artista": "La Mansión VIP 2",
-    "intro": "La segunda gala de expulsión de La Mansión VIP 2 se transmite este domingo 22 de noviembre.",
-    "telegraph_url": "https://telegra.ph/Nominados-de-La-Mansión-VIP-2-quién-se-eliminó-el-22-de-noviembre-11-22",
-    "url": "https://enelensayomedia.com/notas/nominados-de-la-mansion-vip-2-quien-se-elimino-el-22-de-noviembre-1122.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/nominados-de-la-mansion-vip-2-quien-se-elimino-el-22-de-noviembre-1122.jpg",
-    "fecha": "2026-11-22T12:47:27.257659",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Reality"
   }
 ]
