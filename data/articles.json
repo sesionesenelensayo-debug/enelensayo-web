@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Aokigahara: El 'mar de árboles' entre la historia, el miedo y la tragedia",
+    "artista": "el bosque Aokigahara y sus leyendas",
+    "intro": "Un bosque volcánico cercano a Fuji, famoso por suicidios y leyendas sin resolver.",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/aokigahara-el-mar-de-arboles-entre-la-historia-el-miedo-y-la-tragedia-1203.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/aokigahara-el-mar-de-arboles-entre-la-historia-el-miedo-y-la-tragedia-1203.jpg",
+    "fecha": "2026-12-03T15:34:55.303987",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Historias de terror"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "CMLL ofrece cartelera de cinco combates en la Arena Coliseo este jueves",
     "artista": "CMLL",
     "intro": "CMLL presenta una cartelera de cinco combates en la Arena Coliseo este jueves 3 de diciembre a las 19:00 horas.",
@@ -5809,19 +5823,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Reportaje"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Netflix y sindicato pactan pagos en Alemania pero la IA sigue en disputa",
-    "artista": "Netflix y doblaje alemán",
-    "intro": "Netflix y el sindicato de actores BFFS alcanzaron un nuevo acuerdo de regulación de pago para producciones dobladas al alemán, tras reportes dados a conocer el 16 de noviembre de 2026.",
-    "telegraph_url": "https://telegra.ph/Netflix-y-sindicato-pactan-pagos-en-Alemania-pero-la-IA-sigue-en-disputa-11-22",
-    "url": "https://enelensayomedia.com/notas/netflix-y-sindicato-pactan-pagos-en-alemania-pero-la-ia-sigue-en-dispu-1122.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/netflix-y-sindicato-pactan-pagos-en-alemania-pero-la-ia-sigue-en-dispu-1122.jpg",
-    "fecha": "2026-11-22T17:52:03.424443",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Doblaje"
   }
 ]
