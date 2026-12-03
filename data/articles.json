@@ -1,6 +1,20 @@
 [
   {
     "opinion": false,
+    "tipo": "reportaje",
+    "titulo": "Emmanuel presenta 'Emmanuel Sinfónico' en Auditorio Nacional este jueves",
+    "artista": "Emmanuel",
+    "intro": "Este jueves 3 de diciembre de 2026, Emmanuel lleva a cabo su concierto 'Emmanuel Sinfónico' en el Auditorio Nacional de la Ciudad de México…",
+    "telegraph_url": "https://telegra.ph/Emmanuel-presenta-Emmanuel-Sinfónico-en-Auditorio-Nacional-este-jueves-12-03",
+    "url": "https://enelensayomedia.com/notas/emmanuel-presenta-emmanuel-sinfonico-en-auditorio-nacional-este-jueves-1203.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/emmanuel-presenta-emmanuel-sinfonico-en-auditorio-nacional-este-jueves-1203.jpg",
+    "fecha": "2026-12-03T13:32:52.497726",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reportaje"
+  },
+  {
+    "opinion": false,
     "tipo": "entrevista",
     "titulo": "Karla Sofía Gascón confiesa venganza y amenazas en entrevista",
     "artista": "Karla Sofía Gascón",
@@ -5809,22 +5823,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Luchas"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Rumor: Hayley Atwell dice que el tráiler de ‘Avengers: Doomsday’ saldrá el lunes 23",
-    "artista": "Avengers: Doomsday",
-    "intro": "La actriz Hayley Atwell, conocida por su papel de Peggy Carter, dejó entrever que un nuevo tráiler de \"Avengers: Doomsday\" podría publicarse este lunes 23 de noviembre.",
-    "telegraph_url": "https://telegra.ph/Rumor-Hayley-Atwell-dice-que-el-tráiler-de-Avengers-Doomsday-saldrá-el-lunes-23-11-22",
-    "url": "https://enelensayomedia.com/notas/rumor-hayley-atwell-dice-que-el-trailer-de-avengers-doomsday-saldra-el-1122.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/rumor-hayley-atwell-dice-que-el-trailer-de-avengers-doomsday-saldra-el-1122.jpg",
-    "fecha": "2026-11-22T16:55:54.179502",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Marvel y DCU",
-    "fecha_original": "2026-11-22T16:55:54.179502",
-    "ultima_actualizacion": "2026-11-24T10:58:21.855033",
-    "actualizada": true
   }
 ]
