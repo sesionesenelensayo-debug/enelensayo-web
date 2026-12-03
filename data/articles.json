@@ -2,6 +2,21 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Muere Michael Caine a los 93 años, según reporte de En el Ensayo Media",
+    "artista": "Michael Caine",
+    "intro": "El video destaca su trayectoria de nueve décadas en el cine, con más de 130 películas, y su legado en la industria.",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/muere-michael-caine-a-los-93-anos-segun-reporte-de-en-el-ensayo-media-1202.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/muere-michael-caine-a-los-93-anos-segun-reporte-de-en-el-ensayo-media-1202.jpg",
+    "fecha": "2026-12-02T22:19:33.702683",
+    "author": "Oliver Ken",
+    "views": 0,
+    "archivo": true,
+    "categoria": "Cine"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "El descubrimiento de Tutankamón y la leyenda de la maldición",
     "artista": "la maldición de la tumba de Tutankamón",
     "intro": "La historia de la famosa tumba del faraón y cómo surgió la conmemoración de una maldición.",
@@ -5826,19 +5841,5 @@
     "fecha_original": "2026-11-22T11:05:27.281009",
     "ultima_actualizacion": "2026-11-24T16:23:54.307413",
     "actualizada": true
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Marvel señala a Steve Rogers, Thor, Hulk y Sue Storm por Doctor Doom en 'Doomsday'",
-    "artista": "Doctor Doom",
-    "intro": "El 19 de noviembre de 2026, Marvel Studios para Latinoamérica publicó un tuit que identificó a Steve Rogers, Thor…",
-    "telegraph_url": "https://telegra.ph/Marvel-señala-a-Steve-Rogers-Thor-Hulk-y-Sue-Storm-por-Doctor-Doom-en-Doomsday-11-22",
-    "url": "https://enelensayomedia.com/notas/marvel-senala-a-steve-rogers-thor-hulk-y-sue-storm-por-doctor-doom-en-1122.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/marvel-senala-a-steve-rogers-thor-hulk-y-sue-storm-por-doctor-doom-en-1122.jpg",
-    "fecha": "2026-11-22T10:17:17.193381",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Marvel y DCU"
   }
 ]
