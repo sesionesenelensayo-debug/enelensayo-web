@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Muere Alfredo Ordaz",
+    "artista": "Gomita, Alfredo Ordaz y familia",
+    "intro": "Alfredo Ordaz Barajas, padre de la influencer Araceli Ordaz 'Gomita', murió la madrugada del 2 de diciembre de 2026. Su muerte ocurrió en su domicilio en la alcaldía Coyoacán, Ciudad de México.",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/muere-alfredo-ordaz-1203.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/muere-alfredo-ordaz-1203.jpg",
+    "fecha": "2026-12-03T09:07:06.137435",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Chisme"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "David Bisbal en Auditorio Nacional",
     "artista": "David Bisbal",
     "intro": "David Bisbal se presentará en el Auditorio Nacional de la Ciudad de México el viernes 4 de diciembre a las 20:30 h. Los precios de los boletos varían desde $500 hasta $3,000.",
@@ -5823,20 +5837,5 @@
     "fecha_original": "2026-11-22T09:44:33.534994",
     "ultima_actualizacion": "2026-11-25T10:12:24.549648",
     "actualizada": true
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Michael Hutchens: la trágica muerte de un ídolo",
-    "artista": "Michael Hutchence",
-    "intro": "En el video publicado por el canal En el Ensayo Media se narra la muerte del cantante australiano Michael Hutchens, cofundador de la banda INXS, quien falleció en 1997 en Sydney a los 37 años.",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/michael-hutchens-la-tragica-muerte-de-un-idolo-1122.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/michael-hutchens-la-tragica-muerte-de-un-idolo-1122.jpg",
-    "fecha": "2026-11-22T12:12:52.127011",
-    "author": "Oliver Ken",
-    "views": 0,
-    "archivo": true,
-    "categoria": "Biografía"
   }
 ]
