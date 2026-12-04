@@ -1,6 +1,20 @@
 [
   {
     "opinion": false,
+    "tipo": "reportaje",
+    "titulo": "Profesor X y Doctor Doom se enfrentan en Avengers Doomsday, revela CCXP Brasil",
+    "artista": "Avengers Doomsday",
+    "intro": "En la CCXP de Brasil, el 3 de diciembre de 2026, se proyectaron cinco minutos de Avengers: Doomsday que mostraron a Profesor X enfrentándose a Doctor Doom, quien anula sus poderes.",
+    "telegraph_url": "https://telegra.ph/Profesor-X-y-Doctor-Doom-se-enfrentan-en-Avengers-Doomsday-revela-CCXP-Brasil-12-04",
+    "url": "https://enelensayomedia.com/notas/profesor-x-y-doctor-doom-se-enfrentan-en-avengers-doomsday-revela-ccxp-1204.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/profesor-x-y-doctor-doom-se-enfrentan-en-avengers-doomsday-revela-ccxp-1204.jpg",
+    "fecha": "2026-12-04T10:46:08.305439",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Videojuegos"
+  },
+  {
+    "opinion": false,
     "tipo": "noticia",
     "titulo": "Backstreet Boys anuncian conciertos en el Estadio GNP para 2027",
     "artista": "Backstreet Boys",
@@ -5816,19 +5830,5 @@
     "views": 0,
     "archivo": true,
     "categoria": "Chisme"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Hailee Steinfeld confirma su regreso como Kate Bishop en Avengers: Doomsday",
-    "artista": "Hailee Steinfeld",
-    "intro": "Hailee Steinfeld anunció su regreso al Universo Cinematográfico Marvel como Kate Bishop en la próxima película Avengers: Doomsday.",
-    "telegraph_url": "https://telegra.ph/Hailee-Steinfeld-confirma-su-regreso-como-Kate-Bishop-en-Avengers-Doomsday-11-23",
-    "url": "https://enelensayomedia.com/notas/hailee-steinfeld-confirma-su-regreso-como-kate-bishop-en-avengers-doom-1123.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/hailee-steinfeld-confirma-su-regreso-como-kate-bishop-en-avengers-doom-1123.jpg",
-    "fecha": "2026-11-23T14:53:51.982927",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Marvel y DCU"
   }
 ]
