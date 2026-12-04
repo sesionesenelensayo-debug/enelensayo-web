@@ -3,121 +3,121 @@
   {
    "n": 1,
    "nombre": "Bruno Mars",
-   "valor": 122206285,
+   "valor": 122332011,
    "url": "https://open.spotify.com/artist/0du5cEVh5yTK9QJze8zA0C"
   },
   {
    "n": 2,
    "nombre": "Justin Bieber",
-   "valor": 117961890,
+   "valor": 118610035,
    "url": "https://open.spotify.com/artist/1uNFoZAHBGtllmzznpCI3s"
   },
   {
    "n": 3,
    "nombre": "The Weeknd",
-   "valor": 117045490,
+   "valor": 117342446,
    "url": "https://open.spotify.com/artist/1Xyo4u8uXC1ZmMpatF05PJ"
   },
   {
    "n": 4,
    "nombre": "Rihanna",
-   "valor": 114160300,
+   "valor": 114253209,
    "url": "https://open.spotify.com/artist/5pKCCKE2ajJHZ9KAiaK11H"
   },
   {
    "n": 5,
    "nombre": "Ariana Grande",
-   "valor": 105146071,
+   "valor": 106199659,
    "url": "https://open.spotify.com/artist/66CXWjxzNUsdJxJ2JdwvnR"
   },
   {
    "n": 6,
    "nombre": "Taylor Swift",
-   "valor": 95963246,
+   "valor": 96283890,
    "url": "https://open.spotify.com/artist/06HL4z0CvFAxyc27GXpf02"
   },
   {
    "n": 7,
    "nombre": "Lady Gaga",
-   "valor": 95196649,
+   "valor": 95086852,
    "url": "https://open.spotify.com/artist/1HY2Jd0NmPuamShAr6KMms"
   },
   {
    "n": 8,
    "nombre": "Drake",
-   "valor": 94124622,
+   "valor": 94392253,
    "url": "https://open.spotify.com/artist/3TVXtAsR1Inumwj472S9r4"
   },
   {
    "n": 9,
    "nombre": "Coldplay",
-   "valor": 90534752,
+   "valor": 90452545,
    "url": "https://open.spotify.com/artist/4gzpq5DPGxSnKTe4SA8HAU"
   },
   {
    "n": 10,
    "nombre": "Bad Bunny",
-   "valor": 89563805,
+   "valor": 89915031,
    "url": "https://open.spotify.com/artist/4q3ewBCX7sLwd24euuV69X"
   },
   {
    "n": 11,
    "nombre": "Ed Sheeran",
-   "valor": 86582256,
+   "valor": 86861356,
    "url": "https://open.spotify.com/artist/6eUKZXaKkcviH0Ku9w2n3V"
   },
   {
    "n": 12,
    "nombre": "Katy Perry",
-   "valor": 84703441,
+   "valor": 84792415,
    "url": "https://open.spotify.com/artist/6jJ0s89eD6GaHleKKya26X"
   },
   {
    "n": 13,
    "nombre": "Shakira",
-   "valor": 81132058,
+   "valor": 81109396,
    "url": "https://open.spotify.com/artist/0EmeFodog0BfCgMzAIvKQp"
   },
   {
    "n": 14,
    "nombre": "Sia",
-   "valor": 79737056,
+   "valor": 80229955,
    "url": "https://open.spotify.com/artist/5WUlDfRSoLAfcVSX1WnrxN"
   },
   {
    "n": 15,
-   "nombre": "Michael Jackson",
-   "valor": 79383647,
-   "url": "https://open.spotify.com/artist/3fMbdgg4jU18AjLCKBhRSm"
+   "nombre": "SZA",
+   "valor": 79653585,
+   "url": "https://open.spotify.com/artist/7tYKF4w9nC0nq9CsPZTHyP"
   },
   {
    "n": 16,
-   "nombre": "SZA",
-   "valor": 79067579,
-   "url": "https://open.spotify.com/artist/7tYKF4w9nC0nq9CsPZTHyP"
+   "nombre": "Michael Jackson",
+   "valor": 79252681,
+   "url": "https://open.spotify.com/artist/3fMbdgg4jU18AjLCKBhRSm"
   },
   {
    "n": 17,
    "nombre": "David Guetta",
-   "valor": 78600456,
+   "valor": 78587341,
    "url": "https://open.spotify.com/artist/1Cs0zKBU1kc0i8ypK3B9ai"
   },
   {
    "n": 18,
    "nombre": "Billie Eilish",
-   "valor": 77104642,
+   "valor": 77287912,
    "url": "https://open.spotify.com/artist/6qqNVTkY8uBg9cP3Jd7DAH"
   },
   {
    "n": 19,
    "nombre": "Maroon 5",
-   "valor": 76623823,
+   "valor": 76805817,
    "url": "https://open.spotify.com/artist/04gDigrS5kc9YWfZHwBETP"
   },
   {
    "n": 20,
    "nombre": "Olivia Rodrigo",
-   "valor": 74855637,
+   "valor": 75127788,
    "url": "https://open.spotify.com/artist/1McMsnEElThX1knmY4oliG"
   }
  ],
@@ -244,5 +244,5 @@
   }
  ],
  "fuente": "Spotify vía kworb.net",
- "actualizado": "2026-12-03 17:24"
+ "actualizado": "2026-12-03 19:43"
 }
