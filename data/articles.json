@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Fuerza Regida y Anuel AA encabezan la agenda musical de la semana",
+    "artista": "Discos de la semana",
+    "intro": "Esta semana la escena latina y urbana se renueva con seis lanzamientos que abarcan desde el regional mexicano hasta el pop experimental.",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/fuerza-regida-y-anuel-aa-encabezan-la-agenda-musical-de-la-semana-1204.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/fuerza-regida-y-anuel-aa-encabezan-la-agenda-musical-de-la-semana-1204.jpg",
+    "fecha": "2026-12-04T13:25:21.434572",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reportaje"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Álex de la Iglesia cumple 61 años",
     "artista": "Álex de la Iglesia",
     "intro": "Hoy, viernes 4 de diciembre de 2026, se cumple el 61.º aniversario del nacimiento de Álex de la Iglesia, una de las figuras más influyentes del cine español contemporáneo.",
@@ -3617,20 +3631,6 @@
   },
   {
     "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Anuel AA y Ed Maverick lanzan discos en esta semana de noviembre",
-    "artista": "Discos de la semana",
-    "intro": "Esta semana el mapa de la música latina y el rock reciben nuevos lanzamientos que no pasan desapercibidos.",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/anuel-aa-y-ed-maverick-lanzan-discos-en-esta-semana-de-noviembre-1127.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/anuel-aa-y-ed-maverick-lanzan-discos-en-esta-semana-de-noviembre-1127.jpg",
-    "fecha": "2026-11-27T13:19:27.120420",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Reportaje"
-  },
-  {
-    "opinion": false,
     "tipo": "noticia",
     "titulo": "WB Games anuncia descuentos de hasta 90% en su campaña de Black Friday",
     "artista": "WB Games",
@@ -5811,23 +5811,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Videojuegos"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Miley Cyrus cumple 34 años y se casa con Maxx Morando en California",
-    "artista": "Miley Cyrus",
-    "intro": "Miley Cyrus celebra hoy sus 34 años mientras se prepara para un matrimonio secreto con el baterista Maxx Morando, según informó TMZ el 19 de noviembre.",
-    "telegraph_url": "https://telegra.ph/Miley-Cyrus-cumple-34-años-y-se-casa-con-Maxx-Morando-en-California-11-23",
-    "url": "https://enelensayomedia.com/notas/miley-cyrus-cumple-34-anos-y-se-casa-con-maxx-morando-en-california-1123.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/miley-cyrus-cumple-34-anos-y-se-casa-con-maxx-morando-en-california-1123.jpg",
-    "fecha": "2026-11-24T07:12:54.982180",
-    "author": "Oliver Ken",
-    "views": 0,
-    "nota_dia": true,
-    "categoria": "Chisme",
-    "fecha_original": "2026-11-23T12:03:26.231942",
-    "ultima_actualizacion": "2026-11-24T07:12:54.982180",
-    "actualizada": true
   }
 ]
