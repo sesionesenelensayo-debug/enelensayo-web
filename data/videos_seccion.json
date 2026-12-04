@@ -1,4 +1,22 @@
 {
+ "Cine": {
+  "shorts": [
+   {
+    "id": "P8TKRBpiwEI",
+    "titulo": "Muere Michael Caine a los 93 años, según reporte de En el Ensayo Media",
+    "fecha": "2026-12-02",
+    "nota": "https://enelensayomedia.com/notas/muere-michael-caine-a-los-93-anos-segun-reporte-de-en-el-ensayo-media-1202.html"
+   }
+  ],
+  "longs": [
+   {
+    "id": "M4e9Vl10jZM",
+    "titulo": "La trayectoria y vida de Michael Caine",
+    "fecha": "2026-12-03",
+    "nota": "https://enelensayomedia.com/notas/la-trayectoria-y-vida-de-michael-caine-1203.html"
+   }
+  ]
+ },
  "Biografía": {
   "shorts": [
    {
@@ -69,17 +87,6 @@
     "nota": "https://enelensayomedia.com/notas/las-comadres-de-las-lavanderas-el-chisme-que-dividio-a-carla-panini-y-1203.html"
    }
   ]
- },
- "Cine": {
-  "shorts": [
-   {
-    "id": "P8TKRBpiwEI",
-    "titulo": "Muere Michael Caine a los 93 años, según reporte de En el Ensayo Media",
-    "fecha": "2026-12-02",
-    "nota": "https://enelensayomedia.com/notas/muere-michael-caine-a-los-93-anos-segun-reporte-de-en-el-ensayo-media-1202.html"
-   }
-  ],
-  "longs": []
  },
  "Datos curiosos": {
   "shorts": [
