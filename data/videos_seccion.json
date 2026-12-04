@@ -1,26 +1,27 @@
 {
- "Reportaje": {
+ "Chisme": {
   "shorts": [
    {
-    "id": "N9zQcAScvvo",
-    "titulo": "Las Lavanderas: el origen del chisme que sacudió a Monterrey",
-    "fecha": "2026-12-03",
-    "nota": "https://enelensayomedia.com/notas/las-lavanderas-el-origen-del-chisme-que-sacudio-a-monterrey-1203.html"
-   },
-   {
-    "id": "FDNA5_OusJQ",
-    "titulo": "Tina Turner nació el 26 de noviembre de 1939, cumpliría 87 años hoy",
-    "fecha": "2026-11-26",
-    "nota": "https://enelensayomedia.com/notas/tina-turner-nacio-el-26-de-noviembre-de-1939-cumpliria-87-anos-hoy-1126.html"
-   },
-   {
-    "id": "l4D0bQCPpLc",
-    "titulo": "Inés Gómez Mont liberada tras fianza migratoria en Florida",
+    "id": "uxXgVBWveTs",
+    "titulo": "Miley Cyrus cumple 34 años y se casa con Maxx Morando en California",
     "fecha": "2026-11-24",
-    "nota": "https://enelensayomedia.com/notas/ines-gomez-mont-liberada-tras-fianza-migratoria-en-florida-1124.html"
+    "nota": "https://enelensayomedia.com/notas/miley-cyrus-cumple-34-anos-y-se-casa-con-maxx-morando-en-california-1123.html"
+   },
+   {
+    "id": "MZOvuGriAcg",
+    "titulo": "Bud Light y Jaguar pagan por asociarse con la agenda 'woke'",
+    "fecha": "2026-11-23",
+    "nota": "https://enelensayomedia.com/notas/bud-light-y-jaguar-pagan-por-asociarse-con-la-agenda-woke-1123.html"
    }
   ],
-  "longs": []
+  "longs": [
+   {
+    "id": "N9zQcAScvvo",
+    "titulo": "Las comadres de las lavanderas: el chisme que dividió a Carla Panini y Carla Luna",
+    "fecha": "2026-12-03",
+    "nota": "https://enelensayomedia.com/notas/las-comadres-de-las-lavanderas-el-chisme-que-dividio-a-carla-panini-y-1203.html"
+   }
+  ]
  },
  "Cine": {
   "shorts": [
@@ -124,19 +125,19 @@
    }
   ]
  },
- "Chisme": {
+ "Reportaje": {
   "shorts": [
    {
-    "id": "uxXgVBWveTs",
-    "titulo": "Miley Cyrus cumple 34 años y se casa con Maxx Morando en California",
-    "fecha": "2026-11-24",
-    "nota": "https://enelensayomedia.com/notas/miley-cyrus-cumple-34-anos-y-se-casa-con-maxx-morando-en-california-1123.html"
+    "id": "FDNA5_OusJQ",
+    "titulo": "Tina Turner nació el 26 de noviembre de 1939, cumpliría 87 años hoy",
+    "fecha": "2026-11-26",
+    "nota": "https://enelensayomedia.com/notas/tina-turner-nacio-el-26-de-noviembre-de-1939-cumpliria-87-anos-hoy-1126.html"
    },
    {
-    "id": "MZOvuGriAcg",
-    "titulo": "Bud Light y Jaguar pagan por asociarse con la agenda 'woke'",
-    "fecha": "2026-11-23",
-    "nota": "https://enelensayomedia.com/notas/bud-light-y-jaguar-pagan-por-asociarse-con-la-agenda-woke-1123.html"
+    "id": "l4D0bQCPpLc",
+    "titulo": "Inés Gómez Mont liberada tras fianza migratoria en Florida",
+    "fecha": "2026-11-24",
+    "nota": "https://enelensayomedia.com/notas/ines-gomez-mont-liberada-tras-fianza-migratoria-en-florida-1124.html"
    }
   ],
   "longs": []
