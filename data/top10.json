@@ -1,7 +1,7 @@
 {
- "semana": "2026-W48",
- "rango": "Del 20 al 26 de noviembre",
- "url_nota": "https://enelensayomedia.com/notas/top-10-semanal-lo-mas-escuchado-en-mexico-y-en-el-mundo-27-de-noviembr-1127.html",
+ "semana": "2026-W49",
+ "rango": "Del 27 de noviembre al 3 de diciembre",
+ "url_nota": "https://enelensayomedia.com/notas/top-10-semanal-lo-mas-escuchado-en-mexico-y-en-el-mundo-4-de-diciembre-1204.html",
  "mx": [
   {
    "pos": 1,
@@ -9,207 +9,207 @@
    "artista": "Fuerza Regida",
    "cancion": "Suzuki (from GTAVI: The Album)",
    "extra": "Grand Theft Auto VI",
-   "semanas": 6,
+   "semanas": 7,
    "pico": 1,
-   "streams": "10,203,947"
+   "streams": "11,185,237"
   },
   {
    "pos": 2,
-   "mov": "+1",
+   "mov": "=",
    "artista": "Neton Vega",
    "cancion": "Olimpo",
    "extra": "Fuerza Regida",
-   "semanas": 4,
+   "semanas": 5,
    "pico": 2,
-   "streams": "8,604,666"
+   "streams": "9,414,299"
   },
   {
    "pos": 3,
-   "mov": "-1",
+   "mov": "=",
    "artista": "KAROL G",
    "cancion": "BbY WOW",
    "extra": "Judeline, rusowsky",
-   "semanas": 15,
+   "semanas": 16,
    "pico": 1,
-   "streams": "8,159,337"
+   "streams": "7,280,886"
   },
   {
    "pos": 4,
-   "mov": "+1",
+   "mov": "=",
    "artista": "Natanael Cano",
    "cancion": "OLIVIA LA FLAKA",
    "extra": "Tito Double P, Victor Mendivil, Ovi",
-   "semanas": 8,
+   "semanas": 9,
    "pico": 2,
-   "streams": "6,155,130"
+   "streams": "5,804,731"
   },
   {
    "pos": 5,
-   "mov": "-1",
+   "mov": "=",
    "artista": "Neton Vega",
    "cancion": "RIKI",
    "extra": "",
-   "semanas": 15,
+   "semanas": 16,
    "pico": 1,
-   "streams": "5,931,903"
+   "streams": "5,723,400"
   },
   {
    "pos": 6,
-   "mov": "+1",
+   "mov": "=",
    "artista": "Omar Camacho",
    "cancion": "King of Watches",
    "extra": "",
-   "semanas": 24,
+   "semanas": 25,
    "pico": 6,
-   "streams": "5,483,353"
+   "streams": "5,290,276"
   },
   {
    "pos": 7,
-   "mov": "-1",
+   "mov": "=",
    "artista": "Neton Vega",
    "cancion": "Nalguita y Teta",
    "extra": "",
-   "semanas": 34,
+   "semanas": 35,
    "pico": 1,
-   "streams": "5,242,953"
+   "streams": "5,112,693"
   },
   {
    "pos": 8,
-   "mov": "+2",
+   "mov": "=",
    "artista": "LOS DOS DE TAMAULIPAS",
    "cancion": "Ayúdame",
    "extra": "",
-   "semanas": 34,
+   "semanas": 35,
    "pico": 2,
-   "streams": "4,896,524"
+   "streams": "4,698,839"
   },
   {
    "pos": 9,
-   "mov": "=",
-   "artista": "Neton Vega",
-   "cancion": "Pvta Luna",
-   "extra": "",
-   "semanas": 60,
-   "pico": 1,
-   "streams": "4,582,900"
+   "mov": "+2",
+   "artista": "Junior H",
+   "cancion": "DEMENCIA",
+   "extra": "Gael Valenzuela",
+   "semanas": 41,
+   "pico": 4,
+   "streams": "4,441,322"
   },
   {
    "pos": 10,
-   "mov": "-2",
-   "artista": "Victor Mendivil",
-   "cancion": "Cansada",
-   "extra": "Victoria Mendivil",
-   "semanas": 4,
-   "pico": 5,
-   "streams": "4,578,427"
+   "mov": "-1",
+   "artista": "Neton Vega",
+   "cancion": "Pvta Luna",
+   "extra": "",
+   "semanas": 61,
+   "pico": 1,
+   "streams": "4,349,691"
   }
  ],
  "int": [
   {
    "pos": 1,
-   "mov": "=",
-   "artista": "KAROL G",
-   "cancion": "BbY WOW",
-   "extra": "Judeline, rusowsky",
-   "semanas": 14,
+   "mov": "+17",
+   "artista": "Justice",
+   "cancion": "Flower In A Hurricane",
+   "extra": "Tame Impala, SZA, Grand Theft Auto VI, King Gizzard & The Lizard Wizard",
+   "semanas": 4,
    "pico": 1,
-   "streams": "31,661,649"
+   "streams": "33,742,904"
   },
   {
    "pos": 2,
-   "mov": "+1",
+   "mov": "=",
    "artista": "Ashe",
    "cancion": "Stop The Wedding!",
    "extra": "",
-   "semanas": 10,
+   "semanas": 11,
    "pico": 2,
-   "streams": "30,901,084"
+   "streams": "31,259,117"
   },
   {
    "pos": 3,
+   "mov": "-2",
+   "artista": "KAROL G",
+   "cancion": "BbY WOW",
+   "extra": "Judeline, rusowsky",
+   "semanas": 15,
+   "pico": 1,
+   "streams": "29,890,344"
+  },
+  {
+   "pos": 4,
    "mov": "-1",
    "artista": "Tate McRae",
    "cancion": "Housewife",
    "extra": "",
-   "semanas": 5,
+   "semanas": 6,
    "pico": 1,
-   "streams": "25,468,732"
-  },
-  {
-   "pos": 4,
-   "mov": "+1",
-   "artista": "Olivia Rodrigo",
-   "cancion": "the cure",
-   "extra": "",
-   "semanas": 26,
-   "pico": 2,
-   "streams": "23,367,052"
+   "streams": "24,139,264"
   },
   {
    "pos": 5,
-   "mov": "-1",
-   "artista": "ADÉLA",
-   "cancion": "Nicole Kidman",
-   "extra": "",
-   "semanas": 11,
-   "pico": 2,
-   "streams": "22,723,666"
-  },
-  {
-   "pos": 6,
-   "mov": "=",
-   "artista": "ADÉLA",
-   "cancion": "Ain't In LA",
-   "extra": "",
-   "semanas": 16,
-   "pico": 3,
-   "streams": "20,882,554"
-  },
-  {
-   "pos": 7,
-   "mov": "+1",
-   "artista": "Jamie Miller",
-   "cancion": "Babydoll",
-   "extra": "",
-   "semanas": 7,
-   "pico": 7,
-   "streams": "20,293,209"
-  },
-  {
-   "pos": 8,
-   "mov": "+11",
+   "mov": "+3",
    "artista": "Wham!",
    "cancion": "Last Christmas",
    "extra": "",
-   "semanas": 90,
+   "semanas": 91,
    "pico": 1,
-   "streams": "18,899,641"
+   "streams": "24,137,751"
+  },
+  {
+   "pos": 6,
+   "mov": "+6",
+   "artista": "Mariah Carey",
+   "cancion": "All I Want for Christmas Is You",
+   "extra": "",
+   "semanas": 96,
+   "pico": 1,
+   "streams": "23,623,257"
+  },
+  {
+   "pos": 7,
+   "mov": "-3",
+   "artista": "Olivia Rodrigo",
+   "cancion": "the cure",
+   "extra": "",
+   "semanas": 27,
+   "pico": 2,
+   "streams": "23,269,427"
+  },
+  {
+   "pos": 8,
+   "mov": "+3",
+   "artista": "Fuerza Regida",
+   "cancion": "Suzuki (from GTAVI: The Album)",
+   "extra": "Grand Theft Auto VI",
+   "semanas": 6,
+   "pico": 8,
+   "streams": "22,584,717"
   },
   {
    "pos": 9,
-   "mov": "+1",
-   "artista": "Malcolm Todd",
-   "cancion": "Earrings",
+   "mov": "-4",
+   "artista": "ADÉLA",
+   "cancion": "Nicole Kidman",
    "extra": "",
-   "semanas": 34,
-   "pico": 1,
-   "streams": "18,078,595"
+   "semanas": 12,
+   "pico": 2,
+   "streams": "21,869,552"
   },
   {
    "pos": 10,
    "mov": "-3",
-   "artista": "sombr",
-   "cancion": "back to friends",
+   "artista": "Jamie Miller",
+   "cancion": "Babydoll",
    "extra": "",
-   "semanas": 87,
-   "pico": 1,
-   "streams": "18,067,494"
+   "semanas": 8,
+   "pico": 7,
+   "streams": "20,631,487"
   }
  ],
  "verif": {
   "mx": 2,
-  "int": 3,
-  "mx_dia": 9
+  "int": 5,
+  "mx_dia": 10
  },
- "video": "https://www.youtube.com/shorts/tHOHxift0-k"
+ "video": ""
 }
