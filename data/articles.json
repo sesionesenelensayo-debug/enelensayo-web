@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Fallece Pádua Moreira, voz brasileña de Darth Vader, a los 84 años",
+    "artista": "Darth Vader",
+    "intro": "El actor de doblaje brasileño Pádua Moreira falleció a los 84 años en Río de Janeiro. La noticia fue difundida el domingo 29 de noviembre de 2026.",
+    "telegraph_url": "https://telegra.ph/Fallece-Pádua-Moreira-voz-brasileña-de-Darth-Vader-a-los-84-años-12-04",
+    "url": "https://enelensayomedia.com/notas/fallece-padua-moreira-voz-brasilena-de-darth-vader-a-los-84-anos-1204.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/fallece-padua-moreira-voz-brasilena-de-darth-vader-a-los-84-anos-1204.jpg",
+    "fecha": "2026-12-04T16:42:22.678804",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "In memoriam"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Cinthia Cossio abandona temporalmente 'La Mansión VIP' por desmayo; Paola Suárez rompe puerta de baño",
     "artista": "La Mansión VIP",
     "intro": "Cinthia Cossio dejó temporalmente 'La Mansión VIP 2' tras un desmayo dentro de la casa, según reportes de hoy.",
@@ -5826,19 +5840,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Streaming"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Voces en Doctor Who",
-    "artista": "Doctor Who",
-    "intro": "Se reporta que voces y tratamientos sonoros hacen extrañas las conversaciones en la serie Doctor Who. Esto se debe a la combinación de actuación y tecnología.",
-    "telegraph_url": "https://telegra.ph/Voces-en-Doctor-Who-11-24",
-    "url": "https://enelensayomedia.com/notas/voces-en-doctor-who-1124.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/voces-en-doctor-who-1124.jpg",
-    "fecha": "2026-11-24T10:07:16.147364",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Doblaje"
   }
 ]
