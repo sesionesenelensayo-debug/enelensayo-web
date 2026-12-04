@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Las Lavanderas: el origen del chisme que sacudió a Monterrey",
+    "artista": "Las Lavanderas",
+    "intro": "Las Lavanderas, ese concepto de dos comadres que charlaban de chismes en una terraza, regresó a la conversación este jueves 3 de diciembre de 2026 tras un nuevo repaso a su origen.",
+    "telegraph_url": "https://telegra.ph/Las-Lavanderas-el-origen-del-chisme-que-sacudió-a-Monterrey-12-04",
+    "url": "https://enelensayomedia.com/notas/las-lavanderas-el-origen-del-chisme-que-sacudio-a-monterrey-1203.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/las-lavanderas-el-origen-del-chisme-que-sacudio-a-monterrey-1203.jpg",
+    "fecha": "2026-12-03T19:43:55.669931",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reportaje"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Los hermanos Russo garantizan final cerrado en 'Vengadores: Doomsday'",
     "artista": "Vengadores: Doomsday",
     "intro": "Los hermanos Russo confirmaron que 'Vengadores: Doomsday' no tendrá un final abierto como ocurrió con 'Infinity War'.",
@@ -5807,19 +5821,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Chisme internacional"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Gerardo Masana, fundador de Les Luthiers, falleció el 23 de noviembre de 1973",
-    "artista": "Gerardo Masana: el fundador de Les Luthiers falleció en 1973",
-    "intro": "El 23 de noviembre de 1973 murió Gerardo Héctor Masana, arquitecto, músico y creador del grupo humorístico argentino Les Luthiers.",
-    "telegraph_url": "https://telegra.ph/Gerardo-Masana-fundador-de-Les-Luthiers-falleció-el-23-de-noviembre-de-1973-11-23",
-    "url": "https://enelensayomedia.com/notas/gerardo-masana-fundador-de-les-luthiers-fallecio-el-23-de-noviembre-de-1123.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/gerardo-masana-fundador-de-les-luthiers-fallecio-el-23-de-noviembre-de-1123.jpg",
-    "fecha": "2026-11-23T09:48:38.492070",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "In memoriam"
   }
 ]
