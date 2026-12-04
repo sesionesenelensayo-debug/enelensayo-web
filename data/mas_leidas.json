@@ -1,11 +1,6 @@
 {
- "actualizado": "2026-12-04 04:49",
+ "actualizado": "2026-12-04 08:01",
  "general": [
-  {
-   "titulo": "Rita Piris y 'Tango Vivo SXXI' registran el tango contemporáneo con palabras que importan",
-   "url": "https://enelensayomedia.com/notas/rita-piris-y-tango-vivo-sxxi-registran-el-tango-contemporaneo-con-pala-1127.html",
-   "visitas": 13
-  },
   {
    "titulo": "Muere Warren Buffett, magnate financiero y líder de Berkshire Hathaway, a los 96 años",
    "url": "https://enelensayomedia.com/notas/muere-warren-buffett-magnate-financiero-y-lider-de-berkshire-hathaway-1201.html",
@@ -30,31 +25,14 @@
    "titulo": "Jorge Negrete: 115 años desde su nacimiento, legado inmortal en el cine y la música",
    "url": "https://enelensayomedia.com/notas/jorge-negrete-115-anos-desde-su-nacimiento-legado-inmortal-en-el-cine-1203.html",
    "visitas": 8
+  },
+  {
+   "titulo": "Christian Grand lanza su EP 'Destellos en la Noche' con 1,189,279 reproducciones",
+   "url": "https://enelensayomedia.com/notas/christian-grand-lanza-su-ep-destellos-en-la-noche-con-1-189-279-reprod-1201.html",
+   "visitas": 8
   }
  ],
  "categorias": {
-  "música": [
-   {
-    "titulo": "Rita Piris y 'Tango Vivo SXXI' registran el tango contemporáneo con palabras que importan",
-    "url": "https://enelensayomedia.com/notas/rita-piris-y-tango-vivo-sxxi-registran-el-tango-contemporaneo-con-pala-1127.html",
-    "visitas": 13
-   },
-   {
-    "titulo": "Cazzu estrena 'Por Este Amor', tema que fusiona mariachi y tango",
-    "url": "https://enelensayomedia.com/notas/cazzu-estrena-por-este-amor-tema-que-fusiona-mariachi-y-tango-1128.html",
-    "visitas": 9
-   },
-   {
-    "titulo": "Christian Grand lanza su EP 'Destellos en la Noche' con 1,189,279 reproducciones",
-    "url": "https://enelensayomedia.com/notas/christian-grand-lanza-su-ep-destellos-en-la-noche-con-1-189-279-reprod-1201.html",
-    "visitas": 8
-   },
-   {
-    "titulo": "Aria Vega anuncia su álbum debut 'COSTEÑITA' tras el Latin Grammy",
-    "url": "https://enelensayomedia.com/notas/aria-vega-anuncia-su-album-debut-costenita-tras-el-latin-grammy-1130.html",
-    "visitas": 8
-   }
-  ],
   "in memoriam": [
    {
     "titulo": "Muere Warren Buffett, magnate financiero y líder de Berkshire Hathaway, a los 96 años",
@@ -77,6 +55,28 @@
     "visitas": 6
    }
   ],
+  "música": [
+   {
+    "titulo": "Cazzu estrena 'Por Este Amor', tema que fusiona mariachi y tango",
+    "url": "https://enelensayomedia.com/notas/cazzu-estrena-por-este-amor-tema-que-fusiona-mariachi-y-tango-1128.html",
+    "visitas": 9
+   },
+   {
+    "titulo": "Christian Grand lanza su EP 'Destellos en la Noche' con 1,189,279 reproducciones",
+    "url": "https://enelensayomedia.com/notas/christian-grand-lanza-su-ep-destellos-en-la-noche-con-1-189-279-reprod-1201.html",
+    "visitas": 8
+   },
+   {
+    "titulo": "Aria Vega anuncia su álbum debut 'COSTEÑITA' tras el Latin Grammy",
+    "url": "https://enelensayomedia.com/notas/aria-vega-anuncia-su-album-debut-costenita-tras-el-latin-grammy-1130.html",
+    "visitas": 8
+   },
+   {
+    "titulo": "Camilo detalla boletos para show en Arena Monterrey el 6 de marzo de 2027",
+    "url": "https://enelensayomedia.com/notas/camilo-detalla-boletos-para-show-en-arena-monterrey-el-6-de-marzo-de-2-1130.html",
+    "visitas": 6
+   }
+  ],
   "reportaje": [
    {
     "titulo": "Jorge Negrete: 115 años desde su nacimiento, legado inmortal en el cine y la música",
@@ -94,6 +94,18 @@
     "visitas": 5
    }
   ],
+  "cultura": [
+   {
+    "titulo": "Salman Rushdie presenta 'La penúltima hora' en la FIL Guadalajara 2026",
+    "url": "https://enelensayomedia.com/notas/salman-rushdie-presenta-la-penultima-hora-en-la-fil-guadalajara-2026-1129.html",
+    "visitas": 8
+   },
+   {
+    "titulo": "Carlos Amorales expone \"Anteparaíso\" en kurimanzutto",
+    "url": "https://enelensayomedia.com/notas/carlos-amorales-expone-anteparaiso-en-kurimanzutto-1129.html",
+    "visitas": 6
+   }
+  ],
   "reality": [
    {
     "titulo": "Chuy Lizárraga en La Mansión VIP 2 pone ambiente con banda sinaloense",
@@ -106,13 +118,13 @@
     "visitas": 6
    },
    {
-    "titulo": "Adiós a Joe: eliminación y tensión en Exatlón México",
-    "url": "https://enelensayomedia.com/notas/adios-a-joe-eliminacion-y-tension-en-exatlon-mexico-1130.html",
+    "titulo": "Penta salva a México en Survivor Series con victoria épica en WarGames",
+    "url": "https://enelensayomedia.com/notas/penta-salva-a-mexico-en-survivor-series-con-victoria-epica-en-wargames-1129.html",
     "visitas": 6
    },
    {
-    "titulo": "Penta salva a México en Survivor Series con victoria épica en WarGames",
-    "url": "https://enelensayomedia.com/notas/penta-salva-a-mexico-en-survivor-series-con-victoria-epica-en-wargames-1129.html",
+    "titulo": "Luis Chaparro admite infidelidad y pide disculpas en pódcast",
+    "url": "https://enelensayomedia.com/notas/luis-chaparro-admite-infidelidad-y-pide-disculpas-en-podcast-1128.html",
     "visitas": 6
    }
   ],
@@ -123,6 +135,11 @@
     "visitas": 8
    },
    {
+    "titulo": "Acusan a Salvador Zerboni de agresión a niñera y vecino en CDMX",
+    "url": "https://enelensayomedia.com/notas/acusan-a-salvador-zerboni-de-agresion-a-ninera-y-vecino-en-cdmx-1130.html",
+    "visitas": 6
+   },
+   {
     "titulo": "Eiza González vive momentos de pánico en la pista de la F1",
     "url": "https://enelensayomedia.com/notas/eiza-gonzalez-vive-momentos-de-panico-en-la-pista-de-la-f1-1127.html",
     "visitas": 6
@@ -131,11 +148,6 @@
     "titulo": "Hijo de Eugenio Derbez enfrenta nueva denuncia por violación de menor de 15 años",
     "url": "https://enelensayomedia.com/notas/hijo-de-eugenio-derbez-enfrenta-nueva-denuncia-por-violacion-de-menor-1127.html",
     "visitas": 6
-   },
-   {
-    "titulo": "Acusan a Salvador Zerboni de agresión a niñera y vecino en CDMX",
-    "url": "https://enelensayomedia.com/notas/acusan-a-salvador-zerboni-de-agresion-a-ninera-y-vecino-en-cdmx-1130.html",
-    "visitas": 5
    }
   ],
   "conciertos": [
@@ -143,6 +155,11 @@
     "titulo": "El Cascanueces celebra 25 años en el Auditorio Nacional",
     "url": "https://enelensayomedia.com/notas/el-cascanueces-celebra-25-anos-en-el-auditorio-nacional-1202.html",
     "visitas": 7
+   },
+   {
+    "titulo": "Menudo celebra 50 años con concierto en el Metropólitan",
+    "url": "https://enelensayomedia.com/notas/menudo-celebra-50-anos-con-concierto-en-el-metropolitan-1130.html",
+    "visitas": 6
    },
    {
     "titulo": "Gera MX en el Pepsi Center: detalles del Rich Vago$ Fest",
@@ -194,9 +211,9 @@
     "visitas": 6
    },
    {
-    "titulo": "Sony anuncia juegos de diciembre para PlayStation Plus",
-    "url": "https://enelensayomedia.com/notas/sony-anuncia-juegos-de-diciembre-para-playstation-plus-1126.html",
-    "visitas": 6
+    "titulo": "Retail Hell llega a PS5, Xbox Series X|S y Nintendo Switch",
+    "url": "https://enelensayomedia.com/notas/retail-hell-llega-a-ps5-xbox-series-x-s-y-nintendo-switch-1127.html",
+    "visitas": 5
    }
   ],
   "streaming": [
@@ -209,6 +226,11 @@
     "titulo": "Confunden a streamer con Samuel García",
     "url": "https://enelensayomedia.com/notas/confunden-a-streamer-con-samuel-garcia-1127.html",
     "visitas": 6
+   },
+   {
+    "titulo": "Ibai Llanos denuncia dificultad para vivir en Madrid a los 30 años",
+    "url": "https://enelensayomedia.com/notas/ibai-llanos-denuncia-dificultad-para-vivir-en-madrid-a-los-30-anos-1129.html",
+    "visitas": 5
    }
   ],
   "televisión": [
@@ -265,13 +287,6 @@
     "titulo": "Midnight Generation detalla la creación y el sonido de su disco Rooted",
     "url": "https://enelensayomedia.com/notas/midnight-generation-detalla-la-creacion-y-el-sonido-de-su-disco-rooted-1128.html",
     "visitas": 5
-   }
-  ],
-  "cultura": [
-   {
-    "titulo": "Carlos Amorales expone \"Anteparaíso\" en kurimanzutto",
-    "url": "https://enelensayomedia.com/notas/carlos-amorales-expone-anteparaiso-en-kurimanzutto-1129.html",
-    "visitas": 6
    }
   ],
   "agenda woke": [
