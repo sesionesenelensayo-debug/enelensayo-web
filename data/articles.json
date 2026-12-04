@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Caifanes tocará en Palacio de los Deportes del 5 al 6 de diciembre",
+    "artista": "Caifanes",
+    "intro": "Caifanes presentará conciertos en el Palacio de los Deportes de la Ciudad de México los días 5 y 6 de diciembre.",
+    "telegraph_url": "https://telegra.ph/Caifanes-tocará-en-Palacio-de-los-Deportes-del-5-al-6-de-diciembre-12-04",
+    "url": "https://enelensayomedia.com/notas/caifanes-tocara-en-palacio-de-los-deportes-del-5-al-6-de-diciembre-1204.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/caifanes-tocara-en-palacio-de-los-deportes-del-5-al-6-de-diciembre-1204.jpg",
+    "fecha": "2026-12-04T11:50:16.531887",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reportaje"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Headup anuncia el RPG Second Stone para múltiples plataformas",
     "artista": "Second Stone",
     "intro": "Un joven habitante de la aldea de Arimaya con la capacidad de desplazarse entre dos realidades conectadas protagoniza el nuevo RPG de acción de Headup.",
@@ -5814,19 +5828,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Chisme"
-  },
-  {
-    "opinion": true,
-    "tipo": "reportaje",
-    "titulo": "La salida de James Gunn deja DC en crisis creativa y profesional",
-    "artista": "James Gunn",
-    "intro": "James Gunn y Peter Safran abandonaron DC Studios el 9 de noviembre de 2026, desatando una crisis creativa que ya se siente en los pasillos de Hollywood.",
-    "telegraph_url": "https://telegra.ph/La-salida-de-James-Gunn-deja-DC-en-crisis-creativa-y-profesional-11-24",
-    "url": "https://enelensayomedia.com/notas/la-salida-de-james-gunn-deja-dc-en-crisis-creativa-y-profesional-1123.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/la-salida-de-james-gunn-deja-dc-en-crisis-creativa-y-profesional-1123.jpg",
-    "fecha": "2026-11-23T20:31:31.913163",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Marvel y DCU"
   }
 ]
