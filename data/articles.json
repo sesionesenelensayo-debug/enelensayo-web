@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Jorge Negrete: 115 años desde su nacimiento, legado inmortal en el cine y la música",
+    "artista": "Jorge Negrete",
+    "intro": "Hoy, 3 de diciembre de 2026, se conmemora el aniversario de nacimiento de Jorge Negrete, el Charro Cantor, nacido el 30 de noviembre de 1911 en Guanajuato.",
+    "telegraph_url": "https://telegra.ph/Jorge-Negrete-115-años-desde-su-nacimiento-legado-inmortal-en-el-cine-y-la-música-12-04",
+    "url": "https://enelensayomedia.com/notas/jorge-negrete-115-anos-desde-su-nacimiento-legado-inmortal-en-el-cine-1203.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/jorge-negrete-115-anos-desde-su-nacimiento-legado-inmortal-en-el-cine-1203.jpg",
+    "fecha": "2026-12-03T22:27:05.434263",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reportaje"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "«Axis: Bold as Love» celebra 59 años con su legado psicodélico",
     "artista": "Jimi Hendrix",
     "intro": "El álbum «Axis: Bold as Love», segundo de The Jimi Hendrix Experience, alcanzó su 59 aniversario el 1 de diciembre.",
@@ -5814,19 +5828,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Streaming"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Caifanes dará histórico concierto en Estadio GNP el 11 de julio",
-    "artista": "Caifanes",
-    "intro": "Caifanes dará un histórico concierto en el Estadio GNP de la Ciudad de México el 11 de julio. El evento marca un hito en la trayectoria de la banda, que regresa al escenario con su formación actual.",
-    "telegraph_url": "https://telegra.ph/Caifanes-dará-histórico-concierto-en-Estadio-GNP-el-11-de-julio-11-23",
-    "url": "https://enelensayomedia.com/notas/caifanes-dara-historico-concierto-en-estadio-gnp-el-11-de-julio-1123.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/caifanes-dara-historico-concierto-en-estadio-gnp-el-11-de-julio-1123.jpg",
-    "fecha": "2026-11-23T11:52:50.305456",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Conciertos"
   }
 ]
