@@ -2,6 +2,23 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Avengers: Doomsday",
+    "artista": "Avengers: Doomsday",
+    "intro": "Avengers: Doomsday eleva expectativas de taquilla y apunta a un estreno demoledor. Podría recaudar más de US$300 millones en su estreno. Se estrena en Estados Unidos el 18 de diciembre de 2026.",
+    "telegraph_url": "https://telegra.ph/Avengers-Doomsday-12-04",
+    "url": "https://enelensayomedia.com/notas/avengers-doomsday-1204.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/avengers-doomsday-1204.jpg",
+    "fecha": "2026-12-04T14:17:25.786139",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Marvel y DCU",
+    "fecha_original": "2026-12-04T10:27:39.218387",
+    "ultima_actualizacion": "2026-12-04T14:17:25.786139",
+    "actualizada": true
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Grand Theft Auto 6 tendrá presentación musical en The Game Awards 2026",
     "artista": "Grand Theft Auto 6",
     "intro": "El juego Grand Theft Auto 6 tendrá una presentación de su música en The Game Awards 2026, anunciada por Geoff Keighley en X.",
@@ -170,20 +187,6 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Doblaje"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Avengers: Doomsday",
-    "artista": "Avengers: Doomsday",
-    "intro": "Avengers: Doomsday eleva expectativas de taquilla y apunta a un estreno demoledor. Podría recaudar más de US$300 millones en su estreno. Se estrena en Estados Unidos el 18 de diciembre de 2026.",
-    "telegraph_url": "https://telegra.ph/Avengers-Doomsday-12-04",
-    "url": "https://enelensayomedia.com/notas/avengers-doomsday-1204.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/avengers-doomsday-1204.jpg",
-    "fecha": "2026-12-04T10:27:39.218387",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Marvel y DCU"
   },
   {
     "opinion": false,
