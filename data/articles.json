@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Los juicios de brujería de Salem: crónica de una pesadilla histórica",
+    "artista": "la Casa de las Brujas de Salem y los juicios de 1692",
+    "intro": "Cómo un brote de espasmos en 1692 se convirtió en una caza de brujas que marcó la historia de Estados Unidos.",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/los-juicios-de-brujeria-de-salem-cronica-de-una-pesadilla-historica-1204.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/los-juicios-de-brujeria-de-salem-cronica-de-una-pesadilla-historica-1204.jpg",
+    "fecha": "2026-12-04T11:56:24.756446",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Historias de terror"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Caifanes tocará en Palacio de los Deportes del 5 al 6 de diciembre",
     "artista": "Caifanes",
     "intro": "Caifanes presentará conciertos en el Palacio de los Deportes de la Ciudad de México los días 5 y 6 de diciembre.",
@@ -11,7 +25,7 @@
     "fecha": "2026-12-04T11:50:16.531887",
     "author": "Oliver Ken",
     "views": 0,
-    "categoria": "Reportaje"
+    "categoria": "Conciertos"
   },
   {
     "opinion": false,
@@ -5814,19 +5828,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Chisme internacional"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Marjorie de Sousa niega recibir pensión alimenticia para su hijo Matías",
-    "artista": "Marjorie de Sousa",
-    "intro": "Marjorie de Sousa afirmó que no recibe pensión alimenticia desde hace años para su hijo Matías, nieto de Julián Gil.",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/marjorie-de-sousa-niega-recibir-pension-alimenticia-para-su-hijo-matia-1123.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/marjorie-de-sousa-niega-recibir-pension-alimenticia-para-su-hijo-matia-1123.jpg",
-    "fecha": "2026-11-23T21:07:45.845044",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Chisme"
   }
 ]
