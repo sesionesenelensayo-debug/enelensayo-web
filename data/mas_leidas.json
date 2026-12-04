@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-04 11:26",
+ "actualizado": "2026-12-04 14:41",
  "general": [
   {
    "titulo": "Muere Warren Buffett, magnate financiero y líder de Berkshire Hathaway, a los 96 años",
@@ -9,6 +9,11 @@
   {
    "titulo": "Fallece Michael Caine, actor británico, a los 93 años",
    "url": "https://enelensayomedia.com/notas/fallece-michael-caine-actor-britanico-a-los-93-anos-1201.html",
+   "visitas": 10
+  },
+  {
+   "titulo": "Muere Bronson Reed, luchador de la WWE, a los 38 años",
+   "url": "https://enelensayomedia.com/notas/muere-bronson-reed-luchador-de-la-wwe-a-los-38-anos-1128.html",
    "visitas": 10
   },
   {
@@ -25,11 +30,6 @@
    "titulo": "Christian Grand lanza su EP 'Destellos en la Noche' con 1,189,279 reproducciones",
    "url": "https://enelensayomedia.com/notas/christian-grand-lanza-su-ep-destellos-en-la-noche-con-1-189-279-reprod-1201.html",
    "visitas": 8
-  },
-  {
-   "titulo": "Aria Vega anuncia su álbum debut 'COSTEÑITA' tras el Latin Grammy",
-   "url": "https://enelensayomedia.com/notas/aria-vega-anuncia-su-album-debut-costenita-tras-el-latin-grammy-1130.html",
-   "visitas": 8
   }
  ],
  "categorias": {
@@ -45,9 +45,9 @@
     "visitas": 10
    },
    {
-    "titulo": "Ozzy Osbourne fallece a los 76 años tras su última actuación en julio de 2025",
-    "url": "https://enelensayomedia.com/notas/ozzy-osbourne-fallece-a-los-76-anos-tras-su-ultima-actuacion-en-julio-1202.html",
-    "visitas": 6
+    "titulo": "Muere Bronson Reed, luchador de la WWE, a los 38 años",
+    "url": "https://enelensayomedia.com/notas/muere-bronson-reed-luchador-de-la-wwe-a-los-38-anos-1128.html",
+    "visitas": 10
    },
    {
     "titulo": "Fallece a los 88 años Gustavo Meza, director y dramaturgo chileno",
@@ -72,9 +72,9 @@
     "visitas": 8
    },
    {
-    "titulo": "Camilo detalla boletos para show en Arena Monterrey el 6 de marzo de 2027",
-    "url": "https://enelensayomedia.com/notas/camilo-detalla-boletos-para-show-en-arena-monterrey-el-6-de-marzo-de-2-1130.html",
-    "visitas": 6
+    "titulo": "Top 10 semanal: lo más escuchado en México y en el mundo (4 de diciembre)",
+    "url": "https://enelensayomedia.com/notas/top-10-semanal-lo-mas-escuchado-en-mexico-y-en-el-mundo-4-de-diciembre-1204.html",
+    "visitas": 7
    }
   ],
   "reportaje": [
@@ -99,11 +99,6 @@
     "titulo": "Salman Rushdie presenta 'La penúltima hora' en la FIL Guadalajara 2026",
     "url": "https://enelensayomedia.com/notas/salman-rushdie-presenta-la-penultima-hora-en-la-fil-guadalajara-2026-1129.html",
     "visitas": 8
-   },
-   {
-    "titulo": "Carlos Amorales expone \"Anteparaíso\" en kurimanzutto",
-    "url": "https://enelensayomedia.com/notas/carlos-amorales-expone-anteparaiso-en-kurimanzutto-1129.html",
-    "visitas": 6
    }
   ],
   "reality": [
@@ -140,9 +135,9 @@
     "visitas": 6
    },
    {
-    "titulo": "Atacan en plena presentación a cantante de Doble Blindaje; recibe 7 disparos",
-    "url": "https://enelensayomedia.com/notas/atacan-en-plena-presentacion-a-cantante-de-doble-blindaje-recibe-7-dis-1126.html",
-    "visitas": 5
+    "titulo": "Zendaya revela que ya estaba enamorada de Tom Holland antes de 'Umbrella'",
+    "url": "https://enelensayomedia.com/notas/zendaya-revela-que-ya-estaba-enamorada-de-tom-holland-antes-de-umbrell-1203.html",
+    "visitas": 4
    }
   ],
   "conciertos": [
@@ -159,11 +154,6 @@
    {
     "titulo": "Gera MX en el Pepsi Center: detalles del Rich Vago$ Fest",
     "url": "https://enelensayomedia.com/notas/gera-mx-en-el-pepsi-center-detalles-del-rich-vago-fest-1129.html",
-    "visitas": 5
-   },
-   {
-    "titulo": "LP conquista el Auditorio Nacional en la Ciudad de México",
-    "url": "https://enelensayomedia.com/notas/lp-conquista-el-auditorio-nacional-en-la-ciudad-de-mexico-1128.html",
     "visitas": 5
    }
   ],
@@ -204,17 +194,29 @@
     "titulo": "Spider-Man: Brand New Day incluye escena exclusiva de Avengers: Doomsday en reestreno",
     "url": "https://enelensayomedia.com/notas/spider-man-brand-new-day-incluye-escena-exclusiva-de-avengers-doomsday-1130.html",
     "visitas": 5
+   },
+   {
+    "titulo": "Rumor: Una nueva película de Deadpool",
+    "url": "https://enelensayomedia.com/notas/rumor-una-nueva-pelicula-de-deadpool-1130.html",
+    "visitas": 5
+   }
+  ],
+  "videojuegos": [
+   {
+    "titulo": "No Man's Sky recibe QSSR en PS5, mejora imagen como 'la noche y el día'",
+    "url": "https://enelensayomedia.com/notas/no-man-s-sky-recibe-qssr-en-ps5-mejora-imagen-como-la-noche-y-el-dia-1130.html",
+    "visitas": 6
+   },
+   {
+    "titulo": "The Eminence in Shadow: Phantom Echoes anuncia su fecha de lanzamiento",
+    "url": "https://enelensayomedia.com/notas/the-eminence-in-shadow-phantom-echoes-anuncia-su-fecha-de-lanzamiento-1130.html",
+    "visitas": 6
    }
   ],
   "streaming": [
    {
     "titulo": "Mike Máquina del Mal en shock por goleada de Argentina en Mundial Sub 17",
     "url": "https://enelensayomedia.com/notas/mike-maquina-del-mal-en-shock-por-goleada-de-argentina-en-mundial-sub-1130.html",
-    "visitas": 6
-   },
-   {
-    "titulo": "Confunden a streamer con Samuel García",
-    "url": "https://enelensayomedia.com/notas/confunden-a-streamer-con-samuel-garcia-1127.html",
     "visitas": 6
    },
    {
@@ -254,23 +256,6 @@
    {
     "titulo": "Midnight Generation detalla la creación y el sonido de su disco Rooted",
     "url": "https://enelensayomedia.com/notas/midnight-generation-detalla-la-creacion-y-el-sonido-de-su-disco-rooted-1128.html",
-    "visitas": 5
-   }
-  ],
-  "videojuegos": [
-   {
-    "titulo": "The Eminence in Shadow: Phantom Echoes anuncia su fecha de lanzamiento",
-    "url": "https://enelensayomedia.com/notas/the-eminence-in-shadow-phantom-echoes-anuncia-su-fecha-de-lanzamiento-1130.html",
-    "visitas": 6
-   },
-   {
-    "titulo": "Sea of Sorrow, DLC gratuito de Hollow Knight: Silksong, llega el 11 de diciembre",
-    "url": "https://enelensayomedia.com/notas/sea-of-sorrow-dlc-gratuito-de-hollow-knight-silksong-llega-el-11-de-di-1129.html",
-    "visitas": 6
-   },
-   {
-    "titulo": "Retail Hell llega a PS5, Xbox Series X|S y Nintendo Switch",
-    "url": "https://enelensayomedia.com/notas/retail-hell-llega-a-ps5-xbox-series-x-s-y-nintendo-switch-1127.html",
     "visitas": 5
    }
   ],
