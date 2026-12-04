@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-03T19:55",
+ "actualizado": "2026-12-04T01:55",
  "peores": [
   {
    "titulo": "Code Violet",
@@ -90,6 +90,17 @@
    "imagen": "https://www.metacritic.com/a/img/catalog/provider/7/2/7-1773261213.jpg"
   },
   {
+   "titulo": "Shrek 2 Remastered",
+   "score": 53,
+   "resenas": 10,
+   "fecha": "2026-11-10",
+   "plataforma": "PlayStation 5",
+   "genero": "3D Platformer",
+   "sentimiento": "Mixed or average",
+   "slug": "shrek-2-remastered",
+   "imagen": "https://www.metacritic.com/a/img/catalog/provider/6/12/6-1-1301283-52.jpg"
+  },
+  {
    "titulo": "Sonic Frontiers: Definitive Edition",
    "score": 56,
    "resenas": 12,
@@ -121,17 +132,6 @@
    "sentimiento": "Mixed or average",
    "slug": "i-hate-this-place",
    "imagen": "https://www.metacritic.com/a/img/catalog/provider/7/2/7-1769618890.jpg"
-  },
-  {
-   "titulo": "R-Type Dimensions III",
-   "score": 61,
-   "resenas": 10,
-   "fecha": "2026-05-19",
-   "plataforma": "PlayStation 5",
-   "genero": "Horizontal Shoot-'Em-Up",
-   "sentimiento": "Mixed or average",
-   "slug": "r-type-dimensions-iii",
-   "imagen": "https://www.metacritic.com/a/img/catalog/provider/7/2/7-1779335645.jpg"
   }
  ],
  "estrenos": [
