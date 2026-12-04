@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-03 14:21",
+ "actualizado": "2026-12-03 20:46",
  "campeones": {
   "WWE": [
    {
@@ -377,9 +377,10 @@
    "fecha": "2026-12-03",
    "lugar": "ARENA COLISEO",
    "ciudad": "",
-   "precio": "",
+   "precio": "desde $228",
    "campeonatos": [],
    "fuente": "https://cmll.com/cartelera/",
+   "precio_fuente": "https://toursinmexico.tours/lucha-libre-cdmx-boletos-cartelera/",
    "img": "img/luchas/o-cmll-especial.jpg",
    "credito": "Imagen: CMLL · cmll.com (sitio oficial)",
    "credito_url": "https://cmll.com/cartelera/"
@@ -478,6 +479,19 @@
    "credito_url": "https://toursinmexico.tours/lucha-libre-cdmx-boletos-cartelera/"
   },
   {
+   "nombre": "WWE NXT",
+   "promocion": "WWE",
+   "fecha": "2026-12-08",
+   "lugar": "",
+   "ciudad": "",
+   "precio": "",
+   "campeonatos": [],
+   "fuente": "https://superluchas.com/el-mexicano-luis-mante-dejara-dragon-gate-e-ira-a-noah/",
+   "img": "img/luchas/o-wwe-wwe-nxt.jpg",
+   "credito": "Imagen: WWE · superluchas.com (sitio oficial)",
+   "credito_url": "https://superluchas.com/el-mexicano-luis-mante-dejara-dragon-gate-e-ira-a-noah/"
+  },
+  {
    "nombre": "AEW Dynamite/Collision: Winter Is Coming",
    "promocion": "AEW",
    "fecha": "2026-12-09",
@@ -570,20 +584,16 @@
    "credito_url": "https://www.allelitewrestling.com/aew-events?lang=es"
   },
   {
-   "nombre": "Worlds End",
+   "nombre": "AEW: Worlds End",
    "promocion": "AEW",
    "fecha": "2026-12-19",
    "lugar": "Target Center",
-   "ciudad": "Minneapolis, Minnesota",
-   "precio": "",
-   "campeonatos": [
-    "AEW Continental Championship",
-    "vacant AEW World Championship",
-    "AEW Women's World Tag Team Championship",
-    "AEW World Tag Team Championship"
-   ],
-   "fuente": "https://en.wikipedia.org/wiki/Worlds_End_(2026)",
-   "img": "img/luchas/o-aew-worlds-end.jpg",
+   "ciudad": "Minneapolis, MN",
+   "precio": "desde $85",
+   "campeonatos": [],
+   "fuente": "https://www.allelitewrestling.com/events",
+   "precio_fuente": "https://www.ticketdata.com/events/194787590",
+   "img": "img/luchas/o-aew-aew-worlds-end.jpg",
    "credito": "Imagen: AEW · allelitewrestling.com (sitio oficial)",
    "credito_url": "https://www.allelitewrestling.com/aew-event/aew-worlds-end-2026"
   },
@@ -601,32 +611,6 @@
    "credito_url": "https://www.allelitewrestling.com/aew-events?lang=es"
   },
   {
-   "nombre": "Kobe Sanbo Hall event",
-   "promocion": "Dragon Gate",
-   "fecha": "2026-12-27",
-   "lugar": "Kobe Sanbo Hall",
-   "ciudad": "Kobe",
-   "precio": "",
-   "campeonatos": [],
-   "fuente": "https://monthlypuroresu.com/features/luis-mante-to-depart-dragon-gate-and-will-join-pro-wrestling-noah/",
-   "img": "img/luchas/o-dragon-gate-kobe-sanbo-hall-event.jpg",
-   "credito": "Imagen: Dragon Gate · monthlypuroresu.com (sitio oficial)",
-   "credito_url": "https://monthlypuroresu.com/features/luis-mante-to-depart-dragon-gate-and-will-join-pro-wrestling-noah/"
-  },
-  {
-   "nombre": "AEW Dynasty",
-   "promocion": "AEW",
-   "fecha": "2027-01-01",
-   "lugar": "",
-   "ciudad": "",
-   "precio": "",
-   "campeonatos": [],
-   "fuente": "https://en.wikipedia.org/wiki/Worlds_End_(2026)",
-   "img": "img/luchas/o-aew-aew-dynasty.jpg",
-   "credito": "Imagen: AEW · sacnilk.com (sitio oficial)",
-   "credito_url": "https://www.sacnilk.com/news/AEW_Upcoming_PPV_Schedule_2021_List_Dates_Locations_Venue"
-  },
-  {
    "nombre": "AEW Dynamite: New Year's Smash",
    "promocion": "AEW",
    "fecha": "2027-01-01",
@@ -638,6 +622,19 @@
    "img": "img/luchas/o-aew-aew-dynamite-new-year-s-smash.jpg",
    "credito": "Imagen: AEW · allelitewrestling.com (sitio oficial)",
    "credito_url": "https://www.allelitewrestling.com/aew-events?lang=es"
+  },
+  {
+   "nombre": "New Year Party!",
+   "promocion": "NJPW",
+   "fecha": "2027-01-02",
+   "lugar": "",
+   "ciudad": "",
+   "precio": "",
+   "campeonatos": [],
+   "fuente": "https://wrestlekingdom.njpw.co.jp/en/",
+   "img": "img/luchas/o-njpw-new-year-party.jpg",
+   "credito": "Imagen: NJPW · wrestlekingdom.njpw.co.jp (sitio oficial)",
+   "credito_url": "https://wrestlekingdom.njpw.co.jp/en/"
   },
   {
    "nombre": "AEW Collision: New Year's Smash",
@@ -653,10 +650,10 @@
    "credito_url": "https://www.allelitewrestling.com/aew-events?lang=es"
   },
   {
-   "nombre": "WRESTLE KINGDOM 21",
+   "nombre": "Wrestle Kingdom 21",
    "promocion": "NJPW",
    "fecha": "2027-01-04",
-   "lugar": "TOKYO DOME",
+   "lugar": "Tokyo Dome",
    "ciudad": "Tokyo",
    "precio": "",
    "campeonatos": [],
@@ -705,6 +702,58 @@
    "credito_url": "https://www.allelitewrestling.com/aew-events"
   },
   {
+   "nombre": "Martes de Arena México",
+   "promocion": "CMLL",
+   "fecha": "2027-01-19",
+   "lugar": "Arena México",
+   "ciudad": "Ciudad de México",
+   "precio": "",
+   "campeonatos": [],
+   "fuente": "https://luchamexicoexperience.com/es/lucha-libre-en-arena-mexico/",
+   "img": "img/luchas/o-cmll-martes-de-arena-mexico.jpg",
+   "credito": "Imagen: CMLL · cmll.com (sitio oficial)",
+   "credito_url": "https://cmll.com/cartelera/"
+  },
+  {
+   "nombre": "Viernes Espectacular",
+   "promocion": "CMLL",
+   "fecha": "2027-01-22",
+   "lugar": "Arena México",
+   "ciudad": "Ciudad de México",
+   "precio": "",
+   "campeonatos": [],
+   "fuente": "https://luchamexicoexperience.com/es/lucha-libre-en-arena-mexico/",
+   "img": "img/luchas/o-cmll-viernes-espectacular.jpg",
+   "credito": "Imagen: CMLL · cmll.com (sitio oficial)",
+   "credito_url": "https://cmll.com/cartelera/"
+  },
+  {
+   "nombre": "Domingo Familiar",
+   "promocion": "CMLL",
+   "fecha": "2027-01-24",
+   "lugar": "Arena México",
+   "ciudad": "Ciudad de México",
+   "precio": "",
+   "campeonatos": [],
+   "fuente": "https://luchamexicoexperience.com/es/lucha-libre-en-arena-mexico/",
+   "img": "img/luchas/o-cmll-domingo-familiar.jpg",
+   "credito": "Imagen: CMLL · cmll.com (sitio oficial)",
+   "credito_url": "https://cmll.com/cartelera/"
+  },
+  {
+   "nombre": "Homenaje a Dos Leyendas",
+   "promocion": "CMLL",
+   "fecha": "2027-03-01",
+   "lugar": "Arena México",
+   "ciudad": "Ciudad de México",
+   "precio": "",
+   "campeonatos": [],
+   "fuente": "https://luchamexicoexperience.com/es/lucha-libre-en-arena-mexico/",
+   "img": "img/luchas/o-cmll-homenaje-a-dos-leyendas.jpg",
+   "credito": "Imagen: CMLL · luchamexicoexperience.com (sitio oficial)",
+   "credito_url": "https://luchamexicoexperience.com/es/lucha-libre-en-arena-mexico/"
+  },
+  {
    "nombre": "AEW Revolution",
    "promocion": "AEW",
    "fecha": "2027-04-10",
@@ -716,6 +765,32 @@
    "img": "img/luchas/o-aew-aew-revolution.jpg",
    "credito": "Imagen: AEW · allelitewrestling.com (sitio oficial)",
    "credito_url": "https://www.allelitewrestling.com/events"
+  },
+  {
+   "nombre": "Aniversario del CMLL",
+   "promocion": "CMLL",
+   "fecha": "2027-09-01",
+   "lugar": "Arena México",
+   "ciudad": "Ciudad de México",
+   "precio": "",
+   "campeonatos": [],
+   "fuente": "https://luchamexicoexperience.com/es/lucha-libre-en-arena-mexico/",
+   "img": "img/luchas/o-cmll-aniversario-del-cmll.jpg",
+   "credito": "Imagen: CMLL · luchamexicoexperience.com (sitio oficial)",
+   "credito_url": "https://luchamexicoexperience.com/es/lucha-libre-en-arena-mexico/"
+  },
+  {
+   "nombre": "Día de Muertos",
+   "promocion": "CMLL",
+   "fecha": "2027-10-31",
+   "lugar": "Arena México",
+   "ciudad": "Ciudad de México",
+   "precio": "",
+   "campeonatos": [],
+   "fuente": "https://luchamexicoexperience.com/es/lucha-libre-en-arena-mexico/",
+   "img": "img/luchas/o-cmll-dia-de-muertos.jpg",
+   "credito": "Imagen: CMLL · toursinmexico.tours (sitio oficial)",
+   "credito_url": "https://toursinmexico.tours/lucha-libre-cdmx-boletos-cartelera/"
   }
  ],
  "fuentes": "Campeones: Wikipedia. Funciones: páginas oficiales y de boletos citadas en cada tarjeta. Fotos: Wikimedia Commons (licencias libres) y sitios oficiales, con crédito en cada imagen."
