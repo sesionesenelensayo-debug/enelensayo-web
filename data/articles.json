@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Multiforo Cultural Alicia presenta su cartelera semanal en diciembre",
+    "artista": "Multiforo Cultural Alicia",
+    "intro": "El Multiforo Cultural Alicia, icónico espacio de la Ciudad de México, revela su programación para los próximos días.",
+    "telegraph_url": "https://telegra.ph/Multiforo-Cultural-Alicia-presenta-su-cartelera-semanal-en-diciembre-12-04",
+    "url": "https://enelensayomedia.com/notas/multiforo-cultural-alicia-presenta-su-cartelera-semanal-en-diciembre-1204.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/multiforo-cultural-alicia-presenta-su-cartelera-semanal-en-diciembre-1204.jpg",
+    "fecha": "2026-12-04T08:41:39.238790",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reportaje"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Zendaya revela detalles de su relación con Tom Holland en Vogue",
     "artista": "Zendaya",
     "intro": "Zendaya habla de su relación con Tom Holland en una entrevista publicada el 3 de diciembre de 2026 en la portada de invierno de la revista Vogue.",
@@ -5813,19 +5827,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Doblaje"
-  },
-  {
-    "opinion": false,
-    "tipo": "entrevista",
-    "titulo": "Cody Rhodes destaca diferencia entre cine y WWE en entrevista reciente",
-    "artista": "Cody Rhodes",
-    "intro": "Cody Rhodes, talentoso luchador y actor de la WWE, ha compartido recientemente su perspectiva sobre la diferencia entre rodar una película y producir un show de lucha libre.",
-    "telegraph_url": "https://telegra.ph/Cody-Rhodes-destaca-diferencia-entre-cine-y-WWE-en-entrevista-reciente-11-23",
-    "url": "https://enelensayomedia.com/notas/cody-rhodes-destaca-diferencia-entre-cine-y-wwe-en-entrevista-reciente-1123.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/cody-rhodes-destaca-diferencia-entre-cine-y-wwe-en-entrevista-reciente-1123.jpg",
-    "fecha": "2026-11-23T13:40:21.369221",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Luchas"
   }
 ]
