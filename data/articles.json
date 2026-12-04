@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Marta Díaz gana Ídolo del Año y luce en Premios Ídolo 2026",
+    "artista": "Marta Díaz",
+    "intro": "Marta Díaz se llevó el Ídolo del Año en la quinta edición de los Premios Ídolo 2026, celebrada este miércoles 2 de diciembre en Barcelona.",
+    "telegraph_url": "https://telegra.ph/Marta-Díaz-gana-Ídolo-del-Año-y-luce-en-Premios-Ídolo-2026-12-04",
+    "url": "https://enelensayomedia.com/notas/marta-diaz-gana-idolo-del-ano-y-luce-en-premios-idolo-2026-1203.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/marta-diaz-gana-idolo-del-ano-y-luce-en-premios-idolo-2026-1203.jpg",
+    "fecha": "2026-12-03T19:55:59.740105",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Live Streaming"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Las Lavanderas: el origen del chisme que sacudió a Monterrey",
     "artista": "Las Lavanderas",
     "intro": "Las Lavanderas, ese concepto de dos comadres que charlaban de chismes en una terraza, regresó a la conversación este jueves 3 de diciembre de 2026 tras un nuevo repaso a su origen.",
@@ -5807,19 +5821,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Escena local"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Miley Cyrus y Maxx Morando se casan en Palm Springs tras cinco años juntos",
-    "artista": "Miley Cyrus se casa con Maxx Morando",
-    "intro": "La ceremonia privada celebrada el 21 de noviembre contó con la familia Cyrus y fue oficiada por Wayne Coyne.",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/miley-cyrus-y-maxx-morando-se-casan-en-palm-springs-tras-cinco-anos-ju-1123.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/miley-cyrus-y-maxx-morando-se-casan-en-palm-springs-tras-cinco-anos-ju-1123.jpg",
-    "fecha": "2026-11-23T09:54:40.873414",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Chisme internacional"
   }
 ]
