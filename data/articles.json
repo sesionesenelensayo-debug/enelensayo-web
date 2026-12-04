@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Yuri celebra su gira Icónic con concierto en el Auditorio Nacional",
+    "artista": "Yuri",
+    "intro": "El martes 1 de diciembre Yuri ofreció en el Auditorio Nacional su concierto de la gira Icónic, donde desató ovaciones al interpretar 'Ya te olvidé' junto a Lucerito Mijares.",
+    "telegraph_url": "https://telegra.ph/Yuri-celebra-su-gira-Icónic-con-concierto-en-el-Auditorio-Nacional-12-04",
+    "url": "https://enelensayomedia.com/notas/yuri-celebra-su-gira-iconic-con-concierto-en-el-auditorio-nacional-1204.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/yuri-celebra-su-gira-iconic-con-concierto-en-el-auditorio-nacional-1204.jpg",
+    "fecha": "2026-12-04T10:18:10.737338",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reportaje"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Manelyk cede 'El Más Gallito' a Julio Camejo en la gala de La Granja VIP 2",
     "artista": "Manelyk y Julio Camejo",
     "intro": "En la gala del jueves 3 de diciembre, Manelyk González entregó a Julio Camejo el beneficio de “El Más Gallito”, permitiéndole reunirse con sus hijos antes de su próximo viaje.",
@@ -5812,23 +5826,6 @@
     "categoria": "Reality",
     "fecha_original": "2026-11-23T14:22:43.236458",
     "ultima_actualizacion": "2026-11-25T13:04:29.478420",
-    "actualizada": true
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Paola Dalay y César Romo escapan a Cancún en medio de polémica familiar",
-    "artista": "Paola Dalay y César Romo",
-    "intro": "Paola Dalay y César Romo se escaparon a la playa en Cancún este fin de semana, en un contexto de polémica tras la ruptura de Dalay con José Eduardo Derbez.",
-    "telegraph_url": "https://telegra.ph/Paola-Dalay-y-César-Romo-escapan-a-Cancún-en-medio-de-polémica-familiar-11-23",
-    "url": "https://enelensayomedia.com/notas/paola-dalay-y-cesar-romo-escapan-a-cancun-en-medio-de-polemica-familia-1123.html",
-    "imagen_url": "https://enelensayomedia.com/img/prensa/cara_2f94b7b2b483.jpg",
-    "fecha": "2026-11-23T14:18:35.072801",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Chisme",
-    "fecha_original": "2026-11-23T14:18:35.072801",
-    "ultima_actualizacion": "2026-11-25T07:11:29.714992",
     "actualizada": true
   }
 ]
