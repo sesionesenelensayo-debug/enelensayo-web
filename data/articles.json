@@ -2,6 +2,21 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Las comadres de las lavanderas: el chisme que dividió a Carla Panini y Carla Luna",
+    "artista": "Las Lavanderas",
+    "intro": "El video 'El chisme de Las Lavanderas: así dicen que pasó todo' del canal En el Ensayo Media explora el origen y el pleito entre Carla Panini y Carla Luna…",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/las-comadres-de-las-lavanderas-el-chisme-que-dividio-a-carla-panini-y-1203.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/las-comadres-de-las-lavanderas-el-chisme-que-dividio-a-carla-panini-y-1203.jpg",
+    "fecha": "2026-12-03T20:16:32.564644",
+    "author": "Oliver Ken",
+    "views": 0,
+    "archivo": true,
+    "categoria": "Chisme"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Marta Díaz gana Ídolo del Año y luce en Premios Ídolo 2026",
     "artista": "Marta Díaz",
     "intro": "Marta Díaz se llevó el Ídolo del Año en la quinta edición de los Premios Ídolo 2026, celebrada este miércoles 2 de diciembre en Barcelona.",
@@ -5807,19 +5822,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Chisme"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Centavrvs publica 'La Partida': cierre de etapa y nueva fase en su trayectoria",
-    "artista": "Centavrvs",
-    "intro": "El 20 de noviembre de 2026, Centavrvs lanzó el sencillo 'La Partida', una pieza retrofuturista y de aire folclórico que reinterpreta una composición del músico chileno Víctor Jara.",
-    "telegraph_url": "https://telegra.ph/Centavrvs-publica-La-Partida-cierre-de-etapa-y-nueva-fase-en-su-trayectoria-11-23",
-    "url": "https://enelensayomedia.com/notas/centavrvs-publica-la-partida-cierre-de-etapa-y-nueva-fase-en-su-trayec-1123.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/centavrvs-publica-la-partida-cierre-de-etapa-y-nueva-fase-en-su-trayec-1123.jpg",
-    "fecha": "2026-11-23T10:08:48.965970",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Escena local"
   }
 ]
