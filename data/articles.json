@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Irrupción de sujeto en evento de Chris Hemsworth en Gold Coast",
+    "artista": "Chris Hemsworth",
+    "intro": "Un hombre se abalanzó sobre Chris Hemsworth durante un evento promocional de 'Avengers: Doomsday' en Gold Coast, Australia, el viernes 4 de diciembre de 2026.",
+    "telegraph_url": "https://telegra.ph/Irrupción-de-sujeto-en-evento-de-Chris-Hemsworth-en-Gold-Coast-12-04",
+    "url": "https://enelensayomedia.com/notas/irrupcion-de-sujeto-en-evento-de-chris-hemsworth-en-gold-coast-1204.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/irrupcion-de-sujeto-en-evento-de-chris-hemsworth-en-gold-coast-1204.jpg",
+    "fecha": "2026-12-04T16:54:16.076069",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Cine"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Fallece Pádua Moreira, voz brasileña de Darth Vader, a los 84 años",
     "artista": "Darth Vader",
     "intro": "El actor de doblaje brasileño Pádua Moreira falleció a los 84 años en Río de Janeiro. La noticia fue difundida el domingo 29 de noviembre de 2026.",
@@ -5826,19 +5840,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Escena local"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Desmenten: vídeo de RoRo criticando al PP es falso y manipulado",
-    "artista": "RoRo",
-    "intro": "Un vídeo que circula en redes mostrando a RoRo criticando al Partido Popular resulta ser falso, según verificaciones publicadas el 23 de noviembre de 2026.",
-    "telegraph_url": "https://telegra.ph/Desmenten-vídeo-de-RoRo-criticando-al-PP-es-falso-y-manipulado-11-24",
-    "url": "https://enelensayomedia.com/notas/desmenten-video-de-roro-criticando-al-pp-es-falso-y-manipulado-1124.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/desmenten-video-de-roro-criticando-al-pp-es-falso-y-manipulado-1124.jpg",
-    "fecha": "2026-11-24T10:12:04.030551",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Streaming"
   }
 ]
