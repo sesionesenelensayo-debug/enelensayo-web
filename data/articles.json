@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Avengers: Secret Wars arranca su rodaje en Pinewood con los hermanos Russo al mando",
+    "artista": "Avengers: Secret Wars",
+    "intro": "Avengers: Secret Wars comenzó su rodaje el 4 de diciembre de 2026 en los estudios Pinewood del Reino Unido, confirmado por una entrevista publicada en The Times con Joe y Anthony Russo.",
+    "telegraph_url": "https://telegra.ph/Avengers-Secret-Wars-arranca-su-rodaje-en-Pinewood-con-los-hermanos-Russo-al-mando-12-04",
+    "url": "https://enelensayomedia.com/notas/avengers-secret-wars-arranca-su-rodaje-en-pinewood-con-los-hermanos-ru-1204.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/avengers-secret-wars-arranca-su-rodaje-en-pinewood-con-los-hermanos-ru-1204.jpg",
+    "fecha": "2026-12-04T17:05:09.545762",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Marvel y DCU"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Irrupción de sujeto en evento de Chris Hemsworth en Gold Coast",
     "artista": "Chris Hemsworth",
     "intro": "Un hombre se abalanzó sobre Chris Hemsworth durante un evento promocional de 'Avengers: Doomsday' en Gold Coast, Australia, el viernes 4 de diciembre de 2026.",
@@ -5826,19 +5840,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Cultura"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Los Provos llevarán el punk mexicano a Ruido Ibérico 2026",
-    "artista": "Los Provos",
-    "intro": "Los Provos serán la única banda representante de México en el festival Ruido Ibérico 2026, que se celebrará el 28 de noviembre.",
-    "telegraph_url": "https://telegra.ph/Los-Provos-llevarán-el-punk-mexicano-a-Ruido-Ibérico-2026-11-24",
-    "url": "https://enelensayomedia.com/notas/los-provos-llevaran-el-punk-mexicano-a-ruido-iberico-2026-1124.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/los-provos-llevaran-el-punk-mexicano-a-ruido-iberico-2026-1124.jpg",
-    "fecha": "2026-11-24T10:13:37.221328",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Escena local"
   }
 ]
