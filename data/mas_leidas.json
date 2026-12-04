@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-03 17:11",
+ "actualizado": "2026-12-03 20:24",
  "general": [
   {
    "titulo": "Rita Piris y 'Tango Vivo SXXI' registran el tango contemporáneo con palabras que importan",
@@ -22,13 +22,13 @@
    "visitas": 10
   },
   {
-   "titulo": "Cazzu estrena 'Por Este Amor', tema que fusiona mariachi y tango",
-   "url": "https://enelensayomedia.com/notas/cazzu-estrena-por-este-amor-tema-que-fusiona-mariachi-y-tango-1128.html",
-   "visitas": 9
-  },
-  {
    "titulo": "Christian Grand lanza su EP 'Destellos en la Noche' con 1,189,279 reproducciones",
    "url": "https://enelensayomedia.com/notas/christian-grand-lanza-su-ep-destellos-en-la-noche-con-1-189-279-reprod-1201.html",
+   "visitas": 8
+  },
+  {
+   "titulo": "Aria Vega anuncia su álbum debut 'COSTEÑITA' tras el Latin Grammy",
+   "url": "https://enelensayomedia.com/notas/aria-vega-anuncia-su-album-debut-costenita-tras-el-latin-grammy-1130.html",
    "visitas": 8
   }
  ],
@@ -40,11 +40,6 @@
     "visitas": 13
    },
    {
-    "titulo": "Cazzu estrena 'Por Este Amor', tema que fusiona mariachi y tango",
-    "url": "https://enelensayomedia.com/notas/cazzu-estrena-por-este-amor-tema-que-fusiona-mariachi-y-tango-1128.html",
-    "visitas": 9
-   },
-   {
     "titulo": "Christian Grand lanza su EP 'Destellos en la Noche' con 1,189,279 reproducciones",
     "url": "https://enelensayomedia.com/notas/christian-grand-lanza-su-ep-destellos-en-la-noche-con-1-189-279-reprod-1201.html",
     "visitas": 8
@@ -53,6 +48,11 @@
     "titulo": "Aria Vega anuncia su álbum debut 'COSTEÑITA' tras el Latin Grammy",
     "url": "https://enelensayomedia.com/notas/aria-vega-anuncia-su-album-debut-costenita-tras-el-latin-grammy-1130.html",
     "visitas": 8
+   },
+   {
+    "titulo": "Camilo detalla boletos para show en Arena Monterrey el 6 de marzo de 2027",
+    "url": "https://enelensayomedia.com/notas/camilo-detalla-boletos-para-show-en-arena-monterrey-el-6-de-marzo-de-2-1130.html",
+    "visitas": 6
    }
   ],
   "in memoriam": [
@@ -72,9 +72,26 @@
     "visitas": 10
    },
    {
-    "titulo": "Ozzy Osbourne fallece a los 76 años tras su última actuación en julio de 2025",
-    "url": "https://enelensayomedia.com/notas/ozzy-osbourne-fallece-a-los-76-anos-tras-su-ultima-actuacion-en-julio-1202.html",
+    "titulo": "Fallece a los 88 años Gustavo Meza, director y dramaturgo chileno",
+    "url": "https://enelensayomedia.com/notas/fallece-a-los-88-anos-gustavo-meza-director-y-dramaturgo-chileno-1128.html",
+    "visitas": 5
+   }
+  ],
+  "cultura": [
+   {
+    "titulo": "Salman Rushdie presenta 'La penúltima hora' en la FIL Guadalajara 2026",
+    "url": "https://enelensayomedia.com/notas/salman-rushdie-presenta-la-penultima-hora-en-la-fil-guadalajara-2026-1129.html",
+    "visitas": 8
+   },
+   {
+    "titulo": "Carlos Amorales expone \"Anteparaíso\" en kurimanzutto",
+    "url": "https://enelensayomedia.com/notas/carlos-amorales-expone-anteparaiso-en-kurimanzutto-1129.html",
     "visitas": 6
+   },
+   {
+    "titulo": "Ryan Gosling estrella en primer tráiler de 'Star Wars: Starfighter'",
+    "url": "https://enelensayomedia.com/notas/ryan-gosling-estrella-en-primer-trailer-de-star-wars-starfighter-1203.html",
+    "visitas": 4
    }
   ],
   "reality": [
@@ -116,16 +133,9 @@
     "visitas": 6
    },
    {
-    "titulo": "Atacan en plena presentación a cantante de Doble Blindaje; recibe 7 disparos",
-    "url": "https://enelensayomedia.com/notas/atacan-en-plena-presentacion-a-cantante-de-doble-blindaje-recibe-7-dis-1126.html",
+    "titulo": "Acusan a Salvador Zerboni de agresión a niñera y vecino en CDMX",
+    "url": "https://enelensayomedia.com/notas/acusan-a-salvador-zerboni-de-agresion-a-ninera-y-vecino-en-cdmx-1130.html",
     "visitas": 5
-   }
-  ],
-  "reportaje": [
-   {
-    "titulo": "Tina Turner nació el 26 de noviembre de 1939, cumpliría 87 años hoy",
-    "url": "https://enelensayomedia.com/notas/tina-turner-nacio-el-26-de-noviembre-de-1939-cumpliria-87-anos-hoy-1126.html",
-    "visitas": 8
    }
   ],
   "conciertos": [
@@ -189,6 +199,23 @@
     "visitas": 6
    }
   ],
+  "streaming": [
+   {
+    "titulo": "Mike Máquina del Mal en shock por goleada de Argentina en Mundial Sub 17",
+    "url": "https://enelensayomedia.com/notas/mike-maquina-del-mal-en-shock-por-goleada-de-argentina-en-mundial-sub-1130.html",
+    "visitas": 6
+   },
+   {
+    "titulo": "Confunden a streamer con Samuel García",
+    "url": "https://enelensayomedia.com/notas/confunden-a-streamer-con-samuel-garcia-1127.html",
+    "visitas": 6
+   },
+   {
+    "titulo": "Ibai Llanos denuncia dificultad para vivir en Madrid a los 30 años",
+    "url": "https://enelensayomedia.com/notas/ibai-llanos-denuncia-dificultad-para-vivir-en-madrid-a-los-30-anos-1129.html",
+    "visitas": 5
+   }
+  ],
   "televisión": [
    {
     "titulo": "Sam Heughan se une al elenco de 'El Señor de los Anillos: La caza de Gollum'",
@@ -196,9 +223,9 @@
     "visitas": 6
    },
    {
-    "titulo": "Harry Potter vuelve",
-    "url": "https://enelensayomedia.com/notas/harry-potter-vuelve-1129.html",
-    "visitas": 5
+    "titulo": "Documental 'You Can See Everything' de A24 sale en digital el 24‑noviembre",
+    "url": "https://enelensayomedia.com/notas/documental-you-can-see-everything-de-a24-sale-en-digital-el-24noviembr-1130.html",
+    "visitas": 6
    }
   ],
   "doblaje": [
@@ -208,11 +235,6 @@
     "visitas": 6
    },
    {
-    "titulo": "Premios Nacionales de Doblaje 2026: Manolo García y Camilo García ganan el Atril de Oro",
-    "url": "https://enelensayomedia.com/notas/premios-nacionales-de-doblaje-2026-manolo-garcia-y-camilo-garcia-ganan-1201.html",
-    "visitas": 5
-   },
-   {
     "titulo": "Fool Night estrena en Netflix con 12 episodios; doblaje latino sin confirmar",
     "url": "https://enelensayomedia.com/notas/fool-night-estrena-en-netflix-con-12-episodios-doblaje-latino-sin-conf-1129.html",
     "visitas": 5
@@ -220,6 +242,11 @@
    {
     "titulo": "Crunchyroll confirma redoblaje en 'Dragon Ball Super: Beerus' episodio 2",
     "url": "https://enelensayomedia.com/notas/crunchyroll-confirma-redoblaje-en-dragon-ball-super-beerus-episodio-2-1129.html",
+    "visitas": 5
+   },
+   {
+    "titulo": "Ricardo Mendoza defiende actuación humana frente a IA en doblaje mexicano",
+    "url": "https://enelensayomedia.com/notas/ricardo-mendoza-defiende-actuacion-humana-frente-a-ia-en-doblaje-mexic-1128.html",
     "visitas": 5
    }
   ],
@@ -240,30 +267,11 @@
     "visitas": 5
    }
   ],
-  "cultura": [
-   {
-    "titulo": "Carlos Amorales expone \"Anteparaíso\" en kurimanzutto",
-    "url": "https://enelensayomedia.com/notas/carlos-amorales-expone-anteparaiso-en-kurimanzutto-1129.html",
-    "visitas": 6
-   }
-  ],
   "agenda woke": [
    {
     "titulo": "Por qué los latinoamericanos no se identifican con categorías raciales estadounidenses",
     "url": "https://enelensayomedia.com/notas/por-que-los-latinoamericanos-no-se-identifican-con-categorias-raciales-1128.html",
     "visitas": 6
-   }
-  ],
-  "streaming": [
-   {
-    "titulo": "Confunden a streamer con Samuel García",
-    "url": "https://enelensayomedia.com/notas/confunden-a-streamer-con-samuel-garcia-1127.html",
-    "visitas": 6
-   },
-   {
-    "titulo": "Mike Máquina del Mal en shock por goleada de Argentina en Mundial Sub 17",
-    "url": "https://enelensayomedia.com/notas/mike-maquina-del-mal-en-shock-por-goleada-de-argentina-en-mundial-sub-1130.html",
-    "visitas": 5
    }
   ],
   "cine": [
@@ -275,11 +283,6 @@
    {
     "titulo": "Estrenos de streaming para diciembre 2026",
     "url": "https://enelensayomedia.com/notas/estrenos-de-streaming-para-diciembre-2026-1128.html",
-    "visitas": 5
-   },
-   {
-    "titulo": "Netflix revela su cartelera de diciembre 2026: estrenos y eventos",
-    "url": "https://enelensayomedia.com/notas/netflix-revela-su-cartelera-de-diciembre-2026-estrenos-y-eventos-1128.html",
     "visitas": 5
    }
   ]
