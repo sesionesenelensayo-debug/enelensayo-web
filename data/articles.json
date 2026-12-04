@@ -1,6 +1,23 @@
 [
   {
     "opinion": false,
+    "tipo": "noticia",
+    "titulo": "Backstreet Boys anuncian conciertos en el Estadio GNP para 2027",
+    "artista": "Backstreet Boys",
+    "intro": "La agrupación estadounidense confirmó dos presentaciones exclusivas en la Ciudad de México como parte de su gira para 2027.",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/backstreet-boys-anuncian-conciertos-en-el-estadio-gnp-para-2027-1203.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/backstreet-boys-anuncian-conciertos-en-el-estadio-gnp-para-2027-1203.jpg",
+    "fecha": "2026-12-04T10:41:10.511494",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Conciertos",
+    "fecha_original": "2026-12-03T11:58:03.345390",
+    "ultima_actualizacion": "2026-12-04T10:41:10.511494",
+    "actualizada": true
+  },
+  {
+    "opinion": false,
     "tipo": "reportaje",
     "titulo": "Jessica Ángeles advierte que la IA roba la identidad de los actores de doblaje",
     "artista": "Jessica Ángeles",
@@ -11,7 +28,7 @@
     "fecha": "2026-12-04T10:30:08.835023",
     "author": "Oliver Ken",
     "views": 0,
-    "categoria": "Reportaje"
+    "categoria": "Doblaje"
   },
   {
     "opinion": false,
@@ -602,20 +619,6 @@
     "views": 0,
     "nota_dia": true,
     "categoria": "Reportaje"
-  },
-  {
-    "opinion": false,
-    "tipo": "noticia",
-    "titulo": "Backstreet Boys anuncian conciertos en el Estadio GNP para 2027",
-    "artista": "Backstreet Boys",
-    "intro": "La agrupación estadounidense confirmó dos presentaciones exclusivas en la Ciudad de México como parte de su gira para 2027.",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/backstreet-boys-anuncian-conciertos-en-el-estadio-gnp-para-2027-1203.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/backstreet-boys-anuncian-conciertos-en-el-estadio-gnp-para-2027-1203.jpg",
-    "fecha": "2026-12-03T11:58:03.345390",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Conciertos"
   },
   {
     "opinion": false,
