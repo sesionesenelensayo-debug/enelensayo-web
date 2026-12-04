@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Neal McDonough recibe el Premio al Humanitario 2026 tras décadas en Hollywood",
+    "artista": "Neal McDonough (Yellowstone)",
+    "intro": "El actor aceptó el reconocimiento en el 94º Parque de Navidad de Hollywood, destacando su trayectoria y proyecto empresarial con su esposa.",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/neal-mcdonough-recibe-el-premio-al-humanitario-2026-tras-decadas-en-ho-1204.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/neal-mcdonough-recibe-el-premio-al-humanitario-2026-tras-decadas-en-ho-1204.jpg",
+    "fecha": "2026-12-04T10:53:31.649011",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Chisme internacional"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Zendaya deslumbra en el estreno de 'Dune 3' con diseños de Jean Paul Gaultier",
     "artista": "Dune 3",
     "intro": "Zendaya deslumbra en el estreno de 'Dune 3' con dos diseños exclusivos de Jean Paul Gaultier.",
@@ -5815,19 +5829,5 @@
     "views": 0,
     "archivo": true,
     "categoria": "Chisme"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Cypress Hill en CDMX: 1 de abril en el Pepsi Center WTC",
-    "artista": "Cypress Hill",
-    "intro": "Cypress Hill regresará a la Ciudad de México el jueves 1 de abril de 2027 con un concierto en el Pepsi Center WTC. El show se realizará a las 9:00 p.m.",
-    "telegraph_url": "https://telegra.ph/Cypress-Hill-en-CDMX-1-de-abril-en-el-Pepsi-Center-WTC-11-24",
-    "url": "https://enelensayomedia.com/notas/cypress-hill-en-cdmx-1-de-abril-en-el-pepsi-center-wtc-1123.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/cypress-hill-en-cdmx-1-de-abril-en-el-pepsi-center-wtc-1123.jpg",
-    "fecha": "2026-11-23T18:15:09.584835",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Conciertos"
   }
 ]
