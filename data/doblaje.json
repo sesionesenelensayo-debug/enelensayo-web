@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-04 07:52",
+ "actualizado": "2026-12-04 08:22",
  "destacado": {
   "pelicula": "Wildwood: El bosque salvaje",
   "estudio": "LAIKA Studios",
@@ -123,6 +123,17 @@
    ],
    "estado": "anunciado",
    "resumen": "Azteca 7 entrevista EN EXCLUSIVA a Desireé González y Diego Becerril, actores de doblaje de Los Diarios de la Boticaria, anime de Crunchyroll",
+   "anio": "2026",
+   "auto": true
+  },
+  {
+   "pelicula": "Angry Birds 3",
+   "star_talents": [
+    "Faisy",
+    "Cristina Hernández"
+   ],
+   "estado": "anunciado",
+   "resumen": "Angry Birds 3 revela sus voces en español: Faisy es Chuck y Cristina Hernández es Silver",
    "anio": "2026",
    "auto": true
   }
