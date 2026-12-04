@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-04 01:37",
+ "actualizado": "2026-12-04 04:49",
  "general": [
   {
    "titulo": "Rita Piris y 'Tango Vivo SXXI' registran el tango contemporáneo con palabras que importan",
@@ -94,18 +94,6 @@
     "visitas": 5
    }
   ],
-  "cultura": [
-   {
-    "titulo": "Salman Rushdie presenta 'La penúltima hora' en la FIL Guadalajara 2026",
-    "url": "https://enelensayomedia.com/notas/salman-rushdie-presenta-la-penultima-hora-en-la-fil-guadalajara-2026-1129.html",
-    "visitas": 8
-   },
-   {
-    "titulo": "Carlos Amorales expone \"Anteparaíso\" en kurimanzutto",
-    "url": "https://enelensayomedia.com/notas/carlos-amorales-expone-anteparaiso-en-kurimanzutto-1129.html",
-    "visitas": 6
-   }
-  ],
   "reality": [
    {
     "titulo": "Chuy Lizárraga en La Mansión VIP 2 pone ambiente con banda sinaloense",
@@ -157,11 +145,6 @@
     "visitas": 7
    },
    {
-    "titulo": "Menudo celebra 50 años con concierto en el Metropólitan",
-    "url": "https://enelensayomedia.com/notas/menudo-celebra-50-anos-con-concierto-en-el-metropolitan-1130.html",
-    "visitas": 6
-   },
-   {
     "titulo": "Gera MX en el Pepsi Center: detalles del Rich Vago$ Fest",
     "url": "https://enelensayomedia.com/notas/gera-mx-en-el-pepsi-center-detalles-del-rich-vago-fest-1129.html",
     "visitas": 5
@@ -186,6 +169,11 @@
    {
     "titulo": "Spider-Man: Brand New Day incluye escena exclusiva de Avengers: Doomsday en reestreno",
     "url": "https://enelensayomedia.com/notas/spider-man-brand-new-day-incluye-escena-exclusiva-de-avengers-doomsday-1130.html",
+    "visitas": 5
+   },
+   {
+    "titulo": "Rumor: Una nueva película de Deadpool",
+    "url": "https://enelensayomedia.com/notas/rumor-una-nueva-pelicula-de-deadpool-1130.html",
     "visitas": 5
    }
   ],
@@ -221,11 +209,6 @@
     "titulo": "Confunden a streamer con Samuel García",
     "url": "https://enelensayomedia.com/notas/confunden-a-streamer-con-samuel-garcia-1127.html",
     "visitas": 6
-   },
-   {
-    "titulo": "Ibai Llanos denuncia dificultad para vivir en Madrid a los 30 años",
-    "url": "https://enelensayomedia.com/notas/ibai-llanos-denuncia-dificultad-para-vivir-en-madrid-a-los-30-anos-1129.html",
-    "visitas": 5
    }
   ],
   "televisión": [
@@ -257,13 +240,13 @@
     "visitas": 5
    },
    {
-    "titulo": "Fool Night estrena en Netflix con 12 episodios; doblaje latino sin confirmar",
-    "url": "https://enelensayomedia.com/notas/fool-night-estrena-en-netflix-con-12-episodios-doblaje-latino-sin-conf-1129.html",
+    "titulo": "Voces de Black Clover desmenten que la IA reemplace el doblaje artesanal",
+    "url": "https://enelensayomedia.com/notas/voces-de-black-clover-desmenten-que-la-ia-reemplace-el-doblaje-artesan-1130.html",
     "visitas": 5
    },
    {
-    "titulo": "Ricardo Mendoza defiende actuación humana frente a IA en doblaje mexicano",
-    "url": "https://enelensayomedia.com/notas/ricardo-mendoza-defiende-actuacion-humana-frente-a-ia-en-doblaje-mexic-1128.html",
+    "titulo": "Fool Night estrena en Netflix con 12 episodios; doblaje latino sin confirmar",
+    "url": "https://enelensayomedia.com/notas/fool-night-estrena-en-netflix-con-12-episodios-doblaje-latino-sin-conf-1129.html",
     "visitas": 5
    }
   ],
@@ -282,6 +265,13 @@
     "titulo": "Midnight Generation detalla la creación y el sonido de su disco Rooted",
     "url": "https://enelensayomedia.com/notas/midnight-generation-detalla-la-creacion-y-el-sonido-de-su-disco-rooted-1128.html",
     "visitas": 5
+   }
+  ],
+  "cultura": [
+   {
+    "titulo": "Carlos Amorales expone \"Anteparaíso\" en kurimanzutto",
+    "url": "https://enelensayomedia.com/notas/carlos-amorales-expone-anteparaiso-en-kurimanzutto-1129.html",
+    "visitas": 6
    }
   ],
   "agenda woke": [
