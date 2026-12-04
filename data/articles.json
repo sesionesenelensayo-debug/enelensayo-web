@@ -2,6 +2,21 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "La trayectoria y vida de Michael Caine",
+    "artista": "Michael Caine",
+    "intro": "En el presente video del canal En el Ensayo Media, con una duración de once minutos, se relata la vida completa y la destacada trayectoria del renombrado actor británico Michael Caine.",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/la-trayectoria-y-vida-de-michael-caine-1203.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/la-trayectoria-y-vida-de-michael-caine-1203.jpg",
+    "fecha": "2026-12-03T23:06:00.862704",
+    "author": "Oliver Ken",
+    "views": 0,
+    "archivo": true,
+    "categoria": "Cine"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Conmemoran el cumpleaños 115 de Jorge Negrete en canal de En el Ensayo Media",
     "artista": "Jorge Negrete",
     "intro": "El video publicado por el canal En el Ensayo Media en su sección 'Jorge Negrete habría cumplido 115 años' recuerda la vida y legado del actor y músico mexicano…",
@@ -5815,19 +5830,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Reality"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Football Manager 27 llega con novedades para recuperar confianza tras FM26",
-    "artista": "Football Manager 27",
-    "intro": "Football Manager 27 se lanzó el 10 de noviembre de 2026 para PC, Mac, PlayStation 5, Xbox, versiones Touch y Mobile…",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/football-manager-27-llega-con-novedades-para-recuperar-confianza-tras-1123.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/football-manager-27-llega-con-novedades-para-recuperar-confianza-tras-1123.jpg",
-    "fecha": "2026-11-23T12:40:22.473143",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Videojuegos"
   }
 ]
