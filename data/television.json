@@ -1,5 +1,5 @@
 {
- "actualizado": "03/12/2026 14:09",
+ "actualizado": "03/12/2026 20:38",
  "recomendadas": [
   {
    "slug": "spartacus",
@@ -52,7 +52,14 @@
    "titulo": "Los Soprano",
    "tipo": "Serie",
    "alias": "sopranos?\\b",
-   "noticias": []
+   "noticias": [
+    {
+     "titulo": "Dominic Chianese, de The Sopranos, revela su ritual a los 95",
+     "medio": "AhoraMismo.com",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZEpyaS01NmVyMW04MFNWTXgwbnZfTVduWUVyaVhOUERpbWNRTGNQRXBiYXBBbjc1ckRiRFZLTjFKRlBTN2kwYXB4ZUlsaDE0c1RZRXQ2V3NqUlNMS0hnQ09VSElxRmQ4VEc3X0NfeFlLNnNGVHVrckg1SVUzMmk0R1FXM0poZkVkLTRVRlRhT3IzSl9FNjI4SFdMRGFTOVM4bGZVSFJkUVlKc3hsSzN1cA?oc=5",
+     "fecha": "2026-12-03"
+    }
+   ]
   },
   {
    "slug": "breaking-bad",
@@ -60,6 +67,12 @@
    "tipo": "Serie",
    "alias": "breaking bad",
    "noticias": [
+    {
+     "titulo": "La reflexión de Bryan Cranston, actor de ‘Breaking Bad’, sobre la actuación: “Los actores más interesantes vienen de infancias difíciles”",
+     "medio": "Infobae",
+     "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQZVVmZDdZZ01fSEhLX3g4STJra0VGRFpmZFFmMGlwckZfRHhpRGV1QndkRUplLXR3SWUta2FRaDRuQ2xnaTktdHZCTVpQRkFqSExpRVlZQm5GTVdJT0pzTF9FMkxZaktvOEp6SHpYb0xGeHdwMXBCUExIVmpvTFF4OFFUZklqc0toZF8zdmloQl84YjcxWUF1NlpHQzFKaVJMUy1zTzhMd0p1MnhrWDF5YlFKaloxNnk2dVRBUkxsTjZ2UEVQUUVvaWNQa1pCRGw4ZmNya1AydnhER2hBWnliWTNSbkwtU0JFaHJrWjlRd0tVcFNUZ0Jjby1GQzlXQzlueWdsX2JtUlZGemtiekHSAagCQVVfeXFMUEhvR2xlb0g0UDhXdFJZSlNHSEFZNk56ZDhsTVBoWlZvcWRZQ1VMLU5MQXQ4Qks3YXcybTVBZElvWVd3XzN4N3BhWFpyQkZ0ckVraDNQaW4wVURCd2FiemhLRXhoeGMyQ0lfMDQzcXptRkdYSGpfbEw3MHRMcTZ0a09MSVNET3VwR0YzY0VQcjd4M0JweGRwdW1RS3diRkVRQ3ZZdGxTNm9Zc0NfVjNNRkZYYkhKU00wV2xsdW1TTlVabFRKZ3pYcU5aZUU4NEEwVlExcWhJQ2R5SlNrQ2hzMWNBNWlVOFhydWoyeUZBTHNwdDIxMUs4ZjZhLXlpSV9JQkhLamxvb1FITW1LQm4xMldkZDRoVnRid09FaF9aeFg2aVRvRlMyY2c?oc=5",
+     "fecha": "2026-12-03"
+    },
     {
      "titulo": "¿Breaking Bad en GTA 6? Estas son las mejores referencias encontradas por los fans",
      "medio": "IGN España",
@@ -71,12 +84,6 @@
      "medio": "Big Bang! News",
      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbU1CQzZ6OXF1OG4xRFktNGRtdlQxbF9KZFJtVjRxeTVHUGVTXzR0ZWFmU1FkejlMNFNaaTlIeThjaHJrQlF3enhscUZGdTk2UHM0dWxKdkZXcWhiMnJxcnJlQjg4ZER6RFhHUnMzZ19pMlpvaWFQUS1WRVZjV1gwZ3BldGhFT3hJang0dUw1WV9JT3J3Sk5XUzZrTkt6dmJHcWpUTThFWkPSAa4BQVVfeXFMUGRIM0tlRUtkNGpnX09HV1NCSGJFendmWld6bDlIVFlBN08ySUZKWHJlYXltaEpySEtsUnBhOUVZdmZHYnBjRWNJbC1HSHAtNEJLTmNiY2h0LWRQaXJPOTM0d2FsWno3WmZqZzhkYlpKMTc1TXNITk9XQ0hXRzhLZUItOWdsTlhMX0ZMOEwxNTA5VkhjZ0VZc0t0MWxSeVlNLXBxYVBENWphYWZHNWlB?oc=5",
      "fecha": "2026-11-30"
-    },
-    {
-     "titulo": "La familia de RJ Mitte recuerda al actor de \"Breaking Bad\" en Acción de Gracias",
-     "medio": "https://fomoera.com/",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE85b0xOa1FLWmVRdndLYjYxeFZMVzJWZ1VSQVEtMm13YVZaYXhJLUcyN1NIbG53a1Y5MV9WUmU0SkVodWtoS0phcTdvOWUxaUpIc3pFSk1TTnYzYXJkSVduNEE0QmRGZw?oc=5",
-     "fecha": "2026-11-27"
     }
    ]
   },
@@ -133,16 +140,16 @@
      "fecha": "2026-12-02"
     },
     {
+     "titulo": "Nacieron 2 nuevos lobos huargos como los de Game of Thrones: buscan recuperar una especie extinta hace 13.000 años",
+     "medio": "DataChaco",
+     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOeVlMUlhGVl9mcE8zTzV5aW9KY010bVlIX3ZibldZZEVpMmhydk9TbWV6cFZqYXVjZGNRSjZEa3I4NTk1U2h6NlVXZFp3Uktfd1pRaDlEQjREMktlTDBKTXREOGlCbmdFb1VYUFJ0YWQySmx0MzIxTUt3aHZkX1FrQllSUmhTWDZ6R1kwUGUtdHVtaE1yT3A0UnpjUUFETVpabWpnSjBoMndWRTZ1X2JETlhqeVhpT1lzd0gwR3RQUi1RSUdXUHhSU293dVh6d3dOVERZbGVRMTllbU53RkE?oc=5",
+     "fecha": "2026-12-02"
+    },
+    {
      "titulo": "Baer y Ghost, los dos nuevos lobos huargos como los de Game of Thrones que nacieron 13.000 años después de su extinción",
      "medio": "Infobae",
      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOQmZ0a3ZsbkNFTWZzTGE1ODhnTm9uM2E2LXoyNmZFUG44X1hvNkpkdHMtMlRwRUtwazFVT3VDS21CTjQ1UnNPRnpZRnd4dnRrcXQ2MlVhZEZESFNncDJ6OFktOHk4dnE0UnVTMWxVOEhscnJGOWhBZnd0d1JGZW5YbFUxVXRVRkJHOWFoazVFWDFrN0F2TV9PXzF6VTY4QXREZXNmdHRyMGRlV1l0a2Y3OWdXS0VQNTcwMHBrMnlCSEE0SGpJYWRiSkxQNWVmZ3psc2NBbnpDQUtIWFZGaHhXRjJGWTZ2WFZWRXhjV1BuMC1VdXozUnRORWwxZ9IBlgJBVV95cUxPajVpaWhCeU1GZnN6MThWY3FZSzNuMUtZSVAzM1U2ZDFBdGI1ZzRGdFBRVF9ONVJ4MDZoN2NzWGdhODRiWkZDNXg0bHdQc2gxZk1jYTZpOE4xemZZb3VReExONDZmZjZXWW1ad0p2YlhzdDgwdmh3aWpwdDQ2N1RVYWRHaW9NV2dNUDAwNmZDSlFUMUw1UW9IQXhlVTI1NU03SDdOUXVUbmN3WGprb24tcnFpaHhtWG0xUXF1U2M3bW5iQWdtaFEwYThIZEh2ZmZkcFlTT3UtWlJvM2liOHJSRVNWNFRZTUhBa0JJVnVVRUphc1VBc3pqLWN0YmhudlZoSEdGU2k0U214M3B0NERQbWlBVDhoUQ?oc=5",
      "fecha": "2026-12-02"
-    },
-    {
-     "titulo": "Star Wars: Starfighter features an unexpected Game of Thrones franchise crossover",
-     "medio": "IMDb",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE11U2FDcmpJX1IzZ1BBeFNaRzJQRk1hZUxydHVfbEZQbUJwQzh4RThaRU4xeUVyRzhuYnhtcjh1cUhVRjFkckJaQ3dzTGVsY2hIQ0Z1eHlPbWQ4d19sWWtzTFFQNlVkRTQz?oc=5",
-     "fecha": "2026-12-01"
     }
    ]
   },
@@ -152,6 +159,12 @@
    "tipo": "Serie",
    "alias": "blood of my blood",
    "noticias": [
+    {
+     "titulo": "Not Even ‘Outlander: Blood of My Blood’ Stars Know Who Lives and Dies After That Season 2 Finale",
+     "medio": "IMDb",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4yRkRENEsxQ0hGZTJSajA2YlVsUFp0LVNxSDJHMExSSUhSX1VwTGNlWWNJR3EyeDdGemhaM1hsaGRPZUFSa01jTlpKVnpfY1RGSjIzVDdJRnJxTVFkNmdxNi1BeUdUY3JQU0E?oc=5",
+     "fecha": "2026-11-30"
+    },
     {
      "titulo": "Outlander: Blood of My Blood - Rodaje de la temporada 2",
      "medio": "KarloBag.eu",
@@ -163,12 +176,6 @@
      "medio": "IMDb",
      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5hNWlSVk5rakJMakVlWGpKdF9aY01lak1EMTlVb2hvOWpiR3p4QVhKZkNpcjFiWlZxanpHNmRQRHFzNjJlb0FaUU52MlJjaUJUYkN5UXJuT0paYUREWEhERVhIWWhMZw?oc=5",
      "fecha": "2026-11-28"
-    },
-    {
-     "titulo": "‘Outlander: Blood of My Blood’: Harriet Slater Reveals Why She Was Relieved by Ellen & Brian’s Season 2 Finale",
-     "medio": "IMDb",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5Ub3RISG1acmdJTXBjaU5DRFBZaDJEM1FYck1PSTJ4Y3F1Wkl1SG0xRjJvNXN0ODFQems4RHpvdEVVRnh1eV9SZjZCMFpsWGJUenJpSnVaRkhKWWxvQ1dPak1wSTJSSnBtWkxJcmJB?oc=5",
-     "fecha": "2026-11-27"
     }
    ]
   },
@@ -186,22 +193,22 @@
    "alias": "demon slayer|kimetsu",
    "noticias": [
     {
+     "titulo": "Demon Slayer: Kimetsu no Yaiba tendrá colaboración especial con Rilakkuma",
+     "medio": "TierraGamer",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZ0QzelhCZ25oekRRY3NUNGZuVFVFeGJJMlY5X2o3RDNpaVQyYjdUakRwZTl2T1hycEZHRmZXS3ZvQ3Jsc1FqNHZQZVFpQlJWNUtUWEc5VGhLQmlFR1h4dWFmUEt6dmtUNk5qcHlkQ1FzT2hEM2VMRXZjYV84aGZBMVhqeHBwRC1LenNlb05qTHUxc3MySTVR?oc=5",
+     "fecha": "2026-12-04"
+    },
+    {
+     "titulo": "Antes de Demon Slayer: Infinity Castle Parte 2: la nueva imagen oficial de Sanemi Shinazugawa",
+     "medio": "El Comercio Perú",
+     "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPNEFBZlVTTHNDYVFpS2o4bW9uLVM3VEgyclZJUkxhdU9IcDduT2NkSnZqNWlOeVljbUNVSzhjZWkyWDhYSVNtNDNSOHhLbEo2UUQyWDFLbE4wb0Fta25iQkFyOXZhLVF6MlQwX19KamRRWVhtd0hIUzVVN21ycmVaSURqb0hQWXE4bi0wVWVJeUlKRTJJN3BqVVZhQW5IaDdXN2xxbkVGQWNwdGZxQUVWMlFLSW0xZGJNbkpxVENyb0Nya0hUMjdIQ05IaE1MWWlPbTBZdXVtdHNaU2l2dTNNVVNIclowcGNYOFppM1VzWG5mUjZ6cFBINXM5UjVFTmJaRTROa1k2UUZPSm1IY0lJSDUwdw?oc=5",
+     "fecha": "2026-12-03"
+    },
+    {
      "titulo": "Netflix revela por primera vez su top 10 de animes más vistos en el mundo: desde Demon Slayer hasta Dragon Ball dominan la lista",
      "medio": "Revista Merca2.0",
      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOTHY5c0pQTWVrSTJoanVPczhYNml1d0Z0UVN1bDVubk1nZUhkeGQxQ2NmNkxIMEdacXhTZW1RZEdvZWlZei01c0tvQVN3cEZrRjR3bHU5MFpKS2FzRUxZc2ltcDNiNTkyeFh2VnZmSjVPMmtneDlGT0QzQXhubEJYcmxHdVBtODJnZW14VzhpUmtaV0JqOWxnbTUzZjZmLWFma25zLXdndXdJYWM0Tk5HOFVXMDBPRjNkMUYtZXEtTEVQeEw2c0p1b0h6ZkZQVk5zS0VJeXpmSUJXZllDT1BrYnZCLU1jd2s?oc=5",
      "fecha": "2026-12-02"
-    },
-    {
-     "titulo": "Demon Slayer: 6 Anime Psychopaths Worse Than Doma, Ranked",
-     "medio": "IMDb",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1PdHl3ellNYTFvX1Z2S1otc1NJQWFleE5tb1o4a094LS1KVTZWODRqN1Y3Ml9GQ0JwUEJFdkNrcjVtS2tKSXdqWHVyMFlGYVViNUVjbnM5QVQ2cFVVMDBKWXFHV1NDVWU1ODFJ?oc=5",
-     "fecha": "2026-12-02"
-    },
-    {
-     "titulo": "“Demon Slayer: Infinity Castle” lidera la lista: el Top 10 de películas animes más vistas de Netflix en octubre del 2026",
-     "medio": "El Comercio Perú",
-     "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOSTFFdFdWOXhVbjVFYnlZc2xrUC0zWGNLV3VFSkwtRU9qendnMHBSdjZLZXNnXzQzOHlWQ2NUZU5FNW9faUtSTEZXZkV0QUxGNVU1Y2dIRTNYR2ttR0R4bk1QNUgxeHdud1Vfc21fLWRYcno0T0xjVGliOGdpNjl5M2tQbW1WNV9PQmd3VTM1VlNUSEhoVlJlQ0lUYVRDbHpVNlkwbXdfYk8wX01mTG9mYklqdk1zU0VqMEF2dDFZLWgzVjQtWGpkMjloa2Z2ZjB1WmFDWmdON0NLZk4xVDk0WWNXc05Tb0pPRWd5aDhGTy1wRzRMRGJheA?oc=5",
-     "fecha": "2026-12-01"
     }
    ]
   },
@@ -315,6 +322,12 @@
      "medio": "IMDb",
      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9jb0YzTy1TMUFiVFZHWWpDOTVvRVlaOXZVSW1hclNkanN5MDNDSEo0WEh5NGFvQTU5MlNkdXZ3ZHRiRTU1aDhTNFRHUjhrYnhqcHc?oc=5",
      "fecha": "2026-12-02"
+    },
+    {
+     "titulo": "How Dig's Surprise Parks And Recreation Reunion Happened: 'We Just Really Wanted To Hang Out With [Spoiler]'",
+     "medio": "IMDb",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1MNkJ1dnh3d2Jna2pGSERQSlRrcmREMFl4eWMyZ3Y0cW5MVk1lWWFxczl1OVdIb1dQYVBiNjVTLVAwQWtKU2phcHIwQW1paWtQNFNaZzd1U3FmekhBOHh1b3FPQkVHdVBqM0tmYUtR?oc=5",
+     "fecha": "2026-11-28"
     }
    ]
   },
@@ -338,6 +351,12 @@
    "tipo": "Serie",
    "alias": "\\bsherlock\\b",
    "noticias": [
+    {
+     "titulo": "Martin Freeman, el actor de Sherlock y El hobbit que se cansó de ser el buen tipo",
+     "medio": "Martin Cid Magazine",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZXVsMnVzY29rTVMwUEszV25FV2I3MU9FbmF3VklaTGRSTktnVnJWWTBhYk1pSXZXSWNESk9Mem5HS2ZBV3kzS05PNDI5TjhtSnM2MGxmbmRfOW9EN2I0R2F6SWhhMUkxbUJsRURPd0ZfLUZnOXZYMzhJMko5MFhsSEFLR3dHWFBseVFDTE1BV2FqLVFHLURQMkpKU1pCQ1RfcldnbExvY1Q0MlpUM0FYQkxKdw?oc=5",
+     "fecha": "2026-12-03"
+    },
     {
      "titulo": "Elementary supera a Sherlock en desarrollo de personajes y lógica con 154 episodios, una Joan Watson innovadora y éxito crítico en CBS",
      "medio": "VADER News",
@@ -373,15 +392,15 @@
      "fecha": "2026-12-01"
     },
     {
+     "titulo": "Diego Kravetz dejó la SIDE y anunció que quiere volver a gobernar Lanús: \"Está tomado por narcos\"",
+     "medio": "MDZ Online",
+     "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQUWhERXBWcGZEOXdJY1FaUjdlUmRkc2UwQjlkZmlWSkxYaGtmLVNiR0FfZldYenozNkY1aXVLTTdlMUFzaVR6S3dncTRMZ3FwT3RLc1h5bmwzX3luQ1VTcVdJR19veGdWY2lOUU04cjFUdkZqdDQ0SkZJWjF6TXNDZDNoMjlHNUg2d2x5dk05cG5NcXlVTUd1SHJBTlltVXRRdDVRcDJJYVJCMEc3d3QxejJJMDhPdVpBZGpILTdKMS1ueWRwbUN5c3FHZUM5dlpQQWJFcVA3RzExd2NKOUJfMWJvNXdPb3Mtbnc?oc=5",
+     "fecha": "2026-12-01"
+    },
+    {
      "titulo": "Empezó en 'Narcos' y ahora a sus 34 años estrena una de las grandes películas del año: podría ser el siguiente gran latino de Hollywood",
      "medio": "SensaCine.com",
      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0xLXZ0Mk9tajNpYS1ud1llRV96TXAxcGlpbXFNaDYtNVk1djlnS2ctYjI0MXY4WkZWOFg4amd2NkF4bG9sWVA4ODJiaXdRN3pHd3k3LTVWWkJuZnloZ1N6QmpPNjZCRnRsT1BSeFZSUW3SAXBBVV95cUxNMS12dDJPbWozaWEtbndZZUVfek1wMXBpaW1xTWg2LTVZNXY5Z0tnLWIyNDF2OFpGVjhYOGpndjZBeGxvbFlQODgyYml3UTd6R3d5Ny01VlpCbmZ5aGdTekJqTzY2QkZ0bE9QUnhWUlFt?oc=5",
-     "fecha": "2026-11-30"
-    },
-    {
-     "titulo": "Bad Bunny debutará como actor en 'Narcos: México' de Netflix",
-     "medio": "www.laprensa.hn",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQd0pJNEp6ZDIxMENZRGIzOWJZQk9fVEF5bkFCRmFqbzNRcDZmVGxEZklYbGtzTWVZSlNLd1d0Y3lObXhfb1BDb095WmVVaHQzSWk0VDZVeWd6ZXZpclBZTjZCNnZQTVFvSGIzUVdWRnZGMzZyODE0U2FKcmZDT1FNbzVMb2tlSmlLV3h3SU1TQlF4UDVFYjRPZFA3RUpnZWpydnNpVDlB?oc=5",
      "fecha": "2026-11-30"
     }
    ]
@@ -393,6 +412,12 @@
    "alias": "mad men",
    "noticias": [
     {
+     "titulo": "Actriz de ‘Mad Men’ denuncia que abandonó la serie por el trato que recibió de su creador",
+     "medio": "Tomatazos",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSno3ZHRSQ245SERDbHBhenQ1UzE4OWZ0WUhIdXRkdlFwU192SW9lWkh3WVJCQlo1YnFrQmpsTnhBSGx2TkN4eTJYY3Y5UmpiejZ2YTJSWGRBUFhVb2tnTUlkcFFmYjlQdkJwb3hNR0lmSHJCT0VuX3RJWTM2UE5qbFdiczFvN3M1cUI0SWVkYzZHNllhYWg1UlVqc3V2S1ZUU3FHX3VvRUR5bHdxM0x6TzVnVGRYcm00SjZkcUJsMA?oc=5",
+     "fecha": "2026-11-25"
+    },
+    {
      "titulo": "El calvario de una actriz de ‘Mad Men’ con el creador de la serie: “Dirigía metiendo miedo, me estuvo regañando durante 45 minutos”",
      "medio": "Infobae",
      "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNRXlvcmkwRnQzQ2JBbzVCMzlsTHp0STZkQktsNXV6cUJsQmI5bkozYXdQUjNaTHFYUjdxbFo3ZHJhUXJ5dFo2ZlVENFpqWEQwVHdqQUJ0QXFqWUV4bVRic2ZOb0ZpV3huc0piZzl0RVVtRG9UZnptYnRRTE42MkNhQ2tER0M3ME1UM1d0cDJXN216Zklhd09jLVJiZUxBVjJzOHFVeUs3eGtDVU5LbjZWSjdfUTRMY2ZuX2dJTVZfVU9keEFxS1k4SGFzOWJXYm9qNF9WeUFSTEVBNGE0SjBFRWRlbTB3X0RqbldSS2ptT01DNkhOZ2hrR3B5Q2x4VmNNYzRaSVRrY9IBogJBVV95cUxPR29fWTJhUEZEcXFFbDFxdDl2UzZod3NremV3VjRlSFppX3RlQmdBbmRoMDdoUHp5QlVHZ2dJbVBpT3hCb1dxd0wwMmdTU0FZRVFYVjBFWXdXZHdhenh3cE05N3VoaXlkcklpdVZqaTdyLTFUWWdScDV4bDhrSWx3MnVoMU1IN0pyS09EZlhtOUdnbS1aWFBPeHh5ZzZsS1hvUEszZy1MeDB3cU5hbGJsTkNMRHNDMTNZWW5EaFhfbUFsYVdDOHUyamxuQkk5VTBfOHZuaVBGMW84QVpQZGNkMjNGcnRBZmZZaGVCektIZ2Nzc1dob0paU29vZEk2aml3NkFfV3hZdXFxU01yWmNjeUI1N3NoRXk1UXZWYkctUFVvZw?oc=5",
@@ -403,12 +428,6 @@
      "medio": "EL PAÍS",
      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPNEswZGRSSzhsa1dURU9nbjJSY3RqNms4bjNjWHRPZnREa0FkRVl4dkx6bmozb0hOMWd2ODNEa3pScXpMcENDMmltc3ZZai1McTVmbnRlQTJIdzRWN2JYWkE0UHEwaGcwNi13WUFXRm5waFhIaUxzek1QcHVvWnpyNHRmc0pWRlU2ajh3N29RZm54RTd1c2ZWNkJQbW04MDNIU2h6Q19UcWJfczJvVXo1dDlfY0Zaby1LVk13R0ZUek1RamNJc1BZbTZkUkkxaVQ4NmhCUEI5bm1jLWtRWGlJMFQ0OWpPd9IB-gFBVV95cUxOUHJrNlNaTDVIOGlIZ2gzNVFxeU43THh0aHFoRWp6cy05WFZXT3JmR0NkeTg0bWtaVGJrSWQ3Rmh6LW92YnFJVU5tekpEMDA4eEZ2Q2N0WXU5SVRDWFgyQ25nT2J4S290YVhvNGpMU2VZV0lCbjd6aEU2VkRFb3JKVFEzckFvaXpScGRCVW1fTHdIQ3VsRDVDYWZ6T3hJUm9ZOHlZcWVnQmdpdUJVM1RyZmo3amRocFRZTWRIdEh1X2VrZE5raUJGTDBZTGpvOUpJQVRMQVpKblFjWTZfZnJHMjE0SGNjd2p1dlA1QjRGUHcyTEI5OGZkaXdn?oc=5",
      "fecha": "2026-11-24"
-    },
-    {
-     "titulo": "El actor Jon Hamm ('Mad Men'), padre por primera vez a los 55 años",
-     "medio": "La Vanguardia",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQOUhob0NMc1NST3ExU29EdDRFXzJ6a3JkTHhwbk1XX3NXNUVFTDFHOXZNa3BRb2dkNHpxczlxbWNWZkR0aG5Uc2ZDclozaVZ3cTFEN1Z4UW1uMjdRMUJjblJDTnhnZk84QWVWaTE5LTk5MFhocVJhNWR6MDc0Mk1oY3h4bldjVGlkV2JIRkk2Z19xdkstdVZWdEZqbFNGQXFsbzJadlQtMTdhd9IBrwFBVV95cUxNbFVZcUl1SGlpRmNibmpyV1BTemFGRmFfS0h4SzY1U0JndG5CREdlYjd1X2VaUTYtb0ZyYmFfRXNhWjVQVHF4YTJ2V0RoM21FejIxVE45UlJuZ3Jod0pzV0J1clNJeS0tWGRua1lud0JpSW5SUEcyNUIxWlBkUHFpNFE3dE80SlJSM3BHbkVGTzFxUzVZeEZvcXpwWm93OWtHMm1vVUc5d2c5TUVQWDU0?oc=5",
-     "fecha": "2026-11-20"
     }
    ]
   },
@@ -419,6 +438,12 @@
    "alias": "dr\\.? house|house m\\.?d|hugh laurie",
    "noticias": [
     {
+     "titulo": "¿De qué murió Chi McBride? Esto se sabe sobre la muerte del actor de 'Dr. House' https://mile.io/4fOxqhN",
+     "medio": "Facebook",
+     "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOdHdiV1Bjd3dMcDg0U0JjcklRSWRqTURIZ1pfTGdUSHNCVnZiRHc0QjJ6dEpvN0gzcWNpc1FDSWZacmlyZ3I4UjBUVkc3UXlYSk5LakE3c2FvQmt1YV92VlBjMi1hcExZVVhyam5IV2ZROHRMVk52QWJSdXQ3dlhfWThHYXJKR2Vyb2hvNy1QMXVIMUR2SkJ3dEFXaWFNeFJTaF94Umt5bzBGSmR4T2RaekxISFBtWXE5bFRrbnFSa2tvaWlMc01odDZTVmpJTU04Z0xydkt0eWxtTVRSTU90OHExOE1lZHlEUHc?oc=5",
+     "fecha": "2026-12-03"
+    },
+    {
      "titulo": "Muere Kenneth ‘Chi’ McBride, actor de ‘Hawaii 5-0’ y ‘Dr. House’, a los 65 años: ‘Fue inesperado’",
      "medio": "El Financiero",
      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQajJ1dTNyanppMFhGa2VLSGJOc0RGUWNQWWdOcjF5dlRZekh3LXZJbmQ3eUNFbXdPSXR4Q2YtazdNY3JKWjFFNEQ3bFlKeEEyVlI4RVBGcUx1b19UWGVubXc4TjhlSGR3VzdKSWt2UG9Qd3pfazllRTlxNWZtTjd1M3NyTU5Yem80c29fUjM1ME1PU25laWJEaFE5aHo5ZkszTUU5cl9jWk5BV2lOYkxZQk1pSQ?oc=5",
@@ -428,12 +453,6 @@
      "titulo": "Conmoción por la muerte de Chi McBride, actor de Dr. House: todos los detalles",
      "medio": "MDZ Online",
      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPLWswYkR1NlNNTEs5Q011V3JFdG00b2hrRXluYldMd2R1WklPVVZPbFdOWWRMS2lmVzlBTWlzVnl0cFpOblVFeUU0VG9UaDhPNUROSnBqNTdhVm93a0ZIeHBiRE5aaFcxZXVlY2hMZXNEMkNOdGh3eTlyTU1PdE5WZ1NCODZLVkJ0cjMwYUFyOUoybDk2ODdDeC1GQ1ozSzhzN0JOdFZ0ajRMTXBuZWNOVEdGTXZKOWlYSnhJSWo3ajJFUzkxeTNpVA?oc=5",
-     "fecha": "2026-12-03"
-    },
-    {
-     "titulo": "Fallece el actor Chi McBride a los 65 años... participó en ‘Yo, robot’, ‘Dr. House’ y ‘La terminal’",
-     "medio": "vanguardia.com.mx",
-     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxON1RycTdwRlg3UHRIdTdnQ3ZYRWpSbWVsSUxMX3Fvc0tMWGFBSFh3cnQ5ZGxvdDVKR2lWbWhIRnljeXRNei1BZEYzY0V0dnZFQ2kzd1J1cWw2cFVwVWw4V3liX1RUZjVTNkdya3RzUmVLU1dvbnMyOEhuRXVuTjcweXpSb2Y4cE56MDFRb21XSTNJM2NOUEpuNmpBWE9hbkNtWkJfVTBOVlZWWjlrQnRNSUpkek1VNm9QdTJsb3h3TjFJQWFzVjZHUw?oc=5",
      "fecha": "2026-12-03"
     }
    ]
@@ -462,6 +481,12 @@
    "oliver": true,
    "noticias": [
     {
+     "titulo": "Not Even ‘Outlander: Blood of My Blood’ Stars Know Who Lives and Dies After That Season 2 Finale",
+     "medio": "IMDb",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4yRkRENEsxQ0hGZTJSajA2YlVsUFp0LVNxSDJHMExSSUhSX1VwTGNlWWNJR3EyeDdGemhaM1hsaGRPZUFSa01jTlpKVnpfY1RGSjIzVDdJRnJxTVFkNmdxNi1BeUdUY3JQU0E?oc=5",
+     "fecha": "2026-11-30"
+    },
+    {
      "titulo": "Outlander: Blood of My Blood - Rodaje de la temporada 2",
      "medio": "KarloBag.eu",
      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPMHpCM2VsdHZ1Ym50LVhZRndoZWptNGllTVRYQjZhMk1KUzFOWjBPWjR5djVSazBLbDdERUtPaHk2U0pIQTdqd3llNnNXcWN5QkNkQXZOQ0RoaFZDTnEyQ3Z0RFRsbEtobWEtWDNoeWJ5ZWYyZER3UmpvUEdHcFNJdHpFUjZqOTJQU1JYZ3BCZkw1VkxyLXBHZXpZcFUtVHJIN3RrNHAtZm5kQWwtQ2ZBdHZEa1BKVFlxRXRHaXNudTFiU09W?oc=5",
@@ -472,12 +497,6 @@
      "medio": "IMDb",
      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5hNWlSVk5rakJMakVlWGpKdF9aY01lak1EMTlVb2hvOWpiR3p4QVhKZkNpcjFiWlZxanpHNmRQRHFzNjJlb0FaUU52MlJjaUJUYkN5UXJuT0paYUREWEhERVhIWWhMZw?oc=5",
      "fecha": "2026-11-28"
-    },
-    {
-     "titulo": "‘Outlander: Blood of My Blood’: Harriet Slater Reveals Why She Was Relieved by Ellen & Brian’s Season 2 Finale",
-     "medio": "IMDb",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5Ub3RISG1acmdJTXBjaU5DRFBZaDJEM1FYck1PSTJ4Y3F1Wkl1SG0xRjJvNXN0ODFQems4RHpvdEVVRnh1eV9SZjZCMFpsWGJUenJpSnVaRkhKWWxvQ1dPak1wSTJSSnBtWkxJcmJB?oc=5",
-     "fecha": "2026-11-27"
     }
    ]
   },
