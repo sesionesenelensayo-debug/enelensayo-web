@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Pantone presenta el color del año 2027 en un regreso a los 2000",
+    "artista": "Pantone",
+    "intro": "Pantone anunció el Color del Año 2027. Se trata del PANTONE 14-4812 Aqua Splash, un tono azul verdoso seleccionado en un guiño a la década de 2000.",
+    "telegraph_url": "https://telegra.ph/Pantone-presenta-el-color-del-año-2027-en-un-regreso-a-los-2000-12-04",
+    "url": "https://enelensayomedia.com/notas/pantone-presenta-el-color-del-ano-2027-en-un-regreso-a-los-2000-1204.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/pantone-presenta-el-color-del-ano-2027-en-un-regreso-a-los-2000-1204.jpg",
+    "fecha": "2026-12-04T14:23:13.866488",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Cultura"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Avengers: Doomsday",
     "artista": "Avengers: Doomsday",
     "intro": "Avengers: Doomsday eleva expectativas de taquilla y apunta a un estreno demoledor. Podría recaudar más de US$300 millones en su estreno. Se estrena en Estados Unidos el 18 de diciembre de 2026.",
@@ -1418,7 +1432,10 @@
     "fecha": "2026-12-01T15:11:08.151563",
     "author": "Oliver Ken",
     "views": 0,
-    "categoria": "Televisión"
+    "categoria": "Televisión",
+    "fecha_original": "2026-12-01T15:11:08.151563",
+    "ultima_actualizacion": "2026-12-04T14:23:01.441223",
+    "actualizada": true
   },
   {
     "opinion": true,
@@ -5814,19 +5831,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Cine"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Arknights: Endfield anuncia actualización 2.0 en The Game Awards",
-    "artista": "Arknights",
-    "intro": "Arknights: Endfield presentó una actualización 2.0 durante una transmisión en vivo el 21 de noviembre de 2026, enmarcada en la nominación a The Game Awards 2026.",
-    "telegraph_url": "https://telegra.ph/Arknights-Endfield-anuncia-actualización-20-en-The-Game-Awards-11-24",
-    "url": "https://enelensayomedia.com/notas/arknights-endfield-anuncia-actualizacion-2-0-en-the-game-awards-1124.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/arknights-endfield-anuncia-actualizacion-2-0-en-the-game-awards-1124.jpg",
-    "fecha": "2026-11-24T07:21:32.789299",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Videojuegos"
   }
 ]
