@@ -1,4 +1,28 @@
 {
+ "Biografía": {
+  "shorts": [
+   {
+    "id": "o7VpVLm5Xbg",
+    "titulo": "Conmemoran el cumpleaños 115 de Jorge Negrete en canal de En el Ensayo Media",
+    "fecha": "2026-12-03",
+    "nota": "https://enelensayomedia.com/notas/conmemoran-el-cumpleanos-115-de-jorge-negrete-en-canal-de-en-el-ensayo-1203.html"
+   },
+   {
+    "id": "nEiB6hnMLEY",
+    "titulo": "Bronson Reed fallece a los 38 años por complicaciones médicas",
+    "fecha": "2026-11-28",
+    "nota": "https://enelensayomedia.com/notas/bronson-reed-fallece-a-los-38-anos-por-complicaciones-medicas-1128.html"
+   }
+  ],
+  "longs": [
+   {
+    "id": "FfKkdPXyqcs",
+    "titulo": "El error que cambió la vida de Marilyn Monroe",
+    "fecha": "2026-11-24",
+    "nota": "https://enelensayomedia.com/notas/el-error-que-cambio-la-vida-de-marilyn-monroe-1124.html"
+   }
+  ]
+ },
  "Reportaje": {
   "shorts": [
    {
@@ -129,23 +153,5 @@
    }
   ],
   "longs": []
- },
- "Biografía": {
-  "shorts": [
-   {
-    "id": "nEiB6hnMLEY",
-    "titulo": "Bronson Reed fallece a los 38 años por complicaciones médicas",
-    "fecha": "2026-11-28",
-    "nota": "https://enelensayomedia.com/notas/bronson-reed-fallece-a-los-38-anos-por-complicaciones-medicas-1128.html"
-   }
-  ],
-  "longs": [
-   {
-    "id": "FfKkdPXyqcs",
-    "titulo": "El error que cambió la vida de Marilyn Monroe",
-    "fecha": "2026-11-24",
-    "nota": "https://enelensayomedia.com/notas/el-error-que-cambio-la-vida-de-marilyn-monroe-1124.html"
-   }
-  ]
  }
 }

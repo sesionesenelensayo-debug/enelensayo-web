@@ -2,6 +2,21 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Conmemoran el cumpleaños 115 de Jorge Negrete en canal de En el Ensayo Media",
+    "artista": "Jorge Negrete",
+    "intro": "El video publicado por el canal En el Ensayo Media en su sección 'Jorge Negrete habría cumplido 115 años' recuerda la vida y legado del actor y músico mexicano…",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/conmemoran-el-cumpleanos-115-de-jorge-negrete-en-canal-de-en-el-ensayo-1203.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/conmemoran-el-cumpleanos-115-de-jorge-negrete-en-canal-de-en-el-ensayo-1203.jpg",
+    "fecha": "2026-12-03T22:53:42.014368",
+    "author": "Oliver Ken",
+    "views": 0,
+    "archivo": true,
+    "categoria": "Biografía"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Jorge Negrete: 115 años desde su nacimiento, legado inmortal en el cine y la música",
     "artista": "Jorge Negrete",
     "intro": "Hoy, 3 de diciembre de 2026, se conmemora el aniversario de nacimiento de Jorge Negrete, el Charro Cantor, nacido el 30 de noviembre de 1911 en Guanajuato.",
@@ -5814,19 +5829,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Videojuegos"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "CostaKid agrediendo a una mujer en transmisión en vivo en Kick",
-    "artista": "CostaKid",
-    "intro": "El streamer británico CostaKid fue captado agrediendo a una mujer durante una transmisión en vivo en la plataforma Kick.",
-    "telegraph_url": "https://telegra.ph/CostaKid-agrediendo-a-una-mujer-en-transmisión-en-vivo-en-Kick-11-23",
-    "url": "https://enelensayomedia.com/notas/costakid-agrediendo-a-una-mujer-en-transmision-en-vivo-en-kick-1123.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/costakid-agrediendo-a-una-mujer-en-transmision-en-vivo-en-kick-1123.jpg",
-    "fecha": "2026-11-23T11:58:25.780493",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Streaming"
   }
 ]
