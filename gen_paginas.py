@@ -97,7 +97,7 @@ bloques = graficas + bloque("Musica", "Música actual", "Música: <span class=\"
     bloque("Juegos", "Controles en mano", "Video<span class=\"text-accent\">juegos</span>", "videojuegos.html")
 corte = '  <section class="section" id="notas">'
 portada = portada.replace(corte, bloques + corte, 1) if corte in portada else portada + bloques
-idx = head + "<body>\n\n" + menu(nav, "") + portada + extra + footer + scripts
+idx = head + "<body>\n\n" + menu(nav, "") + portada.replace('id="portada">', 'id="portada"><h1 style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap">En El Ensayo Media: noticias de música y cultura de México</h1>', 1) + extra + footer + scripts
 open(os.path.join(AQUI, "index.html"), "w", encoding="utf-8").write(idx)
 for k, (et, tit, desc, ids) in PAGINAS.items():
     h = re.sub(r"<title>.*?</title>", f"<title>{tit} — En El Ensayo Media</title>", head, flags=re.S)
