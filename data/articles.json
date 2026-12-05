@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Jorge Falcón revela el luto por la muerte de su madre y el padre, fallecido el 1 de noviembre",
+    "artista": "Jorge Falcón",
+    "intro": "Jorge Falcón confirmó públicamente el fallecimiento de su madre, Manuela Ramírez Lima, ocurrido el 1 de noviembre de 2026, y su luto por la pérdida.",
+    "telegraph_url": "https://telegra.ph/Jorge-Falcón-revela-el-luto-por-la-muerte-de-su-madre-y-el-padre-fallecido-el-1-de-noviembre-12-05",
+    "url": "https://enelensayomedia.com/notas/jorge-falcon-revela-el-luto-por-la-muerte-de-su-madre-y-el-padre-falle-1205.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/jorge-falcon-revela-el-luto-por-la-muerte-de-su-madre-y-el-padre-falle-1205.jpg",
+    "fecha": "2026-12-05T09:02:40.218034",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Chisme"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Grand Theft Auto 6 tendrá presentación musical en The Game Awards 2026",
     "artista": "Grand Theft Auto 6",
     "intro": "El juego Grand Theft Auto 6 tendrá una presentación de su música en The Game Awards 2026, anunciada por Geoff Keighley en X.",
@@ -5825,19 +5839,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Historias de terror"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Netflix lleva a Brad Pitt a los cines IMAX, pero Regal y Cinemark se niegan",
-    "artista": "Netflix lleva a Brad Pitt a los cines IMAX",
-    "intro": "La película de David Fincher se estrenará en 28 días en cines y luego llegará a Netflix.",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/netflix-lleva-a-brad-pitt-a-los-cines-imax-pero-regal-y-cinemark-se-ni-1124.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/netflix-lleva-a-brad-pitt-a-los-cines-imax-pero-regal-y-cinemark-se-ni-1124.jpg",
-    "fecha": "2026-11-24T12:27:25.823130",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Chisme internacional"
   }
 ]
