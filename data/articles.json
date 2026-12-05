@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "FaZe Clan conquista el campeonato mundial de Rainbow Six Siege",
+    "artista": "FaZe Clan gana el campeonato de Rainbow Six",
+    "intro": "La escuadra brasileña venció a Team BDS en Boston para coronarse monarca del Six Invitational y asegurar una bolsa de un millón de dólares.",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/faze-clan-conquista-el-campeonato-mundial-de-rainbow-six-siege-1204.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/faze-clan-conquista-el-campeonato-mundial-de-rainbow-six-siege-1204.jpg",
+    "fecha": "2026-12-04T20:13:46.760392",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Esports"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Netflix confirma estreno de One Piece: 4 de febrero de 2027",
     "artista": "One Piece",
     "intro": "Netflix anunció oficialmente el estreno mundial de The One Piece, el remake del anime, para el jueves 4 de febrero de 2027.",
@@ -11,7 +25,7 @@
     "fecha": "2026-12-04T19:51:59.850549",
     "author": "Oliver Ken",
     "views": 0,
-    "categoria": "Reportaje"
+    "categoria": "Doblaje"
   },
   {
     "opinion": false,
@@ -5829,19 +5843,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Reality"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "ALTER aparece en Billboard 2027 Grammy Preview",
-    "artista": "ALTER",
-    "intro": "El 21 de noviembre de 2026 Metro Ecuador informó que ALTER, banda mexicana de pop‑rock 100 % independiente liderada por Diego Lopmuz, figura en el Billboard 2027 Grammy Preview…",
-    "telegraph_url": "https://telegra.ph/ALTER-aparece-en-Billboard-2027-Grammy-Preview-11-24",
-    "url": "https://enelensayomedia.com/notas/alter-aparece-en-billboard-2027-grammy-preview-1124.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/alter-aparece-en-billboard-2027-grammy-preview-1124.jpg",
-    "fecha": "2026-11-24T11:15:51.849915",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Escena local"
   }
 ]
