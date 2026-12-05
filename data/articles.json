@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Emma Watson besa a hombre misterioso en spa de Los Ángeles",
+    "artista": "Emma Watson",
+    "intro": "Imágenes difundidas por TMZ muestran a la actriz en un momento íntimo fuera de su zona de comodidad pública.",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/emma-watson-besa-a-hombre-misterioso-en-spa-de-los-angeles-1205.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/emma-watson-besa-a-hombre-misterioso-en-spa-de-los-angeles-1205.jpg",
+    "fecha": "2026-12-05T16:11:12.943558",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Chisme internacional"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Los Ángeles de México lideran Spotify Wrapped 2026",
     "artista": "Spotify Wrapped",
     "intro": "Spotify Wrapped es una campaña de marketing viral lanzada por la plataforma anualmente a principios de diciembre desde 2016.",
@@ -5819,19 +5833,5 @@
     "fecha_original": "2026-11-24T10:19:38.041181",
     "ultima_actualizacion": "2026-11-24T17:12:47.994347",
     "actualizada": true
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Sergio Mayer niega haber pedido nueva licencia para 'Secreto millonario'",
-    "artista": "Sergio Mayer",
-    "intro": "El legislador Sergio Mayer negó en una entrevista publicada el 22 de noviembre de 2026 haber solicitado una nueva licencia en San Lázaro para participar en el reality de Netflix 'Secreto millonario'.",
-    "telegraph_url": "https://telegra.ph/Sergio-Mayer-niega-haber-pedido-nueva-licencia-para-Secreto-millonario-11-24",
-    "url": "https://enelensayomedia.com/notas/sergio-mayer-niega-haber-pedido-nueva-licencia-para-secreto-millonario-1124.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/sergio-mayer-niega-haber-pedido-nueva-licencia-para-secreto-millonario-1124.jpg",
-    "fecha": "2026-11-24T17:11:11.850704",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Chisme"
   }
 ]
