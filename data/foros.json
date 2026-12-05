@@ -749,6 +749,16 @@
    "genero": "Foro con música en vivo",
    "url": "https://www.laflordelson.com.mx/",
    "auto": true
+  },
+  {
+   "nombre": "Mango Mango",
+   "ciudad": "Ciudad de México",
+   "estado": "Distrito Federal",
+   "zona": "ROMA NORTE",
+   "lat": 19.3401371,
+   "lon": -99.0178266,
+   "genero": "Foro con música en vivo",
+   "auto": true
   }
  ],
  "agendas": [
