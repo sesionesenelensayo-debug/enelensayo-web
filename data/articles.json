@@ -1,5 +1,19 @@
 [
   {
+    "opinion": false,
+    "tipo": "reportaje",
+    "titulo": "David Bisbal concierto en Auditorio Nacional y anuncia nueva fecha para 2027",
+    "artista": "David Bisbal",
+    "intro": "David Bisbal da una gran noche en el Auditorio Nacional de la Ciudad de México y anuncia una nueva fecha para 2027.",
+    "telegraph_url": "https://telegra.ph/David-Bisbal-concierto-en-Auditorio-Nacional-y-anuncia-nueva-fecha-para-2027-12-05",
+    "url": "https://enelensayomedia.com/notas/david-bisbal-concierto-en-auditorio-nacional-y-anuncia-nueva-fecha-par-1205.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/david-bisbal-concierto-en-auditorio-nacional-y-anuncia-nueva-fecha-par-1205.jpg",
+    "fecha": "2026-12-05T14:39:24.755850",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reportaje"
+  },
+  {
     "opinion": true,
     "tipo": "reportaje",
     "titulo": "Rumor: Zack Snyder regresa a Netflix con una precuela de 300",
@@ -5818,19 +5832,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Chisme"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "The Rock volverá a WWE el 28 de noviembre",
-    "artista": "WWE",
-    "intro": "The Rock volverá a WWE el próximo 28 de noviembre en el Daikin Park de Houston, Texas, durante la celebración del evento Survivor Series: WarGames.",
-    "telegraph_url": "https://telegra.ph/The-Rock-volverá-a-WWE-el-28-de-noviembre-11-24",
-    "url": "https://enelensayomedia.com/notas/the-rock-volvera-a-wwe-el-28-de-noviembre-1124.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/the-rock-volvera-a-wwe-el-28-de-noviembre-1124.jpg",
-    "fecha": "2026-11-24T16:24:04.940596",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Luchas"
   }
 ]
