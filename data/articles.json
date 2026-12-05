@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "El Callejón del Beso: una leyenda de amor y tragedia en el corazón de Guanajuato",
+    "artista": "el Callejón del Beso y otras leyendas de Guanajuato",
+    "intro": "Una historia popular que mezcla romance, misticismo y turismo en el centro histórico de la ciudad.",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/el-callejon-del-beso-una-leyenda-de-amor-y-tragedia-en-el-corazon-de-g-1205.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/el-callejon-del-beso-una-leyenda-de-amor-y-tragedia-en-el-corazon-de-g-1205.jpg",
+    "fecha": "2026-12-05T08:21:44.050059",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Historias de terror"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "GTA 6 lidera nominaciones",
     "artista": "GTA 6",
     "intro": "GTA 6 encabeza las nominaciones para The Game Awards 2026 con 8 categorías. Se presentará en la gala del 10 de diciembre en el Peacock Theater de Los Ángeles.",
@@ -5826,22 +5840,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Conciertos"
-  },
-  {
-    "opinion": false,
-    "tipo": "noticia",
-    "titulo": "Vans Warped Tour México 2027 llega al Autódromo Hermanos Rodríguez el 11 y 12 de septiembre",
-    "artista": "Warped Tour México 2027",
-    "intro": "El festival vuelve a México con su segunda edición en la Ciudad de México, confirmada para septiembre de 2027.",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/vans-warped-tour-mexico-2027-llega-al-autodromo-hermanos-rodriguez-el-1124.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/vans-warped-tour-mexico-2027-llega-al-autodromo-hermanos-rodriguez-el-1124.jpg",
-    "fecha": "2026-11-24T12:02:57.029975",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Conciertos",
-    "fecha_original": "2026-11-24T12:02:57.029975",
-    "ultima_actualizacion": "2026-11-26T13:26:04.659361",
-    "actualizada": true
   }
 ]
