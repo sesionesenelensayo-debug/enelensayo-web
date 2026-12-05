@@ -2,6 +2,34 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Lonche de Huevito retenido",
+    "artista": "Lonche de Huevito",
+    "intro": "El streamer Lonche de Huevito reveló un incómodo momento con agentes fronterizos de EU. Fue retenido en la frontera al intentar entrar a Estados Unidos.",
+    "telegraph_url": "https://telegra.ph/Lonche-de-Huevito-retenido-12-05",
+    "url": "https://enelensayomedia.com/notas/lonche-de-huevito-retenido-1205.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/lonche-de-huevito-retenido-1205.jpg",
+    "fecha": "2026-12-05T10:21:18.164675",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Live Streaming"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
+    "titulo": "T1 sorprende y ficha a TenZ para la temporada 2027 de VALORANT",
+    "artista": "T1 recupera a TenZ para VALORANT 2027",
+    "intro": "El bicampeón internacional Tyson Ngo regresa oficialmente a la competencia profesional tras su retiro para unirse al roster estelar de T1 en VCT Pacific.",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/t1-sorprende-y-ficha-a-tenz-para-la-temporada-2027-de-valorant-1205.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/t1-sorprende-y-ficha-a-tenz-para-la-temporada-2027-de-valorant-1205.jpg",
+    "fecha": "2026-12-05T10:21:17.889163",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Esports"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Robert Downey Jr. sorprende en CCXP26 promocionando Avengers: Doomsday",
     "artista": "Avengers: Doomsday",
     "intro": "El jueves 3 de diciembre de 2026, Robert Downey Jr. apareció por sorpresa en la CCXP26 de São Paulo, Brasil, durante el panel de Avengers: Doomsday.",
@@ -5795,33 +5823,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Cultura"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Charlie Cox fue rechazado para ser James Bond por su edad",
-    "artista": "Charlie Cox",
-    "intro": "Antes, interpretar a James Bond era una meta aspiracional compartida por gran parte de los actores británicos de diversas generaciones en la industria del cine.",
-    "telegraph_url": "https://telegra.ph/Charlie-Cox-fue-rechazado-para-ser-James-Bond-por-su-edad-11-24",
-    "url": "https://enelensayomedia.com/notas/charlie-cox-fue-rechazado-para-ser-james-bond-por-su-edad-1124.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/charlie-cox-fue-rechazado-para-ser-james-bond-por-su-edad-1124.jpg",
-    "fecha": "2026-11-24T14:49:22.671632",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Marvel y DCU"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Apple TV confirma quinta temporada de 'Ted Lasso' con Jason Sudeikis",
-    "artista": "Ted Lasso",
-    "intro": "Apple TV confirmó oficialmente la renovación de 'Ted Lasso' para una quinta temporada, con el retorno de Jason Sudeikis como protagonista y productor ejecutivo.",
-    "telegraph_url": "https://telegra.ph/Apple-TV-confirma-quinta-temporada-de-Ted-Lasso-con-Jason-Sudeikis-11-24",
-    "url": "https://enelensayomedia.com/notas/apple-tv-confirma-quinta-temporada-de-ted-lasso-con-jason-sudeikis-1124.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/apple-tv-confirma-quinta-temporada-de-ted-lasso-con-jason-sudeikis-1124.jpg",
-    "fecha": "2026-11-24T14:30:40.158146",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Televisión"
   }
 ]
