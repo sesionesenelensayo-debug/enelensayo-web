@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Peleas y cambios drásticos en la semana 13 de La Granja VIP",
+    "artista": "La Granja VIP",
+    "intro": "La semana 13 de La Granja VIP se transforma por completo con la llamada 'Semana al Revés', donde los seis granjeros restantes quedaron nominados desde el lunes 30 de noviembre de 2026.",
+    "telegraph_url": "https://telegra.ph/Peleas-y-cambios-drásticos-en-la-semana-13-de-La-Granja-VIP-12-05",
+    "url": "https://enelensayomedia.com/notas/peleas-y-cambios-drasticos-en-la-semana-13-de-la-granja-vip-1205.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/peleas-y-cambios-drasticos-en-la-semana-13-de-la-granja-vip-1205.jpg",
+    "fecha": "2026-12-05T09:04:33.639190",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reality"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Jorge Falcón revela el luto por la muerte de su madre y el padre, fallecido el 1 de noviembre",
     "artista": "Jorge Falcón",
     "intro": "Jorge Falcón confirmó públicamente el fallecimiento de su madre, Manuela Ramírez Lima, ocurrido el 1 de noviembre de 2026, y su luto por la pérdida.",
@@ -5825,19 +5839,5 @@
     "views": 0,
     "archivo": true,
     "categoria": "Biografía"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "La isla de las muñecas de Xochimilco: crónica de un misterio sin resolver",
-    "artista": "la Isla de las Muñecas de Xochimilco",
-    "intro": "Una chinampa convertida en símbolo de terror y leyenda urbana en el corazón de la Ciudad de México.",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/la-isla-de-las-munecas-de-xochimilco-cronica-de-un-misterio-sin-resolv-1124.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/la-isla-de-las-munecas-de-xochimilco-cronica-de-un-misterio-sin-resolv-1124.jpg",
-    "fecha": "2026-11-24T12:37:54.781982",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Historias de terror"
   }
 ]
