@@ -1,6 +1,20 @@
 [
   {
     "opinion": false,
+    "tipo": "reportaje",
+    "titulo": "Angry Birds 3 revela el elenco de doblaje mexicano con Faisy y Cristina Hernández",
+    "artista": "Angry Birds 3",
+    "intro": "El 3 de diciembre de 2026 Paramount Pictures México anunció el reparto de doblaje para 'Angry Birds: La Película 3', prevista para estrenarse en cines el 1 de enero de 2027.",
+    "telegraph_url": "https://telegra.ph/Angry-Birds-3-revela-el-elenco-de-doblaje-mexicano-con-Faisy-y-Cristina-Hernández-12-05",
+    "url": "https://enelensayomedia.com/notas/angry-birds-3-revela-el-elenco-de-doblaje-mexicano-con-faisy-y-cristin-1205.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/angry-birds-3-revela-el-elenco-de-doblaje-mexicano-con-faisy-y-cristin-1205.jpg",
+    "fecha": "2026-12-05T10:18:49.257847",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reportaje"
+  },
+  {
+    "opinion": false,
     "tipo": "entrevista",
     "titulo": "Jorge Drexler habla sobre polarización y empatía en entrevista publicada",
     "artista": "Jorge Drexler",
@@ -5811,23 +5825,6 @@
     "categoria": "Reportaje",
     "fecha_original": "2026-11-24T14:20:19.563807",
     "ultima_actualizacion": "2026-11-24T14:28:46.269781",
-    "actualizada": true
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Blanca Romero rompe con Quique",
-    "artista": "Blanca Romero",
-    "intro": "Blanca Romero rompió su relación con Quique Sánchez Flores. La ruptura se hizo pública entre el 23 y el 24 de noviembre de 2026. La pareja estuvo junta aproximadamente un año.",
-    "telegraph_url": "https://telegra.ph/Blanca-Romero-rompe-con-Quique-11-24",
-    "url": "https://enelensayomedia.com/notas/blanca-romero-rompe-con-quique-1124.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/blanca-romero-rompe-con-quique-1124.jpg",
-    "fecha": "2026-11-24T13:29:06.882124",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Chisme",
-    "fecha_original": "2026-11-24T07:18:20.365189",
-    "ultima_actualizacion": "2026-11-24T13:29:06.882124",
     "actualizada": true
   }
 ]
