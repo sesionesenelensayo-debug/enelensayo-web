@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "RIIZE Wonbin y Go Youn-jung destacan en los AAA 2025 en Kaohsiung",
+    "artista": "RIIZE Wonbin y Go Youn-jung",
+    "intro": "Dos figuras de la cultura coreana recibieron el Premio Asia Celebrity en la 11.ª edición de los Asia Artist Awards.",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/riize-wonbin-y-go-youn-jung-destacan-en-los-aaa-2025-en-kaohsiung-1205.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/riize-wonbin-y-go-youn-jung-destacan-en-los-aaa-2025-en-kaohsiung-1205.jpg",
+    "fecha": "2026-12-05T09:13:04.619621",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Chisme internacional"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Papi Sánchez: 'La música ahora es de alquiler'",
     "artista": "Papi Sánchez",
     "intro": "El cantante dominicano Papi Sánchez declaró en una entrevista que 'la música ahora es de alquiler', refiriéndose a la dependencia de los servicios digitales.",
@@ -5821,22 +5835,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Marvel y DCU"
-  },
-  {
-    "opinion": false,
-    "tipo": "noticia",
-    "titulo": "Maluma confirma concierto en San Luis Potosí en 2027",
-    "artista": "Maluma",
-    "intro": "El artista anunció su gira 'Loco X Volver World Tour 2027' con siete fechas en México.",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/maluma-confirma-concierto-en-san-luis-potosi-en-2027-1124.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/maluma-confirma-concierto-en-san-luis-potosi-en-2027-1124.jpg",
-    "fecha": "2026-11-24T12:45:49.073864",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Conciertos",
-    "fecha_original": "2026-11-24T11:11:54.086244",
-    "ultima_actualizacion": "2026-11-25T11:59:00.247820",
-    "actualizada": true
   }
 ]
