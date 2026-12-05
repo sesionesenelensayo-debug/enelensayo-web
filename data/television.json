@@ -1,5 +1,5 @@
 {
- "actualizado": "04/12/2026 14:53",
+ "actualizado": "05/12/2026 03:29",
  "recomendadas": [
   {
    "slug": "spartacus",
@@ -101,6 +101,12 @@
    "alias": "\\bscrubs\\b",
    "noticias": [
     {
+     "titulo": "Donald Faison recrea en stop-motion una escena de Scrubs",
+     "medio": "Foro3D",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMURSaXFGRnpGNDE3SkNXVGNwVXBlNkdaYjZHeW8yXy1qLTV3Y1JBTjdKRVZldENDNVNTeDc4RllCeGdNUk5UaU0yT1hHeXNIc2FNcl80aXB2SmhOd2FaM0FsUmFITE1tcHFpam5EYlQtNkNLMUNkWks2U1FRM3p3VU05MHpQSm9lSmtZSGNPSW5QRlp5LWFiOFdQQQ?oc=5",
+     "fecha": "2026-12-05"
+    },
+    {
      "titulo": "Scrubs: el episodio 200 rinde homenaje a Sam Lloyd",
      "medio": "KarloBag.eu",
      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNQWZWMi02eGZnSWtBZVhkRVhRTGZqNVlyUkdPWTd2ZDVZYk9fT2NqS1BkSFdCNHROV2dwR0tZdldPMmZCeFB4X0NFa0FvVURHenFjRkwyREQ0aEZabHBKNTBQa1dJczZCSGNhRTVlM3c0RTgwb0xrWGZmR19uYm4zcUdDaVdmclBKZUNTUjhXR2Z5S1lhZGlYLUlyckstMW9Dcl9VNUVWYUJJTTFXOFI2cmxSb3NDbGtfd2FGd04xWE5DeUJR?oc=5",
@@ -111,12 +117,6 @@
      "medio": "Foro3D",
      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTzYydGRDUFhwNVYxUnVKMF9zd2NYNUhJVm1SR3BSVjZQZDlaVmJPT1JCMXJLZlk0RWFaZGcyRmppd01CLUZYVlVrNDhkUjNBY25xM2x6NEdsbGNCZDZNRFg3MVBidjVyajloMGV2aVFlZHVxVENrTzdkZ2g1NlI3ZHNVUjM5T3pzUGJZMGx5ZmxTek1pMkgzQkUwbmlwbUE5WURIVWE0M0JZUGZPWEE?oc=5",
      "fecha": "2026-12-02"
-    },
-    {
-     "titulo": "Scrubs celebra su episodio 200 en memoria de Sam Lloyd",
-     "medio": "KarloBag.eu",
-     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPclhRSV9ST05Nb3FVeHRWR1ZLUVZyWVpFa1RPUkRjNDBaTlhWcmN6cHd0V1JSSmE4ODdXNkpGeHZSdjhFbmJKeUVydHNSUTBJT2k3TmZ5OW9GT256cG9QLUFxYUZZRko4OUx4UVV4ME5zN2NmRFR1cnZaU2lLcDZjOEhNaW81dFJyT1k5RGhQVWlxaDNRdkZIYzFDeUV4NTBObTlxMWhvcjVOcEtITV9lRDdkTk5UQzE1V2NWX0ljMUJBbzFF?oc=5",
-     "fecha": "2026-11-30"
     }
    ]
   },
@@ -139,10 +139,10 @@
      "fecha": "2026-12-02"
     },
     {
-     "titulo": "Nacen dos nuevos cachorros de lobos gigantes de “Game of Thrones”",
-     "medio": "Oronoticias Puebla",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMXNtMF9MWXNKQ3Q4TGNrbkNHd0U5dUFOLXRfX04tRVZSbHFJYlNPaDdGLXQwWjRuYnJWTEJCV3FNeks5a21ocEMxRTZ2LVNHY3RBZVlPMWpUQUtuams3cXNOeV84LUdOS2dlbTdBeHpvM2FCUGFHTHdZdkRObXZ5RE9SeUZzZTBVSllxNGJXenY2UjNoMGxKeW9lM2xkQlHSAZ8BQVVfeXFMTzFzbTBfTFlzSkN0OExja25DR3dFOXVBTi10X19OLUVWUmxxSWJTT2g3Ri10MFo0bmJyVkxCQldxTXpLOWttaHBDMUU2di1TR2N0QWVZTzFqVEFLbmprN3FzTnlfOC1HTktnZW03QXh6bzNhQlBhR0x3WXZETm12eURPUnlGc2UwVUpZcTRiV3p2NlIzaDBsSnlvZTNsZEJR?oc=5",
-     "fecha": "2026-12-02"
+     "titulo": "'Juego de Tronos' tiene un nuevo lanzamiento que llega mañana mismo",
+     "medio": "La Razón",
+     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQcV83dGtnRFJSM0pvbzduU0F3R0dnTkdqVnFmSHUwaHBZbkpkVEg2djNrbm52Y1hKbnJyZzU5YTA0YmNnejNKOUFKSi1DUHZtQlBhS0Rlbkp6dDZuTkRtdDFpTUVfcDJyV3BqN3UwdWRVaWlzVlQwV1ItdWVtYXpjT2J3bkppbmlfVzhIaTJjUGRPMF91LWtSbk9jOXU2bTFBWXNNemI1b0tiSWl2RDNMWVlZVHJwSER1clJmdkVuSmNfREdFd0djam9xQXpyTFVlaEtsR0JKdVlvTmVu?oc=5",
+     "fecha": "2026-12-01"
     }
    ]
   },
@@ -165,10 +165,10 @@
      "fecha": "2026-11-29"
     },
     {
-     "titulo": "Outlander: Blood of My Blood - Rodaje de la temporada 2",
-     "medio": "KarloBag.eu",
-     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPMHpCM2VsdHZ1Ym50LVhZRndoZWptNGllTVRYQjZhMk1KUzFOWjBPWjR5djVSazBLbDdERUtPaHk2U0pIQTdqd3llNnNXcWN5QkNkQXZOQ0RoaFZDTnEyQ3Z0RFRsbEtobWEtWDNoeWJ5ZWYyZER3UmpvUEdHcFNJdHpFUjZqOTJQU1JYZ3BCZkw1VkxyLXBHZXpZcFUtVHJIN3RrNHAtZm5kQWwtQ2ZBdHZEa1BKVFlxRXRHaXNudTFiU09W?oc=5",
-     "fecha": "2026-11-29"
+     "titulo": "‘Outlander: Blood of My Blood’ Season 3: Renewal Status and What We Know",
+     "medio": "IMDb",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5hNWlSVk5rakJMakVlWGpKdF9aY01lak1EMTlVb2hvOWpiR3p4QVhKZkNpcjFiWlZxanpHNmRQRHFzNjJlb0FaUU52MlJjaUJUYkN5UXJuT0paYUREWEhERVhIWWhMZw?oc=5",
+     "fecha": "2026-11-28"
     }
    ]
   },
@@ -186,22 +186,22 @@
    "alias": "demon slayer|kimetsu",
    "noticias": [
     {
-     "titulo": "Demon Slayer: Kimetsu no Yaiba tendrá colaboración especial con Rilakkuma",
-     "medio": "TierraGamer",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZ0QzelhCZ25oekRRY3NUNGZuVFVFeGJJMlY5X2o3RDNpaVQyYjdUakRwZTl2T1hycEZHRmZXS3ZvQ3Jsc1FqNHZQZVFpQlJWNUtUWEc5VGhLQmlFR1h4dWFmUEt6dmtUNk5qcHlkQ1FzT2hEM2VMRXZjYV84aGZBMVhqeHBwRC1LenNlb05qTHUxc3MySTVR?oc=5",
+     "titulo": "Más de un año después, 'Demon Slayer: Kimetsu no Yaiba: La Fortaleza Infinita I' sigue haciendo historia",
+     "medio": "SensaCine.com",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1oT1Ewdk9NR1lDb2ROTzRXd25MbTJLajE1TFRIREV0UFFhY29zSHY4MlNVYjZQc0ZOcEF5UUVyOXFEVVNUY1ppZmRvbUJlR3c2RXF0eEUtZ0VDaWNYM3BVM0p3cXNUaVVTSG1Z0gFwQVVfeXFMTnl3aFJaMThyZFpVZGVZeDFxbmJ6LTRvUV9KQ01YS3BjUExZTUQ5REpSaTQyczRhY01janJpZHBvdnBwNmJ0NF9EWWoxdm5JMzJYa3lFQ3hjRmFvaTRaaDktbmNUTkROc1NiZGhESHFtNQ?oc=5",
      "fecha": "2026-12-04"
     },
     {
-     "titulo": "Netflix revela por primera vez su top 10 de animes más vistos en el mundo: desde Demon Slayer hasta Dragon Ball dominan la lista",
-     "medio": "Revista Merca2.0",
-     "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOTHY5c0pQTWVrSTJoanVPczhYNml1d0Z0UVN1bDVubk1nZUhkeGQxQ2NmNkxIMEdacXhTZW1RZEdvZWlZei01c0tvQVN3cEZrRjR3bHU5MFpKS2FzRUxZc2ltcDNiNTkyeFh2VnZmSjVPMmtneDlGT0QzQXhubEJYcmxHdVBtODJnZW14VzhpUmtaV0JqOWxnbTUzZjZmLWFma25zLXdndXdJYWM0Tk5HOFVXMDBPRjNkMUYtZXEtTEVQeEw2c0p1b0h6ZkZQVk5zS0VJeXpmSUJXZllDT1BrYnZCLU1jd2s?oc=5",
-     "fecha": "2026-12-02"
+     "titulo": "Antes de Demon Slayer: Infinity Castle Parte 2: la nueva imagen oficial de Sanemi Shinazugawa",
+     "medio": "El Comercio Perú",
+     "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPNEFBZlVTTHNDYVFpS2o4bW9uLVM3VEgyclZJUkxhdU9IcDduT2NkSnZqNWlOeVljbUNVSzhjZWkyWDhYSVNtNDNSOHhLbEo2UUQyWDFLbE4wb0Fta25iQkFyOXZhLVF6MlQwX19KamRRWVhtd0hIUzVVN21ycmVaSURqb0hQWXE4bi0wVWVJeUlKRTJJN3BqVVZhQW5IaDdXN2xxbkVGQWNwdGZxQUVWMlFLSW0xZGJNbkpxVENyb0Nya0hUMjdIQ05IaE1MWWlPbTBZdXVtdHNaU2l2dTNNVVNIclowcGNYOFppM1VzWG5mUjZ6cFBINXM5UjVFTmJaRTROa1k2UUZPSm1IY0lJSDUwdw?oc=5",
+     "fecha": "2026-12-04"
     },
     {
-     "titulo": "Demon Slayer: 6 Anime Psychopaths Worse Than Doma, Ranked",
-     "medio": "IMDb",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1PdHl3ellNYTFvX1Z2S1otc1NJQWFleE5tb1o4a094LS1KVTZWODRqN1Y3Ml9GQ0JwUEJFdkNrcjVtS2tKSXdqWHVyMFlGYVViNUVjbnM5QVQ2cFVVMDBKWXFHV1NDVWU1ODFJ?oc=5",
-     "fecha": "2026-12-02"
+     "titulo": "“Demon Slayer: Infinity Castle” lidera la lista: el Top 10 de películas animes más vistas de Netflix en octubre del 2026",
+     "medio": "El Comercio Perú",
+     "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOSTFFdFdWOXhVbjVFYnlZc2xrUC0zWGNLV3VFSkwtRU9qendnMHBSdjZLZXNnXzQzOHlWQ2NUZU5FNW9faUtSTEZXZkV0QUxGNVU1Y2dIRTNYR2ttR0R4bk1QNUgxeHdud1Vfc21fLWRYcno0T0xjVGliOGdpNjl5M2tQbW1WNV9PQmd3VTM1VlNUSEhoVlJlQ0lUYVRDbHpVNlkwbXdfYk8wX01mTG9mYklqdk1zU0VqMEF2dDFZLWgzVjQtWGpkMjloa2Z2ZjB1WmFDWmdON0NLZk4xVDk0WWNXc05Tb0pPRWd5aDhGTy1wRzRMRGJheA?oc=5",
+     "fecha": "2026-12-03"
     }
    ]
   },
@@ -244,16 +244,16 @@
      "fecha": "2026-12-04"
     },
     {
+     "titulo": "Ni 'Dragon Ball Super' ni 'Steel Ball Run'. El anime de ciencia ficción que se ha merendado a Goku y a los JoJos en Netflix este otoño",
+     "medio": "Espinof",
+     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQVnBUQkdYMURLaTZYLVNPRDFDZ0lURVlsal9Bc2RVTHZHQVVZRV9uYlM1cllhZUVqUEZzVHZsNG1qNjg1UFVVd3hlRXE5dmNianNBTVh3bWFvamRndkhKZ0EzMGxEQWgtSl8yRE9oRzB2bXNwVUZZTm1JdVNIZVI3OWV2RWI3NldpeWFDR2E1VzFCb3JoRVgxVEtlbkRZMkRvc0E5ZC1pelZqQk13OVZ4dEJLVlduampoX1NZSmRPcjlKeWYxclNvaUF6VTd2MUc1M0N5dtIB2gFBVV95cUxPZUs1UHZ1NjA1WVg5WURwZ21UWHRpVzNnNVdnR19KNXVpcG9KSkFHcXZvbVIyLWp2QkFabXRjcDI4M1pGaHpnVWZOVFI4LTBvUVVLejNEeUdMaGhiRUFIWG01TGQ4TkQ1RmZkcldXVDhkbDJ5MUtSV1JxNVN1VFdreWJxbG5Zb2EtbUw0dENtMExFSnFYSG9sRUtsZ3VfR2FjZVZqWURFem9xMm1PQWVab1pZYk5YR3VTUEtHekRCeUl1UjNOLS10UjFJaWt0T25abGtDTUVzVEVrUQ?oc=5",
+     "fecha": "2026-12-01"
+    },
+    {
      "titulo": "Dragon Ball Super: Beerus episodio 9: fecha, horarios y dónde ver el nuevo capítulo",
      "medio": "Nintenderos",
      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZllVVjNzQXZtQThVOHdVM1RDZ0lrVXR0MS14Qmwta18xZmU3X3hwRkFZUXhzMlQwYXpHSFlZN0VLMzc1SkVfVW41M29iWXN6QjBKYWs1OHRDWE83RG9OYjlSWkxzQmszMnlGQ3ppWHg2SEI5NENTTzhQSkd2ZWI5S2VpMFRRdUt1djduVEo1T2w0b3BSNEtHWnJSbW9LVVllYUJBc2NWclBoTk9zRkFnOUxGOThuNTZB?oc=5",
      "fecha": "2026-12-01"
-    },
-    {
-     "titulo": "Crítica del capítulo 8 de Dragon Ball Super Beerus: Son Gohan vuelve a recuperar su dignidad recordando al mejor Son Goku",
-     "medio": "Hobbyconsolas",
-     "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQVmJUNTZCZjUxM01TSUZpRXdHLVdUMEg1RDBWYTNJV096aHVreUZWMmNkY0loYklPYlV4RkwyLUZRVW41V3FTUXItaE4zVzZHX05fTzJBLTgxSU1DcW55VUdCaWhCN1laRmRMSnROSHNsT3RJektLN0xnb3lMY2FpME9Wd3hORnB1ZU1OZ3VsWWtKTmp2c25oSHI0bEVRcXMtUTNzSk5GN094TnZkdmpZd0JzRndmZk5BZHhKYktCTFQ4aFlZUmk1UjdDQVRBZXFaRXZ5NFU1UGgtMVZRV2JmcTJtY3VFMmE2aVNKeW5OOFBpRFZnNVE?oc=5",
-     "fecha": "2026-11-29"
     }
    ]
   },
@@ -295,12 +295,6 @@
      "medio": "Tomatazos",
      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxObF9jV3I1bDV0SEo1N2xHTUE2UVlsekRHT3ZxUHh1U0JQaVA1NDl5aFdZSnZnTU5wTlVIT3A1eGNNM0t3X0xRcllDRjdra29MbUxkY2ZGOXVRYk1vWExidUh3QUpjQXpRSEpNVU5DZGVLMC1YMXZkMkFKYmpzMkZFMkRkRHU0dVJuSExuZkpVSklNRVNyU0lweWVhemJwNUNpQk5iWk04SFRTc0JSaFJDNWFvY3MwaVd6cDVjQ2tZNA?oc=5",
      "fecha": "2026-11-22"
-    },
-    {
-     "titulo": "Kieran Culkin volverá a trabajar con el creador de Succession en una nueva película",
-     "medio": "MUNDIARIO",
-     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWldkTzZMZTBzZGJhamRvN2kyRE00N2I4bU4wSzRGazlqVm9nclVxVG44bnJ2SWVnOVFibVR0SW1qVU9Nd2N4X0FMUm9oVklPbWlDOUliOHBxS2dqVzRpRGozcGZOQ2dmZEZueURrczB5UjJrR2FxT3ZKTFdFS0ozTlFFaHloQ0RQaU8wSzhPMHY2cklJZEJNV0J5NDFfT1NMdk9KdGhNQ215cWxINFpFSjZGV3ZJaHVZaTJ1TFRjbGZoTW4yb1HSAcsBQVVfeXFMUDNDb3paaHNiNHJoa05oblBYTnk1aTQ0aHhYNXNnbnhKM3JZTXVDTF8zbi1rY0R4SUdOUmJSX05GSWQtMktJZjE0bURfNGE2bmxmVkhRanRvQW9JbThTN242a0hUV1kwY3g3d3dGbUlaSW14VE8wWldMa04wX01RSWg5SEdZS2hYVlJ0YWllUm5lNlBKZEpqNzluUDJwVHBZLXF5T2Z0d3o4Mng5YmRnU29tYXF0Vm9mckQ4anpiQW9MNEVUZ2w5b1JnUkk?oc=5",
-     "fecha": "2026-11-21"
     }
    ]
   },
@@ -315,12 +309,6 @@
      "medio": "IMDb",
      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9jb0YzTy1TMUFiVFZHWWpDOTVvRVlaOXZVSW1hclNkanN5MDNDSEo0WEh5NGFvQTU5MlNkdXZ3ZHRiRTU1aDhTNFRHUjhrYnhqcHc?oc=5",
      "fecha": "2026-12-02"
-    },
-    {
-     "titulo": "How Dig's Surprise Parks And Recreation Reunion Happened: 'We Just Really Wanted To Hang Out With [Spoiler]'",
-     "medio": "IMDb",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1MNkJ1dnh3d2Jna2pGSERQSlRrcmREMFl4eWMyZ3Y0cW5MVk1lWWFxczl1OVdIb1dQYVBiNjVTLVAwQWtKU2phcHIwQW1paWtQNFNaZzd1U3FmekhBOHh1b3FPQkVHdVBqM0tmYUtR?oc=5",
-     "fecha": "2026-11-28"
     }
    ]
   },
@@ -344,6 +332,12 @@
    "tipo": "Serie",
    "alias": "\\bsherlock\\b",
    "noticias": [
+    {
+     "titulo": "Steven Moffat, el guionista que convirtió Doctor Who y Sherlock en un rompecabezas",
+     "medio": "Martin Cid Magazine",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNVY4X0VCcHB3MzBnOWlBWE5FRmc2aHk1MWtUVXRNWmIyTVR6RFlSVDcybnJsMmxOQ0cwZDJrOWI4QWY3YWFTU3hNcUNDeE4yaU96TTZXZ2dvcXlfbFU2bnNVUnhYS2p4dkt0VXhGWDJXSXlRQTJDS2JieHdfaGZJQTBNQTRHZGZVT2o5bzFWXzJ0X2ZCNk4wbEY4TEVINl91bDJ3TWNkbF96cUlGbHBjczJTYm4?oc=5",
+     "fecha": "2026-12-04"
+    },
     {
      "titulo": "Martin Freeman, el actor de Sherlock y El hobbit que se cansó de ser el buen tipo",
      "medio": "Martin Cid Magazine",
@@ -415,12 +409,6 @@
      "medio": "EL PAÍS",
      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPNEswZGRSSzhsa1dURU9nbjJSY3RqNms4bjNjWHRPZnREa0FkRVl4dkx6bmozb0hOMWd2ODNEa3pScXpMcENDMmltc3ZZai1McTVmbnRlQTJIdzRWN2JYWkE0UHEwaGcwNi13WUFXRm5waFhIaUxzek1QcHVvWnpyNHRmc0pWRlU2ajh3N29RZm54RTd1c2ZWNkJQbW04MDNIU2h6Q19UcWJfczJvVXo1dDlfY0Zaby1LVk13R0ZUek1RamNJc1BZbTZkUkkxaVQ4NmhCUEI5bm1jLWtRWGlJMFQ0OWpPd9IB-gFBVV95cUxOUHJrNlNaTDVIOGlIZ2gzNVFxeU43THh0aHFoRWp6cy05WFZXT3JmR0NkeTg0bWtaVGJrSWQ3Rmh6LW92YnFJVU5tekpEMDA4eEZ2Q2N0WXU5SVRDWFgyQ25nT2J4S290YVhvNGpMU2VZV0lCbjd6aEU2VkRFb3JKVFEzckFvaXpScGRCVW1fTHdIQ3VsRDVDYWZ6T3hJUm9ZOHlZcWVnQmdpdUJVM1RyZmo3amRocFRZTWRIdEh1X2VrZE5raUJGTDBZTGpvOUpJQVRMQVpKblFjWTZfZnJHMjE0SGNjd2p1dlA1QjRGUHcyTEI5OGZkaXdn?oc=5",
      "fecha": "2026-11-24"
-    },
-    {
-     "titulo": "El actor Jon Hamm ('Mad Men'), padre por primera vez a los 55 años",
-     "medio": "Ellas.pa",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZ2hiM2pUbzBWSllzckNIR0pGWnpGTWZfZDZTb3YxbnY0X0RiWDFZR281c0RXaUhWS00teElZVmxfVHNudDlXTXc5dWVGUTQ2WldwRmxESUdNVllJWTcxRk1WOFppOFhyM0xRdGR4TTlZb3BXaE9kb0JVMmhlWk1raTlDTG8wTkluek5UNE5wMGlUUUtsaklfNDlTaFo1R3hRVHY1R2R1VDdjZldURUhYbg?oc=5",
-     "fecha": "2026-11-21"
     }
    ]
   },
@@ -486,10 +474,10 @@
      "fecha": "2026-11-29"
     },
     {
-     "titulo": "Outlander: Blood of My Blood - Rodaje de la temporada 2",
-     "medio": "KarloBag.eu",
-     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPMHpCM2VsdHZ1Ym50LVhZRndoZWptNGllTVRYQjZhMk1KUzFOWjBPWjR5djVSazBLbDdERUtPaHk2U0pIQTdqd3llNnNXcWN5QkNkQXZOQ0RoaFZDTnEyQ3Z0RFRsbEtobWEtWDNoeWJ5ZWYyZER3UmpvUEdHcFNJdHpFUjZqOTJQU1JYZ3BCZkw1VkxyLXBHZXpZcFUtVHJIN3RrNHAtZm5kQWwtQ2ZBdHZEa1BKVFlxRXRHaXNudTFiU09W?oc=5",
-     "fecha": "2026-11-29"
+     "titulo": "‘Outlander: Blood of My Blood’ Season 3: Renewal Status and What We Know",
+     "medio": "IMDb",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5hNWlSVk5rakJMakVlWGpKdF9aY01lak1EMTlVb2hvOWpiR3p4QVhKZkNpcjFiWlZxanpHNmRQRHFzNjJlb0FaUU52MlJjaUJUYkN5UXJuT0paYUREWEhERVhIWWhMZw?oc=5",
+     "fecha": "2026-11-28"
     }
    ]
   },
@@ -507,16 +495,16 @@
      "fecha": "2026-12-04"
     },
     {
+     "titulo": "Ni 'Dragon Ball Super' ni 'Steel Ball Run'. El anime de ciencia ficción que se ha merendado a Goku y a los JoJos en Netflix este otoño",
+     "medio": "Espinof",
+     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQVnBUQkdYMURLaTZYLVNPRDFDZ0lURVlsal9Bc2RVTHZHQVVZRV9uYlM1cllhZUVqUEZzVHZsNG1qNjg1UFVVd3hlRXE5dmNianNBTVh3bWFvamRndkhKZ0EzMGxEQWgtSl8yRE9oRzB2bXNwVUZZTm1JdVNIZVI3OWV2RWI3NldpeWFDR2E1VzFCb3JoRVgxVEtlbkRZMkRvc0E5ZC1pelZqQk13OVZ4dEJLVlduampoX1NZSmRPcjlKeWYxclNvaUF6VTd2MUc1M0N5dtIB2gFBVV95cUxPZUs1UHZ1NjA1WVg5WURwZ21UWHRpVzNnNVdnR19KNXVpcG9KSkFHcXZvbVIyLWp2QkFabXRjcDI4M1pGaHpnVWZOVFI4LTBvUVVLejNEeUdMaGhiRUFIWG01TGQ4TkQ1RmZkcldXVDhkbDJ5MUtSV1JxNVN1VFdreWJxbG5Zb2EtbUw0dENtMExFSnFYSG9sRUtsZ3VfR2FjZVZqWURFem9xMm1PQWVab1pZYk5YR3VTUEtHekRCeUl1UjNOLS10UjFJaWt0T25abGtDTUVzVEVrUQ?oc=5",
+     "fecha": "2026-12-01"
+    },
+    {
      "titulo": "Dragon Ball Super: Beerus episodio 9: fecha, horarios y dónde ver el nuevo capítulo",
      "medio": "Nintenderos",
      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZllVVjNzQXZtQThVOHdVM1RDZ0lrVXR0MS14Qmwta18xZmU3X3hwRkFZUXhzMlQwYXpHSFlZN0VLMzc1SkVfVW41M29iWXN6QjBKYWs1OHRDWE83RG9OYjlSWkxzQmszMnlGQ3ppWHg2SEI5NENTTzhQSkd2ZWI5S2VpMFRRdUt1djduVEo1T2w0b3BSNEtHWnJSbW9LVVllYUJBc2NWclBoTk9zRkFnOUxGOThuNTZB?oc=5",
      "fecha": "2026-12-01"
-    },
-    {
-     "titulo": "Crítica del capítulo 8 de Dragon Ball Super Beerus: Son Gohan vuelve a recuperar su dignidad recordando al mejor Son Goku",
-     "medio": "Hobbyconsolas",
-     "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQVmJUNTZCZjUxM01TSUZpRXdHLVdUMEg1RDBWYTNJV096aHVreUZWMmNkY0loYklPYlV4RkwyLUZRVW41V3FTUXItaE4zVzZHX05fTzJBLTgxSU1DcW55VUdCaWhCN1laRmRMSnROSHNsT3RJektLN0xnb3lMY2FpME9Wd3hORnB1ZU1OZ3VsWWtKTmp2c25oSHI0bEVRcXMtUTNzSk5GN094TnZkdmpZd0JzRndmZk5BZHhKYktCTFQ4aFlZUmk1UjdDQVRBZXFaRXZ5NFU1UGgtMVZRV2JmcTJtY3VFMmE2aVNKeW5OOFBpRFZnNVE?oc=5",
-     "fecha": "2026-11-29"
     }
    ]
   },
@@ -528,6 +516,12 @@
    "oliver": false,
    "noticias": [
     {
+     "titulo": "Doomsday incluiría escena final de Visionquest y personajes sorpresa",
+     "medio": "Cinemascomics.com",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMzFGRnFFZjNKQ3IzaWVFUWpLVFpBUmxud3hZd2pLQk1IR1Z3WWtfZkxZVTBqSF8taERVSEpTdV9XZnJzN0Y5djgtako0bGE3QTFzaE1sTXpXVkt4d2hWN3lfUDRobUVfUTBXY2hlbnZ3QmswUlVfdGJoQV9NZ2F0SA?oc=5",
+     "fecha": "2026-12-02"
+    },
+    {
      "titulo": "“Es un hombre perdido que busca conexión”: Mick Giacchino sobre la música de VisionQuest",
      "medio": "Spoiler.mx",
      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1TbHdUM1QxdF9TbTFhUXBfVUc5Sm15bklGbmltcUcxMnNQZmZQVUl4SGVrZGFGdWxpVm91dUNfMVJHMHVXc1FCNTBZODU0aTVRcHlMRW9qZ0xIWHE2dlRyUWZEbHMzQWlLS2RDckt6eXhUN1k?oc=5",
@@ -538,12 +532,6 @@
      "medio": "Hobbyconsolas",
      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNdC1GMFlkazlGQjZyUllqTk16akpLbFRnU0N1UUp2LVpIcGwwcTZBWUs4QnN1RE9Rc2RGY2k0STNqeUNLZUgtcXNnaTlUdlNpQURkUUViM3hFN0hSeEF5SUtPMFZrTHJLWFVsUzJxQjFEQkt3OXI5M1FqdnJUMGctb0UxMktTckFGcVVWZXVQdlg3YzNuRkJ3Zjl5SEVvSDZGa0lOUVF3RDJlUHV5STh3RGFuX0dGdkctNUJhV2p0LUVJY1pVWmwtc1RDa0x2ejBHbm5rWTVycHE5cENPVnhoQUNibDhnNXI1VHFhUWpCTTFROEhPTm44Ug?oc=5",
      "fecha": "2026-11-25"
-    },
-    {
-     "titulo": "Todd Stashwick Thinks ‘VisionQuest’ Villain Paladin Belongs With the Thunderbolts",
-     "medio": "IMDb",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1YbkJDeWxQN0N1c0dfakI1aWIwTUtETzhDYWFxakVoTWNOX0FMRDc0ZlRYbXVVWEpjeDNCM3B2R2NSQmZjY2pSYkliVVlMTmRNM2UteGxn?oc=5",
-     "fecha": "2026-11-24"
     }
    ]
   },
