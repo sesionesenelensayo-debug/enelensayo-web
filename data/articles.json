@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "GTA 6 lidera nominaciones",
+    "artista": "GTA 6",
+    "intro": "GTA 6 encabeza las nominaciones para The Game Awards 2026 con 8 categorías. Se presentará en la gala del 10 de diciembre en el Peacock Theater de Los Ángeles.",
+    "telegraph_url": "https://telegra.ph/GTA-6-lidera-nominaciones-12-05",
+    "url": "https://enelensayomedia.com/notas/gta-6-lidera-nominaciones-1205.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/gta-6-lidera-nominaciones-1205.jpg",
+    "fecha": "2026-12-05T07:58:45.200729",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Videojuegos"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Camila Cabello sube al ring de la Arena México para celebrar la lucha libre",
     "artista": "Camila Cabello",
     "intro": "La cantante Camila Cabello apareció el viernes 4 de diciembre de 2026 en la Arena México durante un evento del CMLL identificado como #ViernesEspectacularCMLL.",
@@ -5829,19 +5843,5 @@
     "fecha_original": "2026-11-24T12:02:57.029975",
     "ultima_actualizacion": "2026-11-26T13:26:04.659361",
     "actualizada": true
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "T1 recupera a TenZ para VALORANT 2027",
-    "artista": "T1 recupera a TenZ para VALORANT 2027",
-    "intro": "TenZ regresa a la competencia después de 2 años",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/t1-recupera-a-tenz-para-valorant-2027-1124.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/t1-recupera-a-tenz-para-valorant-2027-1124.jpg",
-    "fecha": "2026-11-24T12:00:08.116578",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Esports"
   }
 ]
