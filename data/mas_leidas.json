@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-05 06:56",
+ "actualizado": "2026-12-05 11:01",
  "general": [
   {
    "titulo": "Cinthia Cossio abandona temporalmente 'La Mansión VIP' por desmayo; Paola Suárez rompe puerta de baño",
@@ -22,13 +22,13 @@
    "visitas": 9
   },
   {
-   "titulo": "Christian Grand lanza su EP 'Destellos en la Noche' con 1,189,279 reproducciones",
-   "url": "https://enelensayomedia.com/notas/christian-grand-lanza-su-ep-destellos-en-la-noche-con-1-189-279-reprod-1201.html",
+   "titulo": "Jorge Negrete: 115 años desde su nacimiento, legado inmortal en el cine y la música",
+   "url": "https://enelensayomedia.com/notas/jorge-negrete-115-anos-desde-su-nacimiento-legado-inmortal-en-el-cine-1203.html",
    "visitas": 9
   },
   {
-   "titulo": "Cazzu estrena 'Por Este Amor', tema que fusiona mariachi y tango",
-   "url": "https://enelensayomedia.com/notas/cazzu-estrena-por-este-amor-tema-que-fusiona-mariachi-y-tango-1128.html",
+   "titulo": "Christian Grand lanza su EP 'Destellos en la Noche' con 1,189,279 reproducciones",
+   "url": "https://enelensayomedia.com/notas/christian-grand-lanza-su-ep-destellos-en-la-noche-con-1-189-279-reprod-1201.html",
    "visitas": 9
   }
  ],
@@ -40,6 +40,11 @@
     "visitas": 16
    },
    {
+    "titulo": "Chuy Lizárraga en La Mansión VIP 2 pone ambiente con banda sinaloense",
+    "url": "https://enelensayomedia.com/notas/chuy-lizarraga-en-la-mansion-vip-2-pone-ambiente-con-banda-sinaloense-1128.html",
+    "visitas": 8
+   },
+   {
     "titulo": "La Mansión VIP: 11 de 16 famosos alcanzan el millón de seguidores",
     "url": "https://enelensayomedia.com/notas/la-mansion-vip-11-de-16-famosos-alcanzan-el-millon-de-seguidores-1202.html",
     "visitas": 7
@@ -48,11 +53,6 @@
     "titulo": "Madison Anderson y Pepe Gámez confirman su separación tras tres años",
     "url": "https://enelensayomedia.com/notas/madison-anderson-y-pepe-gamez-confirman-su-separacion-tras-tres-anos-1201.html",
     "visitas": 7
-   },
-   {
-    "titulo": "Adiós a Joe: eliminación y tensión en Exatlón México",
-    "url": "https://enelensayomedia.com/notas/adios-a-joe-eliminacion-y-tension-en-exatlon-mexico-1130.html",
-    "visitas": 6
    }
   ],
   "in memoriam": [
@@ -65,16 +65,6 @@
     "titulo": "Fallece Michael Caine, actor británico, a los 93 años",
     "url": "https://enelensayomedia.com/notas/fallece-michael-caine-actor-britanico-a-los-93-anos-1201.html",
     "visitas": 12
-   },
-   {
-    "titulo": "Ozzy Osbourne fallece a los 76 años tras su última actuación en julio de 2025",
-    "url": "https://enelensayomedia.com/notas/ozzy-osbourne-fallece-a-los-76-anos-tras-su-ultima-actuacion-en-julio-1202.html",
-    "visitas": 6
-   },
-   {
-    "titulo": "Fallece a los 88 años Gustavo Meza, director y dramaturgo chileno",
-    "url": "https://enelensayomedia.com/notas/fallece-a-los-88-anos-gustavo-meza-director-y-dramaturgo-chileno-1128.html",
-    "visitas": 6
    }
   ],
   "doblaje": [
@@ -89,9 +79,9 @@
     "visitas": 7
    },
    {
-    "titulo": "Premios Nacionales de Doblaje 2026: Manolo García y Camilo García ganan el Atril de Oro",
-    "url": "https://enelensayomedia.com/notas/premios-nacionales-de-doblaje-2026-manolo-garcia-y-camilo-garcia-ganan-1201.html",
-    "visitas": 6
+    "titulo": "Estreno del episodio 5 de 'The Chosen' temporada 6: horarios en Latinoamérica",
+    "url": "https://enelensayomedia.com/notas/estreno-del-episodio-5-de-the-chosen-temporada-6-horarios-en-latinoame-1201.html",
+    "visitas": 5
    },
    {
     "titulo": "Voces de Black Clover desmenten que la IA reemplace el doblaje artesanal",
@@ -99,15 +89,32 @@
     "visitas": 5
    }
   ],
+  "reportaje": [
+   {
+    "titulo": "Jorge Negrete: 115 años desde su nacimiento, legado inmortal en el cine y la música",
+    "url": "https://enelensayomedia.com/notas/jorge-negrete-115-anos-desde-su-nacimiento-legado-inmortal-en-el-cine-1203.html",
+    "visitas": 9
+   },
+   {
+    "titulo": "«Axis: Bold as Love» celebra 59 años con su legado psicodélico",
+    "url": "https://enelensayomedia.com/notas/axis-bold-as-love-celebra-59-anos-con-su-legado-psicodelico-1203.html",
+    "visitas": 6
+   },
+   {
+    "titulo": "Arleth Terán, actriz de telenovelas, cumple 50 años de vida el 3 de diciembre",
+    "url": "https://enelensayomedia.com/notas/arleth-teran-actriz-de-telenovelas-cumple-50-anos-de-vida-el-3-de-dici-1203.html",
+    "visitas": 5
+   },
+   {
+    "titulo": "10 lesionados al caer lona durante baile en Medellín de Bravo",
+    "url": "https://enelensayomedia.com/notas/10-lesionados-al-caer-lona-durante-baile-en-medellin-de-bravo-1130.html",
+    "visitas": 5
+   }
+  ],
   "música": [
    {
     "titulo": "Christian Grand lanza su EP 'Destellos en la Noche' con 1,189,279 reproducciones",
     "url": "https://enelensayomedia.com/notas/christian-grand-lanza-su-ep-destellos-en-la-noche-con-1-189-279-reprod-1201.html",
-    "visitas": 9
-   },
-   {
-    "titulo": "Cazzu estrena 'Por Este Amor', tema que fusiona mariachi y tango",
-    "url": "https://enelensayomedia.com/notas/cazzu-estrena-por-este-amor-tema-que-fusiona-mariachi-y-tango-1128.html",
     "visitas": 9
    },
    {
@@ -119,23 +126,11 @@
     "titulo": "Top 10 semanal: lo más escuchado en México y en el mundo (4 de diciembre)",
     "url": "https://enelensayomedia.com/notas/top-10-semanal-lo-mas-escuchado-en-mexico-y-en-el-mundo-4-de-diciembre-1204.html",
     "visitas": 7
-   }
-  ],
-  "reportaje": [
-   {
-    "titulo": "Jorge Negrete: 115 años desde su nacimiento, legado inmortal en el cine y la música",
-    "url": "https://enelensayomedia.com/notas/jorge-negrete-115-anos-desde-su-nacimiento-legado-inmortal-en-el-cine-1203.html",
-    "visitas": 8
    },
    {
-    "titulo": "«Axis: Bold as Love» celebra 59 años con su legado psicodélico",
-    "url": "https://enelensayomedia.com/notas/axis-bold-as-love-celebra-59-anos-con-su-legado-psicodelico-1203.html",
-    "visitas": 5
-   },
-   {
-    "titulo": "10 lesionados al caer lona durante baile en Medellín de Bravo",
-    "url": "https://enelensayomedia.com/notas/10-lesionados-al-caer-lona-durante-baile-en-medellin-de-bravo-1130.html",
-    "visitas": 5
+    "titulo": "Efecto Amapola fusiona folklore con electrónica y otros lenguajes musicales",
+    "url": "https://enelensayomedia.com/notas/efecto-amapola-fusiona-folclore-1204.html",
+    "visitas": 7
    }
   ],
   "conciertos": [
@@ -148,6 +143,16 @@
     "titulo": "Menudo celebra 50 años con concierto en el Metropólitan",
     "url": "https://enelensayomedia.com/notas/menudo-celebra-50-anos-con-concierto-en-el-metropolitan-1130.html",
     "visitas": 6
+   },
+   {
+    "titulo": "Bruno Mars abre The Romantic Tour en CDMX con concierto en Estadio GNP",
+    "url": "https://enelensayomedia.com/notas/bruno-mars-abre-the-romantic-tour-en-cdmx-con-concierto-en-estadio-gnp-1205.html",
+    "visitas": 5
+   },
+   {
+    "titulo": "Gera MX en el Pepsi Center: detalles del Rich Vago$ Fest",
+    "url": "https://enelensayomedia.com/notas/gera-mx-en-el-pepsi-center-detalles-del-rich-vago-fest-1129.html",
+    "visitas": 5
    }
   ],
   "cultura": [
@@ -211,6 +216,11 @@
     "titulo": "Tarik Othon reaparece con Andrea Legarreta tras ruptura con Mía Rubín",
     "url": "https://enelensayomedia.com/notas/tarik-othon-reaparece-con-andrea-legarreta-tras-ruptura-con-mia-rubin-1204.html",
     "visitas": 5
+   },
+   {
+    "titulo": "Karla Sofía Gascón confiesa venganza y amenazas en entrevista",
+    "url": "https://enelensayomedia.com/notas/karla-sofia-gascon-confiesa-venganza-y-amenazas-en-entrevista-1203.html",
+    "visitas": 5
    }
   ],
   "streaming": [
@@ -250,11 +260,6 @@
     "titulo": "Ufotable estrena imagen oficial de Sanemi Shinazugawa en cumpleaños",
     "url": "https://enelensayomedia.com/notas/ufotable-estrena-imagen-oficial-de-sanemi-shinazugawa-en-cumpleanos-1204.html",
     "visitas": 5
-   },
-   {
-    "titulo": "Harry Potter vuelve",
-    "url": "https://enelensayomedia.com/notas/harry-potter-vuelve-1129.html",
-    "visitas": 5
    }
   ],
   "escena local": [
@@ -269,22 +274,10 @@
     "visitas": 5
    }
   ],
-  "agenda woke": [
-   {
-    "titulo": "Por qué los latinoamericanos no se identifican con categorías raciales estadounidenses",
-    "url": "https://enelensayomedia.com/notas/por-que-los-latinoamericanos-no-se-identifican-con-categorias-raciales-1128.html",
-    "visitas": 6
-   }
-  ],
   "cine": [
    {
     "titulo": "David Fincher asegura que la IA no perjudicará la industria del cine",
     "url": "https://enelensayomedia.com/notas/david-fincher-asegura-que-la-ia-no-perjudicara-la-industria-del-cine-1129.html",
-    "visitas": 5
-   },
-   {
-    "titulo": "Estrenos de streaming para diciembre 2026",
-    "url": "https://enelensayomedia.com/notas/estrenos-de-streaming-para-diciembre-2026-1128.html",
     "visitas": 5
    }
   ]
