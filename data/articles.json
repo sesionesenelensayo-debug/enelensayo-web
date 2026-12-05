@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Robert Downey Jr. sorprende en CCXP26 promocionando Avengers: Doomsday",
+    "artista": "Avengers: Doomsday",
+    "intro": "El jueves 3 de diciembre de 2026, Robert Downey Jr. apareció por sorpresa en la CCXP26 de São Paulo, Brasil, durante el panel de Avengers: Doomsday.",
+    "telegraph_url": "https://telegra.ph/Robert-Downey-Jr-sorprende-en-CCXP26-promocionando-Avengers-Doomsday-12-05",
+    "url": "https://enelensayomedia.com/notas/robert-downey-jr-sorprende-en-ccxp26-promocionando-avengers-doomsday-1205.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/robert-downey-jr-sorprende-en-ccxp26-promocionando-avengers-doomsday-1205.jpg",
+    "fecha": "2026-12-05T10:19:01.889899",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Marvel y DCU"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Angry Birds 3 revela el elenco de doblaje mexicano con Faisy y Cristina Hernández",
     "artista": "Angry Birds 3",
     "intro": "El 3 de diciembre de 2026 Paramount Pictures México anunció el reparto de doblaje para 'Angry Birds: La Película 3', prevista para estrenarse en cines el 1 de enero de 2027.",
@@ -11,7 +25,7 @@
     "fecha": "2026-12-05T10:18:49.257847",
     "author": "Oliver Ken",
     "views": 0,
-    "categoria": "Reportaje"
+    "categoria": "Doblaje"
   },
   {
     "opinion": false,
@@ -5809,22 +5823,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Televisión"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Inés Gómez Mont liberada tras fianza migratoria en Florida",
-    "artista": "Inés Gómez Mont",
-    "intro": "Inés Gómez Mont, exconductora de Ventaneando y hija de Lila Downs, fue liberada el 24 de noviembre de 2026 en Estados Unidos tras pagar una fianza migratoria.",
-    "telegraph_url": "https://telegra.ph/Inés-Gómez-Mont-liberada-tras-fianza-migratoria-en-Florida-11-24",
-    "url": "https://enelensayomedia.com/notas/ines-gomez-mont-liberada-tras-fianza-migratoria-en-florida-1124.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/ines-gomez-mont-liberada-tras-fianza-migratoria-en-florida-1124.jpg",
-    "fecha": "2026-11-24T14:28:46.269781",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Reportaje",
-    "fecha_original": "2026-11-24T14:20:19.563807",
-    "ultima_actualizacion": "2026-11-24T14:28:46.269781",
-    "actualizada": true
   }
 ]
