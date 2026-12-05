@@ -1,5 +1,19 @@
 [
   {
+    "opinion": true,
+    "tipo": "reportaje",
+    "titulo": "Rumor: Zack Snyder regresa a Netflix con una precuela de 300",
+    "artista": "Zack Snyder",
+    "intro": "El cine contemporáneo respira al fin un poco de dignidad gracias a los reportes no confirmados que sitúan a Zack Snyder de regreso en Netflix.",
+    "telegraph_url": "https://telegra.ph/Rumor-Zack-Snyder-regresa-a-Netflix-con-una-precuela-de-300-12-05",
+    "url": "https://enelensayomedia.com/notas/rumor-zack-snyder-regresa-a-netflix-con-una-precuela-de-300-1205.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/rumor-zack-snyder-regresa-a-netflix-con-una-precuela-de-300-1205.jpg",
+    "fecha": "2026-12-05T14:24:41.940545",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Marvel y DCU"
+  },
+  {
     "opinion": false,
     "tipo": "noticia",
     "titulo": "Joji anuncia concierto en el Palacio de los Deportes para 2027",
@@ -5818,19 +5832,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Luchas"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Emma Thompson revela que ha trabajado más con Hugh Grant que con otros actores",
-    "artista": "Emma Thompson sobre Hugh Grant",
-    "intro": "La actriz y guionista destaca la trayectoria compartida con el reconocido intérprete británico.",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/emma-thompson-revela-que-ha-trabajado-mas-con-hugh-grant-que-con-otros-1124.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/emma-thompson-revela-que-ha-trabajado-mas-con-hugh-grant-que-con-otros-1124.jpg",
-    "fecha": "2026-11-24T16:14:21.241208",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Chisme internacional"
   }
 ]
