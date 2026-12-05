@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Netflix confirma estreno de One Piece: 4 de febrero de 2027",
+    "artista": "One Piece",
+    "intro": "Netflix anunció oficialmente el estreno mundial de The One Piece, el remake del anime, para el jueves 4 de febrero de 2027.",
+    "telegraph_url": "https://telegra.ph/Netflix-confirma-estreno-de-One-Piece-4-de-febrero-de-2027-12-05",
+    "url": "https://enelensayomedia.com/notas/netflix-confirma-estreno-de-one-piece-4-de-febrero-de-2027-1204.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/netflix-confirma-estreno-de-one-piece-4-de-febrero-de-2027-1204.jpg",
+    "fecha": "2026-12-04T19:51:59.850549",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reportaje"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Cinthia Cossio abandona temporalmente 'La Mansión VIP' por desmayo; Paola Suárez rompe puerta de baño",
     "artista": "La Mansión VIP",
     "intro": "Cinthia Cossio dejó temporalmente 'La Mansión VIP 2' tras un desmayo dentro de la casa, según reportes de hoy.",
@@ -5829,22 +5843,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Escena local"
-  },
-  {
-    "opinion": false,
-    "tipo": "noticia",
-    "titulo": "Oasis Live ’27: gira de 2027 inicia en Glasgow el 21 de mayo",
-    "artista": "Oasis",
-    "intro": "La banda británica anunció su gira de reunión 2027, con 38‑39 conciertos en ocho países, comenzando en Glasgow y cerrando en Knebworth durante el verano.",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/oasis-live-27-gira-de-2027-inicia-en-glasgow-el-21-de-mayo-1123.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/oasis-live-27-gira-de-2027-inicia-en-glasgow-el-21-de-mayo-1123.jpg",
-    "fecha": "2026-11-24T11:13:59.695922",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Conciertos",
-    "fecha_original": "2026-11-23T11:52:01.254117",
-    "ultima_actualizacion": "2026-11-25T11:14:17.047845",
-    "actualizada": true
   }
 ]
