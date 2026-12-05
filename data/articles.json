@@ -1,6 +1,20 @@
 [
   {
     "opinion": false,
+    "tipo": "entrevista",
+    "titulo": "Jorge Drexler habla sobre polarización y empatía en entrevista publicada",
+    "artista": "Jorge Drexler",
+    "intro": "La Jornada publicó el 4 de diciembre de 2026 una entrevista con Jorge Drexler, en la que el cantautor uruguayo afirmó que 'es muy difícil odiar a alguien con quien has cantado'…",
+    "telegraph_url": "https://telegra.ph/Jorge-Drexler-habla-sobre-polarización-y-empatía-en-entrevista-publicada-12-05",
+    "url": "https://enelensayomedia.com/notas/jorge-drexler-habla-sobre-polarizacion-y-empatia-en-entrevista-publica-1205.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/jorge-drexler-habla-sobre-polarizacion-y-empatia-en-entrevista-publica-1205.jpg",
+    "fecha": "2026-12-05T09:49:08.405045",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Cultura"
+  },
+  {
+    "opinion": false,
     "tipo": "reportaje",
     "titulo": "La Tigresa del Oriente tendrá su propia película biográfica",
     "artista": "La Tigresa del Oriente",
@@ -5815,19 +5829,5 @@
     "fecha_original": "2026-11-24T07:18:20.365189",
     "ultima_actualizacion": "2026-11-24T13:29:06.882124",
     "actualizada": true
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Rey Mysterio anuncia al último integrante del Team México en WWE Raw",
-    "artista": "Rey Mysterio",
-    "intro": "En el episodio de WWE Raw del 23 de noviembre de 2026 en Wichita, Kansas, Rey Mysterio reveló a El Grande Americano como el quinto y definitivo miembro del Team México para Survivor Series: WarGames.",
-    "telegraph_url": "https://telegra.ph/Rey-Mysterio-anuncia-al-último-integrante-del-Team-México-en-WWE-Raw-11-24",
-    "url": "https://enelensayomedia.com/notas/rey-mysterio-anuncia-al-ultimo-integrante-del-team-mexico-en-wwe-raw-1124.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/rey-mysterio-anuncia-al-ultimo-integrante-del-team-mexico-en-wwe-raw-1124.jpg",
-    "fecha": "2026-11-24T13:16:08.059289",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Luchas"
   }
 ]
