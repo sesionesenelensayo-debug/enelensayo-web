@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Bruno Mars abre The Romantic Tour en CDMX con concierto en Estadio GNP",
+    "artista": "Bruno Mars",
+    "intro": "Bruno Mars regresó a la Ciudad de México el 3 de diciembre de 2026 para iniciar su gira The Romantic Tour en el Estadio GNP Seguros.",
+    "telegraph_url": "https://telegra.ph/Bruno-Mars-abre-The-Romantic-Tour-en-CDMX-con-concierto-en-Estadio-GNP-12-05",
+    "url": "https://enelensayomedia.com/notas/bruno-mars-abre-the-romantic-tour-en-cdmx-con-concierto-en-estadio-gnp-1205.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/bruno-mars-abre-the-romantic-tour-en-cdmx-con-concierto-en-estadio-gnp-1205.jpg",
+    "fecha": "2026-12-05T08:35:43.305401",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reportaje"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "El Callejón del Beso: una leyenda de amor y tragedia en el corazón de Guanajuato",
     "artista": "el Callejón del Beso y otras leyendas de Guanajuato",
     "intro": "Una historia popular que mezcla romance, misticismo y turismo en el centro histórico de la ciudad.",
@@ -5826,19 +5840,5 @@
     "views": 0,
     "nota_dia": true,
     "categoria": "Internacional"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Hayley Williams regresa a CDMX con concierto en Auditorio Nacional",
-    "artista": "Hayley Williams",
-    "intro": "El martes 24 de noviembre de 2026, a las 12:01 horas (hora de México), Hayley Williams regresa a la Ciudad de México para presentar su show en el Auditorio Nacional.",
-    "telegraph_url": "https://telegra.ph/Hayley-Williams-regresa-a-CDMX-con-concierto-en-Auditorio-Nacional-11-24",
-    "url": "https://enelensayomedia.com/notas/hayley-williams-regresa-a-cdmx-con-concierto-en-auditorio-nacional-1124.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/hayley-williams-regresa-a-cdmx-con-concierto-en-auditorio-nacional-1124.jpg",
-    "fecha": "2026-11-24T12:03:03.185574",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Conciertos"
   }
 ]
