@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Pepe Carretero inaugura exposición y presenta poemario en Tomelloso",
+    "artista": "Pepe Carretero",
+    "intro": "Pepe Carretero regresó a su ciudad natal, Tomelloso, para inaugurar una exposición de pintura y presentar su último libro de poesía.",
+    "telegraph_url": "https://telegra.ph/Pepe-Carretero-inaugura-exposición-y-presenta-poemario-en-Tomelloso-12-05",
+    "url": "https://enelensayomedia.com/notas/pepe-carretero-inaugura-exposicion-y-presenta-poemario-en-tomelloso-1205.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/pepe-carretero-inaugura-exposicion-y-presenta-poemario-en-tomelloso-1205.jpg",
+    "fecha": "2026-12-05T10:32:36.147642",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Chisme"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Mario Wellmann lanza 'Saltos del Laja', segundo adelanto de 'Ecos del Sur'",
     "artista": "Mario Wellmann",
     "intro": "El guitarrista y compositor chileno Mario Wellmann presentó el sencillo 'Saltos del Laja' el 13 de noviembre de 2026, segundo adelanto de su álbum de estreno 'Ecos del Sur'.",
@@ -5809,19 +5823,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Doblaje"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Maite Perroni regresa a las telenovelas",
-    "artista": "Maite Perroni",
-    "intro": "¿Cuándo será el esperado regreso de Maite Perroni a las telenovelas como protagonista?",
-    "telegraph_url": "https://telegra.ph/Maite-Perroni-regresa-a-las-telenovelas-11-24",
-    "url": "https://enelensayomedia.com/notas/maite-perroni-regresa-a-las-telenovelas-1124.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/maite-perroni-regresa-a-las-telenovelas-1124.jpg",
-    "fecha": "2026-11-24T15:20:40.213344",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Cultura"
   }
 ]
