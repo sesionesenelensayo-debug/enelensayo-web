@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Papi Sánchez: 'La música ahora es de alquiler'",
+    "artista": "Papi Sánchez",
+    "intro": "El cantante dominicano Papi Sánchez declaró en una entrevista que 'la música ahora es de alquiler', refiriéndose a la dependencia de los servicios digitales.",
+    "telegraph_url": "https://telegra.ph/Papi-Sánchez-La-música-ahora-es-de-alquiler-12-05",
+    "url": "https://enelensayomedia.com/notas/papi-sanchez-la-musica-ahora-es-de-alquiler-1205.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/papi-sanchez-la-musica-ahora-es-de-alquiler-1205.jpg",
+    "fecha": "2026-12-05T09:08:39.944369",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Chisme"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Peleas y cambios drásticos en la semana 13 de La Granja VIP",
     "artista": "La Granja VIP",
     "intro": "La semana 13 de La Granja VIP se transforma por completo con la llamada 'Semana al Revés', donde los seis granjeros restantes quedaron nominados desde el lunes 30 de noviembre de 2026.",
@@ -5824,20 +5838,5 @@
     "fecha_original": "2026-11-24T11:11:54.086244",
     "ultima_actualizacion": "2026-11-25T11:59:00.247820",
     "actualizada": true
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "El error que cambió la vida de Marilyn Monroe",
-    "artista": "Marilyn Monroe",
-    "intro": "El canal En el Ensayo Media presenta un video de ocho minutos que explora la vida y muerte de Marilyn Monroe…",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/el-error-que-cambio-la-vida-de-marilyn-monroe-1124.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/el-error-que-cambio-la-vida-de-marilyn-monroe-1124.jpg",
-    "fecha": "2026-11-24T12:45:38.807302",
-    "author": "Oliver Ken",
-    "views": 0,
-    "archivo": true,
-    "categoria": "Biografía"
   }
 ]
