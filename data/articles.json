@@ -2,6 +2,21 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Roy Orbison: 38 años de su muerte y el legado del supergrupo",
+    "artista": "Roy Orbison",
+    "intro": "En el video de En el Ensayo Media se conmemora el 38.º aniversario de la muerte de Roy Orbison, recordando la fecha de su fallecimiento…",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/roy-orbison-38-anos-de-su-muerte-y-el-legado-del-supergrupo-1206.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/roy-orbison-38-anos-de-su-muerte-y-el-legado-del-supergrupo-1206.jpg",
+    "fecha": "2026-12-06T11:19:09.994281",
+    "author": "Oliver Ken",
+    "views": 0,
+    "archivo": true,
+    "categoria": "Biografía"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "La muerte de Roy Orbison: un corazón roto y un legado inmortal",
     "artista": "Roy Orbison",
     "intro": "Roy Orbison falleció el 6 de diciembre de 1988 a los 52 años debido a un infarto. Su voz distintiva y sus baladas melancólicas dejaron huella en la música popular.",
@@ -5817,19 +5832,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Terror y misterio"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "'Amanecer en la Cosecha' recaudó USD 224,3 millones en su estreno mundial",
-    "artista": "The Hunger Games",
-    "intro": "La nueva entrega de 'Los Juegos del Hambre', 'Amanecer en la Cosecha', recaudó 224,3 millones de dólares en su estreno mundial del 20 al 22 de noviembre de 2026…",
-    "telegraph_url": "https://telegra.ph/Amanecer-en-la-Cosecha-recaudó-USD-2243-millones-en-su-estreno-mundial-11-25",
-    "url": "https://enelensayomedia.com/notas/amanecer-en-la-cosecha-recaudo-usd-224-3-millones-en-su-estreno-mundia-1125.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/amanecer-en-la-cosecha-recaudo-usd-224-3-millones-en-su-estreno-mundia-1125.jpg",
-    "fecha": "2026-11-25T09:49:34.485009",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Cine"
   }
 ]
