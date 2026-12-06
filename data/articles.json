@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Miley Cyrus y Maxx Morando se casan en Palm Springs en ceremonia íntima",
+    "artista": "Miley Cyrus",
+    "intro": "La pareja celebró su unión en una finca histórica con familiares cercanos y un vestido blanco elegante.",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/miley-cyrus-y-maxx-morando-se-casan-en-palm-springs-en-ceremonia-intim-1206.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/miley-cyrus-y-maxx-morando-se-casan-en-palm-springs-en-ceremonia-intim-1206.jpg",
+    "fecha": "2026-12-06T10:44:39.059229",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Chisme internacional"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Cody Rhodes regresa",
     "artista": "Cody Rhodes",
     "intro": "Cody Rhodes regresa a Lucha Libre AAA en Worlds Collide Doomsday. El evento se llevará a cabo el próximo 15 de diciembre en Florida, donde estrellas de Lucha Libre AAA…",
@@ -5817,19 +5831,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Música"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Lords of the Fallen II llegará en abril de 2027",
-    "artista": "Lords of the Fallen II",
-    "intro": "Lords of the Fallen II se lanzará en abril de 2027 para Nintendo Switch 2, PlayStation 5, Xbox Series X|S y PC.",
-    "telegraph_url": "https://telegra.ph/Lords-of-the-Fallen-II-llegará-en-abril-de-2027-11-25",
-    "url": "https://enelensayomedia.com/notas/lords-of-the-fallen-ii-llegara-en-abril-de-2027-1125.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/lords-of-the-fallen-ii-llegara-en-abril-de-2027-1125.jpg",
-    "fecha": "2026-11-25T08:37:27.818432",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Videojuegos"
   }
 ]
