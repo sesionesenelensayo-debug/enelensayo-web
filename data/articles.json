@@ -1,5 +1,19 @@
 [
   {
+    "opinion": true,
+    "tipo": "reportaje",
+    "titulo": "Rumor: Lanterns en peligro",
+    "artista": "Lanterns",
+    "intro": "La serie Lanterns, que se estrenó en HBO en 2026, ha generado un gran interés en la audiencia con su combinación de ciencia ficción y thriller policial.",
+    "telegraph_url": "https://telegra.ph/Rumor-Lanterns-en-peligro-12-06",
+    "url": "https://enelensayomedia.com/notas/rumor-lanterns-en-peligro-1206.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/rumor-lanterns-en-peligro-1206.jpg",
+    "fecha": "2026-12-06T10:12:23.847581",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Marvel y DCU"
+  },
+  {
     "opinion": false,
     "tipo": "reportaje",
     "titulo": "Chisme de pasillo: Christian Nodal y Ángela Aguilar eliminan cuenta conjunta",
