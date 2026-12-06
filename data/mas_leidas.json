@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-06 09:24",
+ "actualizado": "2026-12-06 12:38",
  "general": [
   {
    "titulo": "Cinthia Cossio abandona temporalmente 'La Mansión VIP' por desmayo; Paola Suárez rompe puerta de baño",
@@ -27,8 +27,8 @@
    "visitas": 9
   },
   {
-   "titulo": "Jorge Negrete: 115 años desde su nacimiento, legado inmortal en el cine y la música",
-   "url": "https://enelensayomedia.com/notas/jorge-negrete-115-anos-desde-su-nacimiento-legado-inmortal-en-el-cine-1203.html",
+   "titulo": "Christian Grand lanza su EP 'Destellos en la Noche' con 1,189,279 reproducciones",
+   "url": "https://enelensayomedia.com/notas/christian-grand-lanza-su-ep-destellos-en-la-noche-con-1-189-279-reprod-1201.html",
    "visitas": 9
   }
  ],
@@ -50,8 +50,8 @@
     "visitas": 7
    },
    {
-    "titulo": "Adiós a Joe: eliminación y tensión en Exatlón México",
-    "url": "https://enelensayomedia.com/notas/adios-a-joe-eliminacion-y-tension-en-exatlon-mexico-1130.html",
+    "titulo": "HotSpanish propone extender La Mansión VIP 2 siete días más",
+    "url": "https://enelensayomedia.com/notas/hotspanish-propone-extender-la-mansion-vip-2-siete-dias-mas-1203.html",
     "visitas": 6
    }
   ],
@@ -111,30 +111,8 @@
     "visitas": 6
    },
    {
-    "titulo": "Estreno del episodio 5 de 'The Chosen' temporada 6: horarios en Latinoamérica",
-    "url": "https://enelensayomedia.com/notas/estreno-del-episodio-5-de-the-chosen-temporada-6-horarios-en-latinoame-1201.html",
-    "visitas": 5
-   }
-  ],
-  "reportaje": [
-   {
-    "titulo": "Jorge Negrete: 115 años desde su nacimiento, legado inmortal en el cine y la música",
-    "url": "https://enelensayomedia.com/notas/jorge-negrete-115-anos-desde-su-nacimiento-legado-inmortal-en-el-cine-1203.html",
-    "visitas": 9
-   },
-   {
-    "titulo": "«Axis: Bold as Love» celebra 59 años con su legado psicodélico",
-    "url": "https://enelensayomedia.com/notas/axis-bold-as-love-celebra-59-anos-con-su-legado-psicodelico-1203.html",
-    "visitas": 6
-   },
-   {
-    "titulo": "Arleth Terán, actriz de telenovelas, cumple 50 años de vida el 3 de diciembre",
-    "url": "https://enelensayomedia.com/notas/arleth-teran-actriz-de-telenovelas-cumple-50-anos-de-vida-el-3-de-dici-1203.html",
-    "visitas": 5
-   },
-   {
-    "titulo": "10 lesionados al caer lona durante baile en Medellín de Bravo",
-    "url": "https://enelensayomedia.com/notas/10-lesionados-al-caer-lona-durante-baile-en-medellin-de-bravo-1130.html",
+    "titulo": "Detective Conan llega por primera vez a la televisión en México",
+    "url": "https://enelensayomedia.com/notas/detective-conan-llega-por-primera-vez-a-la-television-en-mexico-1203.html",
     "visitas": 5
    }
   ],
@@ -167,9 +145,9 @@
     "visitas": 8
    },
    {
-    "titulo": "Carlos Amorales expone \"Anteparaíso\" en kurimanzutto",
-    "url": "https://enelensayomedia.com/notas/carlos-amorales-expone-anteparaiso-en-kurimanzutto-1129.html",
-    "visitas": 6
+    "titulo": "Ryan Gosling estrella en primer tráiler de 'Star Wars: Starfighter'",
+    "url": "https://enelensayomedia.com/notas/ryan-gosling-estrella-en-primer-trailer-de-star-wars-starfighter-1203.html",
+    "visitas": 4
    }
   ],
   "videojuegos": [
@@ -187,9 +165,41 @@
     "titulo": "Sea of Sorrow, DLC gratuito de Hollow Knight: Silksong, llega el 11 de diciembre",
     "url": "https://enelensayomedia.com/notas/sea-of-sorrow-dlc-gratuito-de-hollow-knight-silksong-llega-el-11-de-di-1129.html",
     "visitas": 6
+   },
+   {
+    "titulo": "Panzer Dragoon Zwei: Remake confirmado para 2027 tras nueve años de espera",
+    "url": "https://enelensayomedia.com/notas/panzer-dragoon-zwei-remake-confirmado-para-2027-tras-nueve-anos-de-esp-1203.html",
+    "visitas": 4
+   }
+  ],
+  "reportaje": [
+   {
+    "titulo": "«Axis: Bold as Love» celebra 59 años con su legado psicodélico",
+    "url": "https://enelensayomedia.com/notas/axis-bold-as-love-celebra-59-anos-con-su-legado-psicodelico-1203.html",
+    "visitas": 6
+   },
+   {
+    "titulo": "Arleth Terán, actriz de telenovelas, cumple 50 años de vida el 3 de diciembre",
+    "url": "https://enelensayomedia.com/notas/arleth-teran-actriz-de-telenovelas-cumple-50-anos-de-vida-el-3-de-dici-1203.html",
+    "visitas": 6
+   },
+   {
+    "titulo": "10 lesionados al caer lona durante baile en Medellín de Bravo",
+    "url": "https://enelensayomedia.com/notas/10-lesionados-al-caer-lona-durante-baile-en-medellin-de-bravo-1130.html",
+    "visitas": 5
+   },
+   {
+    "titulo": "La muerte de Roy Orbison: un corazón roto y un legado inmortal",
+    "url": "https://enelensayomedia.com/notas/la-muerte-de-roy-orbison-un-corazon-roto-y-un-legado-inmortal-1206.html",
+    "visitas": 4
    }
   ],
   "chisme": [
+   {
+    "titulo": "Karla Sofía Gascón confiesa venganza y amenazas en entrevista",
+    "url": "https://enelensayomedia.com/notas/karla-sofia-gascon-confiesa-venganza-y-amenazas-en-entrevista-1203.html",
+    "visitas": 6
+   },
    {
     "titulo": "Acusan a Salvador Zerboni de agresión a niñera y vecino en CDMX",
     "url": "https://enelensayomedia.com/notas/acusan-a-salvador-zerboni-de-agresion-a-ninera-y-vecino-en-cdmx-1130.html",
@@ -201,9 +211,9 @@
     "visitas": 5
    },
    {
-    "titulo": "Karla Sofía Gascón confiesa venganza y amenazas en entrevista",
-    "url": "https://enelensayomedia.com/notas/karla-sofia-gascon-confiesa-venganza-y-amenazas-en-entrevista-1203.html",
-    "visitas": 5
+    "titulo": "Zendaya revela que ya estaba enamorada de Tom Holland antes de 'Umbrella'",
+    "url": "https://enelensayomedia.com/notas/zendaya-revela-que-ya-estaba-enamorada-de-tom-holland-antes-de-umbrell-1203.html",
+    "visitas": 4
    }
   ],
   "streaming": [
@@ -221,11 +231,6 @@
     "titulo": "WestCOL es quien más crece en Kick: +5 499 seguidores",
     "url": "https://enelensayomedia.com/notas/westcol-es-quien-mas-crece-en-kick-5-499-seguidores-1201.html",
     "visitas": 5
-   },
-   {
-    "titulo": "Ibai Llanos denuncia dificultad para vivir en Madrid a los 30 años",
-    "url": "https://enelensayomedia.com/notas/ibai-llanos-denuncia-dificultad-para-vivir-en-madrid-a-los-30-anos-1129.html",
-    "visitas": 5
    }
   ],
   "televisión": [
@@ -240,11 +245,6 @@
     "visitas": 6
    },
    {
-    "titulo": "Harry Potter vuelve",
-    "url": "https://enelensayomedia.com/notas/harry-potter-vuelve-1129.html",
-    "visitas": 6
-   },
-   {
     "titulo": "Ufotable estrena imagen oficial de Sanemi Shinazugawa en cumpleaños",
     "url": "https://enelensayomedia.com/notas/ufotable-estrena-imagen-oficial-de-sanemi-shinazugawa-en-cumpleanos-1204.html",
     "visitas": 5
@@ -255,30 +255,18 @@
     "titulo": "La Arrolladora Banda El Limón estrena su sencillo \"Último Aviso\"",
     "url": "https://enelensayomedia.com/notas/la-arrolladora-banda-el-limon-estrena-su-sencillo-ultimo-aviso-1130.html",
     "visitas": 6
-   },
-   {
-    "titulo": "Pedestrian Traffic lanza sencillo 'D.T.A.' con raíces en Ballymun",
-    "url": "https://enelensayomedia.com/notas/pedestrian-traffic-lanza-sencillo-d-t-a-con-raices-en-ballymun-1129.html",
-    "visitas": 5
    }
   ],
   "marvel y dcu": [
    {
-    "titulo": "Spider-Man: Brand New Day incluye escena exclusiva de Avengers: Doomsday en reestreno",
-    "url": "https://enelensayomedia.com/notas/spider-man-brand-new-day-incluye-escena-exclusiva-de-avengers-doomsday-1130.html",
-    "visitas": 5
-   },
-   {
     "titulo": "Rumor: Una nueva película de Deadpool",
     "url": "https://enelensayomedia.com/notas/rumor-una-nueva-pelicula-de-deadpool-1130.html",
     "visitas": 5
-   }
-  ],
-  "cine": [
+   },
    {
-    "titulo": "David Fincher asegura que la IA no perjudicará la industria del cine",
-    "url": "https://enelensayomedia.com/notas/david-fincher-asegura-que-la-ia-no-perjudicara-la-industria-del-cine-1129.html",
-    "visitas": 5
+    "titulo": "Gunn y Safran se van, el DCU se desmorona",
+    "url": "https://enelensayomedia.com/notas/gunn-y-safran-se-van-el-dcu-se-desmorona-1201.html",
+    "visitas": 4
    }
   ]
  }
