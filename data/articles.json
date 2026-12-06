@@ -2,6 +2,20 @@
   {
     "opinion": true,
     "tipo": "reportaje",
+    "titulo": "Clayface y 'You Can See Everything' fracasan en Halloween 2026",
+    "artista": "Clayface",
+    "intro": "Un fin de semana de Halloween 2026 que debería haber sido triunfal para DC se convirtió en un ejército de desastres.",
+    "telegraph_url": "https://telegra.ph/Clayface-y-You-Can-See-Everything-fracasan-en-Halloween-2026-12-06",
+    "url": "https://enelensayomedia.com/notas/clayface-y-you-can-see-everything-fracasan-en-halloween-2026-1206.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/clayface-y-you-can-see-everything-fracasan-en-halloween-2026-1206.jpg",
+    "fecha": "2026-12-06T14:23:01.429895",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Marvel y DCU"
+  },
+  {
+    "opinion": true,
+    "tipo": "reportaje",
     "titulo": "GTA VI incorpora primer personaje no binario, pero su presencia es cuestionada",
     "artista": "GTA VI",
     "intro": "Rockstar Games incluye a Cygnus, interpretado por Jesse James Rose, como curador de museo en el mundo abierto de la franquicia.",
@@ -5817,21 +5831,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Escena local"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Lion RFC: 5 discos, 7 giras y 16 años llevando el reggae con mensaje de esperanza",
-    "artista": "LION RFC",
-    "intro": "Formada en 2009 en Ilopango, San Salvador, Lion RFC se consolida como una banda de reggae comprometida con la fe y la labor social.",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/lion-rfc-5-discos-7-giras-y-16-anos-llevando-el-reggae-con-mensaje-de-1125.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/lion-rfc-5-discos-7-giras-y-16-anos-llevando-el-reggae-con-mensaje-de-1125.jpg",
-    "fecha": "2026-11-25T10:06:50.076767",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Música",
-    "escena_local": true,
-    "portada_parcial": true
   }
 ]
