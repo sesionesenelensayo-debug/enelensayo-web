@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Las 10 películas que más dinero perdieron según reportes recientes",
+    "artista": "las 10 películas que más dinero perdieron (mayores fracasos de taquilla recientes)",
+    "intro": "Un ranking basado en pérdidas estimadas, presupuestos y recaudaciones desastrosas.",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/las-10-peliculas-que-mas-dinero-perdieron-segun-reportes-recientes-1205.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/las-10-peliculas-que-mas-dinero-perdieron-segun-reportes-recientes-1205.jpg",
+    "fecha": "2026-12-05T19:18:24.541702",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Cine"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Emma Watson besa a hombre misterioso en spa de Los Ángeles",
     "artista": "Emma Watson",
     "intro": "Imágenes difundidas por TMZ muestran a la actriz en un momento íntimo fuera de su zona de comodidad pública.",
@@ -5816,22 +5830,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Videojuegos"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Riot Games anuncia 'New Dawn', una renovación histórica de League of Legends",
-    "artista": "League of Legends",
-    "intro": "Riot Games presentó oficialmente 'League of Legends: New Dawn' durante el Campeonato Mundial de League of Legends 2026, en un video revelado en la final del 14 de noviembre.",
-    "telegraph_url": "https://telegra.ph/Riot-Games-anuncia-New-Dawn-una-renovación-histórica-de-League-of-Legends-11-24",
-    "url": "https://enelensayomedia.com/notas/riot-games-anuncia-new-dawn-una-renovacion-historica-de-league-of-lege-1124.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/riot-games-anuncia-new-dawn-una-renovacion-historica-de-league-of-lege-1124.jpg",
-    "fecha": "2026-11-24T17:12:47.994347",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Videojuegos",
-    "fecha_original": "2026-11-24T10:19:38.041181",
-    "ultima_actualizacion": "2026-11-24T17:12:47.994347",
-    "actualizada": true
   }
 ]
