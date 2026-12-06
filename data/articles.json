@@ -1,5 +1,19 @@
 [
   {
+    "opinion": false,
+    "tipo": "reportaje",
+    "titulo": "Russell Crowe y Renée Zellweger: los rumores de tensión en 'Cinderella Man'",
+    "artista": "Russell Crowe y Renée Zellweger",
+    "intro": "Se investigan acusaciones sobre higiene y uso de dobles en la película de 2005.",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/russell-crowe-y-renee-zellweger-los-rumores-de-tension-en-cinderella-m-1206.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/russell-crowe-y-renee-zellweger-los-rumores-de-tension-en-cinderella-m-1206.jpg",
+    "fecha": "2026-12-06T16:21:59.442729",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Chisme internacional"
+  },
+  {
     "opinion": true,
     "tipo": "reportaje",
     "titulo": "Clayface y 'You Can See Everything' fracasan en Halloween 2026",
@@ -5817,19 +5831,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Historias de terror"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "La Adictiva lanza 'Cuando Nos Encerramos', nuevo sencillo de banda",
-    "artista": "La Adictiva",
-    "intro": "El viernes 20 de noviembre La Adictiva presentó su nuevo sencillo 'Cuando Nos Encerramos', una canción de banda sinaloense que narra la vida de una persona atrapada entre dos amores…",
-    "telegraph_url": "https://telegra.ph/La-Adictiva-lanza-Cuando-Nos-Encerramos-nuevo-sencillo-de-banda-11-25",
-    "url": "https://enelensayomedia.com/notas/la-adictiva-lanza-cuando-nos-encerramos-nuevo-sencillo-de-banda-1125.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/la-adictiva-lanza-cuando-nos-encerramos-nuevo-sencillo-de-banda-1125.jpg",
-    "fecha": "2026-11-25T10:09:30.007150",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Escena local"
   }
 ]
