@@ -1,4 +1,21 @@
 {
+ "Reportaje": {
+  "shorts": [
+   {
+    "id": "im0pT03qQuA",
+    "titulo": "La muerte de Roy Orbison: un corazón roto y un legado inmortal",
+    "fecha": "2026-12-06",
+    "nota": "https://enelensayomedia.com/notas/la-muerte-de-roy-orbison-un-corazon-roto-y-un-legado-inmortal-1206.html"
+   },
+   {
+    "id": "FDNA5_OusJQ",
+    "titulo": "Tina Turner nació el 26 de noviembre de 1939, cumpliría 87 años hoy",
+    "fecha": "2026-11-26",
+    "nota": "https://enelensayomedia.com/notas/tina-turner-nacio-el-26-de-noviembre-de-1939-cumpliria-87-anos-hoy-1126.html"
+   }
+  ],
+  "longs": []
+ },
  "Chisme": {
   "shorts": [
    {
@@ -130,16 +147,5 @@
     "nota": "https://enelensayomedia.com/notas/el-angel-de-la-muerte-de-torreon-19-anos-3-disparos-y-un-secreto-1125.html"
    }
   ]
- },
- "Reportaje": {
-  "shorts": [
-   {
-    "id": "FDNA5_OusJQ",
-    "titulo": "Tina Turner nació el 26 de noviembre de 1939, cumpliría 87 años hoy",
-    "fecha": "2026-11-26",
-    "nota": "https://enelensayomedia.com/notas/tina-turner-nacio-el-26-de-noviembre-de-1939-cumpliria-87-anos-hoy-1126.html"
-   }
-  ],
-  "longs": []
  }
 }
