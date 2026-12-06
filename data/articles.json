@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "La muerte de Roy Orbison: un corazón roto y un legado inmortal",
+    "artista": "Roy Orbison",
+    "intro": "Roy Orbison falleció el 6 de diciembre de 1988 a los 52 años debido a un infarto. Su voz distintiva y sus baladas melancólicas dejaron huella en la música popular.",
+    "telegraph_url": "https://telegra.ph/La-muerte-de-Roy-Orbison-un-corazón-roto-y-un-legado-inmortal-12-06",
+    "url": "https://enelensayomedia.com/notas/la-muerte-de-roy-orbison-un-corazon-roto-y-un-legado-inmortal-1206.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/la-muerte-de-roy-orbison-un-corazon-roto-y-un-legado-inmortal-1206.jpg",
+    "fecha": "2026-12-06T11:02:31.684633",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reportaje"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Miley Cyrus y Maxx Morando se casan en Palm Springs en ceremonia íntima",
     "artista": "Miley Cyrus",
     "intro": "La pareja celebró su unión en una finca histórica con familiares cercanos y un vestido blanco elegante.",
@@ -5817,19 +5831,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Cine"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Gabito Ballesteros y Natanael Cano reaparecen juntos en Instagram",
-    "artista": "Gabito Ballesteros y Natanael Cano",
-    "intro": "Gabito Ballesteros y Natanael Cano reaparecen juntos en Instagram, al día de ayer, tras semanas de ausencia pública.",
-    "telegraph_url": "https://telegra.ph/Gabito-Ballesteros-y-Natanael-Cano-reaparecen-juntos-en-Instagram-11-25",
-    "url": "https://enelensayomedia.com/notas/gabito-ballesteros-y-natanael-cano-reaparecen-juntos-en-instagram-1125.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/gabito-ballesteros-y-natanael-cano-reaparecen-juntos-en-instagram-1125.jpg",
-    "fecha": "2026-11-25T09:16:01.008042",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Música"
   }
 ]
