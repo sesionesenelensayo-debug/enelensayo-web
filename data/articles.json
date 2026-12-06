@@ -1,5 +1,19 @@
 [
   {
+    "opinion": true,
+    "tipo": "reportaje",
+    "titulo": "GTA VI incorpora primer personaje no binario, pero su presencia es cuestionada",
+    "artista": "GTA VI",
+    "intro": "Rockstar Games incluye a Cygnus, interpretado por Jesse James Rose, como curador de museo en el mundo abierto de la franquicia.",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/gta-vi-incorpora-primer-personaje-no-binario-pero-su-presencia-es-cues-1206.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/gta-vi-incorpora-primer-personaje-no-binario-pero-su-presencia-es-cues-1206.jpg",
+    "fecha": "2026-12-06T12:50:38.234082",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Agenda woke"
+  },
+  {
     "opinion": false,
     "tipo": "reportaje",
     "titulo": "Jaime Fernández, actor mexicano, fallece a los 78 años",
@@ -5819,19 +5833,5 @@
     "categoria": "Música",
     "escena_local": true,
     "portada_parcial": true
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Vanity Fair publica investigación sobre la adolescencia de Taylor Swift",
-    "artista": "Taylor Swift",
-    "intro": "El reportaje del 23 de noviembre de 2026 recopila testimonios que contrastan con la narrativa pública de la artista sobre su etapa escolar.",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/vanity-fair-publica-investigacion-sobre-la-adolescencia-de-taylor-swif-1125.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/vanity-fair-publica-investigacion-sobre-la-adolescencia-de-taylor-swif-1125.jpg",
-    "fecha": "2026-11-25T10:02:09.015609",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Chisme internacional"
   }
 ]
