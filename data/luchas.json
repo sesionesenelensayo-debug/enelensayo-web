@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-05 15:52",
+ "actualizado": "2026-12-05 21:59",
  "campeones": {
   "WWE": [
    {
@@ -372,12 +372,12 @@
  },
  "eventos": [
   {
-   "nombre": "ARENA COLISEO",
+   "nombre": "Arena Coliseo",
    "promocion": "CMLL",
    "fecha": "2026-12-05",
-   "lugar": "ARENA COLISEO",
+   "lugar": "Arena Coliseo",
    "ciudad": "",
-   "precio": "Boletos →",
+   "precio": "",
    "campeonatos": [],
    "fuente": "https://cmll.com/cartelera/",
    "img": "img/luchas/o-cmll-arena-coliseo.jpg",
@@ -385,25 +385,48 @@
    "credito_url": "https://cmll.com/cartelera/"
   },
   {
-   "nombre": "AEW Collision",
-   "promocion": "AEW",
+   "nombre": "AAA Lucha Libre Worldwide",
+   "promocion": "AAA",
    "fecha": "2026-12-05",
-   "lugar": "Boeing Center at Tech Port",
-   "ciudad": "San Antonio, TX",
+   "lugar": "Auditorio GNP",
+   "ciudad": "Puebla Puebla, Mexico",
    "precio": "",
    "campeonatos": [],
-   "fuente": "https://www.allelitewrestling.com/events",
-   "img": "img/luchas/o-aew-aew-collision.jpg",
-   "credito": "Imagen: AEW · allelitewrestling.com (sitio oficial)",
-   "credito_url": "https://www.allelitewrestling.com/"
+   "fuente": "https://wrestlebig.com/wwe-live-events-schedule-2026/",
+   "img": "img/luchas/o-promo-aaa.jpg",
+   "credito": "Imagen: AAA · luchalibreaaa.com (sitio oficial)",
+   "credito_url": "https://luchalibreaaa.com/"
   },
   {
-   "nombre": "ARENA MÉXICO",
+   "nombre": "NXT Holiday Live Tour",
+   "promocion": "NXT",
+   "fecha": "2026-12-05",
+   "lugar": "Riverside Municipal Auditorium",
+   "ciudad": "Riverside California, USA",
+   "precio": "",
+   "campeonatos": [],
+   "fuente": "https://wrestlebig.com/wwe-live-events-schedule-2026/",
+   "img": "img/luchas/o-nxt-nxt-holiday-live-tour.jpg",
+   "credito": "Imagen: NXT · wrestlebig.com (sitio oficial)",
+   "credito_url": "https://wrestlebig.com/wwe-live-events-schedule-2026/"
+  },
+  {
+   "nombre": "Holiday Live Tour",
+   "promocion": "WWE",
+   "fecha": "2026-12-05",
+   "lugar": "KFC Yum! Center",
+   "ciudad": "Louisville Kentucky, USA",
+   "precio": "",
+   "campeonatos": [],
+   "fuente": "https://wrestlebig.com/wwe-live-events-schedule-2026/"
+  },
+  {
+   "nombre": "Arena México",
    "promocion": "CMLL",
    "fecha": "2026-12-06",
-   "lugar": "ARENA MÉXICO",
+   "lugar": "Arena México",
    "ciudad": "",
-   "precio": "Boletos →",
+   "precio": "",
    "campeonatos": [],
    "fuente": "https://cmll.com/cartelera/",
    "img": "img/luchas/o-cmll-arena-mexico.jpg",
@@ -411,12 +434,36 @@
    "credito_url": "https://cmll.com/cartelera/"
   },
   {
-   "nombre": "ARENA PUEBLA",
+   "nombre": "NXT Holiday Live Tour",
+   "promocion": "NXT",
+   "fecha": "2026-12-06",
+   "lugar": "Visalia Convention Center",
+   "ciudad": "Visalia California, USA",
+   "precio": "",
+   "campeonatos": [],
+   "fuente": "https://wrestlebig.com/wwe-live-events-schedule-2026/",
+   "img": "img/luchas/o-nxt-nxt-holiday-live-tour.jpg",
+   "credito": "Imagen: NXT · wrestlebig.com (sitio oficial)",
+   "credito_url": "https://wrestlebig.com/wwe-live-events-schedule-2026/"
+  },
+  {
+   "nombre": "Holiday Live Tour",
+   "promocion": "WWE",
+   "fecha": "2026-12-06",
+   "lugar": "Show Me Center",
+   "ciudad": "Cape Girardeau Missouri, USA",
+   "precio": "desde $153",
+   "campeonatos": [],
+   "fuente": "https://wrestlebig.com/wwe-live-events-schedule-2026/",
+   "precio_fuente": "https://www.eventticketscenter.com/wwe-holiday-tour-cape-girardeau-12-06-2026/8386963/t"
+  },
+  {
+   "nombre": "Arena Puebla",
    "promocion": "CMLL",
    "fecha": "2026-12-07",
-   "lugar": "ARENA PUEBLA",
+   "lugar": "Arena Puebla",
    "ciudad": "",
-   "precio": "Boletos →",
+   "precio": "",
    "campeonatos": [],
    "fuente": "https://cmll.com/cartelera/",
    "img": "img/luchas/o-cmll-arena-puebla.jpg",
@@ -424,18 +471,83 @@
    "credito_url": "https://cmll.com/cartelera"
   },
   {
+   "nombre": "Monday Night RAW",
+   "promocion": "WWE",
+   "fecha": "2026-12-07",
+   "lugar": "Huntington Center",
+   "ciudad": "Toledo Ohio, USA",
+   "precio": "",
+   "campeonatos": [],
+   "fuente": "https://wrestlebig.com/wwe-live-events-schedule-2026/"
+  },
+  {
+   "nombre": "WWE NXT",
+   "promocion": "WWE",
+   "fecha": "2026-12-08",
+   "lugar": "",
+   "ciudad": "",
+   "precio": "",
+   "campeonatos": [],
+   "fuente": "https://superluchas.com/el-mexicano-luis-mante-dejara-dragon-gate-e-ira-a-noah/",
+   "img": "img/luchas/o-wwe-wwe-nxt.jpg",
+   "credito": "Imagen: WWE · superluchas.com (sitio oficial)",
+   "credito_url": "https://superluchas.com/el-mexicano-luis-mante-dejara-dragon-gate-e-ira-a-noah/"
+  },
+  {
+   "nombre": "Australia Live Tour",
+   "promocion": "WWE",
+   "fecha": "2026-12-09",
+   "lugar": "Rod Laver Arena",
+   "ciudad": "Melbourne Victoria, Australia",
+   "precio": "",
+   "campeonatos": [],
+   "fuente": "https://wrestlebig.com/wwe-live-events-schedule-2026/"
+  },
+  {
    "nombre": "AEW Dynamite/Collision: Winter Is Coming",
    "promocion": "AEW",
    "fecha": "2026-12-09",
    "lugar": "Arena Monterrey",
    "ciudad": "Monterrey, MX",
-   "precio": "desde $502",
+   "precio": "",
    "campeonatos": [],
-   "fuente": "https://www.allelitewrestling.com/events",
-   "precio_fuente": "https://mvsnoticias.com/nuevo-leon/2026/11/10/aew-winter-is-coming-en-monterrey-fecha-horarios-y-precios-de-los-boletos-en-la-arena-monterrey-752987.html",
+   "fuente": "https://www.allelitewrestling.com/aew-events",
    "img": "img/luchas/o-aew-aew-dynamite-collision-winter-is-coming.jpg",
    "credito": "Imagen: AEW · allelitewrestling.com (sitio oficial)",
    "credito_url": "https://www.allelitewrestling.com/aew-events?lang=es"
+  },
+  {
+   "nombre": "Friday Night SmackDown",
+   "promocion": "WWE",
+   "fecha": "2026-12-11",
+   "lugar": "RAC Arena",
+   "ciudad": "Perth Western Australia",
+   "precio": "",
+   "campeonatos": [],
+   "fuente": "https://wrestlebig.com/wwe-live-events-schedule-2026/"
+  },
+  {
+   "nombre": "ARES 46, Alexis Nicolas vs Bilal Bakhouche",
+   "promocion": "NJPW",
+   "fecha": "2026-12-11",
+   "lugar": "",
+   "ciudad": "",
+   "precio": "",
+   "campeonatos": [],
+   "fuente": "https://fighthub-app.com/es/events/new-japan-pro-wrestling/",
+   "img": "img/luchas/o-njpw-ares-46-alexis-nicolas-vs-bilal-bakhouche.jpg",
+   "credito": "Imagen: NJPW · fighthub-app.com (sitio oficial)",
+   "credito_url": "https://fighthub-app.com/es/events/new-japan-pro-wrestling/"
+  },
+  {
+   "nombre": "Wrestlepalooza: Perth",
+   "promocion": "WWE",
+   "fecha": "2026-12-12",
+   "lugar": "RAC Arena",
+   "ciudad": "Perth Western Australia",
+   "precio": "",
+   "campeonatos": [],
+   "fuente": "https://wrestlebig.com/wwe-live-events-schedule-2026/"
   },
   {
    "nombre": "ROH HonorClub Taping",
@@ -445,40 +557,94 @@
    "ciudad": "Jacksonville, FL",
    "precio": "",
    "campeonatos": [],
-   "fuente": "https://www.allelitewrestling.com/events",
+   "fuente": "https://www.allelitewrestling.com/aew-events",
    "img": "img/luchas/o-roh-roh-honorclub-taping.jpg",
    "credito": "Imagen: ROH · allelitewrestling.com (sitio oficial)",
    "credito_url": "https://www.allelitewrestling.com/events"
   },
   {
-   "nombre": "AEW Dynamite/Collision",
+   "nombre": "John Cena Classic",
+   "promocion": "WWE",
+   "fecha": "2026-12-14",
+   "lugar": "ESPN Wide World of Sports",
+   "ciudad": "Orlando Florida, USA",
+   "precio": "",
+   "campeonatos": [],
+   "fuente": "https://wrestlebig.com/wwe-live-events-schedule-2026/"
+  },
+  {
+   "nombre": "Monday Night RAW",
+   "promocion": "WWE",
+   "fecha": "2026-12-14",
+   "lugar": "RAC Arena",
+   "ciudad": "Perth Western Australia",
+   "precio": "",
+   "campeonatos": [],
+   "fuente": "https://wrestlebig.com/wwe-live-events-schedule-2026/"
+  },
+  {
+   "nombre": "Australia Live Tour",
+   "promocion": "WWE",
+   "fecha": "2026-12-15",
+   "lugar": "Brisbane Entertainment Centre",
+   "ciudad": "Brisbane Queensland, Australia",
+   "precio": "",
+   "campeonatos": [],
+   "fuente": "https://wrestlebig.com/wwe-live-events-schedule-2026/"
+  },
+  {
+   "nombre": "Worlds Collide: Doomsday",
+   "promocion": "WWE",
+   "fecha": "2026-12-15",
+   "lugar": "ESPN Wide World of Sports",
+   "ciudad": "Orlando Florida, USA",
+   "precio": "",
+   "campeonatos": [],
+   "fuente": "https://wrestlebig.com/wwe-live-events-schedule-2026/"
+  },
+  {
+   "nombre": "AEW Dynamite/Collision: Oklahoma City",
    "promocion": "AEW",
    "fecha": "2026-12-16",
    "lugar": "OG&E Coliseum",
    "ciudad": "Oklahoma City, OK",
-   "precio": "desde $95",
+   "precio": "",
    "campeonatos": [],
-   "fuente": "https://www.allelitewrestling.com/events",
-   "precio_fuente": "https://www.eventticketscenter.com/all-elite-wrestling-dynamite-collision-oklahoma-city-12-16-2026/8346058/t",
-   "img": "img/luchas/o-aew-aew-dynamite-collision.jpg",
+   "fuente": "https://www.allelitewrestling.com/aew-events",
+   "img": "img/luchas/o-aew-aew-dynamite-collision-oklahoma-city.jpg",
    "credito": "Imagen: AEW · allelitewrestling.com (sitio oficial)",
-   "credito_url": "https://www.allelitewrestling.com/"
+   "credito_url": "https://www.allelitewrestling.com/aew-events?lang=es"
   },
   {
-   "nombre": "Worlds End",
+   "nombre": "New Zealand Live Tour",
+   "promocion": "WWE",
+   "fecha": "2026-12-17",
+   "lugar": "Spark Arena",
+   "ciudad": "Auckland New Zealand",
+   "precio": "",
+   "campeonatos": [],
+   "fuente": "https://wrestlebig.com/wwe-live-events-schedule-2026/"
+  },
+  {
+   "nombre": "Holiday Live Tour",
+   "promocion": "WWE",
+   "fecha": "2026-12-17",
+   "lugar": "CURE Insurance Arena",
+   "ciudad": "Trenton New Jersey, USA",
+   "precio": "",
+   "campeonatos": [],
+   "fuente": "https://wrestlebig.com/wwe-live-events-schedule-2026/"
+  },
+  {
+   "nombre": "AEW: Worlds End",
    "promocion": "AEW",
    "fecha": "2026-12-19",
    "lugar": "Target Center",
-   "ciudad": "Minneapolis, Minnesota",
+   "ciudad": "Minneapolis, MN",
    "precio": "",
-   "campeonatos": [
-    "AEW Continental Championship",
-    "AEW World Championship",
-    "AEW Women's World Tag Team Championship",
-    "AEW World Tag Team Championship"
-   ],
-   "fuente": "https://en.wikipedia.org/wiki/Worlds_End_(2026)",
-   "img": "img/luchas/o-aew-worlds-end.jpg",
+   "campeonatos": [],
+   "fuente": "https://www.allelitewrestling.com/aew-events",
+   "img": "img/luchas/o-aew-aew-worlds-end.jpg",
    "credito": "Imagen: AEW · allelitewrestling.com (sitio oficial)",
    "credito_url": "https://www.allelitewrestling.com/aew-event/aew-worlds-end-2026"
   },
@@ -490,7 +656,7 @@
    "ciudad": "Chicago, IL",
    "precio": "",
    "campeonatos": [],
-   "fuente": "https://www.allelitewrestling.com/events",
+   "fuente": "https://www.allelitewrestling.com/aew-events",
    "img": "img/luchas/o-aew-aew-dynamite-collision-holiday-bash.jpg",
    "credito": "Imagen: AEW · allelitewrestling.com (sitio oficial)",
    "credito_url": "https://www.allelitewrestling.com/aew-events?lang=es"
@@ -516,23 +682,10 @@
    "ciudad": "Atlanta, GA",
    "precio": "",
    "campeonatos": [],
-   "fuente": "https://www.allelitewrestling.com/events",
+   "fuente": "https://www.allelitewrestling.com/aew-events",
    "img": "img/luchas/o-aew-aew-dynamite-new-year-s-smash.jpg",
    "credito": "Imagen: AEW · allelitewrestling.com (sitio oficial)",
    "credito_url": "https://www.allelitewrestling.com/aew-events?lang=es"
-  },
-  {
-   "nombre": "New Year Party!",
-   "promocion": "NJPW",
-   "fecha": "2027-01-02",
-   "lugar": "TOKYO DOME",
-   "ciudad": "Tokyo",
-   "precio": "",
-   "campeonatos": [],
-   "fuente": "https://wrestlekingdom.njpw.co.jp/en/",
-   "img": "img/luchas/o-njpw-new-year-party.jpg",
-   "credito": "Imagen: NJPW · wrestlekingdom.njpw.co.jp (sitio oficial)",
-   "credito_url": "https://wrestlekingdom.njpw.co.jp/en/"
   },
   {
    "nombre": "AEW Collision: New Year's Smash",
@@ -542,25 +695,10 @@
    "ciudad": "Atlanta, GA",
    "precio": "",
    "campeonatos": [],
-   "fuente": "https://www.allelitewrestling.com/events",
+   "fuente": "https://www.allelitewrestling.com/aew-events",
    "img": "img/luchas/o-aew-aew-collision-new-year-s-smash.jpg",
    "credito": "Imagen: AEW · allelitewrestling.com (sitio oficial)",
    "credito_url": "https://www.allelitewrestling.com/aew-events?lang=es"
-  },
-  {
-   "nombre": "Wrestle Kingdom 21",
-   "promocion": "New Japan Pro-Wrestl",
-   "fecha": "2027-01-04",
-   "lugar": "Tokyo Dome",
-   "ciudad": "Tokyo",
-   "precio": "",
-   "campeonatos": [
-    "IWGP Junior Heavyweight Tag Team Championship",
-    "IWGP Junior Heavyweight Championship",
-    "CMLL World Heavyweight Championship",
-    "IWGP Global Heavyweight Championship"
-   ],
-   "fuente": "https://en.wikipedia.org/wiki/Wrestle_Kingdom_21"
   },
   {
    "nombre": "WRESTLE KINGDOM 21 in TOKYO DOME",
@@ -583,7 +721,7 @@
    "ciudad": "Cedar Park, TX",
    "precio": "",
    "campeonatos": [],
-   "fuente": "https://www.allelitewrestling.com/events",
+   "fuente": "https://www.allelitewrestling.com/aew-events",
    "img": "img/luchas/o-aew-aew-dynamite-cedar-park.jpg",
    "credito": "Imagen: AEW · allelitewrestling.com (sitio oficial)",
    "credito_url": "https://www.allelitewrestling.com/aew-events"
@@ -596,7 +734,7 @@
    "ciudad": "Arlington, TX",
    "precio": "",
    "campeonatos": [],
-   "fuente": "https://www.allelitewrestling.com/events",
+   "fuente": "https://www.allelitewrestling.com/aew-events",
    "img": "img/luchas/o-aew-aew-collision-arlington.jpg",
    "credito": "Imagen: AEW · allelitewrestling.com (sitio oficial)",
    "credito_url": "https://www.allelitewrestling.com/aew-events"
@@ -609,7 +747,7 @@
    "ciudad": "Hidalgo, TX",
    "precio": "",
    "campeonatos": [],
-   "fuente": "https://www.allelitewrestling.com/events",
+   "fuente": "https://www.allelitewrestling.com/aew-events",
    "img": "img/luchas/o-aew-aew-dynamite-hidalgo.jpg",
    "credito": "Imagen: AEW · allelitewrestling.com (sitio oficial)",
    "credito_url": "https://www.allelitewrestling.com/aew-events"
@@ -622,23 +760,23 @@
    "ciudad": "Arlington, TX",
    "precio": "",
    "campeonatos": [],
-   "fuente": "https://www.allelitewrestling.com/events",
+   "fuente": "https://www.allelitewrestling.com/aew-events",
    "img": "img/luchas/o-aew-aew-collision-arlington.jpg",
    "credito": "Imagen: AEW · allelitewrestling.com (sitio oficial)",
    "credito_url": "https://www.allelitewrestling.com/aew-events"
   },
   {
-   "nombre": "Dynasty",
+   "nombre": "AEW Dynamite: Maximum Carnage",
    "promocion": "AEW",
-   "fecha": "2027-04-01",
-   "lugar": "",
-   "ciudad": "",
+   "fecha": "2027-01-20",
+   "lugar": "UNO Lakefront Arena",
+   "ciudad": "New Orleans, LA",
    "precio": "",
    "campeonatos": [],
-   "fuente": "https://en.wikipedia.org/wiki/Worlds_End_(2026)",
-   "img": "img/luchas/o-aew-dynasty.jpg",
-   "credito": "Imagen: AEW · en.wikipedia.org (sitio oficial)",
-   "credito_url": "https://en.wikipedia.org/wiki/Worlds_End_(2026)"
+   "fuente": "https://www.allelitewrestling.com/aew-events",
+   "img": "img/luchas/o-aew-aew-dynamite-maximum-carnage.jpg",
+   "credito": "Imagen: AEW · allelitewrestling.com (sitio oficial)",
+   "credito_url": "https://www.allelitewrestling.com/aew-events"
   },
   {
    "nombre": "AEW Revolution",
@@ -648,7 +786,7 @@
    "ciudad": "Los Angeles, CA",
    "precio": "",
    "campeonatos": [],
-   "fuente": "https://www.allelitewrestling.com/events",
+   "fuente": "https://www.allelitewrestling.com/aew-events",
    "img": "img/luchas/o-aew-aew-revolution.jpg",
    "credito": "Imagen: AEW · allelitewrestling.com (sitio oficial)",
    "credito_url": "https://www.allelitewrestling.com/events"
