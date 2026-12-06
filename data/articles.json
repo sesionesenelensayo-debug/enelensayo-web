@@ -1,5 +1,19 @@
 [
   {
+    "opinion": true,
+    "tipo": "reportaje",
+    "titulo": "Robert Pattinson casi abandona actuación para diseñar sofás",
+    "artista": "Robert Pattinson",
+    "intro": "Robert Pattinson llegó a un punto crítico en su carrera: casi dejó la actuación para dedicarse al diseño de muebles.",
+    "telegraph_url": "https://telegra.ph/Robert-Pattinson-casi-abandona-actuación-para-diseñar-sofás-12-06",
+    "url": "https://enelensayomedia.com/notas/robert-pattinson-casi-abandona-actuacion-para-disenar-sofas-1205.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/robert-pattinson-casi-abandona-actuacion-para-disenar-sofas-1205.jpg",
+    "fecha": "2026-12-05T20:33:57.684096",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Marvel y DCU"
+  },
+  {
     "opinion": false,
     "tipo": "reportaje",
     "titulo": "El Hotel Cecil: crónica de un misterio oscuro en el corazón de Los Ángeles",
@@ -5816,19 +5830,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Cultura"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Las 10 películas más caras que perdieron dinero en 2026 según Teleamazonas",
-    "artista": "las 10 películas que más dinero perdieron (mayores fracasos de taquilla recientes)",
-    "intro": "Un ranking basado en comparación entre presupuestos y recaudación mundial de estrenas en el primer semestre.",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/las-10-peliculas-mas-caras-que-perdieron-dinero-en-2026-segun-teleamaz-1124.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/las-10-peliculas-mas-caras-que-perdieron-dinero-en-2026-segun-teleamaz-1124.jpg",
-    "fecha": "2026-11-24T20:08:15.036410",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Cine"
   }
 ]
