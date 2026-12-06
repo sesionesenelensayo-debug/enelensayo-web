@@ -2,6 +2,21 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Jaime Fernández, actor mexicano, fallece a los 78 años",
+    "artista": "Jaime Fernández",
+    "intro": "El actor mexicano Jaime Fernández falleció el sábado 5 de diciembre de 2026 a los 78 años de edad, según se reportó en redes sociales. Su muerte ha sido confirmada por familiares cercanos.",
+    "telegraph_url": "https://telegra.ph/Jaime-Fernández-actor-mexicano-fallece-a-los-78-años-12-06",
+    "url": "https://enelensayomedia.com/notas/jaime-fernandez-actor-mexicano-fallece-a-los-78-anos-1206.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/jaime-fernandez-actor-mexicano-fallece-a-los-78-anos-1206.jpg",
+    "fecha": "2026-12-06T12:02:49.814266",
+    "author": "Oliver Ken",
+    "views": 0,
+    "nota_dia": true,
+    "categoria": "In memoriam"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Roy Orbison: 38 años de su muerte y el legado del supergrupo",
     "artista": "Roy Orbison",
     "intro": "En el video de En el Ensayo Media se conmemora el 38.º aniversario de la muerte de Roy Orbison, recordando la fecha de su fallecimiento…",
@@ -5818,19 +5833,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Chisme internacional"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "EL ÁNGEL DE LA MUERTE DE TORREÓN: 19 AÑOS, 3 DISPAROS Y UN SECRETO",
-    "artista": "El Ángel de la Muerte de Torreón (19 de noviembre de 1995, Torreón, Coahuila): Lauro Ángel Gómez Jáquez",
-    "intro": "El 19 de noviembre de 1995, Lauro Ángel Gómez Jáquez, de 19 años, asesinó a su padre, madre y hermano menor, Cristian, en la colonia Campestre La Rosita de Torreón, Coahuila.",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/el-angel-de-la-muerte-de-torreon-19-anos-3-disparos-y-un-secreto-1125.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/el-angel-de-la-muerte-de-torreon-19-anos-3-disparos-y-un-secreto-1125.jpg",
-    "fecha": "2026-11-25T09:54:16.243308",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Terror y misterio"
   }
 ]
