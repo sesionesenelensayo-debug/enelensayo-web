@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-05 14:02",
+ "actualizado": "2026-12-05 19:00",
  "eventos": [
   {
    "id": "will-of-one|san-luis-potosi||x",
@@ -23253,6 +23253,38 @@
    "estado": "Guanajuato",
    "lat": 21.125,
    "lon": -101.686,
+   "recinto": "",
+   "fecha": "",
+   "hora": "",
+   "boletos": "",
+   "precio": "",
+   "genero": "",
+   "fuente": "búsqueda de bandas EEM",
+   "tipo": "banda"
+  },
+  {
+   "id": "roots-vibration-mx|merida||x",
+   "banda": "ROOTS VIBRATION MX",
+   "ciudad": "Mérida",
+   "estado": "Yucatán",
+   "lat": 20.9674,
+   "lon": -89.5926,
+   "recinto": "",
+   "fecha": "",
+   "hora": "",
+   "boletos": "",
+   "precio": "",
+   "genero": "",
+   "fuente": "búsqueda de bandas EEM",
+   "tipo": "banda"
+  },
+  {
+   "id": "jardin-de-gente|merida||x",
+   "banda": "Jardin de Gente",
+   "ciudad": "Mérida",
+   "estado": "Yucatán",
+   "lat": 20.9674,
+   "lon": -89.5926,
    "recinto": "",
    "fecha": "",
    "hora": "",
