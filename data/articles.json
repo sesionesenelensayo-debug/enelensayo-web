@@ -1,5 +1,19 @@
 [
   {
+    "opinion": false,
+    "tipo": "reportaje",
+    "titulo": "La cartelera del Foro Indie Rocks! para diciembre",
+    "artista": "Indie Rocks!",
+    "intro": "El Foro Indie Rocks! en la Ciudad de México anuncia su programación para los próximos siete días.",
+    "telegraph_url": "https://telegra.ph/La-cartelera-del-Foro-Indie-Rocks-para-diciembre-12-06",
+    "url": "https://enelensayomedia.com/notas/la-cartelera-del-foro-indie-rocks-para-diciembre-1205.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/la-cartelera-del-foro-indie-rocks-para-diciembre-1205.jpg",
+    "fecha": "2026-12-05T20:42:36.657980",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reportaje"
+  },
+  {
     "opinion": true,
     "tipo": "reportaje",
     "titulo": "Robert Pattinson casi abandona actuación para diseñar sofás",
@@ -5816,19 +5830,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Chisme"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Cinépolis confirma funciones especiales de 'El Grinch' en diciembre",
-    "artista": "El Grinch",
-    "intro": "Cinépolis anunció la proyección de 'El Grinch' con funciones especiales durante diciembre, como parte de su programa 'Miércoles de clásicos navideños'.",
-    "telegraph_url": "https://telegra.ph/Cinépolis-confirma-funciones-especiales-de-El-Grinch-en-diciembre-11-25",
-    "url": "https://enelensayomedia.com/notas/cinepolis-confirma-funciones-especiales-de-el-grinch-en-diciembre-1124.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/cinepolis-confirma-funciones-especiales-de-el-grinch-en-diciembre-1124.jpg",
-    "fecha": "2026-11-24T20:27:47.274592",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Cultura"
   }
 ]
