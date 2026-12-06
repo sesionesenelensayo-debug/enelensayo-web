@@ -507,6 +507,16 @@
    "auto": true
   },
   {
+   "nombre": "Tianguis Cultural del Chopo",
+   "ciudad": "Ciudad de México",
+   "estado": "Distrito Federal",
+   "zona": "Buenavista",
+   "lat": 19.4487651,
+   "lon": -99.1499323,
+   "genero": "Foro con música en vivo",
+   "auto": true
+  },
+  {
    "nombre": "Azotea",
    "ciudad": "Ciudad de México",
    "estado": "Distrito Federal",
@@ -525,6 +535,7 @@
    "lat": 19.4175545,
    "lon": -99.1618346,
    "genero": "Foro con música en vivo",
+   "url": "https://www.departamento.tv/",
    "auto": true
   },
   {
@@ -534,6 +545,16 @@
    "zona": "",
    "lat": 19.3487086,
    "lon": -99.1886839,
+   "genero": "Foro con música en vivo",
+   "auto": true
+  },
+  {
+   "nombre": "Ciudad de México",
+   "ciudad": "Ciudad de México",
+   "estado": "Distrito Federal",
+   "zona": "",
+   "lat": 19.4326296,
+   "lon": -99.1331785,
    "genero": "Foro con música en vivo",
    "auto": true
   },
@@ -758,6 +779,7 @@
    "lat": 19.3401371,
    "lon": -99.0178266,
    "genero": "Foro con música en vivo",
+   "url": "https://shop.mango.com/",
    "auto": true
   }
  ],
