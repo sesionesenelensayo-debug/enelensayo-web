@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-06 07:07",
+ "actualizado": "2026-12-06 08:08",
  "destacado": {
   "pelicula": "Wildwood: El bosque salvaje",
   "estudio": "LAIKA Studios",
@@ -134,6 +134,28 @@
    ],
    "estado": "anunciado",
    "resumen": "Angry Birds 3 revela sus voces en español: Faisy es Chuck y Cristina Hernández es Silver",
+   "anio": "2026",
+   "auto": true
+  },
+  {
+   "pelicula": "Black Clover",
+   "star_talents": [
+    "Asta",
+    "Nacht"
+   ],
+   "estado": "polémica",
+   "resumen": "'Nunca vimos venir el peso que tiene': los actores de doblaje de Asta y Nacht hablan del regreso de 'Black Clover'",
+   "anio": "2026",
+   "auto": true
+  },
+  {
+   "pelicula": "Gokú y Vegeta",
+   "star_talents": [
+    "Mario Castañeda",
+    "René García"
+   ],
+   "estado": "celebrado",
+   "resumen": "Mario Castañeda y René García, las voces de Gokú y Vegeta, llegan a Lima: Todos los detalles",
    "anio": "2026",
    "auto": true
   }
