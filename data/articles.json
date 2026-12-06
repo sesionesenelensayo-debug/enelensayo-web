@@ -2,6 +2,21 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Chisme de pasillo: Christian Nodal y Ángela Aguilar eliminan cuenta conjunta",
+    "artista": "Chisme de pasillo",
+    "intro": "En el video publicado por el canal En el Ensayo Media se comenta la creación y posterior eliminación de la cuenta conjunta de Instagram 'Lo de nosotros'…",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/chisme-de-pasillo-christian-nodal-y-angela-aguilar-eliminan-cuenta-con-1205.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/chisme-de-pasillo-christian-nodal-y-angela-aguilar-eliminan-cuenta-con-1205.jpg",
+    "fecha": "2026-12-05T23:06:10.760278",
+    "author": "Oliver Ken",
+    "views": 0,
+    "archivo": true,
+    "categoria": "Chisme"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Lucía Suárez y Jessica Ángeles alertan sobre IA en el doblaje de Avatar",
     "artista": "Lucía Suárez",
     "intro": "La actriz chilena Lucía Suárez ha prestado su voz a la nueva generación de la saga Avatar, cerrando un ciclo personal con la serie.",
@@ -5816,19 +5831,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Conciertos"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Roca Rey y Tana Rivera: una llamada de madrugada para cerrar las heridas",
-    "artista": "Roca Rey y Tana Rivera",
-    "intro": "Roca Rey llamó a Tana Rivera en plena madrugada tras una noche de fiesta y la ruptura que ambos habían anunciado a principios de octubre de 2026.",
-    "telegraph_url": "https://telegra.ph/Roca-Rey-y-Tana-Rivera-una-llamada-de-madrugada-para-cerrar-las-heridas-11-25",
-    "url": "https://enelensayomedia.com/notas/roca-rey-y-tana-rivera-una-llamada-de-madrugada-para-cerrar-las-herida-1125.html",
-    "imagen_url": "https://enelensayomedia.com/img/prensa/cara_eaf2f5676584.jpg",
-    "fecha": "2026-11-25T07:16:29.700420",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Chisme"
   }
 ]

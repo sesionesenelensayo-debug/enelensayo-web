@@ -1,4 +1,22 @@
 {
+ "Chisme": {
+  "shorts": [
+   {
+    "id": "mNC8hWstSNE",
+    "titulo": "Chisme de pasillo: Christian Nodal y Ángela Aguilar eliminan cuenta conjunta",
+    "fecha": "2026-12-05",
+    "nota": "https://enelensayomedia.com/notas/chisme-de-pasillo-christian-nodal-y-angela-aguilar-eliminan-cuenta-con-1205.html"
+   }
+  ],
+  "longs": [
+   {
+    "id": "N9zQcAScvvo",
+    "titulo": "Las comadres de las lavanderas: el chisme que dividió a Carla Panini y Carla Luna",
+    "fecha": "2026-12-03",
+    "nota": "https://enelensayomedia.com/notas/las-comadres-de-las-lavanderas-el-chisme-que-dividio-a-carla-panini-y-1203.html"
+   }
+  ]
+ },
  "Música": {
   "shorts": [
    {
@@ -56,17 +74,6 @@
    }
   ],
   "longs": []
- },
- "Chisme": {
-  "shorts": [],
-  "longs": [
-   {
-    "id": "N9zQcAScvvo",
-    "titulo": "Las comadres de las lavanderas: el chisme que dividió a Carla Panini y Carla Luna",
-    "fecha": "2026-12-03",
-    "nota": "https://enelensayomedia.com/notas/las-comadres-de-las-lavanderas-el-chisme-que-dividio-a-carla-panini-y-1203.html"
-   }
-  ]
  },
  "Datos curiosos": {
   "shorts": [
