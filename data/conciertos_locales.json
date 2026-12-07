@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-06 14:01",
+ "actualizado": "2026-12-06 19:01",
  "eventos": [
   {
    "id": "will-of-one|san-luis-potosi||x",
@@ -21469,6 +21469,38 @@
    "estado": "Sonora",
    "lat": 29.0729,
    "lon": -110.9559,
+   "recinto": "",
+   "fecha": "",
+   "hora": "",
+   "boletos": "",
+   "precio": "",
+   "genero": "",
+   "fuente": "búsqueda de bandas EEM",
+   "tipo": "banda"
+  },
+  {
+   "id": "mar-de-luz|cuernavaca||x",
+   "banda": "MAR DE LUZ",
+   "ciudad": "Cuernavaca",
+   "estado": "Morelos",
+   "lat": 18.9242,
+   "lon": -99.2216,
+   "recinto": "",
+   "fecha": "",
+   "hora": "",
+   "boletos": "",
+   "precio": "",
+   "genero": "",
+   "fuente": "búsqueda de bandas EEM",
+   "tipo": "banda"
+  },
+  {
+   "id": "resortera|cuernavaca||x",
+   "banda": "Resortera",
+   "ciudad": "Cuernavaca",
+   "estado": "Morelos",
+   "lat": 18.9242,
+   "lon": -99.2216,
    "recinto": "",
    "fecha": "",
    "hora": "",
