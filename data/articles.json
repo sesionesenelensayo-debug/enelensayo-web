@@ -1,6 +1,20 @@
 [
   {
     "opinion": false,
+    "tipo": "reportaje",
+    "titulo": "Jesse Eisenberg desata misterio en Hollywood con duras críticas",
+    "artista": "Jesse Eisenberg",
+    "intro": "El actor de 43 años generó especulaciones tras calificar en una entrevista a un colega anónimo como fanfarrón y colocarse en un pedestal moral.",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/jesse-eisenberg-desata-misterio-en-hollywood-con-duras-criticas-1207.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/jesse-eisenberg-desata-misterio-en-hollywood-con-duras-criticas-1207.jpg",
+    "fecha": "2026-12-07T09:25:45.348722",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Chisme internacional"
+  },
+  {
+    "opinion": false,
     "tipo": "noticia",
     "titulo": "Alejandra Gaxiola sale",
     "artista": "La Mansión VIP 2",
@@ -5817,19 +5831,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Cultura"
-  },
-  {
-    "opinion": false,
-    "tipo": "entrevista",
-    "titulo": "Plex entrevista a Sánchez y Feijóo en YouTube antes de las elecciones 29N",
-    "artista": "Plex",
-    "intro": "El youtuber Plex (Daniel Alonso Agúndez) anunció que este miércoles 25 de noviembre publicará en su canal dos entrevistas inéditas con el presidente del Gobierno Pedro Sánchez y el presidente…",
-    "telegraph_url": "https://telegra.ph/Plex-entrevista-a-Sánchez-y-Feijóo-en-YouTube-antes-de-las-elecciones-29N-11-25",
-    "url": "https://enelensayomedia.com/notas/plex-entrevista-a-sanchez-y-feijoo-en-youtube-antes-de-las-elecciones-1125.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/plex-entrevista-a-sanchez-y-feijoo-en-youtube-antes-de-las-elecciones-1125.jpg",
-    "fecha": "2026-11-25T10:26:22.572310",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Streaming"
   }
 ]
