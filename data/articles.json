@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "La Dama Blanca de la Condesa: crónica de un misterio sin resolver en CDMX",
+    "artista": "el Fantasma de la Dama Blanca de la Condesa en CDMX",
+    "intro": "Una leyenda urbana que mezcla historia colonial con testimonios modernos en un barrio emblemático.",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/la-dama-blanca-de-la-condesa-cronica-de-un-misterio-sin-resolver-en-cd-1207.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/la-dama-blanca-de-la-condesa-cronica-de-un-misterio-sin-resolver-en-cd-1207.jpg",
+    "fecha": "2026-12-07T08:23:10.907398",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Historias de terror"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Fallece Delia Casanova, primera actriz mexicana",
     "artista": "Delia Casanova",
     "intro": "El 7 de diciembre de 2026 se reporta el fallecimiento de la primera actriz mexicana Delia Casanova, originaria de Poza Rica de Hidalgo, Veracruz.",
@@ -5817,19 +5831,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Marvel y DCU"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "PSYREN anuncia voces de seis nuevos psíquicos, incluyendo a la familia Tenjuin",
-    "artista": "PSYREN",
-    "intro": "El 23 de noviembre de 2026, la cuenta oficial de X de PSYREN reveló las voces de seis nuevos integrantes del reparto japonés del anime, entre ellos el resto de la familia Tenjuin.",
-    "telegraph_url": "https://telegra.ph/PSYREN-anuncia-voces-de-seis-nuevos-psíquicos-incluyendo-a-la-familia-Tenjuin-11-25",
-    "url": "https://enelensayomedia.com/notas/psyren-anuncia-voces-de-seis-nuevos-psiquicos-incluyendo-a-la-familia-1125.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/psyren-anuncia-voces-de-seis-nuevos-psiquicos-incluyendo-a-la-familia-1125.jpg",
-    "fecha": "2026-11-25T10:24:59.907694",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Doblaje"
   }
 ]
