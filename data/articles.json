@@ -1,6 +1,20 @@
 [
   {
     "opinion": false,
+    "tipo": "noticia",
+    "titulo": "Alejandra Gaxiola sale",
+    "artista": "La Mansión VIP 2",
+    "intro": "El domingo 6 de diciembre, Alejandra Gaxiola se convirtió en la cuarta eliminada de La Mansión VIP 2. Este hecho ocurrió en el reality show de HotSpanish, generando interés en la audiencia.",
+    "telegraph_url": "https://telegra.ph/Alejandra-Gaxiola-sale-12-07",
+    "url": "https://enelensayomedia.com/notas/alejandra-gaxiola-sale-1207.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/alejandra-gaxiola-sale-1207.jpg",
+    "fecha": "2026-12-07T09:07:29.300720",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reality"
+  },
+  {
+    "opinion": false,
     "tipo": "reportaje",
     "titulo": "La Dama Blanca de la Condesa: crónica de un misterio sin resolver en CDMX",
     "artista": "el Fantasma de la Dama Blanca de la Condesa en CDMX",
@@ -5817,19 +5831,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Streaming"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Marvel revela el tráiler final de 'Avengers: Doomsday' con Doctor Doom como nuevo líder",
-    "artista": "Avengers: Doomsday",
-    "intro": "Marvel Studios publicó el tráiler final de 'Avengers: Doomsday', en el que Doctor Doom toma el liderazgo del Universo Cinematográfico Marvel.",
-    "telegraph_url": "https://telegra.ph/Marvel-revela-el-tráiler-final-de-Avengers-Doomsday-con-Doctor-Doom-como-nuevo-líder-11-25",
-    "url": "https://enelensayomedia.com/notas/marvel-revela-el-trailer-final-de-avengers-doomsday-con-doctor-doom-co-1125.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/marvel-revela-el-trailer-final-de-avengers-doomsday-con-doctor-doom-co-1125.jpg",
-    "fecha": "2026-11-25T10:25:12.813572",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Marvel y DCU"
   }
 ]
