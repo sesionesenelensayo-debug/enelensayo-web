@@ -1,5 +1,19 @@
 [
   {
+    "opinion": true,
+    "tipo": "reportaje",
+    "titulo": "Mito vs realidad: ¿La Llorona existe?",
+    "artista": "¿La Llorona existe?",
+    "intro": "El mito: La Llorona es una mujer real que se aparece por las noches. La realidad: es una leyenda, y tiene historia. Esta nota reúne los datos con sus fuentes.",
+    "telegraph_url": "https://telegra.ph/Mito-vs-realidad-La-Llorona-existe-12-07",
+    "url": "https://enelensayomedia.com/notas/mito-vs-realidad-la-llorona-existe-1207.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/mito-vs-realidad-la-llorona-existe-1207.jpg",
+    "fecha": "2026-12-07T11:26:26.432020",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reportaje"
+  },
+  {
     "opinion": false,
     "tipo": "reportaje",
     "titulo": "El declive financiero de los clubes de esports fundados por futbolistas",
@@ -5817,19 +5831,5 @@
     "fecha_original": "2026-11-25T11:23:35.752558",
     "ultima_actualizacion": "2026-11-27T12:36:57.960108",
     "actualizada": true
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "She No More lanza 'Más allá de la tormenta' sobre el duelo y la memoria",
-    "artista": "She No More",
-    "intro": "La banda mexicana de metal sinfónico She No More presentó el sencillo 'Más allá de la tormenta' el 22 de noviembre de 2026.",
-    "telegraph_url": "https://telegra.ph/She-No-More-lanza-Más-allá-de-la-tormenta-sobre-el-duelo-y-la-memoria-11-25",
-    "url": "https://enelensayomedia.com/notas/she-no-more-lanza-mas-alla-de-la-tormenta-sobre-el-duelo-y-la-memoria-1125.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/she-no-more-lanza-mas-alla-de-la-tormenta-sobre-el-duelo-y-la-memoria-1125.jpg",
-    "fecha": "2026-11-25T10:54:57.176314",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Escena local"
   }
 ]
