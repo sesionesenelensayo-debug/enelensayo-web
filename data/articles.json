@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Fallece Delia Casanova, primera actriz mexicana",
+    "artista": "Delia Casanova",
+    "intro": "El 7 de diciembre de 2026 se reporta el fallecimiento de la primera actriz mexicana Delia Casanova, originaria de Poza Rica de Hidalgo, Veracruz.",
+    "telegraph_url": "https://telegra.ph/Fallece-Delia-Casanova-primera-actriz-mexicana-12-07",
+    "url": "https://enelensayomedia.com/notas/fallece-delia-casanova-primera-actriz-mexicana-1207.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/fallece-delia-casanova-primera-actriz-mexicana-1207.jpg",
+    "fecha": "2026-12-07T02:22:43.820652",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "In memoriam"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Russell Crowe y Renée Zellweger: los rumores de tensión en 'Cinderella Man'",
     "artista": "Russell Crowe y Renée Zellweger",
     "intro": "Se investigan acusaciones sobre higiene y uso de dobles en la película de 2005.",
@@ -5817,19 +5831,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Doblaje"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "La Dama Blanca de la Condesa: crónica de un misterio sin resolver en CDMX",
-    "artista": "el Fantasma de la Dama Blanca de la Condesa en CDMX",
-    "intro": "Una leyenda urbana que mezcla historia, arquitectura y testimonios de fenómenos paranormales en la colonia Condesa.",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/la-dama-blanca-de-la-condesa-cronica-de-un-misterio-sin-resolver-en-cd-1125.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/la-dama-blanca-de-la-condesa-cronica-de-un-misterio-sin-resolver-en-cd-1125.jpg",
-    "fecha": "2026-11-25T10:20:57.470877",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Historias de terror"
   }
 ]
