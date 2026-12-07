@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07 09:04",
+ "actualizado": "2026-12-07 09:06",
  "eventos": [
   {
    "id": "will-of-one|san-luis-potosi||x",
@@ -21269,6 +21269,22 @@
   {
    "id": "sunset-images|ciudad-de-mexico||x",
    "banda": "Sunset Images",
+   "ciudad": "Ciudad de México",
+   "estado": "CDMX",
+   "lat": 19.4326,
+   "lon": -99.1332,
+   "recinto": "",
+   "fecha": "",
+   "hora": "",
+   "boletos": "",
+   "precio": "",
+   "genero": "",
+   "fuente": "búsqueda de bandas EEM",
+   "tipo": "banda"
+  },
+  {
+   "id": "sonbisonte|ciudad-de-mexico||x",
+   "banda": "Sonbisonte",
    "ciudad": "Ciudad de México",
    "estado": "CDMX",
    "lat": 19.4326,
