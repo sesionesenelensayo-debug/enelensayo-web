@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07 05:41",
+ "actualizado": "2026-12-07 08:53",
  "general": [
   {
    "titulo": "Cinthia Cossio abandona temporalmente 'La Mansión VIP' por desmayo; Paola Suárez rompe puerta de baño",
@@ -17,6 +17,11 @@
    "visitas": 12
   },
   {
+   "titulo": "Efecto Amapola fusiona folklore con electrónica y otros lenguajes musicales",
+   "url": "https://enelensayomedia.com/notas/efecto-amapola-fusiona-folclore-1204.html",
+   "visitas": 11
+  },
+  {
    "titulo": "Jorge Negrete: 115 años desde su nacimiento, legado inmortal en el cine y la música",
    "url": "https://enelensayomedia.com/notas/jorge-negrete-115-anos-desde-su-nacimiento-legado-inmortal-en-el-cine-1203.html",
    "visitas": 10
@@ -24,11 +29,6 @@
   {
    "titulo": "Netflix confirma estreno de One Piece: 4 de febrero de 2027",
    "url": "https://enelensayomedia.com/notas/netflix-confirma-estreno-de-one-piece-4-de-febrero-de-2027-1204.html",
-   "visitas": 9
-  },
-  {
-   "titulo": "Christian Grand lanza su EP 'Destellos en la Noche' con 1,189,279 reproducciones",
-   "url": "https://enelensayomedia.com/notas/christian-grand-lanza-su-ep-destellos-en-la-noche-con-1-189-279-reprod-1201.html",
    "visitas": 9
   }
  ],
@@ -77,6 +77,28 @@
     "visitas": 4
    }
   ],
+  "música": [
+   {
+    "titulo": "Efecto Amapola fusiona folklore con electrónica y otros lenguajes musicales",
+    "url": "https://enelensayomedia.com/notas/efecto-amapola-fusiona-folclore-1204.html",
+    "visitas": 11
+   },
+   {
+    "titulo": "Christian Grand lanza su EP 'Destellos en la Noche' con 1,189,279 reproducciones",
+    "url": "https://enelensayomedia.com/notas/christian-grand-lanza-su-ep-destellos-en-la-noche-con-1-189-279-reprod-1201.html",
+    "visitas": 9
+   },
+   {
+    "titulo": "Aria Vega anuncia su álbum debut 'COSTEÑITA' tras el Latin Grammy",
+    "url": "https://enelensayomedia.com/notas/aria-vega-anuncia-su-album-debut-costenita-tras-el-latin-grammy-1130.html",
+    "visitas": 8
+   },
+   {
+    "titulo": "Top 10 semanal: lo más escuchado en México y en el mundo (4 de diciembre)",
+    "url": "https://enelensayomedia.com/notas/top-10-semanal-lo-mas-escuchado-en-mexico-y-en-el-mundo-4-de-diciembre-1204.html",
+    "visitas": 7
+   }
+  ],
   "reportaje": [
    {
     "titulo": "Jorge Negrete: 115 años desde su nacimiento, legado inmortal en el cine y la música",
@@ -89,13 +111,13 @@
     "visitas": 7
    },
    {
-    "titulo": "Arleth Terán, actriz de telenovelas, cumple 50 años de vida el 3 de diciembre",
-    "url": "https://enelensayomedia.com/notas/arleth-teran-actriz-de-telenovelas-cumple-50-anos-de-vida-el-3-de-dici-1203.html",
-    "visitas": 6
-   },
-   {
     "titulo": "La muerte de Roy Orbison: un corazón roto y un legado inmortal",
     "url": "https://enelensayomedia.com/notas/la-muerte-de-roy-orbison-un-corazon-roto-y-un-legado-inmortal-1206.html",
+    "visitas": 5
+   },
+   {
+    "titulo": "10 lesionados al caer lona durante baile en Medellín de Bravo",
+    "url": "https://enelensayomedia.com/notas/10-lesionados-al-caer-lona-durante-baile-en-medellin-de-bravo-1130.html",
     "visitas": 5
    }
   ],
@@ -121,28 +143,6 @@
     "visitas": 5
    }
   ],
-  "música": [
-   {
-    "titulo": "Christian Grand lanza su EP 'Destellos en la Noche' con 1,189,279 reproducciones",
-    "url": "https://enelensayomedia.com/notas/christian-grand-lanza-su-ep-destellos-en-la-noche-con-1-189-279-reprod-1201.html",
-    "visitas": 9
-   },
-   {
-    "titulo": "Aria Vega anuncia su álbum debut 'COSTEÑITA' tras el Latin Grammy",
-    "url": "https://enelensayomedia.com/notas/aria-vega-anuncia-su-album-debut-costenita-tras-el-latin-grammy-1130.html",
-    "visitas": 8
-   },
-   {
-    "titulo": "Top 10 semanal: lo más escuchado en México y en el mundo (4 de diciembre)",
-    "url": "https://enelensayomedia.com/notas/top-10-semanal-lo-mas-escuchado-en-mexico-y-en-el-mundo-4-de-diciembre-1204.html",
-    "visitas": 7
-   },
-   {
-    "titulo": "Camilo detalla boletos para show en Arena Monterrey el 6 de marzo de 2027",
-    "url": "https://enelensayomedia.com/notas/camilo-detalla-boletos-para-show-en-arena-monterrey-el-6-de-marzo-de-2-1130.html",
-    "visitas": 6
-   }
-  ],
   "conciertos": [
    {
     "titulo": "El Cascanueces celebra 25 años en el Auditorio Nacional",
@@ -165,28 +165,6 @@
     "visitas": 5
    }
   ],
-  "videojuegos": [
-   {
-    "titulo": "The Eminence in Shadow: Phantom Echoes anuncia su fecha de lanzamiento",
-    "url": "https://enelensayomedia.com/notas/the-eminence-in-shadow-phantom-echoes-anuncia-su-fecha-de-lanzamiento-1130.html",
-    "visitas": 7
-   },
-   {
-    "titulo": "No Man's Sky recibe QSSR en PS5, mejora imagen como 'la noche y el día'",
-    "url": "https://enelensayomedia.com/notas/no-man-s-sky-recibe-qssr-en-ps5-mejora-imagen-como-la-noche-y-el-dia-1130.html",
-    "visitas": 6
-   },
-   {
-    "titulo": "Broken Sword 2 Reforged llega en enero con animaciones y fondos renovados",
-    "url": "https://enelensayomedia.com/notas/broken-sword-2-reforged-llega-en-enero-con-animaciones-y-fondos-renova-1203.html",
-    "visitas": 4
-   },
-   {
-    "titulo": "Panzer Dragoon Zwei: Remake confirmado para 2027 tras nueve años de espera",
-    "url": "https://enelensayomedia.com/notas/panzer-dragoon-zwei-remake-confirmado-para-2027-tras-nueve-anos-de-esp-1203.html",
-    "visitas": 4
-   }
-  ],
   "chisme": [
    {
     "titulo": "Karla Sofía Gascón confiesa venganza y amenazas en entrevista",
@@ -207,6 +185,23 @@
     "titulo": "Zendaya revela que ya estaba enamorada de Tom Holland antes de 'Umbrella'",
     "url": "https://enelensayomedia.com/notas/zendaya-revela-que-ya-estaba-enamorada-de-tom-holland-antes-de-umbrell-1203.html",
     "visitas": 5
+   }
+  ],
+  "videojuegos": [
+   {
+    "titulo": "No Man's Sky recibe QSSR en PS5, mejora imagen como 'la noche y el día'",
+    "url": "https://enelensayomedia.com/notas/no-man-s-sky-recibe-qssr-en-ps5-mejora-imagen-como-la-noche-y-el-dia-1130.html",
+    "visitas": 6
+   },
+   {
+    "titulo": "Broken Sword 2 Reforged llega en enero con animaciones y fondos renovados",
+    "url": "https://enelensayomedia.com/notas/broken-sword-2-reforged-llega-en-enero-con-animaciones-y-fondos-renova-1203.html",
+    "visitas": 4
+   },
+   {
+    "titulo": "Panzer Dragoon Zwei: Remake confirmado para 2027 tras nueve años de espera",
+    "url": "https://enelensayomedia.com/notas/panzer-dragoon-zwei-remake-confirmado-para-2027-tras-nueve-anos-de-esp-1203.html",
+    "visitas": 4
    }
   ],
   "streaming": [
