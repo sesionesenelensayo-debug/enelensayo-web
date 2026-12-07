@@ -634,6 +634,17 @@
    "auto": true
   },
   {
+   "nombre": "Pulquería Insurgentes",
+   "ciudad": "Ciudad de México",
+   "estado": "Distrito Federal",
+   "zona": "",
+   "lat": 19.4193673,
+   "lon": -99.164043,
+   "genero": "Foro con música en vivo",
+   "url": "https://pulqueria-los-insurgentes.localoria.com/",
+   "auto": true
+  },
+  {
    "nombre": "La Bodeguita del Medio",
    "ciudad": "Ciudad de México",
    "estado": "Distrito Federal",
