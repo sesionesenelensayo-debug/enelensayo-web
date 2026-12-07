@@ -1,5 +1,20 @@
 [
   {
+    "opinion": false,
+    "tipo": "reportaje",
+    "titulo": "MITO vs REALIDAD: ¿La Llorona existe?",
+    "artista": "La Llorona",
+    "intro": "En el video 'MITO vs REALIDAD: ¿La Llorona existe?', el canal En el Ensayo Media aborda el mito de La Llorona…",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/mito-vs-realidad-la-llorona-existe-1207.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/mito-vs-realidad-la-llorona-existe-1207.jpg",
+    "fecha": "2026-12-07T14:42:04.337686",
+    "author": "Oliver Ken",
+    "views": 0,
+    "archivo": true,
+    "categoria": "Misterio"
+  },
+  {
     "opinion": true,
     "tipo": "reportaje",
     "titulo": "Mito vs realidad: ¿La Llorona existe?",
@@ -5813,23 +5828,6 @@
     "categoria": "Televisión",
     "fecha_original": "2026-11-25T11:24:09.879870",
     "ultima_actualizacion": "2026-11-28T11:37:37.313504",
-    "actualizada": true
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "GTA VI genera polémica por nominación a Juego del Año antes del lanzamiento",
-    "artista": "GTA VI",
-    "intro": "Rockstar Games lanzó GTA VI el 19 de noviembre de 2026 para PlayStation 5 y Xbox Series X/S, pero la anticipada nominación a The Game Awards 2026 desató críticas por considerarse inusual.",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/gta-vi-genera-polemica-por-nominacion-a-juego-del-ano-antes-del-lanzam-1125.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/gta-vi-genera-polemica-por-nominacion-a-juego-del-ano-antes-del-lanzam-1125.jpg",
-    "fecha": "2026-11-25T11:23:35.752558",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Videojuegos",
-    "fecha_original": "2026-11-25T11:23:35.752558",
-    "ultima_actualizacion": "2026-11-27T12:36:57.960108",
     "actualizada": true
   }
 ]

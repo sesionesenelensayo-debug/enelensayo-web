@@ -1,17 +1,11 @@
 {
- "Reportaje": {
+ "Misterio": {
   "shorts": [
    {
     "id": "ZJwTrefey5g",
-    "titulo": "Mito vs realidad: ¿La Llorona existe?",
+    "titulo": "MITO vs REALIDAD: ¿La Llorona existe?",
     "fecha": "2026-12-07",
     "nota": "https://enelensayomedia.com/notas/mito-vs-realidad-la-llorona-existe-1207.html"
-   },
-   {
-    "id": "FDNA5_OusJQ",
-    "titulo": "Tina Turner nació el 26 de noviembre de 1939, cumpliría 87 años hoy",
-    "fecha": "2026-11-26",
-    "nota": "https://enelensayomedia.com/notas/tina-turner-nacio-el-26-de-noviembre-de-1939-cumpliria-87-anos-hoy-1126.html"
    }
   ],
   "longs": []
@@ -147,5 +141,16 @@
     "nota": "https://enelensayomedia.com/notas/72-dias-a-30c-el-terror-oculto-del-vuelo-571-en-los-andes-1130.html"
    }
   ]
+ },
+ "Reportaje": {
+  "shorts": [
+   {
+    "id": "FDNA5_OusJQ",
+    "titulo": "Tina Turner nació el 26 de noviembre de 1939, cumpliría 87 años hoy",
+    "fecha": "2026-11-26",
+    "nota": "https://enelensayomedia.com/notas/tina-turner-nacio-el-26-de-noviembre-de-1939-cumpliria-87-anos-hoy-1126.html"
+   }
+  ],
+  "longs": []
  }
 }
