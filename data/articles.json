@@ -1,6 +1,23 @@
 [
   {
     "opinion": false,
+    "tipo": "noticia",
+    "titulo": "Alejandra Gaxiola sale",
+    "artista": "La Mansión VIP 2",
+    "intro": "El domingo 6 de diciembre, Alejandra Gaxiola se convirtió en la cuarta eliminada de La Mansión VIP 2. Este hecho ocurrió en el reality show de HotSpanish, generando interés en la audiencia.",
+    "telegraph_url": "https://telegra.ph/Alejandra-Gaxiola-sale-12-07",
+    "url": "https://enelensayomedia.com/notas/alejandra-gaxiola-sale-1207.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/alejandra-gaxiola-sale-1207.jpg",
+    "fecha": "2026-12-07T21:05:01.941399",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reality",
+    "fecha_original": "2026-12-07T09:07:29.300720",
+    "ultima_actualizacion": "2026-12-07T21:05:01.941399",
+    "actualizada": true
+  },
+  {
+    "opinion": false,
     "tipo": "reportaje",
     "titulo": "La Biblioteca de Alejandría: entre la leyenda del incendio y la verdad histórica",
     "artista": "la Biblioteca de Alexandria Quemada y fantasmas de bibliotecas",
@@ -111,20 +128,6 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Chisme internacional"
-  },
-  {
-    "opinion": false,
-    "tipo": "noticia",
-    "titulo": "Alejandra Gaxiola sale",
-    "artista": "La Mansión VIP 2",
-    "intro": "El domingo 6 de diciembre, Alejandra Gaxiola se convirtió en la cuarta eliminada de La Mansión VIP 2. Este hecho ocurrió en el reality show de HotSpanish, generando interés en la audiencia.",
-    "telegraph_url": "https://telegra.ph/Alejandra-Gaxiola-sale-12-07",
-    "url": "https://enelensayomedia.com/notas/alejandra-gaxiola-sale-1207.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/alejandra-gaxiola-sale-1207.jpg",
-    "fecha": "2026-12-07T09:07:29.300720",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Reality"
   },
   {
     "opinion": false,
