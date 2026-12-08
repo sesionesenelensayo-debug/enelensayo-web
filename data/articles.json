@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "División Minúscula celebra sus 30 años con álbum en vivo del Auditorio Nacional",
+    "artista": "División Minúscula",
+    "intro": "División Minúscula lanzó el 3 de diciembre de 2026 su álbum en vivo 'Desde el Auditorio Nacional', grabado el 1 de diciembre en la ciudad de México durante la gira 'Y Que El Mundo Espere'.",
+    "telegraph_url": "https://telegra.ph/División-Minúscula-celebra-sus-30-años-con-álbum-en-vivo-del-Auditorio-Nacional-12-08",
+    "url": "https://enelensayomedia.com/notas/division-minuscula-celebra-sus-30-anos-con-album-en-vivo-del-auditorio-1208.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/division-minuscula-celebra-sus-30-anos-con-album-en-vivo-del-auditorio-1208.jpg",
+    "fecha": "2026-12-08T13:31:55.855420",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reportaje"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Dua Lipa recorre la CDMX y es captada en la Biblioteca Vasconcelos",
     "artista": "Dua Lipa",
     "intro": "Dua Lipa fue vista en la Ciudad de México el sábado 5 de diciembre de 2026, recorriendo los alrededores de la Biblioteca Vasconcelos y el Tianguis Cultural del Chopo…",
@@ -5811,19 +5825,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "In memoriam"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Boruto aterriza en Netflix con doblaje al castellano",
-    "artista": "Boruto",
-    "intro": "Netflix amplió su catálogo con la llegada de 'Boruto: Naruto Next Generations', la secuela de Naruto, con episodios doblados al castellano.",
-    "telegraph_url": "https://telegra.ph/Boruto-aterriza-en-Netflix-con-doblaje-al-castellano-11-26",
-    "url": "https://enelensayomedia.com/notas/boruto-aterriza-en-netflix-con-doblaje-al-castellano-1125.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/boruto-aterriza-en-netflix-con-doblaje-al-castellano-1125.jpg",
-    "fecha": "2026-11-25T21:04:55.578522",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Doblaje"
   }
 ]
