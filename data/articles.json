@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Las 10 películas más esperadas de 2026 según reportes del cine",
+    "artista": "las 10 películas más esperadas de 2026",
+    "intro": "Un ranking basado en expectativas, estrenos confirmados y datos clave de las próximas producciones cinematográficas.",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/las-10-peliculas-mas-esperadas-de-2026-segun-reportes-del-cine-1208.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/las-10-peliculas-mas-esperadas-de-2026-segun-reportes-del-cine-1208.jpg",
+    "fecha": "2026-12-08T14:11:54.366684",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Cine"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Voces en español de Gokú y Vegeta llegan a Lima para evento Guerreros Z 3.0",
     "artista": "Voces en español de Gokú y Vegeta",
     "intro": "Los actores de doblaje mexicanos Mario Castañeda y René García, voz de Gokú y Vegeta en el doblaje latino de Dragon Ball, llegan a Lima para la tercera edición del evento Guerreros Z 3.0…",
@@ -5811,19 +5825,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Conciertos"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "La Quinta del Sordo: la casa donde Goya vivió antes del exilio y cosechó sus últimas obras",
-    "artista": "la Casa Sorda de Goya",
-    "intro": "Descubre cómo la finca de Goya pasó de ser su refugio creativo a convertirse en un mito urbano de Madrid.",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/la-quinta-del-sordo-la-casa-donde-goya-vivio-antes-del-exilio-y-cosech-1126.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/la-quinta-del-sordo-la-casa-donde-goya-vivio-antes-del-exilio-y-cosech-1126.jpg",
-    "fecha": "2026-11-26T08:22:58.438011",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Historias de terror"
   }
 ]
