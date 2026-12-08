@@ -1,6 +1,20 @@
 [
   {
     "opinion": false,
+    "tipo": "reportaje",
+    "titulo": "Fallece Frank Miller a los 69 años",
+    "artista": "Frank Miller",
+    "intro": "El 8 de diciembre de 2026 se reporta el fallecimiento de Frank Miller a los 69 años.",
+    "telegraph_url": "https://telegra.ph/Fallece-Frank-Miller-a-los-69-años-12-08",
+    "url": "https://enelensayomedia.com/notas/fallece-frank-miller-a-los-69-anos-1208.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/fallece-frank-miller-a-los-69-anos-1208.jpg",
+    "fecha": "2026-12-08T12:12:30.474926",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "In memoriam"
+  },
+  {
+    "opinion": false,
     "tipo": "noticia",
     "titulo": "Rels B anuncia cuatro conciertos en México para 2027",
     "artista": "Rels B",
@@ -5808,19 +5822,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Doblaje"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Lucía Celasco y Nicolás Figal se separan tras discusiones constantes",
-    "artista": "Lucía Celasco",
-    "intro": "Lucía Celasco y Nicolás Figal anunciaron su separación a mediados de octubre de 2026, tras aproximadamente un año de relación.",
-    "telegraph_url": "https://telegra.ph/Lucía-Celasco-y-Nicolás-Figal-se-separan-tras-discusiones-constantes-11-25",
-    "url": "https://enelensayomedia.com/notas/lucia-celasco-y-nicolas-figal-se-separan-tras-discusiones-constantes-1125.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/lucia-celasco-y-nicolas-figal-se-separan-tras-discusiones-constantes-1125.jpg",
-    "fecha": "2026-11-25T17:49:07.665878",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Chisme"
   }
 ]
