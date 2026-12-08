@@ -1,6 +1,20 @@
 [
   {
     "opinion": false,
+    "tipo": "noticia",
+    "titulo": "Zurdok anuncia shows en Guadalajara y Monterrey en junio de 2027",
+    "artista": "Zurdok",
+    "intro": "La banda regresa a dos ciudades clave con giras y preventa de boletos disponible el 4 de diciembre.",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/zurdok-anuncia-shows-en-guadalajara-y-monterrey-en-junio-de-2027-1208.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/zurdok-anuncia-shows-en-guadalajara-y-monterrey-en-junio-de-2027-1208.jpg",
+    "fecha": "2026-12-08T12:02:34.774227",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Conciertos"
+  },
+  {
+    "opinion": false,
     "tipo": "reportaje",
     "titulo": "Mariah Carey cantará el himno nacional en el Super Bowl LXI",
     "artista": "Mariah Carey",
@@ -5808,22 +5822,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Chisme"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Team Cherry anuncia el evento Cherry Time! sobre Silksong",
-    "artista": "Hollow Knight: Silksong",
-    "intro": "Team Cherry programó un evento de transmisión en vivo titulado \"Cherry Time!\" para este viernes 27 de noviembre de 2026.",
-    "telegraph_url": "https://telegra.ph/Team-Cherry-anuncia-el-evento-Cherry-Time-sobre-Silksong-11-25",
-    "url": "https://enelensayomedia.com/notas/team-cherry-anuncia-el-evento-cherry-time-sobre-silksong-1125.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/team-cherry-anuncia-el-evento-cherry-time-sobre-silksong-1125.jpg",
-    "fecha": "2026-11-25T17:39:11.693406",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Videojuegos",
-    "fecha_original": "2026-11-25T16:13:24.204882",
-    "ultima_actualizacion": "2026-11-29T15:00:54.593261",
-    "actualizada": true
   }
 ]
