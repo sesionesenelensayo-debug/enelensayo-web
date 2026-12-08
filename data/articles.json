@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "John Lennon: la historia tras la muerte que marcó la cultura",
+    "artista": "John Lennon",
+    "intro": "John Lennon, fundador de The Beatles y activista británico, falleció asesinado el 8 de diciembre de 1980 en Nueva York.",
+    "telegraph_url": "https://telegra.ph/John-Lennon-la-historia-tras-la-muerte-que-marcó-la-cultura-12-08",
+    "url": "https://enelensayomedia.com/notas/john-lennon-la-historia-tras-la-muerte-que-marco-la-cultura-1208.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/john-lennon-la-historia-tras-la-muerte-que-marco-la-cultura-1208.jpg",
+    "fecha": "2026-12-08T11:05:45.084837",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reportaje"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "HotSpanish niega fraude y Doña Alegría cuestiona resultados de La Mansión VIP 2",
     "artista": "HotSpanish y Doña Alegría",
     "intro": "HotSpanish respondió a las acusaciones de fraude en la votación de Ale Gaxiola en 'La Mansión VIP 2', mientras Doña Alegría cuestionó los resultados del Top 10 y el lugar de Karely Ruíz en la final.",
@@ -5808,19 +5822,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Reality"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Babasónicos toca este miércoles en el Palacio de los Deportes",
-    "artista": "Babasónicos",
-    "intro": "Babasónicos ofrecerá un concierto en el Palacio de los Deportes de la Ciudad de México el miércoles 25 de noviembre de 2026 a las 8:00 p.m.",
-    "telegraph_url": "https://telegra.ph/Babasónicos-toca-este-miércoles-en-el-Palacio-de-los-Deportes-11-25",
-    "url": "https://enelensayomedia.com/notas/babasonicos-toca-este-miercoles-en-el-palacio-de-los-deportes-1125.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/babasonicos-toca-este-miercoles-en-el-palacio-de-los-deportes-1125.jpg",
-    "fecha": "2026-11-25T16:27:41.807543",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Conciertos"
   }
 ]
