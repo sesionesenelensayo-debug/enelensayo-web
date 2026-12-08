@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-08 14:02",
+ "actualizado": "2026-12-08 14:03",
  "eventos": [
   {
    "id": "will-of-one|san-luis-potosi||x",
@@ -22770,6 +22770,38 @@
   {
    "id": "xay-balam|oaxaca||x",
    "banda": "Xay Balam",
+   "ciudad": "Oaxaca",
+   "estado": "Oaxaca",
+   "lat": 17.0732,
+   "lon": -96.7266,
+   "recinto": "",
+   "fecha": "",
+   "hora": "",
+   "boletos": "",
+   "precio": "",
+   "genero": "",
+   "fuente": "búsqueda de bandas EEM",
+   "tipo": "banda"
+  },
+  {
+   "id": "raprr1t0|oaxaca||x",
+   "banda": "RaPrR1t0",
+   "ciudad": "Oaxaca",
+   "estado": "Oaxaca",
+   "lat": 17.0732,
+   "lon": -96.7266,
+   "recinto": "",
+   "fecha": "",
+   "hora": "",
+   "boletos": "",
+   "precio": "",
+   "genero": "",
+   "fuente": "búsqueda de bandas EEM",
+   "tipo": "banda"
+  },
+  {
+   "id": "uncomo|oaxaca||x",
+   "banda": "unComo",
    "ciudad": "Oaxaca",
    "estado": "Oaxaca",
    "lat": 17.0732,
