@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Los Niños de Ojos Negros: una leyenda urbana con raíces en múltiples culturas",
+    "artista": "los Niños de Ojos Negros",
+    "intro": "Un fenómeno de miedo colectivo que combina testimonios no verificados y tradiciones ancestrales.",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/los-ninos-de-ojos-negros-una-leyenda-urbana-con-raices-en-multiples-cu-1208.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/los-ninos-de-ojos-negros-una-leyenda-urbana-con-raices-en-multiples-cu-1208.jpg",
+    "fecha": "2026-12-08T08:23:50.770845",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Historias de terror"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Christian Nodal presenta oposición de 128 páginas al registro del padre de su nombre artístico",
     "artista": "Christian Nodal",
     "intro": "El 9 de noviembre de 2026, el abogado de Christian Nodal presentó una oposición de 128 páginas contra la nueva marca registrada por su padre, Jesús Jaime González…",
@@ -5814,19 +5828,5 @@
     "views": 0,
     "nota_dia": true,
     "categoria": "Internacional"
-  },
-  {
-    "opinion": true,
-    "tipo": "reportaje",
-    "titulo": "Rockstar confirma personaje no binario en GTA VI con actriz transgénero",
-    "artista": "GTA VI casting no binario",
-    "intro": "La desarrolladora incluye a Jesse James Rose como primer personaje no binario de la saga, según declaraciones de la actriz y reportes de prensa.",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/rockstar-confirma-personaje-no-binario-en-gta-vi-con-actriz-transgener-1125.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/rockstar-confirma-personaje-no-binario-en-gta-vi-con-actriz-transgener-1125.jpg",
-    "fecha": "2026-11-25T12:57:39.179835",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Agenda woke"
   }
 ]
