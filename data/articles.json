@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Avengers: Doomsday rompe récord en preventa en República Dominicana",
+    "artista": "Avengers: Doomsday",
+    "intro": "Lo que está confirmado es que la preventa en línea para 'Avengers: Doomsday' superó las 55,000 boletas en República Dominicana, según informó Caribbean Cinemas…",
+    "telegraph_url": "https://telegra.ph/Avengers-Doomsday-rompe-récord-en-preventa-en-República-Dominicana-12-08",
+    "url": "https://enelensayomedia.com/notas/avengers-doomsday-rompe-record-en-preventa-en-republica-dominicana-1208.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/avengers-doomsday-rompe-record-en-preventa-en-republica-dominicana-1208.jpg",
+    "fecha": "2026-12-08T12:29:55.645966",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Marvel y DCU"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Ibai confirma que Abby peleará sí o sí en La Velada 7",
     "artista": "La Velada 7",
     "intro": "Ibai Llanos confirmó en X que la luchadora Abby participará en La Velada 7, poniendo fin a la polémica surgida tras la negativa de Zeling.",
@@ -5808,19 +5822,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Streaming"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "El Callejón del Muerto: una leyenda oscura en el corazón de Oaxaca",
-    "artista": "el Callejón del Muerto en Zacatecas",
-    "intro": "Un cuento de terror colonial que mezcla historia, fe y la sombra de un sereno asesinado en un callejón del centro histórico.",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/el-callejon-del-muerto-una-leyenda-oscura-en-el-corazon-de-oaxaca-1125.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/el-callejon-del-muerto-una-leyenda-oscura-en-el-corazon-de-oaxaca-1125.jpg",
-    "fecha": "2026-11-25T20:15:23.650454",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Historias de terror"
   }
 ]
