@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-08 14:00",
+ "actualizado": "2026-12-08 14:01",
  "eventos": [
   {
    "id": "will-of-one|san-luis-potosi||x",
@@ -22610,6 +22610,38 @@
   {
    "id": "booxito-can---oficial|merida||x",
    "banda": "Booxito Can - Oficial",
+   "ciudad": "Mérida",
+   "estado": "Yucatán",
+   "lat": 20.9674,
+   "lon": -89.5926,
+   "recinto": "",
+   "fecha": "",
+   "hora": "",
+   "boletos": "",
+   "precio": "",
+   "genero": "",
+   "fuente": "búsqueda de bandas EEM",
+   "tipo": "banda"
+  },
+  {
+   "id": "cumbias-rock|merida||x",
+   "banda": "CUMBIAS ROCK",
+   "ciudad": "Mérida",
+   "estado": "Yucatán",
+   "lat": 20.9674,
+   "lon": -89.5926,
+   "recinto": "",
+   "fecha": "",
+   "hora": "",
+   "boletos": "",
+   "precio": "",
+   "genero": "",
+   "fuente": "búsqueda de bandas EEM",
+   "tipo": "banda"
+  },
+  {
+   "id": "frenosdeairevevo|merida||x",
+   "banda": "FrenosDeAireVEVO",
    "ciudad": "Mérida",
    "estado": "Yucatán",
    "lat": 20.9674,
