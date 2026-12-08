@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07 17:09",
+ "actualizado": "2026-12-07 23:18",
  "campeones": {
   "WWE": [
    {
@@ -372,15 +372,41 @@
  },
  "eventos": [
   {
-   "nombre": "Clásico",
+   "nombre": "Clásico lunes",
    "promocion": "CMLL",
    "fecha": "2026-12-07",
-   "lugar": "ARENA PUEBLA",
+   "lugar": "Arena Puebla",
+   "ciudad": "Puebla",
+   "precio": "",
+   "campeonatos": [],
+   "fuente": "https://cmll.com/cartelera/",
+   "img": "img/luchas/o-cmll-clasico-lunes.jpg",
+   "credito": "Imagen: CMLL · cmll.com (sitio oficial)",
+   "credito_url": "https://cmll.com/cartelera/"
+  },
+  {
+   "nombre": "Martes",
+   "promocion": "CMLL",
+   "fecha": "2026-12-08",
+   "lugar": "Arena Coliseo de Occidente",
    "ciudad": "",
    "precio": "",
    "campeonatos": [],
    "fuente": "https://cmll.com/cartelera/",
-   "img": "img/luchas/o-cmll-clasico.jpg",
+   "img": "img/luchas/o-cmll-martes.jpg",
+   "credito": "Imagen: CMLL · cmll.com (sitio oficial)",
+   "credito_url": "https://cmll.com/cartelera/"
+  },
+  {
+   "nombre": "Martes",
+   "promocion": "CMLL",
+   "fecha": "2026-12-08",
+   "lugar": "Arena México",
+   "ciudad": "",
+   "precio": "",
+   "campeonatos": [],
+   "fuente": "https://cmll.com/cartelera/",
+   "img": "img/luchas/o-cmll-martes.jpg",
    "credito": "Imagen: CMLL · cmll.com (sitio oficial)",
    "credito_url": "https://cmll.com/cartelera/"
   },
@@ -425,24 +451,6 @@
    "credito_url": "https://www.allelitewrestling.com/aew-events?lang=es"
   },
   {
-   "nombre": "Worlds End",
-   "promocion": "All Elite Wrestling",
-   "fecha": "2026-12-19",
-   "lugar": "Target Center",
-   "ciudad": "Minneapolis, Minnesota",
-   "precio": "",
-   "campeonatos": [
-    "AEW Continental Championship",
-    "AEW World Championship",
-    "AEW Women's World Tag Team Championship",
-    "AEW World Tag Team Championship"
-   ],
-   "fuente": "https://en.wikipedia.org/wiki/Worlds_End_(2026)",
-   "img": "img/luchas/o-all-elite-wrestling-worlds-end.jpg",
-   "credito": "Imagen: All Elite Wrestling · en.wikipedia.org (sitio oficial)",
-   "credito_url": "https://en.wikipedia.org/wiki/Worlds_End_(2026)"
-  },
-  {
    "nombre": "AEW: Worlds End",
    "promocion": "AEW",
    "fecha": "2026-12-19",
@@ -469,6 +477,16 @@
    "credito_url": "https://www.allelitewrestling.com/aew-events?lang=es"
   },
   {
+   "nombre": "NOAH GHC Junior League 2026",
+   "promocion": "NOAH",
+   "fecha": "2026-12-25",
+   "lugar": "",
+   "ciudad": "",
+   "precio": "",
+   "campeonatos": [],
+   "fuente": "https://dx-sp.gsj.bz/dxnews.Index/detail/?news_id=20261202003"
+  },
+  {
    "nombre": "AEW Dynamite: New Year's Smash",
    "promocion": "AEW",
    "fecha": "2027-01-01",
@@ -476,10 +494,20 @@
    "ciudad": "Atlanta, GA",
    "precio": "",
    "campeonatos": [],
-   "fuente": "https://www.allelitewrestling.com/events",
+   "fuente": "https://www.allelitewrestling.com/aew-events",
    "img": "img/luchas/o-aew-aew-dynamite-new-year-s-smash.jpg",
    "credito": "Imagen: AEW · allelitewrestling.com (sitio oficial)",
    "credito_url": "https://www.allelitewrestling.com/aew-events?lang=es"
+  },
+  {
+   "nombre": "DRAGONGATE 2027",
+   "promocion": "DRAGONGATE",
+   "fecha": "2027-01-01",
+   "lugar": "",
+   "ciudad": "",
+   "precio": "",
+   "campeonatos": [],
+   "fuente": "https://dx-sp.gsj.bz/dxnews.Index/detail/?news_id=20261202003"
   },
   {
    "nombre": "New Year Party!",
@@ -502,26 +530,34 @@
    "ciudad": "Atlanta, GA",
    "precio": "",
    "campeonatos": [],
-   "fuente": "https://www.allelitewrestling.com/events",
+   "fuente": "https://www.allelitewrestling.com/aew-events",
    "img": "img/luchas/o-aew-aew-collision-new-year-s-smash.jpg",
    "credito": "Imagen: AEW · allelitewrestling.com (sitio oficial)",
    "credito_url": "https://www.allelitewrestling.com/aew-events?lang=es"
   },
   {
-   "nombre": "Wrestle Kingdom 21",
-   "promocion": "NJPW",
+   "nombre": "WRESTLE KINGDOM 21 in TOKYO DOME",
+   "promocion": "New Japan Pro-Wrestl",
    "fecha": "2027-01-04",
-   "lugar": "Tokyo Dome",
+   "lugar": "TOKYO DOME",
    "ciudad": "Tokyo",
    "precio": "",
-   "campeonatos": [
-    "IWGP Junior Heavyweight Championship",
-    "CMLL World Heavyweight Championship",
-    "IWGP Global Heavyweight Championship",
-    "IWGP Heavyweight Championship"
-   ],
-   "fuente": "https://en.wikipedia.org/wiki/Wrestle_Kingdom_21",
-   "img": "img/luchas/o-njpw-wrestle-kingdom-21.jpg",
+   "campeonatos": [],
+   "fuente": "https://wrestlekingdom.njpw.co.jp/en/",
+   "img": "img/luchas/o-new-japan-pro-wrestl-wrestle-kingdom-21-in-tokyo-d.jpg",
+   "credito": "Imagen: New Japan Pro-Wrestl · wrestlekingdom.njpw.co.jp (sitio oficial)",
+   "credito_url": "https://wrestlekingdom.njpw.co.jp/en/"
+  },
+  {
+   "nombre": "WRESTLE KINGDOM 21 in TOKYO DOME",
+   "promocion": "NJPW",
+   "fecha": "2027-01-04",
+   "lugar": "TOKYO DOME",
+   "ciudad": "Tokyo",
+   "precio": "",
+   "campeonatos": [],
+   "fuente": "https://wrestlekingdom.njpw.co.jp/en/",
+   "img": "img/luchas/o-njpw-wrestle-kingdom-21-in-tokyo-dome.jpg",
    "credito": "Imagen: NJPW · wrestlekingdom.njpw.co.jp (sitio oficial)",
    "credito_url": "https://wrestlekingdom.njpw.co.jp/en/"
   },
