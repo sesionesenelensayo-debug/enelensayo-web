@@ -1,5 +1,19 @@
 [
   {
+    "opinion": false,
+    "tipo": "reportaje",
+    "titulo": "Rafael Orellana denuncia clonación de voces de compañeros en doblaje",
+    "artista": "elsalvador.com",
+    "intro": "El actor y doblador salvadoreño Rafael Orellana reveló que se han clonado las voces de sus compañeros en la industria del doblaje…",
+    "telegraph_url": "https://telegra.ph/Rafael-Orellana-denuncia-clonación-de-voces-de-compañeros-en-doblaje-12-08",
+    "url": "https://enelensayomedia.com/notas/rafael-orellana-denuncia-clonacion-de-voces-de-companeros-en-doblaje-1207.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/rafael-orellana-denuncia-clonacion-de-voces-de-companeros-en-doblaje-1207.jpg",
+    "fecha": "2026-12-07T19:27:33.219021",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reportaje"
+  },
+  {
     "opinion": true,
     "tipo": "reportaje",
     "titulo": "Stan: 'The Batman 2' es mi trabajo más difícil, pero el DCU sigue en el fracaso",
@@ -5812,19 +5826,5 @@
     "fecha_original": "2026-11-24T18:13:44.353761",
     "ultima_actualizacion": "2026-11-26T17:13:32.702862",
     "actualizada": true
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Exatlón México 2026: ¿Quién gana la Supervivencia hoy 25 de noviembre? Azules o Rojos",
-    "artista": "Exatlón México 2026",
-    "intro": "En El Ensayo Media | Hoy 25 de noviembre de 2026, Exatlón México 2026 enfrenta la decisión crucial de la Supervivencia entre los equipos Azules y Rojos.",
-    "telegraph_url": "https://telegra.ph/Exatlón-México-2026-Quién-gana-la-Supervivencia-hoy-25-de-noviembre-Azules-o-Rojos-11-25",
-    "url": "https://enelensayomedia.com/notas/exatlon-mexico-2026-quien-gana-la-supervivencia-hoy-25-de-noviembre-az-1125.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/exatlon-mexico-2026-quien-gana-la-supervivencia-hoy-25-de-noviembre-az-1125.jpg",
-    "fecha": "2026-11-25T11:27:37.491006",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Reality"
   }
 ]
