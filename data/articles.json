@@ -1,6 +1,22 @@
 [
   {
     "opinion": false,
+    "tipo": "reportaje",
+    "titulo": "TABULA RASA: de la tragedia a la esperanza en su rock alternativo",
+    "artista": "TABULA RASA",
+    "intro": "TABULA RASA es una banda polaco-chilena de rock formada en Varsovia, Polonia, a finales de 2023.",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/tabula-rasa-de-la-tragedia-a-la-esperanza-en-su-rock-alternativo-1208.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/tabula-rasa-de-la-tragedia-a-la-esperanza-en-su-rock-alternativo-1208.jpg",
+    "fecha": "2026-12-08T06:32:10.148840",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Música",
+    "escena_local": true,
+    "portada_parcial": true
+  },
+  {
+    "opinion": false,
     "tipo": "noticia",
     "titulo": "Alejandra Gaxiola sale",
     "artista": "La Mansión VIP 2",
@@ -5812,19 +5828,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Música"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Jorge Medina, exvocalista de La Arrolladora, se vuelve viral cantando en Osaka",
-    "artista": "Jorge Medina",
-    "intro": "Jorge Medina, exvocalista de La Arrolladora Banda El Limón, se volvió viral al grabar un video en una calle de Osaka, Japón, donde interpretó 'Mi segunda vida' con una guitarra prestada.",
-    "telegraph_url": "https://telegra.ph/Jorge-Medina-exvocalista-de-La-Arrolladora-se-vuelve-viral-cantando-en-Osaka-11-25",
-    "url": "https://enelensayomedia.com/notas/jorge-medina-exvocalista-de-la-arrolladora-se-vuelve-viral-cantando-en-1125.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/jorge-medina-exvocalista-de-la-arrolladora-se-vuelve-viral-cantando-en-1125.jpg",
-    "fecha": "2026-11-25T12:10:53.608409",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Chisme"
   }
 ]
