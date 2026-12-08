@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "José Mota reflexiona sobre el doblaje en Estados Unidos",
+    "artista": "José Mota",
+    "intro": "El humorista y actor José Mota ha compartido su perspectiva sobre las diferencias metodológicas entre la industria audiovisual de Estados Unidos y España en el proceso de doblaje y animación.",
+    "telegraph_url": "https://telegra.ph/José-Mota-reflexiona-sobre-el-doblaje-en-Estados-Unidos-12-08",
+    "url": "https://enelensayomedia.com/notas/jose-mota-reflexiona-sobre-el-doblaje-en-estados-unidos-1208.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/jose-mota-reflexiona-sobre-el-doblaje-en-estados-unidos-1208.jpg",
+    "fecha": "2026-12-08T10:07:39.471137",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reportaje"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Chris Lahera incursiona en el regional mexicano con el estreno de 'Sustituto'",
     "artista": "Chris Lahera",
     "intro": "El cantante cubano Chris Lahera dio un giro a su propuesta musical con la presentación de \"Sustituto\", su primer tema dentro del género regional mexicano.",
@@ -5814,19 +5828,5 @@
     "fecha_original": "2026-11-25T15:05:50.048669",
     "ultima_actualizacion": "2026-11-26T21:04:34.913203",
     "actualizada": true
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Yann Lobo, hijo de exvocal de Flans, es fan del Tío Pepe y debuta en La Granja VIP",
-    "artista": "Yann Lobo",
-    "intro": "Yann Lobo, participante de La Granja VIP en TV Azteca, es hijo de Ilse María Olivo, exvocal de Flans.",
-    "telegraph_url": "https://telegra.ph/Yann-Lobo-hijo-de-exvocal-de-Flans-es-fan-del-Tío-Pepe-y-debuta-en-La-Granja-VIP-11-25",
-    "url": "https://enelensayomedia.com/notas/yann-lobo-hijo-de-exvocal-de-flans-es-fan-del-tio-pepe-y-debuta-en-la-1125.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/yann-lobo-hijo-de-exvocal-de-flans-es-fan-del-tio-pepe-y-debuta-en-la-1125.jpg",
-    "fecha": "2026-11-25T14:48:58.703312",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Reality"
   }
 ]
