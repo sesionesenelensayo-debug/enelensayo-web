@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Caifanes abre sus conciertos 360 con 22 mil fans en el Palacio de los Deportes",
+    "artista": "Caifanes",
+    "intro": "Caifanes dio el primer concierto de su gira 360 en el Palacio de los Deportes de la Ciudad de México el viernes 4 de diciembre, asistiendo cerca de 22 mil personas.",
+    "telegraph_url": "https://telegra.ph/Caifanes-abre-sus-conciertos-360-con-22-mil-fans-en-el-Palacio-de-los-Deportes-12-08",
+    "url": "https://enelensayomedia.com/notas/caifanes-abre-sus-conciertos-360-con-22-mil-fans-en-el-palacio-de-los-1208.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/caifanes-abre-sus-conciertos-360-con-22-mil-fans-en-el-palacio-de-los-1208.jpg",
+    "fecha": "2026-12-08T10:16:59.748992",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reportaje"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "José Mota reflexiona sobre el doblaje en Estados Unidos",
     "artista": "José Mota",
     "intro": "El humorista y actor José Mota ha compartido su perspectiva sobre las diferencias metodológicas entre la industria audiovisual de Estados Unidos y España en el proceso de doblaje y animación.",
@@ -5811,22 +5825,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "In memoriam"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Christian Nodal anuncia retiro temporal de sus giras en México",
-    "artista": "Christian Nodal",
-    "intro": "Christian Nodal anunció el viernes 22 y el sábado 23 de noviembre de 2026 una pausa en sus presentaciones en México, hasta nuevo aviso.",
-    "telegraph_url": "https://telegra.ph/Christian-Nodal-anuncia-retiro-temporal-de-sus-giras-en-México-11-25",
-    "url": "https://enelensayomedia.com/notas/christian-nodal-anuncia-retiro-temporal-de-sus-giras-en-mexico-1125.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/christian-nodal-anuncia-retiro-temporal-de-sus-giras-en-mexico-1125.jpg",
-    "fecha": "2026-11-25T15:05:50.048669",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Cultura",
-    "fecha_original": "2026-11-25T15:05:50.048669",
-    "ultima_actualizacion": "2026-11-26T21:04:34.913203",
-    "actualizada": true
   }
 ]
