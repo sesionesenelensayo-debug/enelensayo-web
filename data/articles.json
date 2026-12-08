@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Joy Huerta se presenta como solista en el Auditorio Nacional de México",
+    "artista": "Joy Huerta",
+    "intro": "Joy Huerta concretó su primer concierto como solista en el Auditorio Nacional de la Ciudad de México la noche del 6 de diciembre de 2026.",
+    "telegraph_url": "https://telegra.ph/Joy-Huerta-se-presenta-como-solista-en-el-Auditorio-Nacional-de-México-12-08",
+    "url": "https://enelensayomedia.com/notas/joy-huerta-se-presenta-como-solista-en-el-auditorio-nacional-de-mexico-1208.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/joy-huerta-se-presenta-como-solista-en-el-auditorio-nacional-de-mexico-1208.jpg",
+    "fecha": "2026-12-08T08:40:58.068768",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reportaje"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Los Niños de Ojos Negros: una leyenda urbana con raíces en múltiples culturas",
     "artista": "los Niños de Ojos Negros",
     "intro": "Un fenómeno de miedo colectivo que combina testimonios no verificados y tradiciones ancestrales.",
@@ -5813,20 +5827,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Luchas"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Timberlake y Fallon cantan 'Cha Cha Slide' en adelanto de Acción de Gracias de NBC",
-    "artista": "Justin Timberlake, Jimmy Fallon",
-    "intro": "Un avance del episodio de Acción de Gracias de The Tonight Show Starring Jimmy Fallon, publicado por Billboard el 25 de noviembre de 2026…",
-    "telegraph_url": "https://telegra.ph/Timberlake-y-Fallon-cantan-Cha-Cha-Slide-en-adelanto-de-Acción-de-Gracias-de-NBC-11-25",
-    "url": "https://enelensayomedia.com/notas/timberlake-y-fallon-cantan-cha-cha-slide-en-adelanto-de-accion-de-grac-1125.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/timberlake-y-fallon-cantan-cha-cha-slide-en-adelanto-de-accion-de-grac-1125.jpg",
-    "fecha": "2026-11-25T13:07:30.178941",
-    "author": "Oliver Ken",
-    "views": 0,
-    "nota_dia": true,
-    "categoria": "Internacional"
   }
 ]
