@@ -1,5 +1,19 @@
 [
   {
+    "opinion": true,
+    "tipo": "reportaje",
+    "titulo": "Stan: 'The Batman 2' es mi trabajo más difícil, pero el DCU sigue en el fracaso",
+    "artista": "The Batman 2",
+    "intro": "Sebastian Stan, conocido por su labor en nueve películas de Marvel, declara que 'The Batman: Parte II' representa el trabajo más exigente de su carrera.",
+    "telegraph_url": "https://telegra.ph/Stan-The-Batman-2-es-mi-trabajo-más-difícil-pero-el-DCU-sigue-en-el-fracaso-12-08",
+    "url": "https://enelensayomedia.com/notas/stan-the-batman-2-es-mi-trabajo-mas-dificil-pero-el-dcu-sigue-en-el-fr-1207.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/stan-the-batman-2-es-mi-trabajo-mas-dificil-pero-el-dcu-sigue-en-el-fr-1207.jpg",
+    "fecha": "2026-12-07T18:49:19.285418",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Marvel y DCU"
+  },
+  {
     "opinion": false,
     "tipo": "reportaje",
     "titulo": "Kim Kardashian y Neymar se cruzan en el Gran Premio de Abu Dabi 2026",
@@ -5812,22 +5826,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Reality"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Prime Video confirma cuarta temporada de 'El Señor de los Anillos: Los Anillos de Poder'",
-    "artista": "El Señor de los Anillos: Los Anillos de Poder",
-    "intro": "Prime Video confirmó oficialmente la cuarta temporada de 'El Señor de los Anillos: Los Anillos de Poder' el 24 de noviembre de 2026…",
-    "telegraph_url": "https://telegra.ph/Prime-Video-confirma-cuarta-temporada-de-El-Señor-de-los-Anillos-Los-Anillos-de-Poder-11-25",
-    "url": "https://enelensayomedia.com/notas/prime-video-confirma-cuarta-temporada-de-el-senor-de-los-anillos-los-a-1125.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/prime-video-confirma-cuarta-temporada-de-el-senor-de-los-anillos-los-a-1125.jpg",
-    "fecha": "2026-11-25T11:24:09.879870",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Televisión",
-    "fecha_original": "2026-11-25T11:24:09.879870",
-    "ultima_actualizacion": "2026-11-28T11:37:37.313504",
-    "actualizada": true
   }
 ]
