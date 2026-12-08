@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07 16:02",
+ "actualizado": "2026-12-07 18:30",
  "eventos": [],
  "api": false,
  "ticketmaster": {
@@ -109,16 +109,28 @@
  ],
  "noticias": [
   {
-   "titulo": "Luis Miguel en CDMX: ¿Cuándo inicia la preventa de boletos para el Tour 2027?",
-   "fuente": "El Grafico",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeEE3MkdzMGNKRmF1Vnl0UXowZVhTMDd1TUdRZE84OVlCc08wLTFKb2J3VllpR2J3MEhXT1JUQ1I4ME5KZGxSM0l0Z2ZMQzZQekl4UWR3OHJEaXBEdkk4UGVCcl9ORFp1U0JRUl9uMUxiU3Y4Q2tUd3RNYldVZnBXZ0ZqQU8ycU4tMU43V2huZzlCeWFYV0JBMm9VbUt6NW8yWnJWaEljUEdxa1hIUmswa3ZKZ1dLT2g1S2VwV25YZ195QQ?oc=5",
-   "fecha": "2026-12-07 21:51"
+   "titulo": "Cuánto costarían los boletos de Luis Miguel en México para 2027: precios estimados por ciudad y zona",
+   "fuente": "Infobae",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQVS1kS1R3d3ZZWXZuaU5lWVZrd244TzVVQnAxVkNxd0dpRFNsbC1LQ19LOHdEVlQ2UkNhbEZVaEo2TUpWTEhqaHJ1OE9IM3FRR0ZaWlh5NmlHLUJNSkRscUZPemVvM0hsN3FWVDBtWTQwb2gyOWFMckROcmFXZXBIY0JKN0NvZmJGVEZKdThHUnJrNno3Qk1FWGlTX2QtSVVTYkVNenl3bWZya0hPOGRkalZuY1pEbldXMS01bnJPZWFQOVpGNGU5NzB5YTVuT3k4N2hydGxJcW1hZ9IB9AFBVV95cUxPQjNFQ2RBNS1CV3Z0dGRpVEVrYmVfMVZsbGNKWTJpUkpnR3VuSXVWVzhkQXZQV0ZhTXBsWjZKcFp5d1V1TjM2OXUxRmFDRVprWVVGSUFvMjVFYWYtZEV4M2xIdFJQUEZYcTFmbTdjb09abGpleHJmZXczV0pNczFDVC1FcTU3N1p1cFpwWXhjQlQzTE8xaTZRZml0dzloaU5sbDVBTUxQbW5DMVZMWGViQnRRWTBkZDVYZm5sdTVfNjhFenREOHhMdXVBeHZVMTNDQ2FqWXBYNmllTl9pdWc1U1Zmajc3c3ZRZU5xbGZ5ckdzdGVD?oc=5",
+   "fecha": "2026-12-07 23:59"
   },
   {
-   "titulo": "Hello Seahorse! anuncia gira 2027: fechas, ciudades y boletos en México",
-   "fuente": "La Crónica de Hoy",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRGxRWHEyQTNqQzd1MG42VTZEa0xKMTdLUGZZc2VCNndFQkhlU1NSMlc1SjNGUzUzUkxKczd3anFDYnRRZjBoMzVhaUFmSXhKVGZsdXVzcGdyOVpTRVhCSzVmV0M4Szk5cVVkR0FybV96QkZ6ZUhna25CRG9FUE5xMVRubWdvb1pUUlZKY3RrNWM3Qms5N2tvZ2xSRVhjZnlFTEx5VVV5ZlVwUnlURGEzMC1HaFpnZWZq?oc=5",
-   "fecha": "2026-12-07 20:34"
+   "titulo": "Luis Miguel Tour 2027: estas son las 36 fechas, ciudades y preventa de boletos en México",
+   "fuente": "Diario del Istmo",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQak93a3RuSTJ6c0NDclU5b0RmSTdrcnhRYmhoTGtHRDVFNkhFQU5Ua3FZbVQtVVVpYVFGaUtMM2xzU2U2Ym1XQzM5VGJMNlZodXpENndleEZSd1paMksxbnY5Z1BxMW5XLXpnMUZsZmhlQnV2SXVTd1VUa1VjMjFOVHd0Tjlkb2t6RnNuVl90UXVGVUxrMV9oVkhsUExMQmZWRUdGWVM5XzJwcGVUSDNTMGh5TGtsZWlvZDBRVFJtUWRKbUgyOTVfcHdiZUFqOFp3bng0TmctTk1HVHpubk5iaG1B?oc=5",
+   "fecha": "2026-12-07 22:32"
+  },
+  {
+   "titulo": "‘Ahora te puedes marchar’... por los boletos: Fecha de preventa para los conciertos de Luis Miguel",
+   "fuente": "El Financiero",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPS2tXcTdOMEtaaUVDRElJd0pscFlvWWprSFlLVUU0eTVfbk8tanZYSFV0X2FJdGZTRVkzRW1nZ1RhSmZKalNZWExMTmd6UThPVFVMaDIzRWVwcU83ZFg4ckNlME9nVnVYUnVUX1FpSGIzbjRKQnNzVWFJUHdWUXJSSGtLblVFTTEtZDFaQktaTF9HVGJFVzJjeTlXdTBsUGhZUTl6V294bkM1anZfeUJydHFFRWJCOV90eWFhMWJqa052ZmhXZTQ2MDRvQzJWVldBNUNfVWVGZDRCWmRsaks0MldiMjV4ZjdLcVRv?oc=5",
+   "fecha": "2026-12-07 20:40"
+  },
+  {
+   "titulo": "¡Luis Miguel anuncia GIRA mundial 2027! Lista COMPLETA de fechas y ciudades donde El Sol dará conciertos",
+   "fuente": "MILENIO",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbzhvOFNvS29nRFlYdDJpSjQ3UzQ4a2Zxa21aOW9BSDBoWjhHUkFUMEJ6aDdyR0NHc3RFNFhvSm9sNVZCYml6OXFxbnh5RkFpYXR5c0JVenhnSGJiYVVaWXJBMmpxRjZMVU05R1lyckxySDlGTVBGZnJCMXF6Tk1GQWg2cmJ5SlFnQWxteDBtUUZncEt6NzhrS1BhSklwaEVNVGVySHVRZ9IBpwFBVV95cUxPZmFTT3l5cGdTSWRvTkQ0bnFHS1dPLVl0dGpsanowUGxTT21QS25KZlZkUWplbDdfNUx4X2hrVXVUdjB6ZVZ0V1dHSC1nZDhIN0hhbWJXMjI0UEM2eXFyV3dNZ2stS2dnWUVtOU5UcVpsOUtqZmgxSEJiVVl3a2tlUTB5RmFTNzNpcHkyN0ZSeWNjclBNU05sTFlsVC02enVhQUNnNFZJYw?oc=5",
+   "fecha": "2026-12-07 19:36"
   },
   {
    "titulo": "Precio de los Boletos para Ver a los Backstreet Boys en México 2027: Mapa de Costos por Zona",
@@ -139,34 +151,16 @@
    "fecha": "2026-12-04 18:47"
   },
   {
-   "titulo": "Boletos Joji en el Palacio de los Deportes 2027: preventa y código fans",
-   "fuente": "Fábrica de Periodismo",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeXFKbW03UFdIUzdSTmExRDBiQmdOQXJTQTdPcDJLelRrLTkyMi15cTQ5UGdJZmkxVVdlM2ltbnZxUVpkOFhiY1dLN0NiOEhiSEdOMWFyc1R6T0N0a2NOc2dpamRDT09kQTl5RVpsVHFETGdQck84YU9MSzJ4QmxQRkZpdWUwczlBSHkxbFppVjZJdkV5RnNudE1BMEJzVzk5T1ozeEFWdl9XcXdVOHctRUVR?oc=5",
-   "fecha": "2026-12-04 16:04"
-  },
-  {
    "titulo": "Boletos para Paulo Londra en México 2027: Precios y cómo comprar los tickets para el show",
    "fuente": "Sporting News",
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOX1Z0X1p4SlIwUC1GVHdRZ2tqX2c4V0xhTGZXM0gzMGNvcW9ubm9qcno5SFBiQjlqUTJhZXV1Y0M0VVVIRzktLXA2d2cyU0U0WDFaT1FuZFQ1cjRUbjFWY0VuZ2RtMW9rbW1vMlZpeW1pb05qOUJjSjZPb1hDR1hIWWpqWE1IWWNCS0FZSzEteHVrOHl5OHI5LUtteXotSjE3dW0tQnVrdVQyV1VKdHpWcF9XRWRseEw3QXVsaFMxSHE?oc=5",
    "fecha": "2026-12-04 11:40"
   },
   {
-   "titulo": "¡La Jefa! Cazzu vuelve al Auditorio Nacional para cerrar su gira",
-   "fuente": "Dónde Ir",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZEJydjhVTFJPSlRKSFdlUjRxUVhRaEZ5YlRJb0o1WFBFaC1vaE44elpkbXFvZjY2VDBHTlJuRTEtT2M4R09QeTZ3VGdudG1hSGRDVTJTa3VDZXhfdEJpWWpKMW9OMk1vYkVjb2VHVElKa2UzWFNtUWJGZVJBWUNEQ21YNUswOU1feUlEbDJCa2tiNTdlU2t0VnpfRFZPaTg?oc=5",
-   "fecha": "2026-12-03 20:51"
-  },
-  {
    "titulo": "Joji en CDMX 2027: fecha confirmada y venta de boletos para \"Solaris World Tour\"",
    "fuente": "Ambito",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZXNXNDJoZ1JEeHdMeGVhV203SFpjbzFMeGV1NGJQXzBabDJNSnVOd25NSllaZ2s2TXphY3pZN1UzdWRwZXZfMGROT3lOUDZ1NnBfSHRCYm9BUGNJVDFvcHFObDlFM3RCMk9CZGtCTG9OQi1vbzhLcXI5Q1RReHFiYXVaLXVZNnJKMlB1VG5yaHNRRFdhN2FEYzBJZThESmF3ejJzNTEyakhrTGgzSnlBWFhGTdIBuAFBVV95cUxQczJGZGwydFRINEhxTm10VG1JLXliTE1NVmxwV3pvTFUzbm9tanMwOVVJY0ZzT2NmeFF5VDE2VW5rQm1UeVJOTUZ5SHVlX3JRZUgySDdQZXNJcXhISkJSWkhadE1yQlFIV2pDQ25sVW9nd3lJSmZnRFhWV0FXZUFJMWlkWXFQSjlXb3hCODAycmJlTGYwVUszOVlkejRXZE1BazhUdHhVNTVyRHBuVWlqZ2FKRHZVZ3lU?oc=5",
    "fecha": "2026-12-03 18:50"
-  },
-  {
-   "titulo": "Calendario de Conciertos y Festivales México - Monterrey 360",
-   "fuente": "MTY360",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1kQ1AtQmRwd2x3N1ZkYnZvdXNNUFE2OXdZdXgyX2t3T0xnZEFRdkdOQUp5VlB5amxrb25TbzZrZFN3UVg0Qks4MkhUM0dGSExlWl92dV9zT0h1eHpFaDlESTRUUVFGV0hlSjNR?oc=5",
-   "fecha": "2026-12-03 17:26"
   },
   {
    "titulo": "Ticketmaster México publica fechas de Backstreet Boys 2027, preventa Banamex y cuándo comprar boletos antes de Navidad",
@@ -179,6 +173,12 @@
    "fuente": "LifeBoxset",
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNeWIwZ2stWjdTNHd0Sktob0NsNE5ENDZvRmVpUGhzeWx1ekRlc3NVRWVSRkYyMXV3ZmEydFNrazFIUFRRS1ZDNkhTSDN6UTVSTlRZVzFDQi1iRGdudTVwOWw3YUtObGZkeGRNSmhvZ2VKaWV5a2pNNzRkeXE1TnI5cVFkZ25LRnl6U2F5cEc3Wi0?oc=5",
    "fecha": "2026-12-03 16:54"
+  },
+  {
+   "titulo": "Joji anuncia concierto en el Palacio de los Deportes: fecha y cuándo será la preventa de boletos",
+   "fuente": "MILENIO",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQY092SmNOd1Z4VmRDMjVTMUVjWWNRQWlNUXpXU3NQMlk0blJaa3lvTThOeG1SX0lkOWJ6Ri1NLXBHMGxpclpPbmZqQmR2b0ZmczZrekItdUR0aXoxM01UeWhpcFFjX1ZSc21NU2FZYWdhSzRlU3JsT0NZajZ2OURnTnI2NE9kYUl3ZFl2ZERVY0lqc3JrUzFRLXcxeWdra1duNzc0MWtuc3pjWDjSAasBQVVfeXFMUEY3X2t4SVNvNUpSSm5BVzgwMDB0eGc3TXNXU2x1Z0Rmdi1tbENmMWZKaVpNRVRNZV9iNXZxTFNqcUpSXzRPaEFvMzZ4eTBWMktKUVBudWJhUWV6UnAxekJxQWJ6TWJNQk8tY21rT3RoNUU2VGczR3R2ckxCWUVwXzBFaG5GamRyb21ScWlRcnJzeFFlYWNPQ2dJeUYzZUpGMXZ5cTdheDhCR1pJ?oc=5",
+   "fecha": "2026-12-03 15:12"
   },
   {
    "titulo": "Jueves 2x1 Ticketmaster: Estos son los conciertos válidos en la promoción de HOY 3 de diciembre",
