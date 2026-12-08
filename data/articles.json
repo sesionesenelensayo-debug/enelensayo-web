@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "La Biblioteca de Alejandría: entre la leyenda del incendio y la verdad histórica",
+    "artista": "la Biblioteca de Alexandria Quemada y fantasmas de bibliotecas",
+    "intro": "Una crónica que desmonta mitos y reconstruye el declive lento de un símbolo del conocimiento.",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/la-biblioteca-de-alejandria-entre-la-leyenda-del-incendio-y-la-verdad-1207.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/la-biblioteca-de-alejandria-entre-la-leyenda-del-incendio-y-la-verdad-1207.jpg",
+    "fecha": "2026-12-07T20:19:35.029212",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Historias de terror"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Rafael Orellana denuncia clonación de voces de compañeros en doblaje",
     "artista": "elsalvador.com",
     "intro": "El actor y doblador salvadoreño Rafael Orellana reveló que se han clonado las voces de sus compañeros en la industria del doblaje…",
@@ -5809,22 +5823,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Chisme"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "VCT 2027 refuerza integridad competitiva con nuevas reglas y supervisión rigurosa",
-    "artista": "VCT 2027 integridad competitiva",
-    "intro": "Riot Games y el INE implementan medidas estrictas para garantizar la transparencia en torneos y elecciones de 2027.",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/vct-2027-refuerza-integridad-competitiva-con-nuevas-reglas-y-supervisi-1124.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/vct-2027-refuerza-integridad-competitiva-con-nuevas-reglas-y-supervisi-1124.jpg",
-    "fecha": "2026-11-25T11:29:35.663327",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Esports",
-    "fecha_original": "2026-11-24T18:13:44.353761",
-    "ultima_actualizacion": "2026-11-26T17:13:32.702862",
-    "actualizada": true
   }
 ]
