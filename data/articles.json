@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Wolves corona a campeón mundial de Call of Duty: Mobile 2026 en México",
+    "artista": "Mundial de Call of Duty: Mobile 2026",
+    "intro": "El evento en la Ciudad de México definió a los 16 equipos con mayor puntuación en el sistema WCPS.",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/wolves-corona-a-campeon-mundial-de-call-of-duty-mobile-2026-en-mexico-1208.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/wolves-corona-a-campeon-mundial-de-call-of-duty-mobile-2026-en-mexico-1208.jpg",
+    "fecha": "2026-12-08T11:10:57.413631",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Esports"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "John Lennon: la historia tras la muerte que marcó la cultura",
     "artista": "John Lennon",
     "intro": "John Lennon, fundador de The Beatles y activista británico, falleció asesinado el 8 de diciembre de 1980 en Nueva York.",
@@ -5808,19 +5822,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Chisme internacional"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Nuevas dinámicas y reencuentros en La Mansión VIP 2",
-    "artista": "La Mansión VIP 2",
-    "intro": "La Mansión VIP 2 registra movimientos clave en sus posiciones y dinámicas recientes.",
-    "telegraph_url": "https://telegra.ph/Nuevas-dinámicas-y-reencuentros-en-La-Mansión-VIP-2-11-25",
-    "url": "https://enelensayomedia.com/notas/nuevas-dinamicas-y-reencuentros-en-la-mansion-vip-2-1125.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/nuevas-dinamicas-y-reencuentros-en-la-mansion-vip-2-1125.jpg",
-    "fecha": "2026-11-25T16:29:38.493143",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Reality"
   }
 ]
