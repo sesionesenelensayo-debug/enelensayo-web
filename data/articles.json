@@ -2,6 +2,37 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Mariah Carey cantará el himno nacional en el Super Bowl LXI",
+    "artista": "Mariah Carey",
+    "intro": "La NFL y Roc Nation anunciaron la participación de la cantante junto a otros artistas confirmados para la edición que se celebrará en California.",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/mariah-carey-cantara-el-himno-nacional-en-el-super-bowl-lxi-1208.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/mariah-carey-cantara-el-himno-nacional-en-el-super-bowl-lxi-1208.jpg",
+    "fecha": "2026-12-08T12:01:52.967260",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Chisme internacional",
+    "fecha_original": "2026-12-08T09:26:46.469034",
+    "ultima_actualizacion": "2026-12-08T12:01:52.967260",
+    "actualizada": true
+  },
+  {
+    "opinion": false,
+    "tipo": "noticia",
+    "titulo": "Hello Seahorse! celebra 20 años con gira 'Del Mar a la Montaña' en 2027",
+    "artista": "Hello Seahorse!",
+    "intro": "La banda mexicana anunció su gira 2027 con ocho ciudades, preventa Banamex el 9 de diciembre y venta general el 10.",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/hello-seahorse-celebra-20-anos-con-gira-del-mar-a-la-montana-en-2027-1208.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/hello-seahorse-celebra-20-anos-con-gira-del-mar-a-la-montana-en-2027-1208.jpg",
+    "fecha": "2026-12-08T12:00:04.095033",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Conciertos"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Wolves corona a campeón mundial de Call of Duty: Mobile 2026 en México",
     "artista": "Mundial de Call of Duty: Mobile 2026",
     "intro": "El evento en la Ciudad de México definió a los 16 equipos con mayor puntuación en el sistema WCPS.",
@@ -110,20 +141,6 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Escena local"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Mariah Carey cantará el himno nacional en el Super Bowl LXI",
-    "artista": "Mariah Carey",
-    "intro": "La NFL y Roc Nation anunciaron la participación de la cantante junto a otros artistas confirmados para la edición que se celebrará en California.",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/mariah-carey-cantara-el-himno-nacional-en-el-super-bowl-lxi-1208.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/mariah-carey-cantara-el-himno-nacional-en-el-super-bowl-lxi-1208.jpg",
-    "fecha": "2026-12-08T09:26:46.469034",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Chisme internacional"
   },
   {
     "opinion": false,
@@ -5808,19 +5825,5 @@
     "fecha_original": "2026-11-25T16:13:24.204882",
     "ultima_actualizacion": "2026-11-29T15:00:54.593261",
     "actualizada": true
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Karrueche Tran y Jason Kennedy triunfan con el programa digital 'The Pop Exchange'",
-    "artista": "Jason Kennedy y Karrueche Tran",
-    "intro": "Karrueche Tran consolida su faceta como conductora y productora en su nuevo proyecto digital, mientras su historial personal y profesional genera constante atención mediática.",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/karrueche-tran-y-jason-kennedy-triunfan-con-el-programa-digital-the-po-1125.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/karrueche-tran-y-jason-kennedy-triunfan-con-el-programa-digital-the-po-1125.jpg",
-    "fecha": "2026-11-25T17:38:41.878789",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Chisme internacional"
   }
 ]
