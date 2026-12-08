@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-08 13:41",
+ "actualizado": "2026-12-08 17:07",
  "general": [
   {
    "titulo": "Cinthia Cossio abandona temporalmente 'La Mansión VIP' por desmayo; Paola Suárez rompe puerta de baño",
@@ -89,9 +89,9 @@
     "visitas": 6
    },
    {
-    "titulo": "Peso Pluma, Bad Bunny y Fuerza Regida lideran Spotify México 2026",
-    "url": "https://enelensayomedia.com/notas/peso-pluma-bad-bunny-y-fuerza-regida-lideran-spotify-mexico-2026-1203.html",
-    "visitas": 6
+    "titulo": "Fuerza Regida genera polémica al usar el Himno Nacional en su álbum en vivo",
+    "url": "https://enelensayomedia.com/notas/fuerza-regida-genera-polemica-al-usar-el-himno-nacional-en-su-album-en-1205.html",
+    "visitas": 5
    }
   ],
   "misterio": [
@@ -108,6 +108,11 @@
     "visitas": 10
    },
    {
+    "titulo": "Lucía Suárez y Jessica Ángeles alertan sobre IA en el doblaje de Avatar",
+    "url": "https://enelensayomedia.com/notas/lucia-suarez-y-jessica-angeles-alertan-sobre-ia-en-el-doblaje-de-avata-1205.html",
+    "visitas": 5
+   },
+   {
     "titulo": "Papá Noel llega a WhatsApp con audios generados por IA",
     "url": "https://enelensayomedia.com/notas/papa-noel-llega-a-whatsapp-con-audios-generados-por-ia-1203.html",
     "visitas": 5
@@ -115,11 +120,6 @@
    {
     "titulo": "Detective Conan llega por primera vez a la televisión en México",
     "url": "https://enelensayomedia.com/notas/detective-conan-llega-por-primera-vez-a-la-television-en-mexico-1203.html",
-    "visitas": 5
-   },
-   {
-    "titulo": "Estreno del episodio 5 de 'The Chosen' temporada 6: horarios en Latinoamérica",
-    "url": "https://enelensayomedia.com/notas/estreno-del-episodio-5-de-the-chosen-temporada-6-horarios-en-latinoame-1201.html",
     "visitas": 5
    }
   ],
@@ -149,7 +149,7 @@
    {
     "titulo": "Joy Huerta se presenta como solista en el Auditorio Nacional de México",
     "url": "https://enelensayomedia.com/notas/joy-huerta-se-presenta-como-solista-en-el-auditorio-nacional-de-mexico-1208.html",
-    "visitas": 8
+    "visitas": 9
    },
    {
     "titulo": "El Cascanueces celebra 25 años en el Auditorio Nacional",
@@ -167,11 +167,38 @@
     "visitas": 5
    }
   ],
+  "marvel y dcu": [
+   {
+    "titulo": "Avengers: Secret Wars comienza su rodaje y mantiene fecha de estreno 17/12/2027",
+    "url": "https://enelensayomedia.com/notas/avengers-secret-wars-comienza-su-rodaje-y-mantiene-fecha-de-estreno-17-1208.html",
+    "visitas": 6
+   },
+   {
+    "titulo": "Stan: 'The Batman 2' es mi trabajo más difícil, pero el DCU sigue en el fracaso",
+    "url": "https://enelensayomedia.com/notas/stan-the-batman-2-es-mi-trabajo-mas-dificil-pero-el-dcu-sigue-en-el-fr-1207.html",
+    "visitas": 5
+   },
+   {
+    "titulo": "Los hermanos Russo garantizan final cerrado en 'Vengadores: Doomsday'",
+    "url": "https://enelensayomedia.com/notas/los-hermanos-russo-garantizan-final-cerrado-en-vengadores-doomsday-1203.html",
+    "visitas": 4
+   },
+   {
+    "titulo": "Grant Gustin abandona The Flash para un nuevo reto en 'Diplomatic Immunity'",
+    "url": "https://enelensayomedia.com/notas/grant-gustin-abandona-the-flash-para-un-nuevo-reto-en-diplomatic-immun-1203.html",
+    "visitas": 4
+   }
+  ],
   "televisión": [
    {
     "titulo": "Ufotable estrena imagen oficial de Sanemi Shinazugawa en cumpleaños",
     "url": "https://enelensayomedia.com/notas/ufotable-estrena-imagen-oficial-de-sanemi-shinazugawa-en-cumpleanos-1204.html",
     "visitas": 6
+   },
+   {
+    "titulo": "Only Murders in the Building estrena su sexta temporada",
+    "url": "https://enelensayomedia.com/notas/only-murders-in-the-building-estrena-su-sexta-temporada-1208.html",
+    "visitas": 3
    }
   ],
   "chisme": [
@@ -196,23 +223,6 @@
     "visitas": 4
    }
   ],
-  "marvel y dcu": [
-   {
-    "titulo": "Stan: 'The Batman 2' es mi trabajo más difícil, pero el DCU sigue en el fracaso",
-    "url": "https://enelensayomedia.com/notas/stan-the-batman-2-es-mi-trabajo-mas-dificil-pero-el-dcu-sigue-en-el-fr-1207.html",
-    "visitas": 5
-   },
-   {
-    "titulo": "Grant Gustin abandona The Flash para un nuevo reto en 'Diplomatic Immunity'",
-    "url": "https://enelensayomedia.com/notas/grant-gustin-abandona-the-flash-para-un-nuevo-reto-en-diplomatic-immun-1203.html",
-    "visitas": 4
-   },
-   {
-    "titulo": "Owen Wilson confirma su regreso como Mobius en ‘Avengers: Doomsday’",
-    "url": "https://enelensayomedia.com/notas/owen-wilson-confirma-su-regreso-como-mobius-en-avengers-doomsday-1203.html",
-    "visitas": 4
-   }
-  ],
   "agenda woke": [
    {
     "titulo": "Cleopatra en Netflix: la polémica por la serie y la reacción de Egipto",
@@ -225,11 +235,6 @@
     "titulo": "CMLL ofrece cartelera de cinco combates en la Arena Coliseo este jueves",
     "url": "https://enelensayomedia.com/notas/cmll-ofrece-cartelera-de-cinco-combates-en-la-arena-coliseo-este-jueve-1203.html",
     "visitas": 5
-   },
-   {
-    "titulo": "Cody Rhodes regresa",
-    "url": "https://enelensayomedia.com/notas/cody-rhodes-regresa-1206.html",
-    "visitas": 3
    }
   ],
   "cultura": [
@@ -246,9 +251,14 @@
   ],
   "streaming": [
    {
-    "titulo": "Juan Pablo Talavera denuncia presuntos abusos en clínica y genera alerta en redes",
-    "url": "https://enelensayomedia.com/notas/juan-pablo-talavera-denuncia-presuntos-abusos-en-clinica-y-genera-aler-1201.html",
-    "visitas": 5
+    "titulo": "LaCobraaa lidera crecimiento en Kick con +7,273 seguidores",
+    "url": "https://enelensayomedia.com/notas/lacobraaa-lidera-crecimiento-en-kick-con-7-273-seguidores-1208.html",
+    "visitas": 4
+   },
+   {
+    "titulo": "Lonche de Huevito retenido",
+    "url": "https://enelensayomedia.com/notas/lonche-de-huevito-retenido-1205.html",
+    "visitas": 4
    },
    {
     "titulo": "Marta Díaz gana Ídolo del Año y luce en Premios Ídolo 2026",
@@ -258,6 +268,18 @@
    {
     "titulo": "Ibai confirma que Abby peleará sí o sí en La Velada 7",
     "url": "https://enelensayomedia.com/notas/ibai-confirma-que-abby-peleara-si-o-si-en-la-velada-7-1208.html",
+    "visitas": 3
+   }
+  ],
+  "escena local": [
+   {
+    "titulo": "Mario Wellmann lanza 'Saltos del Laja', segundo adelanto de 'Ecos del Sur'",
+    "url": "https://enelensayomedia.com/notas/mario-wellmann-lanza-saltos-del-laja-segundo-adelanto-de-ecos-del-sur-1205.html",
+    "visitas": 4
+   },
+   {
+    "titulo": "Chris Lahera incursiona en el regional mexicano con el estreno de 'Sustituto'",
+    "url": "https://enelensayomedia.com/notas/chris-lahera-incursiona-en-el-regional-mexicano-con-el-estreno-de-sust-1208.html",
     "visitas": 3
    }
   ],
@@ -288,13 +310,6 @@
     "titulo": "Panzer Dragoon Zwei: Remake confirmado para 2027 tras nueve años de espera",
     "url": "https://enelensayomedia.com/notas/panzer-dragoon-zwei-remake-confirmado-para-2027-tras-nueve-anos-de-esp-1203.html",
     "visitas": 4
-   }
-  ],
-  "escena local": [
-   {
-    "titulo": "Chris Lahera incursiona en el regional mexicano con el estreno de 'Sustituto'",
-    "url": "https://enelensayomedia.com/notas/chris-lahera-incursiona-en-el-regional-mexicano-con-el-estreno-de-sust-1208.html",
-    "visitas": 3
    }
   ]
  }
