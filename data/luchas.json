@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-08 17:59",
+ "actualizado": "2026-12-09 00:11",
  "campeones": {
   "WWE": [
    {
@@ -372,67 +372,42 @@
  },
  "eventos": [
   {
-   "nombre": "ARENA COLISEO DE OCCIDENTE",
-   "promocion": "CMLL",
-   "fecha": "2026-12-08",
-   "lugar": "ARENA COLISEO DE OCCIDENTE",
-   "ciudad": "",
-   "precio": "",
-   "campeonatos": [],
-   "fuente": "https://cmll.com/cartelera/",
-   "img": "img/luchas/o-cmll-arena-coliseo-de-occidente.jpg",
-   "credito": "Imagen: CMLL · cmll.com (sitio oficial)",
-   "credito_url": "https://cmll.com/cartelera/"
-  },
-  {
-   "nombre": "ARENA MÉXICO",
-   "promocion": "CMLL",
-   "fecha": "2026-12-08",
-   "lugar": "ARENA MÉXICO",
-   "ciudad": "",
-   "precio": "",
-   "campeonatos": [],
-   "fuente": "https://cmll.com/cartelera/",
-   "img": "img/luchas/o-cmll-arena-mexico.jpg",
-   "credito": "Imagen: CMLL · cmll.com (sitio oficial)",
-   "credito_url": "https://cmll.com/cartelera/"
-  },
-  {
    "nombre": "AEW Dynamite/Collision: Winter Is Coming",
    "promocion": "AEW",
    "fecha": "2026-12-09",
    "lugar": "Arena Monterrey",
    "ciudad": "Monterrey, MX",
-   "precio": "",
+   "precio": "desde $502",
    "campeonatos": [],
-   "fuente": "https://www.allelitewrestling.com/events",
+   "fuente": "https://www.allelitewrestling.com/events/28",
+   "precio_fuente": "https://mvsnoticias.com/nuevo-leon/2026/11/10/aew-winter-is-coming-en-monterrey-fecha-horarios-y-precios-de-los-boletos-en-la-arena-monterrey-752987.html",
    "img": "img/luchas/o-aew-aew-dynamite-collision-winter-is-coming.jpg",
    "credito": "Imagen: AEW · allelitewrestling.com (sitio oficial)",
    "credito_url": "https://www.allelitewrestling.com/aew-events?lang=es"
   },
   {
-   "nombre": "ARENA COLISEO Especial",
+   "nombre": "Especial jueves",
    "promocion": "CMLL",
    "fecha": "2026-12-10",
-   "lugar": "ARENA COLISEO Especial",
+   "lugar": "ARENA COLISEO",
    "ciudad": "",
-   "precio": "",
+   "precio": "Boletos →",
    "campeonatos": [],
    "fuente": "https://cmll.com/cartelera/",
-   "img": "img/luchas/o-cmll-arena-coliseo-especial.jpg",
+   "img": "img/luchas/o-cmll-especial-jueves.jpg",
    "credito": "Imagen: CMLL · cmll.com (sitio oficial)",
    "credito_url": "https://cmll.com/cartelera/"
   },
   {
-   "nombre": "ARENA MÉXICO Viernes Espectacular",
+   "nombre": "Viernes Espectacular",
    "promocion": "CMLL",
    "fecha": "2026-12-11",
    "lugar": "ARENA MÉXICO",
    "ciudad": "",
-   "precio": "",
+   "precio": "Boletos →",
    "campeonatos": [],
    "fuente": "https://cmll.com/cartelera/",
-   "img": "img/luchas/o-cmll-arena-mexico-viernes-espectacular.jpg",
+   "img": "img/luchas/o-cmll-viernes-espectacular.jpg",
    "credito": "Imagen: CMLL · cmll.com (sitio oficial)",
    "credito_url": "https://cmll.com/cartelera/"
   },
@@ -464,10 +439,10 @@
   },
   {
    "nombre": "Worlds End",
-   "promocion": "All Elite Wrestling",
+   "promocion": "AEW",
    "fecha": "2026-12-19",
    "lugar": "Target Center",
-   "ciudad": "Minneapolis, Minnesota",
+   "ciudad": "Minneapolis",
    "precio": "",
    "campeonatos": [
     "AEW Continental Championship",
@@ -476,20 +451,7 @@
     "AEW World Tag Team Championship"
    ],
    "fuente": "https://en.wikipedia.org/wiki/Worlds_End_(2026)",
-   "img": "img/luchas/o-all-elite-wrestling-worlds-end.jpg",
-   "credito": "Imagen: All Elite Wrestling · en.wikipedia.org (sitio oficial)",
-   "credito_url": "https://en.wikipedia.org/wiki/Worlds_End_(2026)"
-  },
-  {
-   "nombre": "AEW: Worlds End",
-   "promocion": "AEW",
-   "fecha": "2026-12-19",
-   "lugar": "Target Center",
-   "ciudad": "Minneapolis, MN",
-   "precio": "",
-   "campeonatos": [],
-   "fuente": "https://www.allelitewrestling.com/events",
-   "img": "img/luchas/o-aew-aew-worlds-end.jpg",
+   "img": "img/luchas/o-aew-worlds-end.jpg",
    "credito": "Imagen: AEW · allelitewrestling.com (sitio oficial)",
    "credito_url": "https://www.allelitewrestling.com/aew-event/aew-worlds-end-2026"
   },
@@ -507,20 +469,21 @@
    "credito_url": "https://www.allelitewrestling.com/aew-events?lang=es"
   },
   {
-   "nombre": "New Year Party!",
+   "nombre": "New Year Party",
    "promocion": "NJPW",
    "fecha": "2027-01-02",
-   "lugar": "TOKYO DOME",
-   "ciudad": "Tokyo",
-   "precio": "",
+   "lugar": "",
+   "ciudad": "",
+   "precio": "desde $20,700",
    "campeonatos": [],
    "fuente": "https://wrestlekingdom.njpw.co.jp/en/",
+   "precio_fuente": "https://www.ticketfairy.com/event/nye-mia-tulum-party-celebration-2027-31dec2025/?locale=es",
    "img": "img/luchas/o-njpw-new-year-party.jpg",
    "credito": "Imagen: NJPW · wrestlekingdom.njpw.co.jp (sitio oficial)",
    "credito_url": "https://wrestlekingdom.njpw.co.jp/en/"
   },
   {
-   "nombre": "WRESTLE KINGDOM 21",
+   "nombre": "WRESTLE KINGDOM 21 in TOKYO DOME",
    "promocion": "NJPW",
    "fecha": "2027-01-04",
    "lugar": "TOKYO DOME",
@@ -528,7 +491,7 @@
    "precio": "",
    "campeonatos": [],
    "fuente": "https://wrestlekingdom.njpw.co.jp/en/",
-   "img": "img/luchas/o-njpw-wrestle-kingdom-21.jpg",
+   "img": "img/luchas/o-njpw-wrestle-kingdom-21-in-tokyo-dome.jpg",
    "credito": "Imagen: NJPW · wrestlekingdom.njpw.co.jp (sitio oficial)",
    "credito_url": "https://wrestlekingdom.njpw.co.jp/en/"
   },
@@ -564,9 +527,10 @@
    "fecha": "2027-01-13",
    "lugar": "Payne Arena",
    "ciudad": "Hidalgo, TX",
-   "precio": "",
+   "precio": "desde $131",
    "campeonatos": [],
    "fuente": "https://www.allelitewrestling.com/events",
+   "precio_fuente": "https://www.ticketdata.com/events/219969389",
    "img": "img/luchas/o-aew-aew-dynamite-hidalgo.jpg",
    "credito": "Imagen: AEW · allelitewrestling.com (sitio oficial)",
    "credito_url": "https://www.allelitewrestling.com/aew-events"
