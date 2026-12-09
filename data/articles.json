@@ -1,5 +1,19 @@
 [
   {
+    "opinion": true,
+    "tipo": "reportaje",
+    "titulo": "El estéril y sobrevalorado universo de Matt Reeves en DC",
+    "artista": "The Batman",
+    "intro": "El fallido y sobrevalorado universo de Matt Reeves vuelve a quedar en evidencia tras los reportes de fricciones creativas y retrasos interminables que hunden cualquier esperanza cinematográfica.",
+    "telegraph_url": "https://telegra.ph/El-estéril-y-sobrevalorado-universo-de-Matt-Reeves-en-DC-12-09",
+    "url": "https://enelensayomedia.com/notas/el-esteril-y-sobrevalorado-universo-de-matt-reeves-en-dc-1209.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/el-esteril-y-sobrevalorado-universo-de-matt-reeves-en-dc-1209.jpg",
+    "fecha": "2026-12-09T10:12:29.883762",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Marvel y DCU"
+  },
+  {
     "opinion": false,
     "tipo": "reportaje",
     "titulo": "Abby acusa a Zeling de ser marioneta de Xokas en directo",
@@ -5811,19 +5825,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Marvel y DCU"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Juliette Binoche y Ralph Fiennes: tres décadas después de 'Cumbres borrascosas'",
-    "artista": "Juliette Binoche",
-    "intro": "La actriz francesa recuerda su rodaje con Fiennes y su próxima colaboración en 'El regreso de Ulises'.",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/juliette-binoche-y-ralph-fiennes-tres-decadas-despues-de-cumbres-borra-1126.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/juliette-binoche-y-ralph-fiennes-tres-decadas-despues-de-cumbres-borra-1126.jpg",
-    "fecha": "2026-11-26T16:36:00.204882",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Chisme internacional"
   }
 ]
