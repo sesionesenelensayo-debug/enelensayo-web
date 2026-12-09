@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Yann Lobo tacha de incongruente al público de La Granja VIP",
+    "artista": "Yann Lobo",
+    "intro": "Yann Lobo ha generado polémica tras tachar de incongruente al público de La Granja VIP.",
+    "telegraph_url": "https://telegra.ph/Yann-Lobo-tacha-de-incongruente-al-público-de-La-Granja-VIP-12-09",
+    "url": "https://enelensayomedia.com/notas/yann-lobo-tacha-de-incongruente-al-publico-de-la-granja-vip-1209.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/yann-lobo-tacha-de-incongruente-al-publico-de-la-granja-vip-1209.jpg",
+    "fecha": "2026-12-09T15:42:38.325338",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reality"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Peso Pluma y Tito Double P dominan Spotify México 2026 con tres canciones en el top 10",
     "artista": "Peso Pluma y Tito Double P",
     "intro": "El 3 de diciembre de 2026 se publicaron los resultados de Spotify Wrapped 2026 para México, donde Peso Pluma y Tito Double P lideraron con tres canciones en el top 10: «daño», «dopamina» y «7-3».",
@@ -5809,22 +5823,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Chisme"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Sony anuncia juegos de diciembre para PlayStation Plus",
-    "artista": "Tony Hawk",
-    "intro": "El 25 de noviembre de 2026, Sony Interactive Entertainment anunció a través de PlayStation Blog los juegos mensuales de PlayStation Plus para diciembre.",
-    "telegraph_url": "https://telegra.ph/Sony-anuncia-juegos-de-diciembre-para-PlayStation-Plus-11-27",
-    "url": "https://enelensayomedia.com/notas/sony-anuncia-juegos-de-diciembre-para-playstation-plus-1126.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/sony-anuncia-juegos-de-diciembre-para-playstation-plus-1126.jpg",
-    "fecha": "2026-11-27T07:10:25.541422",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Videojuegos",
-    "fecha_original": "2026-11-26T21:17:24.195691",
-    "ultima_actualizacion": "2026-11-27T07:10:25.541422",
-    "actualizada": true
   }
 ]
