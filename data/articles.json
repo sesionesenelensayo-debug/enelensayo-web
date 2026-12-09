@@ -1,6 +1,20 @@
 [
   {
     "opinion": false,
+    "tipo": "reportaje",
+    "titulo": "Fallece Allan Pérez, bajista fundador de CODA, a los 57 años",
+    "artista": "CODA",
+    "intro": "Allan Pérez, apodado 'El Oso', bajista fundador de la banda mexicana de rock CODA, murió el martes 8 de diciembre de 2026 a los 57 años en la Ciudad de México.",
+    "telegraph_url": "https://telegra.ph/Fallece-Allan-Pérez-bajista-fundador-de-CODA-a-los-57-años-12-09",
+    "url": "https://enelensayomedia.com/notas/fallece-allan-perez-bajista-fundador-de-coda-a-los-57-anos-1209.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/fallece-allan-perez-bajista-fundador-de-coda-a-los-57-anos-1209.jpg",
+    "fecha": "2026-12-09T10:57:19.586524",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Escena local"
+  },
+  {
+    "opinion": false,
     "tipo": "noticia",
     "titulo": "Paola Suárez agrede a Aldo Arturo en el jacuzzi de La Mansión VIP 2",
     "artista": "Paola Suárez y Aldo Arturo",
@@ -5811,19 +5825,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Doblaje"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "La Granja VIP 2: definidos los cuatro nominados de la semana 12 y arranca la salvación",
-    "artista": "La Granja VIP 2",
-    "intro": "La Asamblea del miércoles 25 de noviembre cerró la lista de nominados: Mario 'Mono' Osuna, Manelyk González, Niurka Marcos y Kevyn 'Bicolor' Contreras.",
-    "telegraph_url": "https://telegra.ph/La-Granja-VIP-2-definidos-los-cuatro-nominados-de-la-semana-12-y-arranca-la-salvación-11-27",
-    "url": "https://enelensayomedia.com/notas/la-granja-vip-2-definidos-los-cuatro-nominados-de-la-semana-12-y-arran-1126.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/la-granja-vip-2-definidos-los-cuatro-nominados-de-la-semana-12-y-arran-1126.jpg",
-    "fecha": "2026-11-26T18:29:20.933960",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Reality"
   }
 ]
