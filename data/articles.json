@@ -1,5 +1,19 @@
 [
   {
+    "opinion": false,
+    "tipo": "reportaje",
+    "titulo": "Sonic 4 confirma el reparto con doblaje latino y a Luisito Comunica",
+    "artista": "Sonic 4",
+    "intro": "Paramount publicó el 9 de diciembre de 2026 el primer tráiler oficial de 'Sonic 4: La película'…",
+    "telegraph_url": "https://telegra.ph/Sonic-4-confirma-el-reparto-con-doblaje-latino-y-a-Luisito-Comunica-12-09",
+    "url": "https://enelensayomedia.com/notas/sonic-4-confirma-el-reparto-con-doblaje-latino-y-a-luisito-comunica-1209.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/sonic-4-confirma-el-reparto-con-doblaje-latino-y-a-luisito-comunica-1209.jpg",
+    "fecha": "2026-12-09T14:48:52.785044",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reportaje"
+  },
+  {
     "opinion": true,
     "tipo": "reportaje",
     "titulo": "James Gunn se va, el DCU se desmorona y Matt Reeves se queda con un Batman traspaleiro",
@@ -5811,19 +5825,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Cine"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Santos Motoapohua bendice su mural del metro de París, 29 años después",
-    "artista": "Santos Motoapohua",
-    "intro": "El 19 de noviembre de 2026, Santos Motoapohua de la Torre, artista wixárika de 84 años originario de Jalisco…",
-    "telegraph_url": "https://telegra.ph/Santos-Motoapohua-bendice-su-mural-del-metro-de-París-29-años-después-11-27",
-    "url": "https://enelensayomedia.com/notas/santos-motoapohua-bendice-su-mural-del-metro-de-paris-29-anos-despues-1126.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/santos-motoapohua-bendice-su-mural-del-metro-de-paris-29-anos-despues-1126.jpg",
-    "fecha": "2026-11-26T22:06:21.854274",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Cultura"
   }
 ]
