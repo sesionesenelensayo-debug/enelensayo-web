@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Wayne Rooney se corona ganador del reality 'I’m a Celebrity... Get Me Out of Here!'",
+    "artista": "Wayne Rooney",
+    "intro": "El exfutbolista británico superó duras pruebas de resistencia en la selva australiana y conquistó el voto del público en la gran final del programa.",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/wayne-rooney-se-corona-ganador-del-reality-im-a-celebrity-get-me-out-o-1209.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/wayne-rooney-se-corona-ganador-del-reality-im-a-celebrity-get-me-out-o-1209.jpg",
+    "fecha": "2026-12-09T09:24:19.175835",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Chisme internacional"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Doña Alegría abandona La Mansión VIP 2 tras visita de Poncho de Nigris",
     "artista": "La Mansión VIP 2",
     "intro": "Doña Alegría (Leticia Guajardo) dejó La Mansión VIP 2 el martes 8 de diciembre de 2026, tras una visita inesperada de su hijo Poncho de Nigris.",
@@ -5811,19 +5825,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Doblaje"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Manelyk pone a prueba a Yann Lobo y le lanza fuerte reclamo en La Granja VIP",
-    "artista": "Manelyk y Yann Lobo",
-    "intro": "El jueves 25 de noviembre de 2026, durante la Asamblea de La Granja VIP, Manelyk definió la Tabla de Nominados con el poder del Huevo Dorado.",
-    "telegraph_url": "https://telegra.ph/Manelyk-pone-a-prueba-a-Yann-Lobo-y-le-lanza-fuerte-reclamo-en-La-Granja-VIP-11-26",
-    "url": "https://enelensayomedia.com/notas/manelyk-pone-a-prueba-a-yann-lobo-y-le-lanza-fuerte-reclamo-en-la-gran-1126.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/manelyk-pone-a-prueba-a-yann-lobo-y-le-lanza-fuerte-reclamo-en-la-gran-1126.jpg",
-    "fecha": "2026-11-26T15:11:12.961622",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Reality"
   }
 ]
