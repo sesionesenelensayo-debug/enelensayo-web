@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09 11:11",
+ "actualizado": "2026-12-09 13:28",
  "eventos": [],
  "api": false,
  "ticketmaster": {
@@ -109,6 +109,12 @@
  ],
  "noticias": [
   {
+   "titulo": "Luis Miguel en CDMX: fecha y hora de la preventa Banamex en Ticketmaster",
+   "fuente": "El Informador",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPbGhQU2FUMV9MbGc2b0lXamRtYms1NldiQjdlYlVjcXFmMGUyTVNIeFlTdHJrRHRtVkp3X0xTbFdjQjhybnVwTVNIWnlOdkpQamR4aURQbkhCbGVuM0VlR3JxN2JQRmZWRG5HUDRxTDNZbk5aNjJfZHBBWmktZ3V4V2VTN1hRRkRFRGRzcDI3UGk1cDV3bzhQNXVlZFlGdXhZdmxmNzJiLTJZN2lLZzhZTVEwNm9Fa1JIVFpxLTBlZ2d4MS1rMGI0ZVhhNE3SAdIBQVVfeXFMUEpZaWRQXzZCUTVQM1ByN0dyalVtdWstX0hzNF9UQ2lCUE5Zanh0UEhVNUk0VzhkVl9VVW54YVdPWGotLVZBR1pfVTVqa21aZEczWW5WMnRnQldaemljSm1XNHp6NXhPZlNram5iSHpkMW9hQm1kT0tiZG5kU05Sc0lfYkZYVnBQYjhRbURGa2lqSXU2TjlBSTAyY2xvcG5xd2lnWEtObzJ1YWItQWI3eTRQekhJTEdXMXlDaHVoa04zc3JDQXFWdlhWZlUzOTZieTdR?oc=5",
+   "fecha": "2026-12-09 18:02"
+  },
+  {
    "titulo": "¿Cuánto cuestan los boletos para ver a Luis Miguel en CDMX?",
    "fuente": "Chilango",
    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxONmkxbDFPUll1Rl9aMFFmV0RyMlRrMk9kcVJldHVjRUZhYWJnZm01WGl4UnZHS0ZUQTF1Rkc2WE5KRzhGYTNXMjZOcXRlOEZtS1JaZ25ST3dCQTh6R0J2anR0T3ZDWTcwem5OMTBIZ2p5ZENDM2JsWk0tSGVySF9RcFljR05ET0JpcWc?oc=5",
@@ -145,10 +151,10 @@
    "fecha": "2026-12-08 17:55"
   },
   {
-   "titulo": "Joji en CDMX 2027: precios confirmados y venta de boletos para \"Solaris World Tour\"",
-   "fuente": "Ambito",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOcldYUUJ1bzlQemRJMF9kNXFoeWpxN2tVMVo5c2FWbmpsNmZ5RXB2VU04QzhPTTVoQzhZNmRmU3p0bHR3TE5yLWNUMHA2R051RDBGTVBCcEpUWkQ0Z3BRNzhDbVp0M01zZ2JLZXlUeERHdXZQUmUwM0pLQUVfMnhqaFFrZ1JYVUpxZEhaSkxHMklhM2dzWUk5MWYwa2xrbWpuSDZOSkx3MjdNaElBVTlIMFdlWjRmSWPSAbwBQVVfeXFMTjJEOEZKN2g1Y0tlWWtCemZ1eDJDQUh0SXc2QjBSQ1ZWRlhiNWtLWXVjTi1pR080QTZmY19RdzJjSkFtSjRHZ1pYNTVqNWwwQkp4X01LTVpRWFJDOGlyd0pVRGF6LVBkSVIzMV9VZFZqeEFVRXpSanZYT1hKbUZlbzlmNEluVGdmaE9OSllzV0ZnSXZZWlVHbmZMYnhMZ0F0d1ZfRGNMdWQ3VEFRUlUyZ00xcW5pa252bXdlRFo?oc=5",
-   "fecha": "2026-12-08 17:25"
+   "titulo": "¡Casi 16 mil pesos! Revelan precios y preventa para Luis Miguel en México 2027",
+   "fuente": "TV Azteca Jalisco",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQRGItbk5tV1ZYbENtRHFJekFPRXBHeTRKNTdZQ1pyYUV0NWFWRUpBaW9YT1I0ZTZZb0lOMUFGRUZqT2oxYXAwUVJ5eGJGTjBzWVN6V3J4bURQamU3RG44SHZpclgybmI4XzJVLVpkSUY5bGZQQkRFM0FBM1R4eG9qWElnNTc3bUNMakZLWDJmSnk4SnpSTm02YlZvVTFleEQxcUtDRUNXZGdJU2FUUjVpTldDRzRGZVVTNW1ESGdCWnBPQ3JaWFRpMTcwUFg5S203cFRfQzI4Q0d2M1RBSWRHTjhBWQ?oc=5",
+   "fecha": "2026-12-08 16:11"
   },
   {
    "titulo": "Luis Miguel gira 2027: fechas y horarios de preventa en el Estadio GNP",
@@ -185,12 +191,6 @@
    "fuente": "N+",
    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNTUhqRnY0aGIyaFlzeTlLUUc4bEc1MzV4el9rbGIyQ25CaFl6blc3dUZYQW5Nd0lTUEJLNGYwYWRoSVNpc2xvcHJhOFFTc2tZT0lrSTVTd3hlMlpwSVVmcTBEc19xb290WDRBWVhwdnhoX0c0Z1l1ZXdvUExiZ0F6emZTUEk5NWdJQktaWXNzSmdDaWtFX2dHa3g3aVpnOXVBbndMRnFEQlJ3ZXpFWk9ZRTlRcm9fQkhCUXBzcmpQUjZ1MzhNM2hoUXBUWU5xeDNTM2s2WDA4d3dvZVI4R0lV?oc=5",
    "fecha": "2026-12-03 03:16"
-  },
-  {
-   "titulo": "Rels B anuncia cuatro conciertos más en México para 2027",
-   "fuente": "sdpnoticias",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRW1QUUcyWEdwY1FUOUZkX1ZCWlhuR2xkLWhmSFl3M2VmUmJFenFwYURTZ2xtZzRKMFdZS1pLVHUybmRXZTJZancwMV9xekpuQnk4Vm9ZTnZ5RFJBT2lGOF8wZ2NzLWVsUzBvcWtGSGthaGxXRGQxNUZEUmtRZGRWUzZ1bVB2ZFZyRG9FY0NDM3Y4QUFmZW9hdG1vdU94b0JHQzB4bzByQmY?oc=5",
-   "fecha": "2026-12-02 20:55"
   }
  ]
 }
