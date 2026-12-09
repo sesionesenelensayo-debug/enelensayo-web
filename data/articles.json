@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Inversiones de futbolistas en eSports: pérdidas millonarias y liquidaciones",
+    "artista": "Inversiones de futbolistas en esports",
+    "intro": "Casemiro, Piqué y otros exfutbolistas enfrentan pérdidas millonarias en sus proyectos de eSports, con varios clubes liquidados o en concurso de acreedores.",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/inversiones-de-futbolistas-en-esports-perdidas-millonarias-y-liquidaci-1209.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/inversiones-de-futbolistas-en-esports-perdidas-millonarias-y-liquidaci-1209.jpg",
+    "fecha": "2026-12-09T11:10:29.860881",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Esports"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Fallece Allan Pérez, bajista fundador de CODA, a los 57 años",
     "artista": "CODA",
     "intro": "Allan Pérez, apodado 'El Oso', bajista fundador de la banda mexicana de rock CODA, murió el martes 8 de diciembre de 2026 a los 57 años en la Ciudad de México.",
@@ -5811,19 +5825,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Reportaje"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Dragon Ball Super: Beerus y su nuevo doblaje latino",
-    "artista": "Dragon Ball Super: Beerus",
-    "intro": "El estreno del doblaje latino de Dragon Ball Super: Beerus en Crunchyroll ha generado discusión entre los seguidores de la franquicia en México y la región.",
-    "telegraph_url": "https://telegra.ph/Dragon-Ball-Super-Beerus-y-su-nuevo-doblaje-latino-11-27",
-    "url": "https://enelensayomedia.com/notas/dragon-ball-super-beerus-y-su-nuevo-doblaje-latino-1126.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/dragon-ball-super-beerus-y-su-nuevo-doblaje-latino-1126.jpg",
-    "fecha": "2026-11-26T18:29:41.537939",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Doblaje"
   }
 ]
