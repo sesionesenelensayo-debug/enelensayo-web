@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Abby acusa a Zeling de ser marioneta de Xokas en directo",
+    "artista": "Abby",
+    "intro": "El 8 de diciembre de 2026, Abby y Zeling se discutieron en directo, donde la exfutbolista estadounidense acusó a su rival de ser 'la marioneta' de El Xokas.",
+    "telegraph_url": "https://telegra.ph/Abby-acusa-a-Zeling-de-ser-marioneta-de-Xokas-en-directo-12-09",
+    "url": "https://enelensayomedia.com/notas/abby-acusa-a-zeling-de-ser-marioneta-de-xokas-en-directo-1209.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/abby-acusa-a-zeling-de-ser-marioneta-de-xokas-en-directo-1209.jpg",
+    "fecha": "2026-12-09T10:11:13.435286",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Live Streaming"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Wayne Rooney se corona ganador del reality 'I’m a Celebrity... Get Me Out of Here!'",
     "artista": "Wayne Rooney",
     "intro": "El exfutbolista británico superó duras pruebas de resistencia en la selva australiana y conquistó el voto del público en la gran final del programa.",
@@ -5811,19 +5825,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Chisme internacional"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Crunchyroll confirma redoblaje en español latino del episodio 2 de 'Dragon Ball Super: Beerus'",
-    "artista": "Dragon Ball Super: Beerus",
-    "intro": "El episodio 2 de 'Dragon Ball Super: Beerus' se estrenó en Crunchyroll con un redoblaje parcial al español latino…",
-    "telegraph_url": "https://telegra.ph/Crunchyroll-confirma-redoblaje-en-español-latino-del-episodio-2-de-Dragon-Ball-Super-Beerus-11-26",
-    "url": "https://enelensayomedia.com/notas/crunchyroll-confirma-redoblaje-en-espanol-latino-del-episodio-2-de-dra-1126.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/crunchyroll-confirma-redoblaje-en-espanol-latino-del-episodio-2-de-dra-1126.jpg",
-    "fecha": "2026-11-26T15:54:49.270960",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Doblaje"
   }
 ]
