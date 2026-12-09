@@ -1,5 +1,19 @@
 [
   {
+    "opinion": true,
+    "tipo": "reportaje",
+    "titulo": "Jesse Eisenberg denuncia amenazas de muerte por su Lex Luthor",
+    "artista": "Jesse Eisenberg",
+    "intro": "El actor Jesse Eisenberg, quien encarnó a Lex Luthor en la trilogía de Zack Snyder, ha roto el silencio y confesó que la interpretación le costó amenazas de muerte en línea.",
+    "telegraph_url": "https://telegra.ph/Jesse-Eisenberg-denuncia-amenazas-de-muerte-por-su-Lex-Luthor-12-09",
+    "url": "https://enelensayomedia.com/notas/jesse-eisenberg-denuncia-amenazas-de-muerte-por-su-lex-luthor-1209.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/jesse-eisenberg-denuncia-amenazas-de-muerte-por-su-lex-luthor-1209.jpg",
+    "fecha": "2026-12-09T12:17:38.823782",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Marvel y DCU"
+  },
+  {
     "opinion": false,
     "tipo": "noticia",
     "titulo": "Hello Seahorse! celebra 20 años con gira 'Del Mar a la Montaña' en 2027",
@@ -5814,19 +5828,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Videojuegos"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Tina Turner nació el 26 de noviembre de 1939, cumpliría 87 años hoy",
-    "artista": "Tina Turner",
-    "intro": "Hoy, 26 de noviembre de 2026, se conmemora el nacimiento de Anna Mae Bullock, conocida mundialmente como Tina Turner.",
-    "telegraph_url": "https://telegra.ph/Tina-Turner-nació-el-26-de-noviembre-de-1939-cumpliría-87-años-hoy-11-27",
-    "url": "https://enelensayomedia.com/notas/tina-turner-nacio-el-26-de-noviembre-de-1939-cumpliria-87-anos-hoy-1126.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/tina-turner-nacio-el-26-de-noviembre-de-1939-cumpliria-87-anos-hoy-1126.jpg",
-    "fecha": "2026-11-26T19:26:46.136468",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Reportaje"
   }
 ]
