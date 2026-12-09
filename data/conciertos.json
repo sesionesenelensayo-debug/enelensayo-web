@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09 13:28",
+ "actualizado": "2026-12-09 15:42",
  "eventos": [],
  "api": false,
  "ticketmaster": {
@@ -145,10 +145,10 @@
    "fecha": "2026-12-08 17:58"
   },
   {
-   "titulo": "Backstreet Boys en México 2027: Nueva fecha, precios y preventa de boletos",
-   "fuente": "Reporte Indigo",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOczNlaFNFT2QwamVIcm1uZmxUbWVEMElVSHRPNUtVTndSbmhKTU9PQ19UQUdpSmNGNjhGeXMzX0NuNnVBMVJremVVV290djA4VURPZ2NHaGVLTERiZmhkejZrNE9CbUlFem5aVy1ESU8tV2d6T2kyYmU5YVpoM2JzSlVhXzg4cFMxTWZpX21RakJDbjhlN3FHVjlRWG5ZSHBaWjJiVkRJRjBtNFk3LWIxRlV4S0hqQ05pSWdMZXBTaU5ERXB0M015STFGZmo4UDJGeHVZ?oc=5",
-   "fecha": "2026-12-08 17:55"
+   "titulo": "Backstreet Boys en México 2027: NUEVAS FECHAS, boletos, precios, preventa y todo sobre sus conciertos",
+   "fuente": "GQ México y Latinoamérica",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOV21ZMzMtdk9Zc1BMdlF2MDFZRlVVVXNuQWlOWnh1VURJVG1qS1RVX2VQZTFkX1lqUzFKYy1SXzYycUszSE1NZmpOaE1UM0F3ODJBR050d2JvVVlidi1DMmgzYWxGMGlvU3BJWkZPUE9oZ3ZERnVpXzFKVVU2YXN4MUdLZjdRSHczeTBHN24xSlkwTC1jakM3d0g5dl80WHg4NXc?oc=5",
+   "fecha": "2026-12-08 16:14"
   },
   {
    "titulo": "¡Casi 16 mil pesos! Revelan precios y preventa para Luis Miguel en México 2027",
@@ -161,6 +161,12 @@
    "fuente": "El Informador",
    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQWFQzWUlZcWhQbmN4bGlvQS1wTExmZ21nVDJiVW1WS1J0NFNVMEY3SHo3a2xPYW43X3kwVWpVTUhWNkE1MlRELTBFekozVENUU3EzeGxCLUw2cGFFX0pLdnNVSnRQcnhsWUY5N1dmdjJ3UFJOQy1BM1hENmdfZWJ2WlczQk5fQUpiNTNpN1lHa01qTnpqZDhRRFlFbTNhX3JjR1VTYk54MmhrbDBfbEFhVTc0TXVQZTY0M2c0SFc3V3JuSTZrZUExUWx30gHPAUFVX3lxTE5vWVEzUmpZNm4zejZfWVRFWTdmbEhueExncHlqeVF5azN3X18wbEVSZ3YwcTdtWERUcHFTSjJfd1Q5Qm9yVHk3U2Y1Sk9Vam1UX2pHYTRyOU5WMlRFMHZwaTNZQWdlVlA0RnZNNmttdGtleUE0M1NBcm9BaGxFYl9RbHhtaWJOakl6andIODJVV1lZRjQwTTBzZWU4OXFpalBnTDhRTHRoN0xkcXhMWjN6V2dtQUlGYWlqZlRvYlhLM2trRTYzSHVHTTRSTUpXNA?oc=5",
    "fecha": "2026-12-08 00:57"
+  },
+  {
+   "titulo": "¿Cuándo Será el Concierto de Luis Miguel en Tijuana en 2027? \"El Sol\" Anuncia Fechas del Tour",
+   "fuente": "N+",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOa3VfWjIyS2pvNUptVUxha0dKcTJiTnFhb0k1RVpQa21PVU0zeVRjMElYSzJwTnBBRjN1WFBEOGRITHN1TjVEaG5NUGRpX0VDRklvWWFUNDBwV3JCcU1qN0RrVi1YN2d0V1RLN0U3Z3dQSGg1X2NGQklqU21HSFBSdXpDRXJoRVdYLWwyTGRDNUhOXzVYeW9RZEZiNjIwU3FSRGdjcjN2T1l6cDJyX0ZpQ2s3Y2d6T2xyRDdLbWNNbkNMd1ZnaW12N1BuMmhKeTJUeWhWTmZtSEY2T0FxRkxjYnpn?oc=5",
+   "fecha": "2026-12-07 22:02"
   },
   {
    "titulo": "Hello Seahorse! anuncia gira 2027: fechas, ciudades y boletos en México",
@@ -185,12 +191,6 @@
    "fuente": "Milenio",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQY092SmNOd1Z4VmRDMjVTMUVjWWNRQWlNUXpXU3NQMlk0blJaa3lvTThOeG1SX0lkOWJ6Ri1NLXBHMGxpclpPbmZqQmR2b0ZmczZrekItdUR0aXoxM01UeWhpcFFjX1ZSc21NU2FZYWdhSzRlU3JsT0NZajZ2OURnTnI2NE9kYUl3ZFl2ZERVY0lqc3JrUzFRLXcxeWdra1duNzc0MWtuc3pjWDjSAasBQVVfeXFMUEY3X2t4SVNvNUpSSm5BVzgwMDB0eGc3TXNXU2x1Z0Rmdi1tbENmMWZKaVpNRVRNZV9iNXZxTFNqcUpSXzRPaEFvMzZ4eTBWMktKUVBudWJhUWV6UnAxekJxQWJ6TWJNQk8tY21rT3RoNUU2VGczR3R2ckxCWUVwXzBFaG5GamRyb21ScWlRcnJzeFFlYWNPQ2dJeUYzZUpGMXZ5cTdheDhCR1pJ?oc=5",
    "fecha": "2026-12-03 15:12"
-  },
-  {
-   "titulo": "Conciertos de Backstreet Boys 2027: ¿Cómo Registrarte y Cuánto Cuesta Membresía de Preventa?",
-   "fuente": "N+",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNTUhqRnY0aGIyaFlzeTlLUUc4bEc1MzV4el9rbGIyQ25CaFl6blc3dUZYQW5Nd0lTUEJLNGYwYWRoSVNpc2xvcHJhOFFTc2tZT0lrSTVTd3hlMlpwSVVmcTBEc19xb290WDRBWVhwdnhoX0c0Z1l1ZXdvUExiZ0F6emZTUEk5NWdJQktaWXNzSmdDaWtFX2dHa3g3aVpnOXVBbndMRnFEQlJ3ZXpFWk9ZRTlRcm9fQkhCUXBzcmpQUjZ1MzhNM2hoUXBUWU5xeDNTM2s2WDA4d3dvZVI4R0lV?oc=5",
-   "fecha": "2026-12-03 03:16"
   }
  ]
 }
