@@ -1,6 +1,23 @@
 [
   {
     "opinion": false,
+    "tipo": "noticia",
+    "titulo": "Hello Seahorse! celebra 20 años con gira 'Del Mar a la Montaña' en 2027",
+    "artista": "Hello Seahorse!",
+    "intro": "La banda mexicana anunció su gira 2027 con ocho ciudades, preventa Banamex el 9 de diciembre y venta general el 10.",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/hello-seahorse-celebra-20-anos-con-gira-del-mar-a-la-montana-en-2027-1208.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/hello-seahorse-celebra-20-anos-con-gira-del-mar-a-la-montana-en-2027-1208.jpg",
+    "fecha": "2026-12-09T11:28:50.781237",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Conciertos",
+    "fecha_original": "2026-12-08T12:00:04.095033",
+    "ultima_actualizacion": "2026-12-09T11:28:50.781237",
+    "actualizada": true
+  },
+  {
+    "opinion": false,
     "tipo": "reportaje",
     "titulo": "Inversiones de futbolistas en eSports: pérdidas millonarias y liquidaciones",
     "artista": "Inversiones de futbolistas en esports",
@@ -508,20 +525,6 @@
     "fecha_original": "2026-12-08T09:26:46.469034",
     "ultima_actualizacion": "2026-12-08T12:01:52.967260",
     "actualizada": true
-  },
-  {
-    "opinion": false,
-    "tipo": "noticia",
-    "titulo": "Hello Seahorse! celebra 20 años con gira 'Del Mar a la Montaña' en 2027",
-    "artista": "Hello Seahorse!",
-    "intro": "La banda mexicana anunció su gira 2027 con ocho ciudades, preventa Banamex el 9 de diciembre y venta general el 10.",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/hello-seahorse-celebra-20-anos-con-gira-del-mar-a-la-montana-en-2027-1208.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/hello-seahorse-celebra-20-anos-con-gira-del-mar-a-la-montana-en-2027-1208.jpg",
-    "fecha": "2026-12-08T12:00:04.095033",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Conciertos"
   },
   {
     "opinion": false,
