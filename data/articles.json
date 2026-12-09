@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Fuerza Regida anuncia 10 fechas en el Palacio de los Deportes",
+    "artista": "Fuerza Regida",
+    "intro": "Fuerza Regida marcará un nuevo récord en su trayectoria al ofrecer diez conciertos en el Palacio de los Deportes de la Ciudad de México.",
+    "telegraph_url": "https://telegra.ph/Fuerza-Regida-anuncia-10-fechas-en-el-Palacio-de-los-Deportes-12-09",
+    "url": "https://enelensayomedia.com/notas/fuerza-regida-anuncia-10-fechas-en-el-palacio-de-los-deportes-1209.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/fuerza-regida-anuncia-10-fechas-en-el-palacio-de-los-deportes-1209.jpg",
+    "fecha": "2026-12-09T15:05:29.929491",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reportaje"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "5 curiosidades de David Bowie",
     "artista": "David Bowie",
     "intro": "El canal En el Ensayo Media presenta un video de apenas un minuto en el que se comparten cinco curiosidades sobre la vida y carrera de David Bowie…",
@@ -5812,19 +5826,5 @@
     "fecha_original": "2026-11-26T21:17:24.195691",
     "ultima_actualizacion": "2026-11-27T07:10:25.541422",
     "actualizada": true
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Mila Quifes revela acoso escolar y su papel en 'La bola negra'",
-    "artista": "Mila Quifes",
-    "intro": "Mila Quifes, actor de 25 años en 'La bola negra', habló en el pódcast 'Sabor a Queer' sobre el acoso escolar que sufrió en un colegio de Huelva.",
-    "telegraph_url": "https://telegra.ph/Mila-Quifes-revela-acoso-escolar-y-su-papel-en-La-bola-negra-11-27",
-    "url": "https://enelensayomedia.com/notas/mila-quifes-revela-acoso-escolar-y-su-papel-en-la-bola-negra-1126.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/mila-quifes-revela-acoso-escolar-y-su-papel-en-la-bola-negra-1126.jpg",
-    "fecha": "2026-11-26T22:14:21.236268",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Cine"
   }
 ]
