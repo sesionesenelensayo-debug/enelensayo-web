@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Las 10 películas más esperadas de 2026 que no cumplieron las expectativas",
+    "artista": "las 10 grandes decepciones de 2026 según la crítica (peor calificadas con más expectativa)",
+    "intro": "Un ranking basado en datos de taquilla, presupuestos y críticas revela decepciones de alto presupuesto y gran expectativa.",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/las-10-peliculas-mas-esperadas-de-2026-que-no-cumplieron-las-expectati-1208.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/las-10-peliculas-mas-esperadas-de-2026-que-no-cumplieron-las-expectati-1208.jpg",
+    "fecha": "2026-12-08T19:15:18.369028",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Cine"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Carín León detalla las canciones de su EP ‘Aquellos Vatos’",
     "artista": "Carín León",
     "intro": "Es oficial el lanzamiento de 'Aquellos Vatos', el nuevo EP de Carín León compuesto por cinco canciones.",
@@ -5811,19 +5825,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Videojuegos"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Netflix estrena 'Gordon', serie argentina con Rodrigo de la Serna",
-    "artista": "Gordon",
-    "intro": "Netflix estrenó la serie argentina limitada 'Gordon' el 18 de noviembre de 2026.",
-    "telegraph_url": "https://telegra.ph/Netflix-estrena-Gordon-serie-argentina-con-Rodrigo-de-la-Serna-11-26",
-    "url": "https://enelensayomedia.com/notas/netflix-estrena-gordon-serie-argentina-con-rodrigo-de-la-serna-1126.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/netflix-estrena-gordon-serie-argentina-con-rodrigo-de-la-serna-1126.jpg",
-    "fecha": "2026-11-26T11:03:20.746265",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Televisión"
   }
 ]
