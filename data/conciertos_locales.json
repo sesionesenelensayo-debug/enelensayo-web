@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09 08:48",
+ "actualizado": "2026-12-09 09:00",
  "eventos": [
   {
    "id": "will-of-one|san-luis-potosi||x",
@@ -22942,6 +22942,38 @@
    "fuente": "Sitio de Club Melodrama",
    "tipo": "show",
    "fuente_url": "https://www.clubmelodrama.com/"
+  },
+  {
+   "id": "eli|san-luis-potosi||x",
+   "banda": "Eli",
+   "ciudad": "San Luis Potosí",
+   "estado": "San Luis Potosí",
+   "lat": 22.1565,
+   "lon": -100.9855,
+   "recinto": "",
+   "fecha": "",
+   "hora": "",
+   "boletos": "",
+   "precio": "",
+   "genero": "",
+   "fuente": "búsqueda de bandas EEM",
+   "tipo": "banda"
+  },
+  {
+   "id": "5o-elemento-jazz|san-luis-potosi||x",
+   "banda": "5o ELEMENTO JAZZ",
+   "ciudad": "San Luis Potosí",
+   "estado": "San Luis Potosí",
+   "lat": 22.1565,
+   "lon": -100.9855,
+   "recinto": "",
+   "fecha": "",
+   "hora": "",
+   "boletos": "",
+   "precio": "",
+   "genero": "",
+   "fuente": "búsqueda de bandas EEM",
+   "tipo": "banda"
   }
  ]
 }
