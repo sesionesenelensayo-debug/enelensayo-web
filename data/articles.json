@@ -1,6 +1,20 @@
 [
   {
     "opinion": false,
+    "tipo": "noticia",
+    "titulo": "Paola Suárez agrede a Aldo Arturo en el jacuzzi de La Mansión VIP 2",
+    "artista": "Paola Suárez y Aldo Arturo",
+    "intro": "El 9 de diciembre de 2026, durante la recta final de La Mansión VIP 2, Paola Suárez confrontó a Aldo Arturo en el jacuzzi de la casa.",
+    "telegraph_url": "https://telegra.ph/Paola-Suárez-agrede-a-Aldo-Arturo-en-el-jacuzzi-de-La-Mansión-VIP-2-12-09",
+    "url": "https://enelensayomedia.com/notas/paola-suarez-agrede-a-aldo-arturo-en-el-jacuzzi-de-la-mansion-vip-2-1209.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/paola-suarez-agrede-a-aldo-arturo-en-el-jacuzzi-de-la-mansion-vip-2-1209.jpg",
+    "fecha": "2026-12-09T10:44:45.433368",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reality"
+  },
+  {
+    "opinion": false,
     "tipo": "reportaje",
     "titulo": "James Monroe Iglehart compite contra sí mismo en los Emmy",
     "artista": "James Monroe Iglehart",
@@ -5811,19 +5825,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Reality"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Streamer paga $4,000 de fianza para que recluso juegue GTA VI",
-    "artista": "Streamer desconocido",
-    "intro": "El popular streamer de Kick, JiDion, soltó $4,000 de fianza para liberar a David, un interno, y llevarlo a una partida de GTA VI.",
-    "telegraph_url": "https://telegra.ph/Streamer-paga-4000-de-fianza-para-que-recluso-juegue-GTA-VI-11-26",
-    "url": "https://enelensayomedia.com/notas/streamer-paga-4-000-de-fianza-para-que-recluso-juegue-gta-vi-1126.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/streamer-paga-4-000-de-fianza-para-que-recluso-juegue-gta-vi-1126.jpg",
-    "fecha": "2026-11-26T17:54:16.541753",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Streaming"
   }
 ]
