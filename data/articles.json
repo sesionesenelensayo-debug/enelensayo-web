@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Bandido retoma rivalidad con Soberano Jr. y reta por las máscaras",
+    "artista": "Bandido",
+    "intro": "Bandido aprovechó una entrevista exclusiva publicada por Diario RÉCORD el 8 de diciembre de 2026 para reavivar la rivalidad con Soberano Jr.",
+    "telegraph_url": "https://telegra.ph/Bandido-retoma-rivalidad-con-Soberano-Jr-y-reta-por-las-máscaras-12-09",
+    "url": "https://enelensayomedia.com/notas/bandido-retoma-rivalidad-con-soberano-jr-y-reta-por-las-mascaras-1209.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/bandido-retoma-rivalidad-con-soberano-jr-y-reta-por-las-mascaras-1209.jpg",
+    "fecha": "2026-12-09T16:34:30.867127",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reportaje"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Charles Barkley descalifica a los panelistas de 'The View' en polémica entrevista",
     "artista": "Charles Barkley",
     "intro": "El comentarista de 'Inside the NBA' llama a las conductoras de 'The View' 'una banda de mujeres amargas' durante una charla en podcast.",
@@ -5806,22 +5820,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Conciertos"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Angelina Jolie y Brad Pitt resuelven batalla legal por bodega francesa",
-    "artista": "Brad Pitt",
-    "intro": "Angelina Jolie y Brad Pitt llegaron a un acuerdo extrajudicial para poner fin a su prolongada batalla legal por el control del Château Miraval…",
-    "telegraph_url": "https://telegra.ph/Angelina-Jolie-y-Brad-Pitt-resuelven-batalla-legal-por-bodega-francesa-11-26",
-    "url": "https://enelensayomedia.com/notas/angelina-jolie-y-brad-pitt-resuelven-batalla-legal-por-bodega-francesa-1126.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/angelina-jolie-y-brad-pitt-resuelven-batalla-legal-por-bodega-francesa-1126.jpg",
-    "fecha": "2026-11-27T08:36:27.388941",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Cultura",
-    "fecha_original": "2026-11-26T11:52:49.102823",
-    "ultima_actualizacion": "2026-11-27T08:36:27.388941",
-    "actualizada": true
   }
 ]
