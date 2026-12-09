@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Indie Rocks! en la Ciudad de México: cartelera y su historia",
+    "artista": "Indie Rocks!",
+    "intro": "Indie Rocks! celebra sus 20 años con una edición especial de la Semana IR! realizada del 26 de noviembre al 5 de diciembre de 2026 en la Ciudad de México.",
+    "telegraph_url": "https://telegra.ph/Indie-Rocks-en-la-Ciudad-de-México-cartelera-y-su-historia-12-09",
+    "url": "https://enelensayomedia.com/notas/indie-rocks-en-la-ciudad-de-mexico-cartelera-y-su-historia-1209.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/indie-rocks-en-la-ciudad-de-mexico-cartelera-y-su-historia-1209.jpg",
+    "fecha": "2026-12-09T08:46:57.944611",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reportaje"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Anahí regresa al estudio tras 10 años y sorprende con mensaje misterioso",
     "artista": "Anahí",
     "intro": "El lunes 7 de diciembre de 2026, Anahí publicó en Instagram una foto en una cabina de grabación con el mensaje 'Hoy, sin aviso, regresé a buscarte...",
@@ -5808,19 +5822,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Reality"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "La Noche Dorada 2: Zein promete boxeo en vivo y gratis desde Lima",
-    "artista": "Zein",
-    "intro": "El próximo sábado 28 de noviembre, Zein presenta 'La Noche Dorada 2', un evento de boxeo entre creadores de contenido en el Coliseo Eduardo Dibós de Lima. El show comenzará a las 3:00 p.m.",
-    "telegraph_url": "https://telegra.ph/La-Noche-Dorada-2-Zein-promete-boxeo-en-vivo-y-gratis-desde-Lima-11-26",
-    "url": "https://enelensayomedia.com/notas/la-noche-dorada-2-zein-promete-boxeo-en-vivo-y-gratis-desde-lima-1126.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/la-noche-dorada-2-zein-promete-boxeo-en-vivo-y-gratis-desde-lima-1126.jpg",
-    "fecha": "2026-11-26T15:05:53.699932",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Streaming"
   }
 ]
