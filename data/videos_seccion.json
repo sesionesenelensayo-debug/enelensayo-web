@@ -1,4 +1,21 @@
 {
+ "Reportaje": {
+  "shorts": [
+   {
+    "id": "7b_NNAk_Wb4",
+    "titulo": "David Bowie: los primeros años y su ascenso musical",
+    "fecha": "2026-12-09",
+    "nota": "https://enelensayomedia.com/notas/david-bowie-los-primeros-anos-y-su-ascenso-musical-1209.html"
+   },
+   {
+    "id": "qYtzqqUM0BQ",
+    "titulo": "John Lennon: la historia tras la muerte que marcó la cultura",
+    "fecha": "2026-12-08",
+    "nota": "https://enelensayomedia.com/notas/john-lennon-la-historia-tras-la-muerte-que-marco-la-cultura-1208.html"
+   }
+  ],
+  "longs": []
+ },
  "Terror y misterio": {
   "shorts": [],
   "longs": [
@@ -15,17 +32,6 @@
     "nota": "https://enelensayomedia.com/notas/72-dias-a-30c-el-terror-oculto-del-vuelo-571-en-los-andes-1130.html"
    }
   ]
- },
- "Reportaje": {
-  "shorts": [
-   {
-    "id": "qYtzqqUM0BQ",
-    "titulo": "John Lennon: la historia tras la muerte que marcó la cultura",
-    "fecha": "2026-12-08",
-    "nota": "https://enelensayomedia.com/notas/john-lennon-la-historia-tras-la-muerte-que-marco-la-cultura-1208.html"
-   }
-  ],
-  "longs": []
  },
  "Misterio": {
   "shorts": [
