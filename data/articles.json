@@ -1,5 +1,19 @@
 [
   {
+    "opinion": false,
+    "tipo": "reportaje",
+    "titulo": "James Monroe Iglehart compite contra sí mismo en los Emmy",
+    "artista": "James Monroe Iglehart",
+    "intro": "James Monroe Iglehart compite contra sí mismo en una misma categoría en los Children's & Family Emmy Awards.",
+    "telegraph_url": "https://telegra.ph/James-Monroe-Iglehart-compite-contra-sí-mismo-en-los-Emmy-12-09",
+    "url": "https://enelensayomedia.com/notas/james-monroe-iglehart-compite-contra-si-mismo-en-los-emmy-1209.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/james-monroe-iglehart-compite-contra-si-mismo-en-los-emmy-1209.jpg",
+    "fecha": "2026-12-09T10:36:11.163235",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reportaje"
+  },
+  {
     "opinion": true,
     "tipo": "reportaje",
     "titulo": "El estéril y sobrevalorado universo de Matt Reeves en DC",
@@ -5811,19 +5825,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Streaming"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Reestreno de 'Spider-Man: Brand New Day' llegará a cines con nuevas escenas y sorpresas",
-    "artista": "Spider-Man: Brand New Day",
-    "intro": "Sony Pictures y Marvel Studios anunciaron que el 3 de diciembre en México y el 4 de diciembre en EE. UU.",
-    "telegraph_url": "https://telegra.ph/Reestreno-de-Spider-Man-Brand-New-Day-llegará-a-cines-con-nuevas-escenas-y-sorpresas-11-26",
-    "url": "https://enelensayomedia.com/notas/reestreno-de-spider-man-brand-new-day-llegara-a-cines-con-nuevas-escen-1126.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/reestreno-de-spider-man-brand-new-day-llegara-a-cines-con-nuevas-escen-1126.jpg",
-    "fecha": "2026-11-26T17:26:36.952967",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Marvel y DCU"
   }
 ]
