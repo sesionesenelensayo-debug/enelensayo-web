@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Las 10 películas que más dinero perdieron según reportes recientes",
+    "artista": "las 10 películas que más dinero perdieron (mayores fracasos de taquilla recientes)",
+    "intro": "Un ranking basado en pérdidas estimadas, taquillas por debajo del presupuesto y críticas desfavorables.",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/las-10-peliculas-que-mas-dinero-perdieron-segun-reportes-recientes-1209.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/las-10-peliculas-que-mas-dinero-perdieron-segun-reportes-recientes-1209.jpg",
+    "fecha": "2026-12-09T14:09:44.688496",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Cine"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "David Bowie: los primeros años y su ascenso musical",
     "artista": "David Bowie",
     "intro": "Se reporta información sobre los inicios y la trayectoria del músico británico David Bowie.",
@@ -5811,19 +5825,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Cultura"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Reestreno de Spider-Man: Brand New Day incluye escena de Avengers: Doomsday",
-    "artista": "Spider-Man: Brand New Day",
-    "intro": "El reestreno de Spider-Man: Brand New Day, previsto para el 4 de diciembre en Estados Unidos y Canadá, incluirá una escena eliminada de Avengers: Doomsday, según reportes.",
-    "telegraph_url": "https://telegra.ph/Reestreno-de-Spider-Man-Brand-New-Day-incluye-escena-de-Avengers-Doomsday-11-27",
-    "url": "https://enelensayomedia.com/notas/reestreno-de-spider-man-brand-new-day-incluye-escena-de-avengers-dooms-1126.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/reestreno-de-spider-man-brand-new-day-incluye-escena-de-avengers-dooms-1126.jpg",
-    "fecha": "2026-11-26T21:56:25.276562",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Marvel y DCU"
   }
 ]
