@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "David Bowie: los primeros años y su ascenso musical",
+    "artista": "David Bowie",
+    "intro": "Se reporta información sobre los inicios y la trayectoria del músico británico David Bowie.",
+    "telegraph_url": "https://telegra.ph/David-Bowie-los-primeros-años-y-su-ascenso-musical-12-09",
+    "url": "https://enelensayomedia.com/notas/david-bowie-los-primeros-anos-y-su-ascenso-musical-1209.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/david-bowie-los-primeros-anos-y-su-ascenso-musical-1209.jpg",
+    "fecha": "2026-12-09T13:03:52.182729",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reportaje"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "GTA VI: la política de género que divide a jugadores y a Rockstar",
     "artista": "GTA VI",
     "intro": "Rockstar Games lanzó Grand Theft Auto VI el 19 de noviembre de 2026, rompiendo récords de preventas con 32.5 millones de copias vendidas y 3.790 millones de dólares en su primer día.",
@@ -5811,22 +5825,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Marvel y DCU"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "'Blade Runner 2099' estrena hoy su miniserie con dos policías replicantes",
-    "artista": "Blade Runner 2099",
-    "intro": "Prime Video estrenó hoy 'Blade Runner 2099', una miniserie de ocho episodios que eleva a dos mujeres a policías en una distopía robótica.",
-    "telegraph_url": "https://telegra.ph/Blade-Runner-2099-estrena-hoy-su-miniserie-con-dos-policías-replicantes-11-27",
-    "url": "https://enelensayomedia.com/notas/blade-runner-2099-estrena-hoy-su-miniserie-con-dos-policias-replicante-1126.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/blade-runner-2099-estrena-hoy-su-miniserie-con-dos-policias-replicante-1126.jpg",
-    "fecha": "2026-11-26T20:11:58.086710",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Cine",
-    "fecha_original": "2026-11-26T20:11:58.086710",
-    "ultima_actualizacion": "2026-11-29T17:57:55.809329",
-    "actualizada": true
   }
 ]
