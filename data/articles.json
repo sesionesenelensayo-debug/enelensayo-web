@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "La China y Icardi en México",
+    "artista": "La China Suárez y Mauro Icardi",
+    "intro": "La China Suárez y Mauro Icardi visitaron la Basílica de Guadalupe en Ciudad de México el 8 de diciembre.",
+    "telegraph_url": "https://telegra.ph/La-China-y-Icardi-en-México-12-09",
+    "url": "https://enelensayomedia.com/notas/la-china-y-icardi-en-mexico-1209.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/la-china-y-icardi-en-mexico-1209.jpg",
+    "fecha": "2026-12-09T07:09:41.281857",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Chisme"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "30 años después: el misil radiactivo que destruyó la comunicación en Zona del Silencio",
     "artista": "Zona del Silencio, Mapimí, Durango, Chihuahua y Coahuila, desde los años 1960-70: un área desértica famosa por supuestas fallas de radio y comunicaciones, por la caída de un fragmento de un cohete Athena estadounidense en 1970 y por leyendas de ovnis y anomalías magnéticas. Los científicos explican buena parte de esto con causas naturales. Tiene cobertura periodística constante.",
     "intro": "En julio de 1970, un misil de pruebas Athena RTV de 1500 kg cayó en la Zona del Silencio, ubicada en el Bolsón de Mapimí entre los estados de Durango, Chihuahua y Coahuila.",
@@ -5811,19 +5825,5 @@
     "fecha_original": "2026-11-26T10:24:35.112915",
     "ultima_actualizacion": "2026-11-27T13:15:39.382830",
     "actualizada": true
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Cintia Cossio y Karely Ruiz disputan batalla de rap en La Mansión VIP 2",
-    "artista": "Cintia Cossio y Karely Ruiz",
-    "intro": "Cintia Cossio y Karely Ruiz se enfrentaron el 25 de noviembre en una batalla de rap dentro de La Mansión VIP 2, reality de HotSpanish.",
-    "telegraph_url": "https://telegra.ph/Cintia-Cossio-y-Karely-Ruiz-disputan-batalla-de-rap-en-La-Mansión-VIP-2-11-26",
-    "url": "https://enelensayomedia.com/notas/cintia-cossio-y-karely-ruiz-disputan-batalla-de-rap-en-la-mansion-vip-1126.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/cintia-cossio-y-karely-ruiz-disputan-batalla-de-rap-en-la-mansion-vip-1126.jpg",
-    "fecha": "2026-11-26T12:36:24.412311",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Reality"
   }
 ]
