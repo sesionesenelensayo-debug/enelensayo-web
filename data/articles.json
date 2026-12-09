@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Premios Olimpia 2026: esports y deportes tradicionales compiten en nueva edición",
+    "artista": "Premios Olimpia 2026",
+    "intro": "Seis equipos y seis jugadores en esports compiten por el Olimpia de Plata, con votación abierta hasta el 19 de diciembre.",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/premios-olimpia-2026-esports-y-deportes-tradicionales-compiten-en-nuev-1209.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/premios-olimpia-2026-esports-y-deportes-tradicionales-compiten-en-nuev-1209.jpg",
+    "fecha": "2026-12-09T17:50:53.687480",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Esports"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Lupita D'Alessio abre segunda fecha en Auditorio Nacional para celebrar 55 años de carrera",
     "artista": "Lupita D'Alessio",
     "intro": "Lupita D'Alessio añadió una segunda función en el Auditorio Nacional de la Ciudad de México para el 27 de febrero de 2027, como parte de la celebración de sus 55 años de carrera.",
@@ -5803,22 +5817,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Reality"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Fátima Bosch confirma su relación con Alejandro Canahuati",
-    "artista": "Fátima Bosch",
-    "intro": "Fátima Bosch, la ex Miss Universo 2025 originaria de Teapa, Tabasco, confirmó públicamente que mantiene una relación sentimental con el empresario hondureño Alejandro Canahuati Farah.",
-    "telegraph_url": "https://telegra.ph/Fátima-Bosch-confirma-su-relación-con-Alejandro-Canahuati-11-26",
-    "url": "https://enelensayomedia.com/notas/fatima-bosch-confirma-su-relacion-con-alejandro-canahuati-1126.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/fatima-bosch-confirma-su-relacion-con-alejandro-canahuati-1126.jpg",
-    "fecha": "2026-11-27T09:03:43.694958",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Chisme",
-    "fecha_original": "2026-11-26T11:20:34.414611",
-    "ultima_actualizacion": "2026-11-27T09:03:43.694958",
-    "actualizada": true
   }
 ]
