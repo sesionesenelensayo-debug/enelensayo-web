@@ -1,17 +1,23 @@
 {
- "Reportaje": {
+ "Datos curiosos": {
   "shorts": [
    {
     "id": "7b_NNAk_Wb4",
-    "titulo": "David Bowie: los primeros años y su ascenso musical",
+    "titulo": "5 curiosidades de David Bowie",
     "fecha": "2026-12-09",
-    "nota": "https://enelensayomedia.com/notas/david-bowie-los-primeros-anos-y-su-ascenso-musical-1209.html"
+    "nota": "https://enelensayomedia.com/notas/5-curiosidades-de-david-bowie-1209.html"
    },
    {
-    "id": "qYtzqqUM0BQ",
-    "titulo": "John Lennon: la historia tras la muerte que marcó la cultura",
-    "fecha": "2026-12-08",
-    "nota": "https://enelensayomedia.com/notas/john-lennon-la-historia-tras-la-muerte-que-marco-la-cultura-1208.html"
+    "id": "6RBG80CL5IM",
+    "titulo": "5 curiosidades de Ozzy Osbourne",
+    "fecha": "2026-12-02",
+    "nota": "https://enelensayomedia.com/notas/5-curiosidades-de-ozzy-osbourne-1202.html"
+   },
+   {
+    "id": "5Z6mPZnrGdY",
+    "titulo": "Latinos y el censo: 43.6% no identifican raza,",
+    "fecha": "2026-11-28",
+    "nota": "https://enelensayomedia.com/notas/latinos-y-el-censo-43-6-no-identifican-raza-1128.html"
    }
   ],
   "longs": []
@@ -32,6 +38,17 @@
     "nota": "https://enelensayomedia.com/notas/72-dias-a-30c-el-terror-oculto-del-vuelo-571-en-los-andes-1130.html"
    }
   ]
+ },
+ "Reportaje": {
+  "shorts": [
+   {
+    "id": "qYtzqqUM0BQ",
+    "titulo": "John Lennon: la historia tras la muerte que marcó la cultura",
+    "fecha": "2026-12-08",
+    "nota": "https://enelensayomedia.com/notas/john-lennon-la-historia-tras-la-muerte-que-marco-la-cultura-1208.html"
+   }
+  ],
+  "longs": []
  },
  "Misterio": {
   "shorts": [
@@ -125,23 +142,6 @@
     "nota": "https://enelensayomedia.com/notas/la-trayectoria-y-vida-de-michael-caine-1203.html"
    }
   ]
- },
- "Datos curiosos": {
-  "shorts": [
-   {
-    "id": "6RBG80CL5IM",
-    "titulo": "5 curiosidades de Ozzy Osbourne",
-    "fecha": "2026-12-02",
-    "nota": "https://enelensayomedia.com/notas/5-curiosidades-de-ozzy-osbourne-1202.html"
-   },
-   {
-    "id": "5Z6mPZnrGdY",
-    "titulo": "Latinos y el censo: 43.6% no identifican raza,",
-    "fecha": "2026-11-28",
-    "nota": "https://enelensayomedia.com/notas/latinos-y-el-censo-43-6-no-identifican-raza-1128.html"
-   }
-  ],
-  "longs": []
  },
  "In memoriam": {
   "shorts": [
