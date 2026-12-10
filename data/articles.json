@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Kevyn Contreras rechaza alianzas y cuestiona a Manelyk en La Granja VIP 2",
+    "artista": "Manelyk",
+    "intro": "Kevyn Contreras, primer finalista de La Granja VIP 2, rechazó alianzas y cuestionó las incongruencias de Manelyk, afirmando que 'manipulan todo'.",
+    "telegraph_url": "https://telegra.ph/Kevyn-Contreras-rechaza-alianzas-y-cuestiona-a-Manelyk-en-La-Granja-VIP-2-12-10",
+    "url": "https://enelensayomedia.com/notas/kevyn-contreras-rechaza-alianzas-y-cuestiona-a-manelyk-en-la-granja-vi-1210.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/kevyn-contreras-rechaza-alianzas-y-cuestiona-a-manelyk-en-la-granja-vi-1210.jpg",
+    "fecha": "2026-12-10T12:31:26.127345",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reality"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Edith González, actriz mexicana y reina del grito, fallece a los 54 años",
     "artista": "Edith González",
     "intro": "La actriz Edith González falleció el 13 de junio de 2019 a los 54 años debido a complicaciones derivadas de un cáncer de ovarios en etapa IV.",
@@ -5803,19 +5817,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Cine"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Arkheron llega a Xbox Game Pass con sistema para 3 jugadores por suscripción",
-    "artista": "XBOX Game Pass",
-    "intro": "El 27 de noviembre de 2026, Xbox Game Pass estrenó en día 1 el título online Arkheron, un juego PvP de vista aérea que permite a tres jugadores participar con una sola suscripción mediante el sistema…",
-    "telegraph_url": "https://telegra.ph/Arkheron-llega-a-Xbox-Game-Pass-con-sistema-para-3-jugadores-por-suscripción-11-27",
-    "url": "https://enelensayomedia.com/notas/arkheron-llega-a-xbox-game-pass-con-sistema-para-3-jugadores-por-suscr-1127.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/arkheron-llega-a-xbox-game-pass-con-sistema-para-3-jugadores-por-suscr-1127.jpg",
-    "fecha": "2026-11-27T13:05:28.116513",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Videojuegos"
   }
 ]
