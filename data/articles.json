@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Stake US dejará de aceptar nuevos registros y recortará patrocinios en Kick",
+    "artista": "Kick",
+    "intro": "Stake US anunció que dejará de aceptar nuevos registros en Estados Unidos el 11 de diciembre y que cortará acuerdos con streamers y creadores de contenido.",
+    "telegraph_url": "https://telegra.ph/Stake-US-dejará-de-aceptar-nuevos-registros-y-recortará-patrocinios-en-Kick-12-10",
+    "url": "https://enelensayomedia.com/notas/stake-us-dejara-de-aceptar-nuevos-registros-y-recortara-patrocinios-en-1209.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/stake-us-dejara-de-aceptar-nuevos-registros-y-recortara-patrocinios-en-1209.jpg",
+    "fecha": "2026-12-09T21:11:57.063275",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Live Streaming"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Dragon Ball Super: Beerus lidera streaming en México y 12 países",
     "artista": "Dragon Ball Super",
     "intro": "Dragon Ball Super: Beerus se consolida como fenómeno de streaming en México y otros mercados.",
@@ -5803,19 +5817,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Chisme"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "El tráiler final de Avengers: Doomsday revela a Steve Rogers",
-    "artista": "Avengers: Doomsday",
-    "intro": "¿Qué muestra el avance definitivo de la próxima entrega de los Vengadores y cómo redefine el destino de Steve Rogers?",
-    "telegraph_url": "https://telegra.ph/El-tráiler-final-de-Avengers-Doomsday-revela-a-Steve-Rogers-11-27",
-    "url": "https://enelensayomedia.com/notas/el-trailer-final-de-avengers-doomsday-revela-a-steve-rogers-1127.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/el-trailer-final-de-avengers-doomsday-revela-a-steve-rogers-1127.jpg",
-    "fecha": "2026-11-27T10:31:04.941323",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Marvel y DCU"
   }
 ]
