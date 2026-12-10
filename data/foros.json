@@ -486,6 +486,16 @@
    "auto": true
   },
   {
+   "nombre": "Patrick Miller",
+   "ciudad": "Ciudad de México",
+   "estado": "Distrito Federal",
+   "zona": "Roma Norte",
+   "lat": 19.4238223,
+   "lon": -99.1588424,
+   "genero": "Foro con música en vivo",
+   "auto": true
+  },
+  {
    "nombre": "Foro Hilvana",
    "ciudad": "Ciudad de México",
    "estado": "Distrito Federal",
@@ -722,6 +732,17 @@
    "auto": true
   },
   {
+   "nombre": "Elvira",
+   "ciudad": "Ciudad de México",
+   "estado": "Distrito Federal",
+   "zona": "Roma Norte",
+   "lat": 19.3118685,
+   "lon": -99.1042168,
+   "genero": "Foro con música en vivo",
+   "url": "https://terapiaconelvira.com/",
+   "auto": true
+  },
+  {
    "nombre": "Auditorio Nacional",
    "ciudad": "Ciudad de México",
    "estado": "Distrito Federal",
@@ -792,6 +813,16 @@
    "lon": -99.0178266,
    "genero": "Foro con música en vivo",
    "url": "https://shop.mango.com/",
+   "auto": true
+  },
+  {
+   "nombre": "Barba Azul",
+   "ciudad": "Ciudad de México",
+   "estado": "Distrito Federal",
+   "zona": "Obrera",
+   "lat": 19.4158962,
+   "lon": -99.1412026,
+   "genero": "Foro con música en vivo",
    "auto": true
   }
  ],

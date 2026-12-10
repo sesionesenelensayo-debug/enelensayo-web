@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-10 07:56",
+ "actualizado": "2026-12-10 08:26",
  "destacado": {
   "pelicula": "Wildwood: El bosque salvaje",
   "estudio": "LAIKA Studios",
@@ -156,6 +156,16 @@
    ],
    "estado": "celebrado",
    "resumen": "Mario Castañeda y René García, las voces de Gokú y Vegeta, llegan a Lima: Todos los detalles",
+   "anio": "2026",
+   "auto": true
+  },
+  {
+   "pelicula": "Sonic 4 La Película",
+   "star_talents": [
+    "Luisito Comunica"
+   ],
+   "estado": "anunciado",
+   "resumen": "Luisito Comunica regresa en Sonic 4 La Película con doblaje latino",
    "anio": "2026",
    "auto": true
   }
