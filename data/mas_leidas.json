@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-10 03:32",
+ "actualizado": "2026-12-10 06:45",
  "general": [
   {
    "titulo": "Cinthia Cossio abandona temporalmente 'La Mansión VIP' por desmayo; Paola Suárez rompe puerta de baño",
@@ -162,6 +162,28 @@
     "visitas": 3
    }
   ],
+  "marvel y dcu": [
+   {
+    "titulo": "Avengers: Secret Wars comienza su rodaje y mantiene fecha de estreno 17/12/2027",
+    "url": "https://enelensayomedia.com/notas/avengers-secret-wars-comienza-su-rodaje-y-mantiene-fecha-de-estreno-17-1208.html",
+    "visitas": 7
+   },
+   {
+    "titulo": "Stan: 'The Batman 2' es mi trabajo más difícil, pero el DCU sigue en el fracaso",
+    "url": "https://enelensayomedia.com/notas/stan-the-batman-2-es-mi-trabajo-mas-dificil-pero-el-dcu-sigue-en-el-fr-1207.html",
+    "visitas": 5
+   },
+   {
+    "titulo": "Doctor Strange regresa al UCM en 'Avengers: Doomsday'",
+    "url": "https://enelensayomedia.com/notas/doctor-strange-regresa-al-ucm-en-avengers-doomsday-1204.html",
+    "visitas": 4
+   },
+   {
+    "titulo": "Los hermanos Russo garantizan final cerrado en 'Vengadores: Doomsday'",
+    "url": "https://enelensayomedia.com/notas/los-hermanos-russo-garantizan-final-cerrado-en-vengadores-doomsday-1203.html",
+    "visitas": 4
+   }
+  ],
   "in memoriam": [
    {
     "titulo": "Jaime Fernández, actor mexicano, fallece a los 78 años",
@@ -176,6 +198,11 @@
     "visitas": 6
    },
    {
+    "titulo": "Karla Sofía Gascón confiesa venganza y amenazas en entrevista",
+    "url": "https://enelensayomedia.com/notas/karla-sofia-gascon-confiesa-venganza-y-amenazas-en-entrevista-1203.html",
+    "visitas": 6
+   },
+   {
     "titulo": "Dua Lipa recorre la CDMX y es captada en la Biblioteca Vasconcelos",
     "url": "https://enelensayomedia.com/notas/dua-lipa-recorre-la-cdmx-y-es-captada-en-la-biblioteca-vasconcelos-1208.html",
     "visitas": 5
@@ -184,11 +211,6 @@
     "titulo": "Zendaya revela que ya estaba enamorada de Tom Holland antes de 'Umbrella'",
     "url": "https://enelensayomedia.com/notas/zendaya-revela-que-ya-estaba-enamorada-de-tom-holland-antes-de-umbrell-1203.html",
     "visitas": 5
-   },
-   {
-    "titulo": "Anahí regresa al estudio tras 10 años y sorprende con mensaje misterioso",
-    "url": "https://enelensayomedia.com/notas/anahi-regresa-al-estudio-tras-10-anos-y-sorprende-con-mensaje-misterio-1209.html",
-    "visitas": 4
    }
   ],
   "streaming": [
@@ -213,40 +235,16 @@
     "visitas": 4
    }
   ],
-  "marvel y dcu": [
-   {
-    "titulo": "Stan: 'The Batman 2' es mi trabajo más difícil, pero el DCU sigue en el fracaso",
-    "url": "https://enelensayomedia.com/notas/stan-the-batman-2-es-mi-trabajo-mas-dificil-pero-el-dcu-sigue-en-el-fr-1207.html",
-    "visitas": 5
-   },
-   {
-    "titulo": "Doctor Strange regresa al UCM en 'Avengers: Doomsday'",
-    "url": "https://enelensayomedia.com/notas/doctor-strange-regresa-al-ucm-en-avengers-doomsday-1204.html",
-    "visitas": 4
-   },
-   {
-    "titulo": "Los hermanos Russo garantizan final cerrado en 'Vengadores: Doomsday'",
-    "url": "https://enelensayomedia.com/notas/los-hermanos-russo-garantizan-final-cerrado-en-vengadores-doomsday-1203.html",
-    "visitas": 4
-   },
-   {
-    "titulo": "Grant Gustin abandona The Flash para un nuevo reto en 'Diplomatic Immunity'",
-    "url": "https://enelensayomedia.com/notas/grant-gustin-abandona-the-flash-para-un-nuevo-reto-en-diplomatic-immun-1203.html",
-    "visitas": 4
-   }
-  ],
-  "agenda woke": [
-   {
-    "titulo": "Cleopatra en Netflix: la polémica por la serie y la reacción de Egipto",
-    "url": "https://enelensayomedia.com/notas/cleopatra-en-netflix-la-polemica-por-la-serie-y-la-reaccion-de-egipto-1203.html",
-    "visitas": 5
-   }
-  ],
   "luchas": [
    {
     "titulo": "CMLL ofrece cartelera de cinco combates en la Arena Coliseo este jueves",
     "url": "https://enelensayomedia.com/notas/cmll-ofrece-cartelera-de-cinco-combates-en-la-arena-coliseo-este-jueve-1203.html",
     "visitas": 5
+   },
+   {
+    "titulo": "Cody Rhodes regresa",
+    "url": "https://enelensayomedia.com/notas/cody-rhodes-regresa-1206.html",
+    "visitas": 4
    },
    {
     "titulo": "MJF: 'Nunca habrá colaboración entre WWE y AEW, y es culpa de ellos'",
