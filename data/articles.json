@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "María José celebra su concierto número 30 en el Auditorio Nacional",
+    "artista": "María José",
+    "intro": "María José canta hoy en el Auditorio Nacional en la Ciudad de México, celebrando su concierto número 30 en este recinto.",
+    "telegraph_url": "https://telegra.ph/María-José-celebra-su-concierto-número-30-en-el-Auditorio-Nacional-12-10",
+    "url": "https://enelensayomedia.com/notas/maria-jose-celebra-su-concierto-numero-30-en-el-auditorio-nacional-1210.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/maria-jose-celebra-su-concierto-numero-30-en-el-auditorio-nacional-1210.jpg",
+    "fecha": "2026-12-10T10:10:00.919008",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reportaje"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Met Gala 2027: tema, coanfitriones y piezas clave de la exposición del Costume Institute",
     "artista": "Met Gala 2027",
     "intro": "La gala de mayo presentará la exposición “extraORDINARIO”, copresidentes de alto perfil y una selección de prendas cotidianas elevadas al arte, con fondos destinados al museo.",
@@ -5801,23 +5815,6 @@
     "categoria": "Chisme",
     "fecha_original": "2026-11-26T20:17:38.382948",
     "ultima_actualizacion": "2026-11-28T07:44:36.097564",
-    "actualizada": true
-  },
-  {
-    "opinion": false,
-    "tipo": "noticia",
-    "titulo": "Lasso anuncia conciertos en México para junio de 2027",
-    "artista": "Lasso",
-    "intro": "El cantautor venezolano Lasso llegará a México con su nueva gira mundial de conciertos para reencontrarse con sus fans.",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/lasso-anuncia-conciertos-en-mexico-para-junio-de-2027-1127.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/lasso-anuncia-conciertos-en-mexico-para-junio-de-2027-1127.jpg",
-    "fecha": "2026-11-27T12:46:32.138198",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Conciertos",
-    "fecha_original": "2026-11-27T11:06:11.572137",
-    "ultima_actualizacion": "2026-11-30T11:57:36.156990",
     "actualizada": true
   }
 ]
