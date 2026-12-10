@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Las 10 películas que más dinero perdieron en 2026: fracasos de taquilla",
+    "artista": "las 10 películas que más dinero perdieron (mayores fracasos de taquilla recientes)",
+    "intro": "Un ranking basado en pérdidas estimadas y recaudaciones por debajo del presupuesto.",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/las-10-peliculas-que-mas-dinero-perdieron-en-2026-fracasos-de-taquilla-1210.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/las-10-peliculas-que-mas-dinero-perdieron-en-2026-fracasos-de-taquilla-1210.jpg",
+    "fecha": "2026-12-10T14:10:35.742456",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Cine"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Julissa Mexa ficha por AEW tras ser presentada por Tony Khan en Monterrey",
     "artista": "Julissa Mexa",
     "intro": "El 9 de diciembre de 2026, durante el evento 'Winter Is Coming' de AEW Dynamite en Monterrey, Tony Khan anunció oficialmente el fichaje de Julissa Mexa.",
@@ -5803,19 +5817,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Reality"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Netflix cancela 'The Hawk' tras una sola temporada",
-    "artista": "The Hawk",
-    "intro": "Netflix cancela la comedia de golf 'The Hawk', protagonizada por Will Ferrell, tras solo una temporada y cuatro meses al aire.",
-    "telegraph_url": "https://telegra.ph/Netflix-cancela-The-Hawk-tras-una-sola-temporada-11-27",
-    "url": "https://enelensayomedia.com/notas/netflix-cancela-the-hawk-tras-una-sola-temporada-1127.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/netflix-cancela-the-hawk-tras-una-sola-temporada-1127.jpg",
-    "fecha": "2026-11-27T14:11:12.823313",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Televisión"
   }
 ]
