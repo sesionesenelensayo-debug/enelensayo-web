@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-10 06:45",
+ "actualizado": "2026-12-10 09:59",
  "general": [
   {
    "titulo": "Cinthia Cossio abandona temporalmente 'La Mansión VIP' por desmayo; Paola Suárez rompe puerta de baño",
@@ -27,9 +27,9 @@
    "visitas": 10
   },
   {
-   "titulo": "Joy Huerta se presenta como solista en el Auditorio Nacional de México",
-   "url": "https://enelensayomedia.com/notas/joy-huerta-se-presenta-como-solista-en-el-auditorio-nacional-de-mexico-1208.html",
-   "visitas": 9
+   "titulo": "Ufotable estrena imagen oficial de Sanemi Shinazugawa en cumpleaños",
+   "url": "https://enelensayomedia.com/notas/ufotable-estrena-imagen-oficial-de-sanemi-shinazugawa-en-cumpleanos-1204.html",
+   "visitas": 8
   }
  ],
  "categorias": {
@@ -128,28 +128,6 @@
     "visitas": 7
    }
   ],
-  "conciertos": [
-   {
-    "titulo": "Joy Huerta se presenta como solista en el Auditorio Nacional de México",
-    "url": "https://enelensayomedia.com/notas/joy-huerta-se-presenta-como-solista-en-el-auditorio-nacional-de-mexico-1208.html",
-    "visitas": 9
-   },
-   {
-    "titulo": "David Bisbal concierto en Auditorio Nacional y anuncia nueva fecha para 2027",
-    "url": "https://enelensayomedia.com/notas/david-bisbal-concierto-en-auditorio-nacional-y-anuncia-nueva-fecha-par-1205.html",
-    "visitas": 6
-   },
-   {
-    "titulo": "Bruno Mars abre The Romantic Tour en CDMX con concierto en Estadio GNP",
-    "url": "https://enelensayomedia.com/notas/bruno-mars-abre-the-romantic-tour-en-cdmx-con-concierto-en-estadio-gnp-1205.html",
-    "visitas": 6
-   },
-   {
-    "titulo": "Yuri celebra su gira Icónic con concierto en el Auditorio Nacional",
-    "url": "https://enelensayomedia.com/notas/yuri-celebra-su-gira-iconic-con-concierto-en-el-auditorio-nacional-1204.html",
-    "visitas": 4
-   }
-  ],
   "televisión": [
    {
     "titulo": "Ufotable estrena imagen oficial de Sanemi Shinazugawa en cumpleaños",
@@ -191,12 +169,24 @@
     "visitas": 6
    }
   ],
-  "chisme": [
+  "conciertos": [
    {
-    "titulo": "Tarik Othon reaparece con Andrea Legarreta tras ruptura con Mía Rubín",
-    "url": "https://enelensayomedia.com/notas/tarik-othon-reaparece-con-andrea-legarreta-tras-ruptura-con-mia-rubin-1204.html",
+    "titulo": "David Bisbal concierto en Auditorio Nacional y anuncia nueva fecha para 2027",
+    "url": "https://enelensayomedia.com/notas/david-bisbal-concierto-en-auditorio-nacional-y-anuncia-nueva-fecha-par-1205.html",
     "visitas": 6
    },
+   {
+    "titulo": "Bruno Mars abre The Romantic Tour en CDMX con concierto en Estadio GNP",
+    "url": "https://enelensayomedia.com/notas/bruno-mars-abre-the-romantic-tour-en-cdmx-con-concierto-en-estadio-gnp-1205.html",
+    "visitas": 6
+   },
+   {
+    "titulo": "Yuri celebra su gira Icónic con concierto en el Auditorio Nacional",
+    "url": "https://enelensayomedia.com/notas/yuri-celebra-su-gira-iconic-con-concierto-en-el-auditorio-nacional-1204.html",
+    "visitas": 4
+   }
+  ],
+  "chisme": [
    {
     "titulo": "Karla Sofía Gascón confiesa venganza y amenazas en entrevista",
     "url": "https://enelensayomedia.com/notas/karla-sofia-gascon-confiesa-venganza-y-amenazas-en-entrevista-1203.html",
@@ -211,28 +201,18 @@
     "titulo": "Zendaya revela que ya estaba enamorada de Tom Holland antes de 'Umbrella'",
     "url": "https://enelensayomedia.com/notas/zendaya-revela-que-ya-estaba-enamorada-de-tom-holland-antes-de-umbrell-1203.html",
     "visitas": 5
+   },
+   {
+    "titulo": "Anahí regresa al estudio tras 10 años y sorprende con mensaje misterioso",
+    "url": "https://enelensayomedia.com/notas/anahi-regresa-al-estudio-tras-10-anos-y-sorprende-con-mensaje-misterio-1209.html",
+    "visitas": 4
    }
   ],
-  "streaming": [
+  "agenda woke": [
    {
-    "titulo": "Ibai confirma que Abby peleará sí o sí en La Velada 7",
-    "url": "https://enelensayomedia.com/notas/ibai-confirma-que-abby-peleara-si-o-si-en-la-velada-7-1208.html",
+    "titulo": "Cleopatra en Netflix: la polémica por la serie y la reacción de Egipto",
+    "url": "https://enelensayomedia.com/notas/cleopatra-en-netflix-la-polemica-por-la-serie-y-la-reaccion-de-egipto-1203.html",
     "visitas": 5
-   },
-   {
-    "titulo": "LaCobraaa lidera crecimiento en Kick con +7,273 seguidores",
-    "url": "https://enelensayomedia.com/notas/lacobraaa-lidera-crecimiento-en-kick-con-7-273-seguidores-1208.html",
-    "visitas": 4
-   },
-   {
-    "titulo": "Lonche de Huevito retenido",
-    "url": "https://enelensayomedia.com/notas/lonche-de-huevito-retenido-1205.html",
-    "visitas": 4
-   },
-   {
-    "titulo": "Marta Díaz gana Ídolo del Año y luce en Premios Ídolo 2026",
-    "url": "https://enelensayomedia.com/notas/marta-diaz-gana-idolo-del-ano-y-luce-en-premios-idolo-2026-1203.html",
-    "visitas": 4
    }
   ],
   "luchas": [
@@ -262,6 +242,33 @@
     "titulo": "Avengers: Doomsday",
     "url": "https://enelensayomedia.com/notas/avengers-doomsday-1204.html",
     "visitas": 4
+   },
+   {
+    "titulo": "Paul Klee, Picasso y Juan Gris se reúnen en Alicante",
+    "url": "https://enelensayomedia.com/notas/paul-klee-picasso-y-juan-gris-se-reunen-en-alicante-1210.html",
+    "visitas": 3
+   }
+  ],
+  "streaming": [
+   {
+    "titulo": "LaCobraaa lidera crecimiento en Kick con +7,273 seguidores",
+    "url": "https://enelensayomedia.com/notas/lacobraaa-lidera-crecimiento-en-kick-con-7-273-seguidores-1208.html",
+    "visitas": 4
+   },
+   {
+    "titulo": "Lonche de Huevito retenido",
+    "url": "https://enelensayomedia.com/notas/lonche-de-huevito-retenido-1205.html",
+    "visitas": 4
+   },
+   {
+    "titulo": "Marta Díaz gana Ídolo del Año y luce en Premios Ídolo 2026",
+    "url": "https://enelensayomedia.com/notas/marta-diaz-gana-idolo-del-ano-y-luce-en-premios-idolo-2026-1203.html",
+    "visitas": 4
+   },
+   {
+    "titulo": "Abby acusa a Zeling de ser marioneta de Xokas en directo",
+    "url": "https://enelensayomedia.com/notas/abby-acusa-a-zeling-de-ser-marioneta-de-xokas-en-directo-1209.html",
+    "visitas": 3
    }
   ],
   "escena local": [
