@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "La Isla de las Muñecas: crónica de un misterio histórico en Xochimilco",
+    "artista": "la Isla de las Muñecas de Xochimilco",
+    "intro": "Una chinampa convertida en leyenda urbana por las cientos de muñecas colgadas por un hombre que buscaba redimir una tragedia.",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/la-isla-de-las-munecas-cronica-de-un-misterio-historico-en-xochimilco-1210.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/la-isla-de-las-munecas-cronica-de-un-misterio-historico-en-xochimilco-1210.jpg",
+    "fecha": "2026-12-10T09:22:34.089974",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Historias de terror"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Natanael Cano entra a los mejores discos latinos de Rolling Stone",
     "artista": "Natanael Cano",
     "intro": "El cantante mexicano Natanael Cano figura entre los 50 mejores álbumes latinos de 2026 según la lista publicada el 8 de diciembre por Rolling Stone.",
@@ -5805,19 +5819,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Marvel y DCU"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Confunden a streamer con Samuel García",
-    "artista": "ElRaxeto",
-    "intro": "Antes nadie imaginaba ver a un creador de contenido de videojuegos convertido en el centro de bromas políticas en internet…",
-    "telegraph_url": "https://telegra.ph/Confunden-a-streamer-con-Samuel-García-11-27",
-    "url": "https://enelensayomedia.com/notas/confunden-a-streamer-con-samuel-garcia-1127.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/confunden-a-streamer-con-samuel-garcia-1127.jpg",
-    "fecha": "2026-11-27T12:09:07.574724",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Streaming"
   }
 ]
