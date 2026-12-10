@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Rumores de visita de Ibai a Guayaquil desatan polémica en redes",
+    "artista": "Ibai Llanos",
+    "intro": "El 10 de diciembre de 2026 se viralizó una foto de Instagram que ubicaba a Ibai Llanos en Guayaquil, Ecuador, desatando rumores de una posible visita a la ciudad.",
+    "telegraph_url": "https://telegra.ph/Rumores-de-visita-de-Ibai-a-Guayaquil-desatan-polémica-en-redes-12-10",
+    "url": "https://enelensayomedia.com/notas/rumores-de-visita-de-ibai-a-guayaquil-desatan-polemica-en-redes-1210.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/rumores-de-visita-de-ibai-a-guayaquil-desatan-polemica-en-redes-1210.jpg",
+    "fecha": "2026-12-10T13:18:52.787314",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Live Streaming"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Kevyn Contreras rechaza alianzas y cuestiona a Manelyk en La Granja VIP 2",
     "artista": "Manelyk",
     "intro": "Kevyn Contreras, primer finalista de La Granja VIP 2, rechazó alianzas y cuestionó las incongruencias de Manelyk, afirmando que 'manipulan todo'.",
@@ -5803,19 +5817,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Chisme"
-  },
-  {
-    "opinion": false,
-    "tipo": "noticia",
-    "titulo": "WB Games anuncia descuentos de hasta 90% en su campaña de Black Friday",
-    "artista": "WB Games",
-    "intro": "WB Games ha anunciado descuentos de hasta el 90 % en su campaña de Black Friday, con ofertas válidas en PlayStation, Xbox, Nintendo Switch y PC.",
-    "telegraph_url": "https://telegra.ph/WB-Games-anuncia-descuentos-de-hasta-90-en-su-campaña-de-Black-Friday-11-27",
-    "url": "https://enelensayomedia.com/notas/wb-games-anuncia-descuentos-de-hasta-90-en-su-campana-de-black-friday-1127.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/wb-games-anuncia-descuentos-de-hasta-90-en-su-campana-de-black-friday-1127.jpg",
-    "fecha": "2026-11-27T13:09:29.581467",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Cine"
   }
 ]
