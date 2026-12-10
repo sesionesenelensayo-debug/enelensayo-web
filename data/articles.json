@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Paul Klee, Picasso y Juan Gris se reúnen en Alicante",
+    "artista": "Paul Klee",
+    "intro": "El Museo de Arte Contemporáneo de Alicante inauguró la décima edición de 'Contexto Vanguardia'.",
+    "telegraph_url": "https://telegra.ph/Paul-Klee-Picasso-y-Juan-Gris-se-reúnen-en-Alicante-12-10",
+    "url": "https://enelensayomedia.com/notas/paul-klee-picasso-y-juan-gris-se-reunen-en-alicante-1210.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/paul-klee-picasso-y-juan-gris-se-reunen-en-alicante-1210.jpg",
+    "fecha": "2026-12-10T08:17:43.586208",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Cultura"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Doña Alegría abandona La Mansión VIP 2 tras visita de Poncho de Nigris",
     "artista": "La Mansión VIP 2",
     "intro": "Doña Alegría (Leticia Guajardo) dejó La Mansión VIP 2 el martes 8 de diciembre de 2026, tras una visita inesperada de su hijo Poncho de Nigris.",
@@ -5806,19 +5820,5 @@
     "fecha_original": "2026-11-27T07:06:39.349520",
     "ultima_actualizacion": "2026-11-30T17:03:50.097515",
     "actualizada": true
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Majo Aguilar estrena su quinto álbum de estudio titulado Caprichos",
-    "artista": "Majo Aguilar",
-    "intro": "El 12 de noviembre de 2026, la cantante y compositora mexicana Majo Aguilar estrenó formalmente su quinto álbum de estudio titulado Caprichos en formato digital y en streaming.",
-    "telegraph_url": "https://telegra.ph/Majo-Aguilar-estrena-su-quinto-álbum-de-estudio-titulado-Caprichos-11-27",
-    "url": "https://enelensayomedia.com/notas/majo-aguilar-estrena-su-quinto-album-de-estudio-titulado-caprichos-1127.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/majo-aguilar-estrena-su-quinto-album-de-estudio-titulado-caprichos-1127.jpg",
-    "fecha": "2026-11-27T11:08:14.311681",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Escena local"
   }
 ]
