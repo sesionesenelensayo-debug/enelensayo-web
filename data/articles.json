@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "San Venus alista el show más grande de su carrera en el Lunario",
+    "artista": "San Venus",
+    "intro": "San Venus se presenta este domingo 13 de diciembre de 2026 en el Lunario del Auditorio Nacional de la Ciudad de México.",
+    "telegraph_url": "https://telegra.ph/San-Venus-alista-el-show-más-grande-de-su-carrera-en-el-Lunario-12-10",
+    "url": "https://enelensayomedia.com/notas/san-venus-alista-el-show-mas-grande-de-su-carrera-en-el-lunario-1210.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/san-venus-alista-el-show-mas-grande-de-su-carrera-en-el-lunario-1210.jpg",
+    "fecha": "2026-12-10T14:49:47.257118",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reportaje"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "The Game Awards 2026: horarios, filtraciones de Injustice 3 y Spyro antes de la gala",
     "artista": "The Game Awards 2026",
     "intro": "The Game Awards 2026 se celebra este jueves 10 de diciembre en el Peacock Theater de Los Ángeles, con transmisión en vivo a partir de las 4:30 p.m. PT (21:30 en Argentina).",
@@ -5803,19 +5817,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Esports"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Murió Andy Taylor, guitarrista de Duran Duran, a los 65 años",
-    "artista": "Duran Duran",
-    "intro": "El guitarrista de Duran Duran Andy Taylor falleció el lunes 23 de noviembre de 2026 a los 65 años, tras una lucha de cinco años contra un cáncer de próstera metastásico diagnosticado en 2018.",
-    "telegraph_url": "https://telegra.ph/Murió-Andy-Taylor-guitarrista-de-Duran-Duran-a-los-65-años-11-27",
-    "url": "https://enelensayomedia.com/notas/murio-andy-taylor-guitarrista-de-duran-duran-a-los-65-anos-1127.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/murio-andy-taylor-guitarrista-de-duran-duran-a-los-65-anos-1127.jpg",
-    "fecha": "2026-11-27T14:50:14.823532",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Música"
   }
 ]
