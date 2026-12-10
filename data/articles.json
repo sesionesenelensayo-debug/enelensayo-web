@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Fallece Don McLean, autor de 'American Pie', a los 81 años",
+    "artista": "Don McLean",
+    "intro": "El cantante y compositor Don McLean murió el jueves 10 de diciembre de 2026 a los 81 años, confirmado por su representante Kirt Webster.",
+    "telegraph_url": "https://telegra.ph/Fallece-Don-McLean-autor-de-American-Pie-a-los-81-años-12-10",
+    "url": "https://enelensayomedia.com/notas/fallece-don-mclean-autor-de-american-pie-a-los-81-anos-1210.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/fallece-don-mclean-autor-de-american-pie-a-los-81-anos-1210.jpg",
+    "fecha": "2026-12-10T16:46:00.202081",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Música"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "14 voces del exilio cubano presentan '¿Quién Será?' en Miami",
     "artista": "¿Quién Será?",
     "intro": "El 9 de diciembre de 2026, 14 artistas del exilio cubano presentaron en la Torre de la Libertad de Miami la canción '¿Quién Será?'…",
@@ -5806,22 +5820,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Reality"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Los Juegos del Hambre domina la taquilla de Acción de Gracias",
-    "artista": "Las Jueves del Hambre",
-    "intro": "Si antes los grandes estrenos de noviembre competían con cautela en las salas, hoy la taquilla responde con cifras contundentes que reafirman el poder comercial de las grandes franquicias.",
-    "telegraph_url": "https://telegra.ph/Los-Juegos-del-Hambre-domina-la-taquilla-de-Acción-de-Gracias-11-27",
-    "url": "https://enelensayomedia.com/notas/los-juegos-del-hambre-domina-la-taquilla-de-accion-de-gracias-1127.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/los-juegos-del-hambre-domina-la-taquilla-de-accion-de-gracias-1127.jpg",
-    "fecha": "2026-11-27T15:35:22.561768",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Cine",
-    "fecha_original": "2026-11-27T15:35:22.561768",
-    "ultima_actualizacion": "2026-11-29T13:30:48.304747",
-    "actualizada": true
   }
 ]
