@@ -1,5 +1,19 @@
 [
   {
+    "opinion": true,
+    "tipo": "reportaje",
+    "titulo": "Robert Pattinson y el colapso creativo de Hollywood",
+    "artista": "Robert Pattinson",
+    "intro": "Robert Pattinson ha respondido a los divertidos memes que aseguran que está acaparando todos los trabajos de la industria cinematográfica actual.",
+    "telegraph_url": "https://telegra.ph/Robert-Pattinson-y-el-colapso-creativo-de-Hollywood-12-10",
+    "url": "https://enelensayomedia.com/notas/robert-pattinson-y-el-colapso-creativo-de-hollywood-1210.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/robert-pattinson-y-el-colapso-creativo-de-hollywood-1210.jpg",
+    "fecha": "2026-12-10T14:33:32.564626",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Marvel y DCU"
+  },
+  {
     "opinion": false,
     "tipo": "reportaje",
     "titulo": "MGM+ renueva 'The Westies' para segunda temporada",
@@ -5803,19 +5817,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Doblaje"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Ibai bromea con ser presidente en 2034 y un partido de influencers",
-    "artista": "Ibai",
-    "intro": "La noche del miércoles 25 de noviembre de 2026, Ibai Llanos respondió a una sugerencia de crear un partido político de influencers con una promesa épica: 'Seré presidente de este país en 2034'.",
-    "telegraph_url": "https://telegra.ph/Ibai-bromea-con-ser-presidente-en-2034-y-un-partido-de-influencers-11-27",
-    "url": "https://enelensayomedia.com/notas/ibai-bromea-con-ser-presidente-en-2034-y-un-partido-de-influencers-1127.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/ibai-bromea-con-ser-presidente-en-2034-y-un-partido-de-influencers-1127.jpg",
-    "fecha": "2026-11-27T14:41:34.908658",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Streaming"
   }
 ]
