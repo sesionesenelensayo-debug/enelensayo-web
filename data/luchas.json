@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09 12:30",
+ "actualizado": "2026-12-09 18:52",
  "campeones": {
   "WWE": [
    {
@@ -372,7 +372,7 @@
  },
  "eventos": [
   {
-   "nombre": "AEW Dynamite & Collision en Monterrey 2026",
+   "nombre": "AEW Dynamite & Collision",
    "promocion": "AEW",
    "fecha": "2026-12-09",
    "lugar": "Arena Monterrey",
@@ -380,20 +380,20 @@
    "precio": "Desde $502 pesos",
    "campeonatos": [],
    "fuente": "https://conciertosenmonterrey.com/cartelera/aew-dynamite-collision-arena-monterrey-2026",
-   "img": "img/luchas/o-aew-aew-dynamite-collision-en-monterrey-2026.jpg",
+   "img": "img/luchas/o-aew-aew-dynamite-collision.jpg",
    "credito": "Imagen: AEW · conciertosenmonterrey.com (sitio oficial)",
    "credito_url": "https://conciertosenmonterrey.com/cartelera/aew-dynamite-collision-arena-monterrey-2026"
   },
   {
-   "nombre": "Especial",
+   "nombre": "Especial jueves",
    "promocion": "CMLL",
    "fecha": "2026-12-10",
    "lugar": "Arena Coliseo",
    "ciudad": "",
-   "precio": "",
+   "precio": "Boletos →",
    "campeonatos": [],
    "fuente": "https://cmll.com/cartelera/",
-   "img": "img/luchas/o-cmll-especial.jpg",
+   "img": "img/luchas/o-cmll-especial-jueves.jpg",
    "credito": "Imagen: CMLL · cmll.com (sitio oficial)",
    "credito_url": "https://cmll.com/cartelera/"
   },
@@ -403,7 +403,7 @@
    "fecha": "2026-12-11",
    "lugar": "Arena México",
    "ciudad": "",
-   "precio": "",
+   "precio": "Boletos →",
    "campeonatos": [],
    "fuente": "https://cmll.com/cartelera/",
    "img": "img/luchas/o-cmll-viernes-espectacular.jpg",
@@ -423,16 +423,6 @@
    "img": "img/luchas/o-otras-jesse-joy.jpg",
    "credito": "Imagen: Otras · conciertosenmonterrey.com (sitio oficial)",
    "credito_url": "https://conciertosenmonterrey.com/cartelera/aew-dynamite-collision-arena-monterrey-2026"
-  },
-  {
-   "nombre": "Wrestlepalooza: Perth",
-   "promocion": "WWE",
-   "fecha": "2026-12-12",
-   "lugar": "RAC Arena",
-   "ciudad": "Perth",
-   "precio": "",
-   "campeonatos": [],
-   "fuente": "https://wrestleseek.com/upcoming-ples/"
   },
   {
    "nombre": "Alejandra Guzman",
@@ -480,9 +470,10 @@
    "fecha": "2026-12-17",
    "lugar": "Arena Monterrey",
    "ciudad": "Monterrey",
-   "precio": "",
+   "precio": "desde $650",
    "campeonatos": [],
    "fuente": "https://conciertosenmonterrey.com/cartelera/aew-dynamite-collision-arena-monterrey-2026",
+   "precio_fuente": "https://conciertosenmonterrey.com/cartelera/grupo-frontera-arena-monterrey-2026",
    "img": "img/luchas/o-otras-grupo-frontera.jpg",
    "credito": "Imagen: Otras · conciertosenmonterrey.com (sitio oficial)",
    "credito_url": "https://conciertosenmonterrey.com/cartelera/aew-dynamite-collision-arena-monterrey-2026"
@@ -514,7 +505,21 @@
    "credito_url": "https://www.allelitewrestling.com/aew-events?lang=es"
   },
   {
-   "nombre": "New Year Party! (WK21)",
+   "nombre": "WrestleMania 43",
+   "promocion": "WWE",
+   "fecha": "2027-01-01",
+   "lugar": "Riyadh",
+   "ciudad": "Riyadh, Saudi Arabia",
+   "precio": "desde $450",
+   "campeonatos": [],
+   "fuente": "https://www.bodyslam.net/the-2026-2027-wwe-premium-live-event-calendar-every-date-worth-circling/",
+   "precio_fuente": "https://theticketlover.com/how-much-are-wrestlemania-43-tickets-2027/",
+   "img": "img/luchas/o-wwe-wrestlemania-43.jpg",
+   "credito": "Imagen: WWE · sportsbrackets.net (sitio oficial)",
+   "credito_url": "https://sportsbrackets.net/2026/07/29/2026-wwe-ppv-schedule/"
+  },
+  {
+   "nombre": "New Year Party!",
    "promocion": "NJPW",
    "fecha": "2027-01-02",
    "lugar": "TOKYO DOME",
@@ -522,7 +527,7 @@
    "precio": "",
    "campeonatos": [],
    "fuente": "https://wrestlekingdom.njpw.co.jp/en/",
-   "img": "img/luchas/o-njpw-new-year-party-wk21.jpg",
+   "img": "img/luchas/o-njpw-new-year-party.jpg",
    "credito": "Imagen: NJPW · wrestlekingdom.njpw.co.jp (sitio oficial)",
    "credito_url": "https://wrestlekingdom.njpw.co.jp/en/"
   },
@@ -600,7 +605,7 @@
    "nombre": "AEW Dynamite: Maximum Carnage",
    "promocion": "AEW",
    "fecha": "2027-01-20",
-   "lugar": "UNO Lakefront Arena",
+   "lugar": "Lakefront Arena",
    "ciudad": "New Orleans, LA",
    "precio": "",
    "campeonatos": [],
@@ -610,30 +615,43 @@
    "credito_url": "https://www.allelitewrestling.com/aew-events"
   },
   {
-   "nombre": "Royal Rumble 2027",
-   "promocion": "WWE",
-   "fecha": "2027-02-06",
-   "lugar": "State Farm Stadium",
-   "ciudad": "Glendale, AZ",
+   "nombre": "AEW Collision: Arlington",
+   "promocion": "AEW",
+   "fecha": "2027-01-23",
+   "lugar": "Arlington Expo Center",
+   "ciudad": "Arlington, TX",
    "precio": "",
    "campeonatos": [],
-   "fuente": "https://wrestleseek.com/upcoming-ples/",
-   "img": "img/luchas/o-wwe-royal-rumble-2027.jpg",
-   "credito": "Imagen: WWE · wrestleseek.com (sitio oficial)",
-   "credito_url": "https://wrestleseek.com/upcoming-ples/"
+   "fuente": "https://www.allelitewrestling.com/events",
+   "img": "img/luchas/o-aew-aew-collision-arlington.jpg",
+   "credito": "Imagen: AEW · allelitewrestling.com (sitio oficial)",
+   "credito_url": "https://www.allelitewrestling.com/aew-events"
   },
   {
-   "nombre": "Elimination Chamber 2027",
+   "nombre": "Royal Rumble",
    "promocion": "WWE",
-   "fecha": "2027-02-27",
-   "lugar": "Prudential Center",
-   "ciudad": "Newark, NJ",
+   "fecha": "2027-01-31",
+   "lugar": "Lucas Oil Stadium",
+   "ciudad": "Indianapolis, IN",
    "precio": "",
    "campeonatos": [],
-   "fuente": "https://wrestleseek.com/upcoming-ples/",
-   "img": "img/luchas/o-wwe-elimination-chamber-2027.jpg",
-   "credito": "Imagen: WWE · wrestleseek.com (sitio oficial)",
-   "credito_url": "https://wrestleseek.com/upcoming-ples/"
+   "fuente": "https://sportsbrackets.net/2026/07/29/2026-wwe-ppv-schedule/",
+   "img": "img/luchas/o-wwe-royal-rumble.jpg",
+   "credito": "Imagen: WWE · sportsbrackets.net (sitio oficial)",
+   "credito_url": "https://sportsbrackets.net/2026/07/29/2026-wwe-ppv-schedule/"
+  },
+  {
+   "nombre": "Elimination Chamber",
+   "promocion": "WWE",
+   "fecha": "2027-02-28",
+   "lugar": "United Center",
+   "ciudad": "Chicago, IL",
+   "precio": "",
+   "campeonatos": [],
+   "fuente": "https://sportsbrackets.net/2026/07/29/2026-wwe-ppv-schedule/",
+   "img": "img/luchas/o-wwe-elimination-chamber.jpg",
+   "credito": "Imagen: WWE · sportsbrackets.net (sitio oficial)",
+   "credito_url": "https://sportsbrackets.net/2026/07/29/2026-wwe-ppv-schedule/"
   },
   {
    "nombre": "AEW Revolution",
@@ -649,6 +667,58 @@
    "credito_url": "https://www.allelitewrestling.com/events"
   },
   {
+   "nombre": "WrestleMania 42",
+   "promocion": "WWE",
+   "fecha": "2027-04-18",
+   "lugar": "Allegiant Stadium",
+   "ciudad": "Las Vegas, NV",
+   "precio": "",
+   "campeonatos": [],
+   "fuente": "https://sportsbrackets.net/2026/07/29/2026-wwe-ppv-schedule/",
+   "img": "img/luchas/o-wwe-wrestlemania-42.jpg",
+   "credito": "Imagen: WWE · sportsbrackets.net (sitio oficial)",
+   "credito_url": "https://sportsbrackets.net/2026/07/29/2026-wwe-ppv-schedule/"
+  },
+  {
+   "nombre": "Backlash",
+   "promocion": "WWE",
+   "fecha": "2027-05-09",
+   "lugar": "Benchmark Intl Arena",
+   "ciudad": "Tampa, FL",
+   "precio": "",
+   "campeonatos": [],
+   "fuente": "https://sportsbrackets.net/2026/07/29/2026-wwe-ppv-schedule/",
+   "img": "img/luchas/o-wwe-backlash.jpg",
+   "credito": "Imagen: WWE · sportsbrackets.net (sitio oficial)",
+   "credito_url": "https://sportsbrackets.net/2026/07/29/2026-wwe-ppv-schedule/"
+  },
+  {
+   "nombre": "Clash in Italy",
+   "promocion": "WWE",
+   "fecha": "2027-05-31",
+   "lugar": "Inalpi Arena",
+   "ciudad": "Turin, Italy",
+   "precio": "",
+   "campeonatos": [],
+   "fuente": "https://sportsbrackets.net/2026/07/29/2026-wwe-ppv-schedule/",
+   "img": "img/luchas/o-wwe-clash-in-italy.jpg",
+   "credito": "Imagen: WWE · sportsbrackets.net (sitio oficial)",
+   "credito_url": "https://sportsbrackets.net/2026/07/29/2026-wwe-ppv-schedule/"
+  },
+  {
+   "nombre": "Night of Champions",
+   "promocion": "WWE",
+   "fecha": "2027-06-27",
+   "lugar": "Kingdom Arena",
+   "ciudad": "Riyadh, Saudi Arabia",
+   "precio": "",
+   "campeonatos": [],
+   "fuente": "https://sportsbrackets.net/2026/07/29/2026-wwe-ppv-schedule/",
+   "img": "img/luchas/o-wwe-night-of-champions.jpg",
+   "credito": "Imagen: WWE · sportsbrackets.net (sitio oficial)",
+   "credito_url": "https://sportsbrackets.net/2026/07/29/2026-wwe-ppv-schedule/"
+  },
+  {
    "nombre": "Hot Wheels Monster Trucks Live",
    "promocion": "Otras",
    "fecha": "2027-07-03",
@@ -660,6 +730,71 @@
    "img": "img/luchas/o-otras-hot-wheels-monster-trucks-live.jpg",
    "credito": "Imagen: Otras · conciertosenmonterrey.com (sitio oficial)",
    "credito_url": "https://conciertosenmonterrey.com/cartelera/aew-dynamite-collision-arena-monterrey-2026"
+  },
+  {
+   "nombre": "Wrestlepalooza",
+   "promocion": "WWE",
+   "fecha": "2027-09-20",
+   "lugar": "Gainbridge Fieldhouse",
+   "ciudad": "Indianapolis, IN",
+   "precio": "",
+   "campeonatos": [],
+   "fuente": "https://sportsbrackets.net/2026/07/29/2026-wwe-ppv-schedule/",
+   "img": "img/luchas/w-wrestlepalooza.jpg",
+   "credito": "Foto: Johnmaxmena2 · CC BY-SA 3.0 · Wikimedia Commons",
+   "credito_url": "https://commons.wikimedia.org/wiki/File:Familyarenastcharlesmo.jpg"
+  },
+  {
+   "nombre": "Bad Blood",
+   "promocion": "WWE",
+   "fecha": "2027-10-05",
+   "lugar": "State Farm Arena",
+   "ciudad": "Atlanta, GA",
+   "precio": "",
+   "campeonatos": [],
+   "fuente": "https://sportsbrackets.net/2026/07/29/2026-wwe-ppv-schedule/",
+   "img": "img/luchas/o-wwe-bad-blood.jpg",
+   "credito": "Imagen: WWE · sportsbrackets.net (sitio oficial)",
+   "credito_url": "https://sportsbrackets.net/2026/07/29/2026-wwe-ppv-schedule/"
+  },
+  {
+   "nombre": "Money in the Bank",
+   "promocion": "WWE",
+   "fecha": "2027-10-10",
+   "lugar": "Smoothie King Center",
+   "ciudad": "New Orleans, LA",
+   "precio": "",
+   "campeonatos": [],
+   "fuente": "https://sportsbrackets.net/2026/07/29/2026-wwe-ppv-schedule/",
+   "img": "img/luchas/o-wwe-money-in-the-bank.jpg",
+   "credito": "Imagen: WWE · sportsbrackets.net (sitio oficial)",
+   "credito_url": "https://sportsbrackets.net/2026/07/29/2026-wwe-ppv-schedule/"
+  },
+  {
+   "nombre": "Crown Jewel",
+   "promocion": "WWE",
+   "fecha": "2027-10-28",
+   "lugar": "Riyadh, Saudi Arabia",
+   "ciudad": "Riyadh, Saudi Arabia",
+   "precio": "",
+   "campeonatos": [],
+   "fuente": "https://sportsbrackets.net/2026/07/29/2026-wwe-ppv-schedule/",
+   "img": "img/luchas/o-wwe-crown-jewel.jpg",
+   "credito": "Imagen: WWE · khelnow.com (sitio oficial)",
+   "credito_url": "https://khelnow.com/wwe/all-wwe-ples-date-venue-202601"
+  },
+  {
+   "nombre": "Survivor Series: WarGames",
+   "promocion": "WWE",
+   "fecha": "2027-11-28",
+   "lugar": "Daikin Park",
+   "ciudad": "Houston, TX",
+   "precio": "",
+   "campeonatos": [],
+   "fuente": "https://sportsbrackets.net/2026/07/29/2026-wwe-ppv-schedule/",
+   "img": "img/luchas/o-wwe-survivor-series-wargames.jpg",
+   "credito": "Imagen: WWE · sportsbrackets.net (sitio oficial)",
+   "credito_url": "https://sportsbrackets.net/2026/07/29/2026-wwe-ppv-schedule/"
   }
  ],
  "fuentes": "Campeones: Wikipedia. Funciones: páginas oficiales y de boletos citadas en cada tarjeta. Fotos: Wikimedia Commons (licencias libres) y sitios oficiales, con crédito en cada imagen."
