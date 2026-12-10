@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Pink y Carey Hart inician trámite de divorcio tras más de 20 años juntos",
+    "artista": "Pink",
+    "intro": "Pink ha iniciado formalmente el proceso de divorcio para poner fin a su matrimonio con el expiloto Carey Hart.",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/pink-y-carey-hart-inician-tramite-de-divorcio-tras-mas-de-20-anos-junt-1210.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/pink-y-carey-hart-inician-tramite-de-divorcio-tras-mas-de-20-anos-junt-1210.jpg",
+    "fecha": "2026-12-10T09:04:50.465901",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Chisme"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Itatí Cantoral visita Argentina y revela vínculo con Thalía",
     "artista": "Thalía",
     "intro": "Itatí Cantoral, la actriz de 51 años conocida por interpretar a Soraya en 'María la del Barrio', está de visita en Argentina el 9 y 10 de diciembre de 2026.",
@@ -11,7 +25,7 @@
     "fecha": "2026-12-10T08:59:48.495427",
     "author": "Oliver Ken",
     "views": 0,
-    "categoria": "Música",
+    "categoria": "Chisme",
     "fecha_original": "2026-12-10T08:55:22.945226",
     "ultima_actualizacion": "2026-12-10T08:59:48.495427",
     "actualizada": true
@@ -5806,19 +5820,5 @@
     "views": 0,
     "nota_dia": true,
     "categoria": "Internacional"
-  },
-  {
-    "opinion": false,
-    "tipo": "noticia",
-    "titulo": "Jesús Ortiz Paz causa furor en redes tras ser comparado con Shrek guapo",
-    "artista": "Jesús Ortiz Paz",
-    "intro": "Jesús Ortiz Paz, vocalista de Fuerza Regida, se vuelve viral en internet tras rasurarse la barba y ser comparado por sus seguidores con la versión humana del personaje animado de 'Shrek 2'.",
-    "telegraph_url": "https://telegra.ph/Jesús-Ortiz-Paz-causa-furor-en-redes-tras-ser-comparado-con-Shrek-guapo-11-27",
-    "url": "https://enelensayomedia.com/notas/jesus-ortiz-paz-causa-furor-en-redes-tras-ser-comparado-con-shrek-guap-1127.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/jesus-ortiz-paz-causa-furor-en-redes-tras-ser-comparado-con-shrek-guap-1127.jpg",
-    "fecha": "2026-11-27T11:52:49.888783",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Música"
   }
 ]
