@@ -11,7 +11,7 @@
     "fecha": "2026-12-10T15:36:04.736676",
     "author": "Oliver Ken",
     "views": 0,
-    "categoria": "Reportaje"
+    "categoria": "Doblaje"
   },
   {
     "opinion": false,
@@ -669,7 +669,10 @@
     "fecha": "2026-12-09T10:44:45.433368",
     "author": "Oliver Ken",
     "views": 0,
-    "categoria": "Reality"
+    "categoria": "Reality",
+    "fecha_original": "2026-12-09T10:44:45.433368",
+    "ultima_actualizacion": "2026-12-10T15:41:09.352092",
+    "actualizada": true
   },
   {
     "opinion": false,
