@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Marta Salas busca este viernes el pase a la final de 'La Voz'",
+    "artista": "Jerez",
+    "intro": "La cantante jerezana Marta Salas se juega este viernes su clasificación directa a la gran final del programa 'La Voz', emitido por Antena 3.",
+    "telegraph_url": "https://telegra.ph/Marta-Salas-busca-este-viernes-el-pase-a-la-final-de-La-Voz-12-11",
+    "url": "https://enelensayomedia.com/notas/marta-salas-busca-este-viernes-el-pase-a-la-final-de-la-voz-1210.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/marta-salas-busca-este-viernes-el-pase-a-la-final-de-la-voz-1210.jpg",
+    "fecha": "2026-12-10T19:30:14.676863",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reportaje"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Estrenan en streaming 'Harry Potter' y otras series en diciembre 2026",
     "artista": "Harry Potter",
     "intro": "HBO Max estrena el 25 de diciembre la serie 'Harry Potter y la piedra filosofal', adaptación de la novela de J.K.",
@@ -5800,22 +5814,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Chisme internacional"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Square Enix duplica ventas de catálogo en H1 2026 tras Kingdom Hearts IV y FFVII Revelation",
-    "artista": "Square Enix",
-    "intro": "Square Enix presentó sus resultados del primer semestre fiscal, cerrado el 30 de septiembre de 2026…",
-    "telegraph_url": "https://telegra.ph/Square-Enix-duplica-ventas-de-catálogo-en-H1-2026-tras-Kingdom-Hearts-IV-y-FFVII-Revelation-11-27",
-    "url": "https://enelensayomedia.com/notas/square-enix-duplica-ventas-de-catalogo-en-h1-2026-tras-kingdom-hearts-1127.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/square-enix-duplica-ventas-de-catalogo-en-h1-2026-tras-kingdom-hearts-1127.jpg",
-    "fecha": "2026-11-27T18:06:39.710786",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Videojuegos",
-    "fecha_original": "2026-11-27T15:33:29.456305",
-    "ultima_actualizacion": "2026-11-28T22:35:26.577728",
-    "actualizada": true
   }
 ]
