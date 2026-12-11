@@ -1,6 +1,20 @@
 [
   {
     "opinion": false,
+    "tipo": "reportaje",
+    "titulo": "Latin Mafia lidera el top 5 de los 50 mejores álbumes latinos de 2026 según reportes",
+    "artista": "Latin Mafia",
+    "intro": "Rolling Stone publicó el 10 de diciembre de 2026 su lista de los 50 mejores álbumes latinos del año, convirtiéndose en el primer reconocimiento de este tipo para la escena mexicana.",
+    "telegraph_url": "https://telegra.ph/Latin-Mafia-lidera-el-top-5-de-los-50-mejores-álbumes-latinos-de-2026-según-reportes-12-11",
+    "url": "https://enelensayomedia.com/notas/latin-mafia-lidera-el-top-5-de-los-50-mejores-albumes-latinos-de-2026-1211.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/latin-mafia-lidera-el-top-5-de-los-50-mejores-albumes-latinos-de-2026-1211.jpg",
+    "fecha": "2026-12-11T11:13:12.121982",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Música"
+  },
+  {
+    "opinion": false,
     "tipo": "noticia",
     "titulo": "Cazzu inicia venta de boletos para su gira 'Adiós Latinaje Tour' en México",
     "artista": "Cazzu",
@@ -5408,20 +5422,6 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Reality"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Anuel AA estrena 'Real Hasta La Muerte 2' con guiño a Don Omar en su cumpleaños 34",
-    "artista": "Anuel AA",
-    "intro": "Anuel AA lanzó el 26 de noviembre su esperado álbum 'Real Hasta La Muerte 2', coincidiendo con su cumpleaños número 34.",
-    "telegraph_url": "https://telegra.ph/Anuel-AA-estrena-Real-Hasta-La-Muerte-2-con-guiño-a-Don-Omar-en-su-cumpleaños-34-11-29",
-    "url": "https://enelensayomedia.com/notas/anuel-aa-estrena-real-hasta-la-muerte-2-con-guino-a-don-omar-en-su-cum-1129.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/anuel-aa-estrena-real-hasta-la-muerte-2-con-guino-a-don-omar-en-su-cum-1129.jpg",
-    "fecha": "2026-11-29T07:08:27.722093",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Música"
   },
   {
     "opinion": false,
