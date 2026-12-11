@@ -2,6 +2,23 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Dua Lipa aparece en CDMX en visita no anunciada, genera burlas a Bárbara de Regil",
+    "artista": "Dua Lipa",
+    "intro": "Dua Lipa fue vista en la Ciudad de México a principios de diciembre de 2026, en una visita no anunciada que generó controversia.",
+    "telegraph_url": "https://telegra.ph/Dua-Lipa-aparece-en-CDMX-en-visita-no-anunciada-genera-burlas-a-Bárbara-de-Regil-12-11",
+    "url": "https://enelensayomedia.com/notas/dua-lipa-aparece-en-cdmx-en-visita-no-anunciada-genera-burlas-a-barbar-1211.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/dua-lipa-aparece-en-cdmx-en-visita-no-anunciada-genera-burlas-a-barbar-1211.jpg",
+    "fecha": "2026-12-11T16:17:09.094575",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Música",
+    "fecha_original": "2026-12-11T14:38:24.461709",
+    "ultima_actualizacion": "2026-12-11T16:17:09.094575",
+    "actualizada": true
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Ed Sheeran asiste a lucha libre del CMLL en la Arena Coliseo, antes de concierto en CDMX",
     "artista": "Ed Sheeran",
     "intro": "Ed Sheeran asistió el jueves 10 de diciembre a una función del CMLL en la Arena Coliseo de la Ciudad de México, disfrutando de las luchas de la autónoma y estable Seria.",
@@ -74,20 +91,6 @@
     "fecha_original": "2026-12-10T18:36:04.440143",
     "ultima_actualizacion": "2026-12-11T14:41:58.883357",
     "actualizada": true
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Dua Lipa aparece en CDMX en visita no anunciada, genera burlas a Bárbara de Regil",
-    "artista": "Dua Lipa",
-    "intro": "Dua Lipa fue vista en la Ciudad de México a principios de diciembre de 2026, en una visita no anunciada que generó controversia.",
-    "telegraph_url": "https://telegra.ph/Dua-Lipa-aparece-en-CDMX-en-visita-no-anunciada-genera-burlas-a-Bárbara-de-Regil-12-11",
-    "url": "https://enelensayomedia.com/notas/dua-lipa-aparece-en-cdmx-en-visita-no-anunciada-genera-burlas-a-barbar-1211.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/dua-lipa-aparece-en-cdmx-en-visita-no-anunciada-genera-burlas-a-barbar-1211.jpg",
-    "fecha": "2026-12-11T14:38:24.461709",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Música"
   },
   {
     "opinion": true,
