@@ -1,6 +1,20 @@
 [
   {
     "opinion": false,
+    "tipo": "reportaje",
+    "titulo": "The Witcher 4 muestra tráiler doblado al español latino en The Game Awards 2026",
+    "artista": "The Witcher 4",
+    "intro": "CD Projekt RED presentó un tráiler cinematográfico de The Witcher 4 en la ceremonia de The Game Awards 2026, transmitida el jueves 10 de diciembre.",
+    "telegraph_url": "https://telegra.ph/The-Witcher-4-muestra-tráiler-doblado-al-español-latino-en-The-Game-Awards-2026-12-11",
+    "url": "https://enelensayomedia.com/notas/the-witcher-4-muestra-trailer-doblado-al-espanol-latino-en-the-game-aw-1211.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/the-witcher-4-muestra-trailer-doblado-al-espanol-latino-en-the-game-aw-1211.jpg",
+    "fecha": "2026-12-11T10:13:18.822672",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reportaje"
+  },
+  {
+    "opinion": false,
     "tipo": "noticia",
     "titulo": "Iman Vellani confirma su regreso como Ms. Marvel en Avengers: Doomsday",
     "artista": "Iman Vellani",
@@ -5782,19 +5796,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Escena local"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "LP conquista el Auditorio Nacional en la Ciudad de México",
-    "artista": "LP",
-    "intro": "El domingo 22 de noviembre, la artista LP se presentó en el Auditorio Nacional de la Ciudad de México. El concierto comenzó a las 7:15 de la noche y formó parte de su gira \"All Is Not Lost Tour\".",
-    "telegraph_url": "https://telegra.ph/LP-conquista-el-Auditorio-Nacional-en-la-Ciudad-de-México-11-28",
-    "url": "https://enelensayomedia.com/notas/lp-conquista-el-auditorio-nacional-en-la-ciudad-de-mexico-1128.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/lp-conquista-el-auditorio-nacional-en-la-ciudad-de-mexico-1128.jpg",
-    "fecha": "2026-11-28T10:07:26.680078",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Conciertos"
   }
 ]
