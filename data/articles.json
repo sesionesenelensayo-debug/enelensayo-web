@@ -1,6 +1,23 @@
 [
   {
     "opinion": false,
+    "tipo": "noticia",
+    "titulo": "Cazzu inicia venta de boletos para su gira 'Adiós Latinaje Tour' en México",
+    "artista": "Cazzu",
+    "intro": "La venta general de boletos comenzó el 10 de diciembre de 2026 para conciertos en CDMX, Guadalajara y Monterrey.",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/cazzu-inicia-venta-de-boletos-para-su-gira-adios-latinaje-tour-en-mexi-1211.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/cazzu-inicia-venta-de-boletos-para-su-gira-adios-latinaje-tour-en-mexi-1211.jpg",
+    "fecha": "2026-12-11T11:51:26.937649",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Conciertos",
+    "fecha_original": "2026-12-11T11:05:53.102708",
+    "ultima_actualizacion": "2026-12-11T11:51:26.937649",
+    "actualizada": true
+  },
+  {
+    "opinion": false,
     "tipo": "reportaje",
     "titulo": "Kill Democracy: el juego del gobierno español por 11 millones de euros",
     "artista": "Kill Democracy",
@@ -40,20 +57,6 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Música"
-  },
-  {
-    "opinion": false,
-    "tipo": "noticia",
-    "titulo": "Cazzu inicia venta de boletos para su gira 'Adiós Latinaje Tour' en México",
-    "artista": "Cazzu",
-    "intro": "La venta general de boletos comenzó el 10 de diciembre de 2026 para conciertos en CDMX, Guadalajara y Monterrey.",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/cazzu-inicia-venta-de-boletos-para-su-gira-adios-latinaje-tour-en-mexi-1211.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/cazzu-inicia-venta-de-boletos-para-su-gira-adios-latinaje-tour-en-mexi-1211.jpg",
-    "fecha": "2026-12-11T11:05:53.102708",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Conciertos"
   },
   {
     "opinion": false,
