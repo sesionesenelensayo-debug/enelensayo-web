@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-10 19:39",
+ "actualizado": "2026-12-11 01:45",
  "campeones": {
   "WWE": [
    {
@@ -372,40 +372,17 @@
  },
  "eventos": [
   {
-   "nombre": "Especial jueves",
-   "promocion": "CMLL",
-   "fecha": "2026-12-10",
-   "lugar": "ARENA COLISEO",
-   "ciudad": "Ciudad de México",
-   "precio": "Boletos →",
-   "campeonatos": [],
-   "fuente": "https://cmll.com/cartelera/",
-   "img": "img/luchas/o-cmll-especial-jueves.jpg",
-   "credito": "Imagen: CMLL · cmll.com (sitio oficial)",
-   "credito_url": "https://cmll.com/cartelera/"
-  },
-  {
    "nombre": "Viernes Espectacular",
    "promocion": "CMLL",
    "fecha": "2026-12-11",
-   "lugar": "ARENA MÉXICO",
+   "lugar": "Arena México",
    "ciudad": "Ciudad de México",
-   "precio": "Boletos →",
+   "precio": "",
    "campeonatos": [],
    "fuente": "https://cmll.com/cartelera/",
    "img": "img/luchas/o-cmll-viernes-espectacular.jpg",
    "credito": "Imagen: CMLL · cmll.com (sitio oficial)",
    "credito_url": "https://cmll.com/cartelera/"
-  },
-  {
-   "nombre": "Friday Night SmackDown",
-   "promocion": "WWE",
-   "fecha": "2026-12-11",
-   "lugar": "RAC Arena",
-   "ciudad": "Perth Western Australia",
-   "precio": "",
-   "campeonatos": [],
-   "fuente": "https://wrestlebig.com/wwe-live-events-schedule-2026/"
   },
   {
    "nombre": "Jesse & Joy",
@@ -422,14 +399,25 @@
    "credito_url": "https://conciertosenmonterrey.com/cartelera/aew-dynamite-collision-arena-monterrey-2026"
   },
   {
-   "nombre": "Wrestlepalooza: Perth",
+   "nombre": "Saturday Night's Main Event",
    "promocion": "WWE",
    "fecha": "2026-12-12",
    "lugar": "RAC Arena",
-   "ciudad": "Perth Western Australia",
+   "ciudad": "Perth, Western Australia, Australia",
    "precio": "",
    "campeonatos": [],
-   "fuente": "https://wrestlebig.com/wwe-live-events-schedule-2026/"
+   "fuente": "https://wrestlingheadliner.com/pro-wrestling/wwe/schedule/"
+  },
+  {
+   "nombre": "TLC: Tables, Ladders & Chairs",
+   "promocion": "WWE",
+   "fecha": "2026-12-12",
+   "lugar": "WWE Performance Center",
+   "ciudad": "Orlando, Florida",
+   "precio": "desde $119",
+   "campeonatos": [],
+   "fuente": "https://wrestlingheadliner.com/pro-wrestling/wwe/schedule/",
+   "precio_fuente": "https://www.f4wonline.com/news/nxt/wwe-reveals-date-location-for-nxt-tlc-2026/"
   },
   {
    "nombre": "Alejandra Guzman",
@@ -447,58 +435,26 @@
   },
   {
    "nombre": "ROH HonorClub Taping",
-   "promocion": "Ring of Honor",
+   "promocion": "ROH",
    "fecha": "2026-12-13",
    "lugar": "WJCT Studios",
    "ciudad": "Jacksonville, FL",
    "precio": "",
    "campeonatos": [],
    "fuente": "https://www.allelitewrestling.com/aew-events",
-   "img": "img/luchas/o-ring-of-honor-roh-honorclub-taping.jpg",
-   "credito": "Imagen: Ring of Honor · allelitewrestling.com (sitio oficial)",
+   "img": "img/luchas/o-roh-roh-honorclub-taping.jpg",
+   "credito": "Imagen: ROH · allelitewrestling.com (sitio oficial)",
    "credito_url": "https://www.allelitewrestling.com/events"
-  },
-  {
-   "nombre": "John Cena Classic",
-   "promocion": "WWE",
-   "fecha": "2026-12-14",
-   "lugar": "ESPN Wide World of Sports",
-   "ciudad": "Orlando Florida, USA",
-   "precio": "desde $97",
-   "campeonatos": [],
-   "fuente": "https://wrestlebig.com/wwe-live-events-schedule-2026/",
-   "precio_fuente": "https://www.ticketdata.com/events/216632271"
-  },
-  {
-   "nombre": "Monday Night RAW",
-   "promocion": "WWE",
-   "fecha": "2026-12-14",
-   "lugar": "RAC Arena",
-   "ciudad": "Perth Western Australia",
-   "precio": "",
-   "campeonatos": [],
-   "fuente": "https://wrestlebig.com/wwe-live-events-schedule-2026/"
-  },
-  {
-   "nombre": "Australia Live Tour",
-   "promocion": "WWE",
-   "fecha": "2026-12-15",
-   "lugar": "Brisbane Entertainment Centre",
-   "ciudad": "Brisbane Queensland, Australia",
-   "precio": "desde $809",
-   "campeonatos": [],
-   "fuente": "https://wrestlebig.com/wwe-live-events-schedule-2026/",
-   "precio_fuente": "https://www.koobit.com/australia-live-tour-brisbane-e251519"
   },
   {
    "nombre": "Worlds Collide: Doomsday",
    "promocion": "WWE",
    "fecha": "2026-12-15",
-   "lugar": "ESPN Wide World of Sports",
-   "ciudad": "Orlando Florida, USA",
+   "lugar": "ESPN Wide World of Sports Complex",
+   "ciudad": "Kissimmee, Florida",
    "precio": "",
    "campeonatos": [],
-   "fuente": "https://wrestlebig.com/wwe-live-events-schedule-2026/"
+   "fuente": "https://wrestlingheadliner.com/pro-wrestling/wwe/schedule/"
   },
   {
    "nombre": "AEW Dynamite/Collision: Oklahoma City",
@@ -512,26 +468,6 @@
    "img": "img/luchas/o-aew-aew-dynamite-collision-oklahoma-city.jpg",
    "credito": "Imagen: AEW · allelitewrestling.com (sitio oficial)",
    "credito_url": "https://www.allelitewrestling.com/aew-events?lang=es"
-  },
-  {
-   "nombre": "New Zealand Live Tour",
-   "promocion": "WWE",
-   "fecha": "2026-12-17",
-   "lugar": "Spark Arena",
-   "ciudad": "Auckland New Zealand",
-   "precio": "",
-   "campeonatos": [],
-   "fuente": "https://wrestlebig.com/wwe-live-events-schedule-2026/"
-  },
-  {
-   "nombre": "Holiday Live Tour",
-   "promocion": "WWE",
-   "fecha": "2026-12-17",
-   "lugar": "CURE Insurance Arena",
-   "ciudad": "Trenton New Jersey, USA",
-   "precio": "",
-   "campeonatos": [],
-   "fuente": "https://wrestlebig.com/wwe-live-events-schedule-2026/"
   },
   {
    "nombre": "Grupo Frontera",
@@ -573,30 +509,35 @@
    "credito_url": "https://www.allelitewrestling.com/aew-events?lang=es"
   },
   {
-   "nombre": "AEW Dynamite: New Year's Smash",
-   "promocion": "AEW",
-   "fecha": "2027-01-01",
-   "lugar": "Gateway Arena",
-   "ciudad": "Atlanta, GA",
+   "nombre": "New Year Party!",
+   "promocion": "NJPW",
+   "fecha": "2027-01-02",
+   "lugar": "TOKYO DOME",
+   "ciudad": "TOKYO",
    "precio": "",
    "campeonatos": [],
-   "fuente": "https://www.allelitewrestling.com/aew-events",
-   "img": "img/luchas/o-aew-aew-dynamite-new-year-s-smash.jpg",
-   "credito": "Imagen: AEW · allelitewrestling.com (sitio oficial)",
-   "credito_url": "https://www.allelitewrestling.com/aew-events?lang=es"
+   "fuente": "https://wrestlekingdom.njpw.co.jp/en/",
+   "img": "img/luchas/o-njpw-new-year-party.jpg",
+   "credito": "Imagen: NJPW · wrestlekingdom.njpw.co.jp (sitio oficial)",
+   "credito_url": "https://wrestlekingdom.njpw.co.jp/en/"
   },
   {
-   "nombre": "AEW Collision: New Year's Smash",
-   "promocion": "AEW",
-   "fecha": "2027-01-02",
-   "lugar": "Gateway Arena",
-   "ciudad": "Atlanta, GA",
+   "nombre": "WRESTLE KINGDOM 21 in TOKYO DOME",
+   "promocion": "NJPW",
+   "fecha": "2027-01-04",
+   "lugar": "TOKYO DOME",
+   "ciudad": "TOKYO",
    "precio": "",
-   "campeonatos": [],
-   "fuente": "https://www.allelitewrestling.com/aew-events",
-   "img": "img/luchas/o-aew-aew-collision-new-year-s-smash.jpg",
-   "credito": "Imagen: AEW · allelitewrestling.com (sitio oficial)",
-   "credito_url": "https://www.allelitewrestling.com/aew-events?lang=es"
+   "campeonatos": [
+    "IWGP Heavyweight Championship",
+    "IWGP Global Heavyweight Championship",
+    "IWGP Junior Heavyweight Championship",
+    "IWGP Junior Heavyweight Tag Team Championship"
+   ],
+   "fuente": "https://wrestlekingdom.njpw.co.jp/en/",
+   "img": "img/luchas/o-njpw-wrestle-kingdom-21-in-tokyo-dome.jpg",
+   "credito": "Imagen: NJPW · wrestlekingdom.njpw.co.jp (sitio oficial)",
+   "credito_url": "https://wrestlekingdom.njpw.co.jp/en/"
   },
   {
    "nombre": "AEW Dynamite: Cedar Park",
@@ -675,6 +616,19 @@
    "img": "img/luchas/o-aew-aew-collision-arlington.jpg",
    "credito": "Imagen: AEW · allelitewrestling.com (sitio oficial)",
    "credito_url": "https://www.allelitewrestling.com/aew-events"
+  },
+  {
+   "nombre": "WrestleMania 43",
+   "promocion": "WWE",
+   "fecha": "2027-04-10",
+   "lugar": "Riyadh, Saudi Arabia",
+   "ciudad": "Riyadh, Saudi Arabia",
+   "precio": "",
+   "campeonatos": [],
+   "fuente": "https://wrestlingheadliner.com/pro-wrestling/wwe/schedule/",
+   "img": "img/luchas/o-wwe-wrestlemania-43.jpg",
+   "credito": "Imagen: WWE · sportsbrackets.net (sitio oficial)",
+   "credito_url": "https://sportsbrackets.net/2026/07/29/2026-wwe-ppv-schedule/"
   },
   {
    "nombre": "AEW Revolution",
