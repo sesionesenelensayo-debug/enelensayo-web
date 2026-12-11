@@ -1,6 +1,20 @@
 [
   {
     "opinion": false,
+    "tipo": "reportaje",
+    "titulo": "Justin Timberlake estrena serie documental y revive polémicas",
+    "artista": "Justin Timberlake",
+    "intro": "El 11 de diciembre de 2026, Justin Timberlake estrenó una serie documental de cuatro episodios titulada «Timberlake», bajo la dirección de Fisher Stevens a través de la plataforma Apple TV.",
+    "telegraph_url": "https://telegra.ph/Justin-Timberlake-estrena-serie-documental-y-revive-polémicas-12-11",
+    "url": "https://enelensayomedia.com/notas/justin-timberlake-estrena-serie-documental-y-revive-polemicas-1211.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/justin-timberlake-estrena-serie-documental-y-revive-polemicas-1211.jpg",
+    "fecha": "2026-12-11T16:20:57.207912",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Cultura"
+  },
+  {
+    "opinion": false,
     "tipo": "entrevista",
     "titulo": "Britney Spears concede inusual entrevista sobre Instagram y rechaza citas",
     "artista": "Britney Spears",
@@ -5780,19 +5794,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Luchas"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "DjMaRiiO anuncia Partidazo de Youtubers 7: España vs Argentina en marzo de 2027",
-    "artista": "DjMaRiiO",
-    "intro": "DjMaRiiO presentó el Partidazo de Youtubers 7, un duelo de fútbol entre streamers que enfrentará a España contra Argentina el sábado 13 de marzo de 2027.",
-    "telegraph_url": "https://telegra.ph/DjMaRiiO-anuncia-Partidazo-de-Youtubers-7-España-vs-Argentina-en-marzo-de-2027-11-28",
-    "url": "https://enelensayomedia.com/notas/djmariio-anuncia-partidazo-de-youtubers-7-espana-vs-argentina-en-marzo-1128.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/djmariio-anuncia-partidazo-de-youtubers-7-espana-vs-argentina-en-marzo-1128.jpg",
-    "fecha": "2026-11-28T15:11:16.086432",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Streaming"
   }
 ]
