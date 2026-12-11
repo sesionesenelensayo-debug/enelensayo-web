@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Estreno de 'The Apothecary Diaries' en Norteamérica el 26 de marzo de 2027",
+    "artista": "The Apothecary Diaries",
+    "intro": "El 9 de diciembre de 2026, Crunchyroll y Sony Pictures Entertainment anunciaron que la película 'The Apothecary Diaries…",
+    "telegraph_url": "https://telegra.ph/Estreno-de-The-Apothecary-Diaries-en-Norteamérica-el-26-de-marzo-de-2027-12-11",
+    "url": "https://enelensayomedia.com/notas/estreno-de-the-apothecary-diaries-en-norteamerica-el-26-de-marzo-de-20-1211.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/estreno-de-the-apothecary-diaries-en-norteamerica-el-26-de-marzo-de-20-1211.jpg",
+    "fecha": "2026-12-11T07:57:38.580405",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Cine"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Paul Klee, Picasso y Juan Gris se reúnen en Alicante",
     "artista": "Paul Klee",
     "intro": "El Museo de Arte Contemporáneo de Alicante inauguró la décima edición de 'Contexto Vanguardia'.",
@@ -5790,19 +5804,5 @@
     "views": 0,
     "archivo": true,
     "categoria": "Biografía"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Las 10 películas más esperadas del cine para 2026",
-    "artista": "las 10 películas más esperadas de 2026",
-    "intro": "Conoce el listado de las producciones cinematográficas más esperadas que llegarán a las salas de cine durante el año 2026.",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/las-10-peliculas-mas-esperadas-del-cine-para-2026-1128.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/las-10-peliculas-mas-esperadas-del-cine-para-2026-1128.jpg",
-    "fecha": "2026-11-28T03:42:04.324940",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Cine"
   }
 ]
