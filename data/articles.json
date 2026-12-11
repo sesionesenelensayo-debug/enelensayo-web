@@ -1,6 +1,20 @@
 [
   {
     "opinion": false,
+    "tipo": "entrevista",
+    "titulo": "Britney Spears concede inusual entrevista sobre Instagram y rechaza citas",
+    "artista": "Britney Spears",
+    "intro": "Britney Spears concedió una entrevista tipo preguntas y respuestas a Interview Magazine el 9 de diciembre de 2026, donde abordó su presencia en Instagram y rechazó cualquier intento de relacionarse.",
+    "telegraph_url": "https://telegra.ph/Britney-Spears-concede-inusual-entrevista-sobre-Instagram-y-rechaza-citas-12-11",
+    "url": "https://enelensayomedia.com/notas/britney-spears-concede-inusual-entrevista-sobre-instagram-y-rechaza-ci-1211.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/britney-spears-concede-inusual-entrevista-sobre-instagram-y-rechaza-ci-1211.jpg",
+    "fecha": "2026-12-11T16:19:26.005219",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Cultura"
+  },
+  {
+    "opinion": false,
     "tipo": "reportaje",
     "titulo": "Romina Marcos revela su momento más difícil en La Granja VIP",
     "artista": "Romina Marcos",
@@ -5780,19 +5794,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Streaming"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Netflix lanza portal global Home of Anime y apunta a Dragon Ball y One Piece",
-    "artista": "Demon Slayer",
-    "intro": "A partir del martes 1 de diciembre de 2026, Netflix pondrá en marcha Home of Anime, un portal centralizado disponible en 190 países y regiones.",
-    "telegraph_url": "https://telegra.ph/Netflix-lanza-portal-global-Home-of-Anime-y-apunta-a-Dragon-Ball-y-One-Piece-11-28",
-    "url": "https://enelensayomedia.com/notas/netflix-lanza-portal-global-home-of-anime-y-apunta-a-dragon-ball-y-one-1128.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/netflix-lanza-portal-global-home-of-anime-y-apunta-a-dragon-ball-y-one-1128.jpg",
-    "fecha": "2026-11-28T15:08:48.709462",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Televisión"
   }
 ]
