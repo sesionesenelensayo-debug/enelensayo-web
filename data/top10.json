@@ -1,7 +1,7 @@
 {
- "semana": "2026-W49",
- "rango": "Del 27 de noviembre al 3 de diciembre",
- "url_nota": "https://enelensayomedia.com/notas/top-10-semanal-lo-mas-escuchado-en-mexico-y-en-el-mundo-4-de-diciembre-1204.html",
+ "semana": "2026-W50",
+ "rango": "Del 4 al 10 de diciembre",
+ "url_nota": "https://enelensayomedia.com/notas/top-10-semanal-lo-mas-escuchado-en-mexico-y-en-el-mundo-11-de-diciembr-1211.html",
  "mx": [
   {
    "pos": 1,
@@ -9,9 +9,9 @@
    "artista": "Fuerza Regida",
    "cancion": "Suzuki (from GTAVI: The Album)",
    "extra": "Grand Theft Auto VI",
-   "semanas": 7,
+   "semanas": 8,
    "pico": 1,
-   "streams": "11,185,237"
+   "streams": "10,486,949"
   },
   {
    "pos": 2,
@@ -19,39 +19,39 @@
    "artista": "Neton Vega",
    "cancion": "Olimpo",
    "extra": "Fuerza Regida",
-   "semanas": 5,
+   "semanas": 6,
    "pico": 2,
-   "streams": "9,414,299"
+   "streams": "9,920,970"
   },
   {
    "pos": 3,
-   "mov": "=",
-   "artista": "KAROL G",
-   "cancion": "BbY WOW",
-   "extra": "Judeline, rusowsky",
-   "semanas": 16,
-   "pico": 1,
-   "streams": "7,280,886"
+   "mov": "+19",
+   "artista": "Rey Quinto",
+   "cancion": "ATRAVESAO",
+   "extra": "Peso Pluma",
+   "semanas": 2,
+   "pico": 3,
+   "streams": "7,520,859"
   },
   {
    "pos": 4,
-   "mov": "=",
-   "artista": "Natanael Cano",
-   "cancion": "OLIVIA LA FLAKA",
-   "extra": "Tito Double P, Victor Mendivil, Ovi",
-   "semanas": 9,
-   "pico": 2,
-   "streams": "5,804,731"
+   "mov": "-1",
+   "artista": "KAROL G",
+   "cancion": "BbY WOW",
+   "extra": "Judeline, rusowsky",
+   "semanas": 17,
+   "pico": 1,
+   "streams": "6,371,795"
   },
   {
    "pos": 5,
-   "mov": "=",
-   "artista": "Neton Vega",
-   "cancion": "RIKI",
-   "extra": "",
-   "semanas": 16,
-   "pico": 1,
-   "streams": "5,723,400"
+   "mov": "-1",
+   "artista": "Natanael Cano",
+   "cancion": "OLIVIA LA FLAKA",
+   "extra": "Tito Double P, Victor Mendivil, Ovi",
+   "semanas": 10,
+   "pico": 2,
+   "streams": "5,279,845"
   },
   {
    "pos": 6,
@@ -59,19 +59,19 @@
    "artista": "Omar Camacho",
    "cancion": "King of Watches",
    "extra": "",
-   "semanas": 25,
+   "semanas": 26,
    "pico": 6,
-   "streams": "5,290,276"
+   "streams": "5,258,190"
   },
   {
    "pos": 7,
-   "mov": "=",
+   "mov": "-2",
    "artista": "Neton Vega",
-   "cancion": "Nalguita y Teta",
+   "cancion": "RIKI",
    "extra": "",
-   "semanas": 35,
+   "semanas": 17,
    "pico": 1,
-   "streams": "5,112,693"
+   "streams": "5,202,597"
   },
   {
    "pos": 8,
@@ -79,137 +79,137 @@
    "artista": "LOS DOS DE TAMAULIPAS",
    "cancion": "Ayúdame",
    "extra": "",
-   "semanas": 35,
+   "semanas": 36,
    "pico": 2,
-   "streams": "4,698,839"
+   "streams": "5,008,139"
   },
   {
    "pos": 9,
-   "mov": "+2",
-   "artista": "Junior H",
-   "cancion": "DEMENCIA",
-   "extra": "Gael Valenzuela",
-   "semanas": 41,
-   "pico": 4,
-   "streams": "4,441,322"
+   "mov": "-2",
+   "artista": "Neton Vega",
+   "cancion": "Nalguita y Teta",
+   "extra": "",
+   "semanas": 36,
+   "pico": 1,
+   "streams": "4,980,138"
   },
   {
    "pos": 10,
-   "mov": "-1",
+   "mov": "=",
    "artista": "Neton Vega",
    "cancion": "Pvta Luna",
    "extra": "",
-   "semanas": 61,
+   "semanas": 62,
    "pico": 1,
-   "streams": "4,349,691"
+   "streams": "4,418,396"
   }
  ],
  "int": [
   {
    "pos": 1,
-   "mov": "+17",
-   "artista": "Justice",
-   "cancion": "Flower In A Hurricane",
-   "extra": "Tame Impala, SZA, Grand Theft Auto VI, King Gizzard & The Lizard Wizard",
-   "semanas": 4,
+   "mov": "+5",
+   "artista": "Mariah Carey",
+   "cancion": "All I Want for Christmas Is You",
+   "extra": "",
+   "semanas": 97,
    "pico": 1,
-   "streams": "33,742,904"
+   "streams": "37,711,761"
   },
   {
    "pos": 2,
-   "mov": "=",
-   "artista": "Ashe",
-   "cancion": "Stop The Wedding!",
-   "extra": "",
-   "semanas": 11,
-   "pico": 2,
-   "streams": "31,259,117"
-  },
-  {
-   "pos": 3,
-   "mov": "-2",
-   "artista": "KAROL G",
-   "cancion": "BbY WOW",
-   "extra": "Judeline, rusowsky",
-   "semanas": 15,
-   "pico": 1,
-   "streams": "29,890,344"
-  },
-  {
-   "pos": 4,
-   "mov": "-1",
-   "artista": "Tate McRae",
-   "cancion": "Housewife",
-   "extra": "",
-   "semanas": 6,
-   "pico": 1,
-   "streams": "24,139,264"
-  },
-  {
-   "pos": 5,
    "mov": "+3",
    "artista": "Wham!",
    "cancion": "Last Christmas",
    "extra": "",
-   "semanas": 91,
+   "semanas": 92,
    "pico": 1,
-   "streams": "24,137,751"
+   "streams": "36,997,726"
   },
   {
-   "pos": 6,
-   "mov": "+6",
-   "artista": "Mariah Carey",
-   "cancion": "All I Want for Christmas Is You",
-   "extra": "",
-   "semanas": 96,
+   "pos": 3,
+   "mov": "-2",
+   "artista": "Justice",
+   "cancion": "Flower In A Hurricane",
+   "extra": "Tame Impala, SZA, Grand Theft Auto VI, King Gizzard & The Lizard Wizard",
+   "semanas": 5,
    "pico": 1,
-   "streams": "23,623,257"
+   "streams": "30,845,687"
   },
   {
-   "pos": 7,
-   "mov": "-3",
-   "artista": "Olivia Rodrigo",
-   "cancion": "the cure",
-   "extra": "",
-   "semanas": 27,
-   "pico": 2,
-   "streams": "23,269,427"
-  },
-  {
-   "pos": 8,
-   "mov": "+3",
-   "artista": "Fuerza Regida",
-   "cancion": "Suzuki (from GTAVI: The Album)",
-   "extra": "Grand Theft Auto VI",
-   "semanas": 6,
-   "pico": 8,
-   "streams": "22,584,717"
-  },
-  {
-   "pos": 9,
-   "mov": "-4",
-   "artista": "ADÉLA",
-   "cancion": "Nicole Kidman",
+   "pos": 4,
+   "mov": "-2",
+   "artista": "Ashe",
+   "cancion": "Stop The Wedding!",
    "extra": "",
    "semanas": 12,
    "pico": 2,
-   "streams": "21,869,552"
+   "streams": "29,415,643"
+  },
+  {
+   "pos": 5,
+   "mov": "-2",
+   "artista": "KAROL G",
+   "cancion": "BbY WOW",
+   "extra": "Judeline, rusowsky",
+   "semanas": 16,
+   "pico": 1,
+   "streams": "27,405,451"
+  },
+  {
+   "pos": 6,
+   "mov": "+14",
+   "artista": "Brenda Lee",
+   "cancion": "Rockin' Around The Christmas Tree",
+   "extra": "",
+   "semanas": 67,
+   "pico": 3,
+   "streams": "27,085,025"
+  },
+  {
+   "pos": 7,
+   "mov": "+12",
+   "artista": "Bobby Helms",
+   "cancion": "Jingle Bell Rock",
+   "extra": "",
+   "semanas": 68,
+   "pico": 4,
+   "streams": "26,259,768"
+  },
+  {
+   "pos": 8,
+   "mov": "+15",
+   "artista": "Ariana Grande",
+   "cancion": "Santa Tell Me",
+   "extra": "",
+   "semanas": 77,
+   "pico": 3,
+   "streams": "24,759,072"
+  },
+  {
+   "pos": 9,
+   "mov": "+9",
+   "artista": "Sia",
+   "cancion": "Snowman",
+   "extra": "",
+   "semanas": 51,
+   "pico": 8,
+   "streams": "23,927,714"
   },
   {
    "pos": 10,
    "mov": "-3",
-   "artista": "Jamie Miller",
-   "cancion": "Babydoll",
+   "artista": "Olivia Rodrigo",
+   "cancion": "the cure",
    "extra": "",
-   "semanas": 8,
-   "pico": 7,
-   "streams": "20,631,487"
+   "semanas": 28,
+   "pico": 2,
+   "streams": "23,578,803"
   }
  ],
  "verif": {
-  "mx": 2,
-  "int": 5,
+  "mx": 4,
+  "int": 7,
   "mx_dia": 10
  },
- "video": "https://www.youtube.com/shorts/bnErkT7_5mM"
+ "video": ""
 }
