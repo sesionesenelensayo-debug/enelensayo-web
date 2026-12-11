@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-11 04:38",
+ "actualizado": "2026-12-11 07:50",
  "general": [
   {
    "titulo": "Cinthia Cossio abandona temporalmente 'La Mansión VIP' por desmayo; Paola Suárez rompe puerta de baño",
@@ -9,11 +9,6 @@
   {
    "titulo": "MITO vs REALIDAD: ¿La Llorona existe?",
    "url": "https://enelensayomedia.com/notas/mito-vs-realidad-la-llorona-existe-1207.html",
-   "visitas": 11
-  },
-  {
-   "titulo": "Efecto Amapola fusiona folklore con electrónica y otros lenguajes musicales",
-   "url": "https://enelensayomedia.com/notas/efecto-amapola-fusiona-folclore-1204.html",
    "visitas": 11
   },
   {
@@ -29,6 +24,11 @@
   {
    "titulo": "Ufotable estrena imagen oficial de Sanemi Shinazugawa en cumpleaños",
    "url": "https://enelensayomedia.com/notas/ufotable-estrena-imagen-oficial-de-sanemi-shinazugawa-en-cumpleanos-1204.html",
+   "visitas": 8
+  },
+  {
+   "titulo": "Top 10 semanal: lo más escuchado en México y en el mundo (4 de diciembre)",
+   "url": "https://enelensayomedia.com/notas/top-10-semanal-lo-mas-escuchado-en-mexico-y-en-el-mundo-4-de-diciembre-1204.html",
    "visitas": 8
   }
  ],
@@ -62,28 +62,6 @@
     "visitas": 11
    }
   ],
-  "música": [
-   {
-    "titulo": "Efecto Amapola fusiona folklore con electrónica y otros lenguajes musicales",
-    "url": "https://enelensayomedia.com/notas/efecto-amapola-fusiona-folclore-1204.html",
-    "visitas": 11
-   },
-   {
-    "titulo": "Top 10 semanal: lo más escuchado en México y en el mundo (4 de diciembre)",
-    "url": "https://enelensayomedia.com/notas/top-10-semanal-lo-mas-escuchado-en-mexico-y-en-el-mundo-4-de-diciembre-1204.html",
-    "visitas": 8
-   },
-   {
-    "titulo": "Netón Vega se corona con 4 canciones en el top 10 de Spotify México",
-    "url": "https://enelensayomedia.com/notas/neton-vega-se-corona-con-4-canciones-en-el-top-10-de-spotify-mexico-1204.html",
-    "visitas": 6
-   },
-   {
-    "titulo": "Iván Villazón lanza 'Por ti', primer sencillo de 'Una huella más'",
-    "url": "https://enelensayomedia.com/notas/ivan-villazon-lanza-por-ti-primer-sencillo-de-una-huella-mas-1210.html",
-    "visitas": 5
-   }
-  ],
   "conciertos": [
    {
     "titulo": "Joy Huerta se presenta como solista en el Auditorio Nacional de México",
@@ -91,8 +69,8 @@
     "visitas": 10
    },
    {
-    "titulo": "David Bisbal concierto en Auditorio Nacional y anuncia nueva fecha para 2027",
-    "url": "https://enelensayomedia.com/notas/david-bisbal-concierto-en-auditorio-nacional-y-anuncia-nueva-fecha-par-1205.html",
+    "titulo": "Bruno Mars abre The Romantic Tour en CDMX con concierto en Estadio GNP",
+    "url": "https://enelensayomedia.com/notas/bruno-mars-abre-the-romantic-tour-en-cdmx-con-concierto-en-estadio-gnp-1205.html",
     "visitas": 6
    },
    {
@@ -140,14 +118,34 @@
     "visitas": 3
    }
   ],
-  "reportaje": [
+  "música": [
    {
-    "titulo": "David Bowie: los primeros años y su ascenso musical",
-    "url": "https://enelensayomedia.com/notas/david-bowie-los-primeros-anos-y-su-ascenso-musical-1209.html",
+    "titulo": "Top 10 semanal: lo más escuchado en México y en el mundo (4 de diciembre)",
+    "url": "https://enelensayomedia.com/notas/top-10-semanal-lo-mas-escuchado-en-mexico-y-en-el-mundo-4-de-diciembre-1204.html",
+    "visitas": 8
+   },
+   {
+    "titulo": "Netón Vega se corona con 4 canciones en el top 10 de Spotify México",
+    "url": "https://enelensayomedia.com/notas/neton-vega-se-corona-con-4-canciones-en-el-top-10-de-spotify-mexico-1204.html",
     "visitas": 6
+   },
+   {
+    "titulo": "Iván Villazón lanza 'Por ti', primer sencillo de 'Una huella más'",
+    "url": "https://enelensayomedia.com/notas/ivan-villazon-lanza-por-ti-primer-sencillo-de-una-huella-mas-1210.html",
+    "visitas": 5
+   },
+   {
+    "titulo": "TABULA RASA: de la tragedia a la esperanza en su rock alternativo",
+    "url": "https://enelensayomedia.com/notas/tabula-rasa-de-la-tragedia-a-la-esperanza-en-su-rock-alternativo-1208.html",
+    "visitas": 5
    }
   ],
   "marvel y dcu": [
+   {
+    "titulo": "Avengers: Secret Wars comienza su rodaje y mantiene fecha de estreno 17/12/2027",
+    "url": "https://enelensayomedia.com/notas/avengers-secret-wars-comienza-su-rodaje-y-mantiene-fecha-de-estreno-17-1208.html",
+    "visitas": 7
+   },
    {
     "titulo": "Stan: 'The Batman 2' es mi trabajo más difícil, pero el DCU sigue en el fracaso",
     "url": "https://enelensayomedia.com/notas/stan-the-batman-2-es-mi-trabajo-mas-dificil-pero-el-dcu-sigue-en-el-fr-1207.html",
@@ -162,11 +160,23 @@
     "titulo": "Doctor Strange regresa al UCM en 'Avengers: Doomsday'",
     "url": "https://enelensayomedia.com/notas/doctor-strange-regresa-al-ucm-en-avengers-doomsday-1204.html",
     "visitas": 4
+   }
+  ],
+  "reportaje": [
+   {
+    "titulo": "John Lennon: la historia tras la muerte que marcó la cultura",
+    "url": "https://enelensayomedia.com/notas/john-lennon-la-historia-tras-la-muerte-que-marco-la-cultura-1208.html",
+    "visitas": 7
    },
    {
-    "titulo": "Rumor: Denis Villeneuve quería posponer Dune 3 para evitar choque con Avengers: Doomsday",
-    "url": "https://enelensayomedia.com/notas/rumor-denis-villeneuve-queria-posponer-dune-3-para-evitar-choque-con-a-1210.html",
-    "visitas": 3
+    "titulo": "La muerte de Roy Orbison: un corazón roto y un legado inmortal",
+    "url": "https://enelensayomedia.com/notas/la-muerte-de-roy-orbison-un-corazon-roto-y-un-legado-inmortal-1206.html",
+    "visitas": 7
+   },
+   {
+    "titulo": "David Bowie: los primeros años y su ascenso musical",
+    "url": "https://enelensayomedia.com/notas/david-bowie-los-primeros-anos-y-su-ascenso-musical-1209.html",
+    "visitas": 6
    }
   ],
   "in memoriam": [
