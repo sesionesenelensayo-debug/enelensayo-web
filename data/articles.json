@@ -1,6 +1,20 @@
 [
   {
     "opinion": false,
+    "tipo": "noticia",
+    "titulo": "La nueva película de Robert Pattinson llegará a Netflix México",
+    "artista": "Robert Pattinson",
+    "intro": "La nueva película titulada 'Perspectiva' llegará a Netflix México en enero de 2027.",
+    "telegraph_url": "https://telegra.ph/La-nueva-película-de-Robert-Pattinson-llegará-a-Netflix-México-12-11",
+    "url": "https://enelensayomedia.com/notas/la-nueva-pelicula-de-robert-pattinson-llegara-a-netflix-mexico-1211.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/la-nueva-pelicula-de-robert-pattinson-llegara-a-netflix-mexico-1211.jpg",
+    "fecha": "2026-12-11T11:15:48.732504",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Cine"
+  },
+  {
+    "opinion": false,
     "tipo": "reportaje",
     "titulo": "Latin Mafia lidera el top 5 de los 50 mejores álbumes latinos de 2026 según reportes",
     "artista": "Latin Mafia",
@@ -5779,19 +5793,5 @@
     "fecha_original": "2026-11-28T09:21:50.843593",
     "ultima_actualizacion": "2026-11-30T18:54:49.473525",
     "actualizada": true
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Bret Iwan, de ilustrador en Hallmark a voz de Mickey en 'Mickey's Home Alone'",
-    "artista": "Bret Iwan, de dibujar postales en Hallmark a ser voz oficial de Mickey Mouse",
-    "intro": "El 26 de noviembre de 2026 se estrenó en Disney Jr. el especial navideño \"Mickey's Home Alone\", donde Bret Iwan vuelve a dar vida a Mickey Mouse.",
-    "telegraph_url": "https://telegra.ph/Bret-Iwan-de-ilustrador-en-Hallmark-a-voz-de-Mickey-en-Mickeys-Home-Alone-11-28",
-    "url": "https://enelensayomedia.com/notas/bret-iwan-de-ilustrador-en-hallmark-a-voz-de-mickey-en-mickey-s-home-a-1128.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/bret-iwan-de-ilustrador-en-hallmark-a-voz-de-mickey-en-mickey-s-home-a-1128.jpg",
-    "fecha": "2026-11-28T10:33:48.225433",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Doblaje"
   }
 ]
