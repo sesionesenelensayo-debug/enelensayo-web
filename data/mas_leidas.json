@@ -1,11 +1,6 @@
 {
- "actualizado": "2026-12-10 22:11",
+ "actualizado": "2026-12-11 01:26",
  "general": [
-  {
-   "titulo": "Cinthia Cossio abandona temporalmente 'La Mansión VIP' por desmayo; Paola Suárez rompe puerta de baño",
-   "url": "https://enelensayomedia.com/notas/cinthia-cossio-abandona-temporalmente-la-mansion-vip-por-desmayo-paola-1204.html",
-   "visitas": 26
-  },
   {
    "titulo": "MITO vs REALIDAD: ¿La Llorona existe?",
    "url": "https://enelensayomedia.com/notas/mito-vs-realidad-la-llorona-existe-1207.html",
@@ -17,44 +12,27 @@
    "visitas": 11
   },
   {
+   "titulo": "Joy Huerta se presenta como solista en el Auditorio Nacional de México",
+   "url": "https://enelensayomedia.com/notas/joy-huerta-se-presenta-como-solista-en-el-auditorio-nacional-de-mexico-1208.html",
+   "visitas": 10
+  },
+  {
    "titulo": "Netflix confirma estreno de One Piece: 4 de febrero de 2027",
    "url": "https://enelensayomedia.com/notas/netflix-confirma-estreno-de-one-piece-4-de-febrero-de-2027-1204.html",
    "visitas": 10
   },
   {
-   "titulo": "Jorge Negrete: 115 años desde su nacimiento, legado inmortal en el cine y la música",
-   "url": "https://enelensayomedia.com/notas/jorge-negrete-115-anos-desde-su-nacimiento-legado-inmortal-en-el-cine-1203.html",
-   "visitas": 10
+   "titulo": "Ufotable estrena imagen oficial de Sanemi Shinazugawa en cumpleaños",
+   "url": "https://enelensayomedia.com/notas/ufotable-estrena-imagen-oficial-de-sanemi-shinazugawa-en-cumpleanos-1204.html",
+   "visitas": 8
   },
   {
-   "titulo": "Joy Huerta se presenta como solista en el Auditorio Nacional de México",
-   "url": "https://enelensayomedia.com/notas/joy-huerta-se-presenta-como-solista-en-el-auditorio-nacional-de-mexico-1208.html",
-   "visitas": 9
+   "titulo": "Top 10 semanal: lo más escuchado en México y en el mundo (4 de diciembre)",
+   "url": "https://enelensayomedia.com/notas/top-10-semanal-lo-mas-escuchado-en-mexico-y-en-el-mundo-4-de-diciembre-1204.html",
+   "visitas": 8
   }
  ],
  "categorias": {
-  "reality": [
-   {
-    "titulo": "Cinthia Cossio abandona temporalmente 'La Mansión VIP' por desmayo; Paola Suárez rompe puerta de baño",
-    "url": "https://enelensayomedia.com/notas/cinthia-cossio-abandona-temporalmente-la-mansion-vip-por-desmayo-paola-1204.html",
-    "visitas": 26
-   },
-   {
-    "titulo": "Paola Suárez agrede a Aldo Arturo en el jacuzzi de La Mansión VIP 2",
-    "url": "https://enelensayomedia.com/notas/paola-suarez-agrede-a-aldo-arturo-en-el-jacuzzi-de-la-mansion-vip-2-1209.html",
-    "visitas": 4
-   },
-   {
-    "titulo": "Yann Lobo llama “manteca” a Adolfo Valero y desata polémica en La Granja VIP",
-    "url": "https://enelensayomedia.com/notas/yann-lobo-llama-manteca-a-adolfo-valero-y-desata-polemica-en-la-granja-1208.html",
-    "visitas": 4
-   },
-   {
-    "titulo": "Manelyk cede 'El Más Gallito' a Julio Camejo en la gala de La Granja VIP 2",
-    "url": "https://enelensayomedia.com/notas/manelyk-cede-el-mas-gallito-a-julio-camejo-en-la-gala-de-la-granja-vip-1204.html",
-    "visitas": 4
-   }
-  ],
   "misterio": [
    {
     "titulo": "MITO vs REALIDAD: ¿La Llorona existe?",
@@ -84,6 +62,28 @@
     "visitas": 5
    }
   ],
+  "conciertos": [
+   {
+    "titulo": "Joy Huerta se presenta como solista en el Auditorio Nacional de México",
+    "url": "https://enelensayomedia.com/notas/joy-huerta-se-presenta-como-solista-en-el-auditorio-nacional-de-mexico-1208.html",
+    "visitas": 10
+   },
+   {
+    "titulo": "David Bisbal concierto en Auditorio Nacional y anuncia nueva fecha para 2027",
+    "url": "https://enelensayomedia.com/notas/david-bisbal-concierto-en-auditorio-nacional-y-anuncia-nueva-fecha-par-1205.html",
+    "visitas": 6
+   },
+   {
+    "titulo": "Bruno Mars abre The Romantic Tour en CDMX con concierto en Estadio GNP",
+    "url": "https://enelensayomedia.com/notas/bruno-mars-abre-the-romantic-tour-en-cdmx-con-concierto-en-estadio-gnp-1205.html",
+    "visitas": 6
+   },
+   {
+    "titulo": "María José celebra su concierto número 30 en el Auditorio Nacional",
+    "url": "https://enelensayomedia.com/notas/maria-jose-celebra-su-concierto-numero-30-en-el-auditorio-nacional-1210.html",
+    "visitas": 4
+   }
+  ],
   "doblaje": [
    {
     "titulo": "Netflix confirma estreno de One Piece: 4 de febrero de 2027",
@@ -104,50 +104,6 @@
     "titulo": "James Monroe Iglehart compite contra sí mismo en los Emmy",
     "url": "https://enelensayomedia.com/notas/james-monroe-iglehart-compite-contra-si-mismo-en-los-emmy-1209.html",
     "visitas": 3
-   }
-  ],
-  "reportaje": [
-   {
-    "titulo": "Jorge Negrete: 115 años desde su nacimiento, legado inmortal en el cine y la música",
-    "url": "https://enelensayomedia.com/notas/jorge-negrete-115-anos-desde-su-nacimiento-legado-inmortal-en-el-cine-1203.html",
-    "visitas": 10
-   },
-   {
-    "titulo": "John Lennon: la historia tras la muerte que marcó la cultura",
-    "url": "https://enelensayomedia.com/notas/john-lennon-la-historia-tras-la-muerte-que-marco-la-cultura-1208.html",
-    "visitas": 7
-   },
-   {
-    "titulo": "La muerte de Roy Orbison: un corazón roto y un legado inmortal",
-    "url": "https://enelensayomedia.com/notas/la-muerte-de-roy-orbison-un-corazon-roto-y-un-legado-inmortal-1206.html",
-    "visitas": 7
-   },
-   {
-    "titulo": "David Bowie: los primeros años y su ascenso musical",
-    "url": "https://enelensayomedia.com/notas/david-bowie-los-primeros-anos-y-su-ascenso-musical-1209.html",
-    "visitas": 6
-   }
-  ],
-  "conciertos": [
-   {
-    "titulo": "Joy Huerta se presenta como solista en el Auditorio Nacional de México",
-    "url": "https://enelensayomedia.com/notas/joy-huerta-se-presenta-como-solista-en-el-auditorio-nacional-de-mexico-1208.html",
-    "visitas": 9
-   },
-   {
-    "titulo": "David Bisbal concierto en Auditorio Nacional y anuncia nueva fecha para 2027",
-    "url": "https://enelensayomedia.com/notas/david-bisbal-concierto-en-auditorio-nacional-y-anuncia-nueva-fecha-par-1205.html",
-    "visitas": 6
-   },
-   {
-    "titulo": "Bruno Mars abre The Romantic Tour en CDMX con concierto en Estadio GNP",
-    "url": "https://enelensayomedia.com/notas/bruno-mars-abre-the-romantic-tour-en-cdmx-con-concierto-en-estadio-gnp-1205.html",
-    "visitas": 6
-   },
-   {
-    "titulo": "María José celebra su concierto número 30 en el Auditorio Nacional",
-    "url": "https://enelensayomedia.com/notas/maria-jose-celebra-su-concierto-numero-30-en-el-auditorio-nacional-1210.html",
-    "visitas": 4
    }
   ],
   "televisión": [
@@ -182,6 +138,23 @@
     "titulo": "Doctor Strange regresa al UCM en 'Avengers: Doomsday'",
     "url": "https://enelensayomedia.com/notas/doctor-strange-regresa-al-ucm-en-avengers-doomsday-1204.html",
     "visitas": 4
+   }
+  ],
+  "reportaje": [
+   {
+    "titulo": "John Lennon: la historia tras la muerte que marcó la cultura",
+    "url": "https://enelensayomedia.com/notas/john-lennon-la-historia-tras-la-muerte-que-marco-la-cultura-1208.html",
+    "visitas": 7
+   },
+   {
+    "titulo": "La muerte de Roy Orbison: un corazón roto y un legado inmortal",
+    "url": "https://enelensayomedia.com/notas/la-muerte-de-roy-orbison-un-corazon-roto-y-un-legado-inmortal-1206.html",
+    "visitas": 7
+   },
+   {
+    "titulo": "David Bowie: los primeros años y su ascenso musical",
+    "url": "https://enelensayomedia.com/notas/david-bowie-los-primeros-anos-y-su-ascenso-musical-1209.html",
+    "visitas": 6
    }
   ],
   "in memoriam": [
@@ -235,20 +208,25 @@
     "visitas": 4
    }
   ],
-  "cine": [
+  "reality": [
    {
-    "titulo": "Los Juegos del Hambre: Amanecer en la Cosecha lidera taquillas de México y Norteamérica por tercera semana",
-    "url": "https://enelensayomedia.com/notas/los-juegos-del-hambre-amanecer-en-la-cosecha-lidera-taquillas-de-mexic-1208.html",
+    "titulo": "Paola Suárez agrede a Aldo Arturo en el jacuzzi de La Mansión VIP 2",
+    "url": "https://enelensayomedia.com/notas/paola-suarez-agrede-a-aldo-arturo-en-el-jacuzzi-de-la-mansion-vip-2-1209.html",
     "visitas": 4
    },
    {
-    "titulo": "Prime Video suma a su catálogo películas de Los juegos del hambre",
-    "url": "https://enelensayomedia.com/notas/prime-video-suma-a-su-catalogo-peliculas-de-los-juegos-del-hambre-1205.html",
+    "titulo": "Yann Lobo llama “manteca” a Adolfo Valero y desata polémica en La Granja VIP",
+    "url": "https://enelensayomedia.com/notas/yann-lobo-llama-manteca-a-adolfo-valero-y-desata-polemica-en-la-granja-1208.html",
     "visitas": 4
    },
    {
-    "titulo": "Michael Douglas revela que su padre coqueteara con Catherine Zeta-Jones",
-    "url": "https://enelensayomedia.com/notas/michael-douglas-revela-que-su-padre-coqueteara-con-catherine-zeta-jone-1210.html",
+    "titulo": "Manelyk cede 'El Más Gallito' a Julio Camejo en la gala de La Granja VIP 2",
+    "url": "https://enelensayomedia.com/notas/manelyk-cede-el-mas-gallito-a-julio-camejo-en-la-gala-de-la-granja-vip-1204.html",
+    "visitas": 4
+   },
+   {
+    "titulo": "Natalia Alcocer criticó a Adal Ramones por su gestión en La Granja VIP",
+    "url": "https://enelensayomedia.com/notas/natalia-alcocer-critico-a-adal-ramones-por-su-gestion-en-la-granja-vip-1209.html",
     "visitas": 3
    }
   ],
@@ -271,12 +249,19 @@
     "visitas": 4
    }
   ],
-  "videojuegos": [
+  "cine": [
    {
-    "titulo": "Mouse: P.I. For Hire anuncia DLC precuela 'The Invincible Trio'",
-    "url": "https://enelensayomedia.com/notas/mouse-p-i-for-hire-anuncia-dlc-precuela-the-invincible-trio-1205.html",
+    "titulo": "Prime Video suma a su catálogo películas de Los juegos del hambre",
+    "url": "https://enelensayomedia.com/notas/prime-video-suma-a-su-catalogo-peliculas-de-los-juegos-del-hambre-1205.html",
     "visitas": 4
    },
+   {
+    "titulo": "Michael Douglas revela que su padre coqueteara con Catherine Zeta-Jones",
+    "url": "https://enelensayomedia.com/notas/michael-douglas-revela-que-su-padre-coqueteara-con-catherine-zeta-jone-1210.html",
+    "visitas": 3
+   }
+  ],
+  "videojuegos": [
    {
     "titulo": "Grave Seasons revela nuevo gameplay y anuncia edición física",
     "url": "https://enelensayomedia.com/notas/grave-seasons-revela-nuevo-gameplay-y-anuncia-edicion-fisica-1205.html",
