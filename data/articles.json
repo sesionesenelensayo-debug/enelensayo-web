@@ -1,6 +1,20 @@
 [
   {
     "opinion": false,
+    "tipo": "noticia",
+    "titulo": "Iman Vellani confirma su regreso como Ms. Marvel en Avengers: Doomsday",
+    "artista": "Iman Vellani",
+    "intro": "Iman Vellani formará parte de 'Avengers: Doomsday' como Ms. Marvel. La confirmación se dio a conocer el 10 de diciembre de 2026…",
+    "telegraph_url": "https://telegra.ph/Iman-Vellani-confirma-su-regreso-como-Ms-Marvel-en-Avengers-Doomsday-12-11",
+    "url": "https://enelensayomedia.com/notas/iman-vellani-confirma-su-regreso-como-ms-marvel-en-avengers-doomsday-1211.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/iman-vellani-confirma-su-regreso-como-ms-marvel-en-avengers-doomsday-1211.jpg",
+    "fecha": "2026-12-11T10:09:27.591212",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Marvel y DCU"
+  },
+  {
+    "opinion": false,
     "tipo": "reportaje",
     "titulo": "Shakira compone oficialmente 'Dai Dai' para el Mundial 2026",
     "artista": "Shakira y el Mundial 2026",
@@ -5782,19 +5796,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Conciertos"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Estrenos de streaming este fin de semana en Netflix, Prime Video, HBO Max y Disney+",
-    "artista": "Películas y series de estreno",
-    "intro": "Este sábado 28 de noviembre, Netflix, Prime Video, HBO Max y Disney+ ofrecen nuevos contenidos para los espectadores.",
-    "telegraph_url": "https://telegra.ph/Estrenos-de-streaming-este-fin-de-semana-en-Netflix-Prime-Video-HBO-Max-y-Disney-11-28",
-    "url": "https://enelensayomedia.com/notas/estrenos-de-streaming-este-fin-de-semana-en-netflix-prime-video-hbo-ma-1128.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/estrenos-de-streaming-este-fin-de-semana-en-netflix-prime-video-hbo-ma-1128.jpg",
-    "fecha": "2026-11-28T09:33:04.066714",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Cine"
   }
 ]
