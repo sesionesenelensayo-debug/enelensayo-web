@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Manelyk acepta ser pareja de baile de Valero en La Granja VIP",
+    "artista": "Manelyk González y Valero",
+    "intro": "Durante la última dinámica de 'echar tierra' de La Granja VIP, Manelyk González aceptó ser pareja de baile de Valero, quien le confesó que desde hace tiempo tenía ganas de conocerla.",
+    "telegraph_url": "https://telegra.ph/Manelyk-acepta-ser-pareja-de-baile-de-Valero-en-La-Granja-VIP-12-11",
+    "url": "https://enelensayomedia.com/notas/manelyk-acepta-ser-pareja-de-baile-de-valero-en-la-granja-vip-1211.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/manelyk-acepta-ser-pareja-de-baile-de-valero-en-la-granja-vip-1211.jpg",
+    "fecha": "2026-12-11T09:07:35.157263",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reality"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Aterciopelados celebra 30 años de 'La Pipa de la Paz' en el Teatro Metropólitan",
     "artista": "Aterciopelados",
     "intro": "Aterciopelados toca esta noche en el Teatro Metropólitan en la avenida Independencia, en el Centro Histórico de Ciudad de México, celebrando 30 años de su álbum 'La Pipa de la Paz'.",
@@ -5789,19 +5803,5 @@
     "nota_dia": true,
     "ultima_hora": true,
     "categoria": "In memoriam"
-  },
-  {
-    "opinion": true,
-    "tipo": "reportaje",
-    "titulo": "Por qué los latinoamericanos no se identifican con categorías raciales estadounidenses",
-    "artista": "¿Por qué los latinoamericanos se identifican con cualquier raza?",
-    "intro": "La historia demográfica hispana en EE.UU. revela una desconexión entre su identidad cultural y los estándares raciales estadounidenses.",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/por-que-los-latinoamericanos-no-se-identifican-con-categorias-raciales-1128.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/por-que-los-latinoamericanos-no-se-identifican-con-categorias-raciales-1128.jpg",
-    "fecha": "2026-11-28T07:51:36.064008",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Agenda woke"
   }
 ]
