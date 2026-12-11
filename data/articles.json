@@ -2,6 +2,23 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Paul Klee, Picasso y Juan Gris se reúnen en Alicante",
+    "artista": "Paul Klee",
+    "intro": "El Museo de Arte Contemporáneo de Alicante inauguró la décima edición de 'Contexto Vanguardia'.",
+    "telegraph_url": "https://telegra.ph/Paul-Klee-Picasso-y-Juan-Gris-se-reúnen-en-Alicante-12-10",
+    "url": "https://enelensayomedia.com/notas/paul-klee-picasso-y-juan-gris-se-reunen-en-alicante-1210.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/paul-klee-picasso-y-juan-gris-se-reunen-en-alicante-1210.jpg",
+    "fecha": "2026-12-11T07:54:39.757744",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Cultura",
+    "fecha_original": "2026-12-10T08:17:43.586208",
+    "ultima_actualizacion": "2026-12-11T07:54:39.757744",
+    "actualizada": true
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Tales of the Abyss Reprise",
     "artista": "Tales of the Abyss Reprise",
     "intro": "Tales of the Abyss Reprise fue anunciado para Nintendo Switch 2 como remake en The Game Awards 2026. El juego es un remake del clásico de 2005 y llegará en 2027 a varias plataformas.",
@@ -525,20 +542,6 @@
     "fecha_original": "2026-12-10T08:55:22.945226",
     "ultima_actualizacion": "2026-12-10T08:59:48.495427",
     "actualizada": true
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Paul Klee, Picasso y Juan Gris se reúnen en Alicante",
-    "artista": "Paul Klee",
-    "intro": "El Museo de Arte Contemporáneo de Alicante inauguró la décima edición de 'Contexto Vanguardia'.",
-    "telegraph_url": "https://telegra.ph/Paul-Klee-Picasso-y-Juan-Gris-se-reúnen-en-Alicante-12-10",
-    "url": "https://enelensayomedia.com/notas/paul-klee-picasso-y-juan-gris-se-reunen-en-alicante-1210.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/paul-klee-picasso-y-juan-gris-se-reunen-en-alicante-1210.jpg",
-    "fecha": "2026-12-10T08:17:43.586208",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Cultura"
   },
   {
     "opinion": false,
