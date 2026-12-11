@@ -1,6 +1,20 @@
 [
   {
     "opinion": false,
+    "tipo": "reportaje",
+    "titulo": "Kill Democracy: el juego del gobierno español por 11 millones de euros",
+    "artista": "Kill Democracy",
+    "intro": "El 2 de diciembre de 2026, el Gobierno de España, en funciones, lanzó 'Kill Democracy', un videojuego gratuito de estrategia para iOS y Android.",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/kill-democracy-el-juego-del-gobierno-espanol-por-11-millones-de-euros-1211.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/kill-democracy-el-juego-del-gobierno-espanol-por-11-millones-de-euros-1211.jpg",
+    "fecha": "2026-12-11T11:28:38.395061",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Videojuegos"
+  },
+  {
+    "opinion": false,
     "tipo": "noticia",
     "titulo": "La nueva película de Robert Pattinson llegará a Netflix México",
     "artista": "Robert Pattinson",
@@ -5776,22 +5790,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Historias de terror"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Niurka Marcos traiciona a Ivonne Montero en La Granja VIP",
-    "artista": "Niurka Marcos (La Granja VIP)",
-    "intro": "En la semana 12 de La Granja VIP 2026, Niurka Marcos ganó el Juego de Salvación el jueves 26 de noviembre y obtuvo el poder de modificar la tabla de nominados en la Gala de Traición del viernes 27.",
-    "telegraph_url": "https://telegra.ph/Niurka-Marcos-traiciona-a-Ivonne-Montero-en-La-Granja-VIP-11-28",
-    "url": "https://enelensayomedia.com/notas/niurka-marcos-traiciona-a-ivonne-montero-en-la-granja-vip-1128.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/niurka-marcos-traiciona-a-ivonne-montero-en-la-granja-vip-1128.jpg",
-    "fecha": "2026-11-28T11:37:06.799865",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Reality",
-    "fecha_original": "2026-11-28T09:21:50.843593",
-    "ultima_actualizacion": "2026-11-30T18:54:49.473525",
-    "actualizada": true
   }
 ]
