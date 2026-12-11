@@ -1,6 +1,20 @@
 [
   {
     "opinion": false,
+    "tipo": "reportaje",
+    "titulo": "Luis Miguel anuncia fechas en México para 2027",
+    "artista": "Luis Miguel",
+    "intro": "Luis Miguel regresa al Estadio GNP Seguros en 2027 con conciertos los días 3 y 5 de junio.",
+    "telegraph_url": "https://telegra.ph/Luis-Miguel-anuncia-fechas-en-México-para-2027-12-11",
+    "url": "https://enelensayomedia.com/notas/luis-miguel-anuncia-fechas-en-mexico-para-2027-1211.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/luis-miguel-anuncia-fechas-en-mexico-para-2027-1211.jpg",
+    "fecha": "2026-12-11T12:00:37.422272",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reportaje"
+  },
+  {
+    "opinion": false,
     "tipo": "noticia",
     "titulo": "Cazzu inicia venta de boletos para su gira 'Adiós Latinaje Tour' en México",
     "artista": "Cazzu",
@@ -5782,19 +5796,5 @@
     "fecha_original": "2026-11-28T12:00:43.434401",
     "ultima_actualizacion": "2026-11-30T11:06:58.230312",
     "actualizada": true
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "El Lago Chapala: crónica de una leyenda millenaria en el corazón de Jalisco",
-    "artista": "el Lago Chapala y sus aparecidos",
-    "intro": "Exploramos la historia, mitos y aparecidos del lago más grande de México, testigos de siglos de transformación territorial.",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/el-lago-chapala-cronica-de-una-leyenda-millenaria-en-el-corazon-de-jal-1128.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/el-lago-chapala-cronica-de-una-leyenda-millenaria-en-el-corazon-de-jal-1128.jpg",
-    "fecha": "2026-11-28T11:58:13.311486",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Historias de terror"
   }
 ]
