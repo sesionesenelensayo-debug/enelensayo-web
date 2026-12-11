@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-11 11:11",
+ "actualizado": "2026-12-11 14:25",
  "general": [
   {
    "titulo": "Cinthia Cossio abandona temporalmente 'La Mansión VIP' por desmayo; Paola Suárez rompe puerta de baño",
@@ -17,9 +17,9 @@
    "visitas": 10
   },
   {
-   "titulo": "Netflix confirma estreno de One Piece: 4 de febrero de 2027",
-   "url": "https://enelensayomedia.com/notas/netflix-confirma-estreno-de-one-piece-4-de-febrero-de-2027-1204.html",
-   "visitas": 10
+   "titulo": "John Lennon: la historia tras la muerte que marcó la cultura",
+   "url": "https://enelensayomedia.com/notas/john-lennon-la-historia-tras-la-muerte-que-marco-la-cultura-1208.html",
+   "visitas": 8
   },
   {
    "titulo": "Ufotable estrena imagen oficial de Sanemi Shinazugawa en cumpleaños",
@@ -27,9 +27,9 @@
    "visitas": 8
   },
   {
-   "titulo": "Top 10 semanal: lo más escuchado en México y en el mundo (4 de diciembre)",
-   "url": "https://enelensayomedia.com/notas/top-10-semanal-lo-mas-escuchado-en-mexico-y-en-el-mundo-4-de-diciembre-1204.html",
-   "visitas": 8
+   "titulo": "Avengers: Secret Wars comienza su rodaje y mantiene fecha de estreno 17/12/2027",
+   "url": "https://enelensayomedia.com/notas/avengers-secret-wars-comienza-su-rodaje-y-mantiene-fecha-de-estreno-17-1208.html",
+   "visitas": 7
   }
  ],
  "categorias": {
@@ -40,6 +40,11 @@
     "visitas": 26
    },
    {
+    "titulo": "Paola Suárez agrede a Aldo Arturo en el jacuzzi de La Mansión VIP 2",
+    "url": "https://enelensayomedia.com/notas/paola-suarez-agrede-a-aldo-arturo-en-el-jacuzzi-de-la-mansion-vip-2-1209.html",
+    "visitas": 4
+   },
+   {
     "titulo": "Yann Lobo llama “manteca” a Adolfo Valero y desata polémica en La Granja VIP",
     "url": "https://enelensayomedia.com/notas/yann-lobo-llama-manteca-a-adolfo-valero-y-desata-polemica-en-la-granja-1208.html",
     "visitas": 4
@@ -48,11 +53,6 @@
     "titulo": "Manelyk cede 'El Más Gallito' a Julio Camejo en la gala de La Granja VIP 2",
     "url": "https://enelensayomedia.com/notas/manelyk-cede-el-mas-gallito-a-julio-camejo-en-la-gala-de-la-granja-vip-1204.html",
     "visitas": 4
-   },
-   {
-    "titulo": "Manelyk acepta ser pareja de baile de Valero en La Granja VIP",
-    "url": "https://enelensayomedia.com/notas/manelyk-acepta-ser-pareja-de-baile-de-valero-en-la-granja-vip-1211.html",
-    "visitas": 3
    }
   ],
   "misterio": [
@@ -84,26 +84,21 @@
     "visitas": 4
    }
   ],
-  "doblaje": [
+  "reportaje": [
    {
-    "titulo": "Netflix confirma estreno de One Piece: 4 de febrero de 2027",
-    "url": "https://enelensayomedia.com/notas/netflix-confirma-estreno-de-one-piece-4-de-febrero-de-2027-1204.html",
-    "visitas": 10
+    "titulo": "John Lennon: la historia tras la muerte que marcó la cultura",
+    "url": "https://enelensayomedia.com/notas/john-lennon-la-historia-tras-la-muerte-que-marco-la-cultura-1208.html",
+    "visitas": 8
    },
    {
-    "titulo": "Lucía Suárez y Jessica Ángeles alertan sobre IA en el doblaje de Avatar",
-    "url": "https://enelensayomedia.com/notas/lucia-suarez-y-jessica-angeles-alertan-sobre-ia-en-el-doblaje-de-avata-1205.html",
-    "visitas": 5
+    "titulo": "La muerte de Roy Orbison: un corazón roto y un legado inmortal",
+    "url": "https://enelensayomedia.com/notas/la-muerte-de-roy-orbison-un-corazon-roto-y-un-legado-inmortal-1206.html",
+    "visitas": 7
    },
    {
-    "titulo": "Angry Birds 3 revela el elenco de doblaje mexicano con Faisy y Cristina Hernández",
-    "url": "https://enelensayomedia.com/notas/angry-birds-3-revela-el-elenco-de-doblaje-mexicano-con-faisy-y-cristin-1205.html",
-    "visitas": 4
-   },
-   {
-    "titulo": "James Monroe Iglehart compite contra sí mismo en los Emmy",
-    "url": "https://enelensayomedia.com/notas/james-monroe-iglehart-compite-contra-si-mismo-en-los-emmy-1209.html",
-    "visitas": 3
+    "titulo": "David Bowie: los primeros años y su ascenso musical",
+    "url": "https://enelensayomedia.com/notas/david-bowie-los-primeros-anos-y-su-ascenso-musical-1209.html",
+    "visitas": 6
    }
   ],
   "televisión": [
@@ -113,31 +108,14 @@
     "visitas": 8
    },
    {
+    "titulo": "Only Murders in the Building estrena su sexta temporada",
+    "url": "https://enelensayomedia.com/notas/only-murders-in-the-building-estrena-su-sexta-temporada-1208.html",
+    "visitas": 4
+   },
+   {
     "titulo": "Dragon Ball Super: Beerus lidera streaming en México y 12 países",
     "url": "https://enelensayomedia.com/notas/dragon-ball-super-beerus-lidera-streaming-en-mexico-y-12-paises-1209.html",
     "visitas": 3
-   }
-  ],
-  "música": [
-   {
-    "titulo": "Top 10 semanal: lo más escuchado en México y en el mundo (4 de diciembre)",
-    "url": "https://enelensayomedia.com/notas/top-10-semanal-lo-mas-escuchado-en-mexico-y-en-el-mundo-4-de-diciembre-1204.html",
-    "visitas": 8
-   },
-   {
-    "titulo": "Netón Vega se corona con 4 canciones en el top 10 de Spotify México",
-    "url": "https://enelensayomedia.com/notas/neton-vega-se-corona-con-4-canciones-en-el-top-10-de-spotify-mexico-1204.html",
-    "visitas": 6
-   },
-   {
-    "titulo": "Iván Villazón lanza 'Por ti', primer sencillo de 'Una huella más'",
-    "url": "https://enelensayomedia.com/notas/ivan-villazon-lanza-por-ti-primer-sencillo-de-una-huella-mas-1210.html",
-    "visitas": 5
-   },
-   {
-    "titulo": "TABULA RASA: de la tragedia a la esperanza en su rock alternativo",
-    "url": "https://enelensayomedia.com/notas/tabula-rasa-de-la-tragedia-a-la-esperanza-en-su-rock-alternativo-1208.html",
-    "visitas": 5
    }
   ],
   "marvel y dcu": [
@@ -162,20 +140,10 @@
     "visitas": 4
    }
   ],
-  "reportaje": [
+  "in memoriam": [
    {
-    "titulo": "John Lennon: la historia tras la muerte que marcó la cultura",
-    "url": "https://enelensayomedia.com/notas/john-lennon-la-historia-tras-la-muerte-que-marco-la-cultura-1208.html",
-    "visitas": 7
-   },
-   {
-    "titulo": "La muerte de Roy Orbison: un corazón roto y un legado inmortal",
-    "url": "https://enelensayomedia.com/notas/la-muerte-de-roy-orbison-un-corazon-roto-y-un-legado-inmortal-1206.html",
-    "visitas": 7
-   },
-   {
-    "titulo": "David Bowie: los primeros años y su ascenso musical",
-    "url": "https://enelensayomedia.com/notas/david-bowie-los-primeros-anos-y-su-ascenso-musical-1209.html",
+    "titulo": "Jaime Fernández, actor mexicano, fallece a los 78 años",
+    "url": "https://enelensayomedia.com/notas/jaime-fernandez-actor-mexicano-fallece-a-los-78-anos-1206.html",
     "visitas": 6
    }
   ],
@@ -186,18 +154,40 @@
     "visitas": 6
    },
    {
-    "titulo": "Dua Lipa recorre la CDMX y es captada en la Biblioteca Vasconcelos",
-    "url": "https://enelensayomedia.com/notas/dua-lipa-recorre-la-cdmx-y-es-captada-en-la-biblioteca-vasconcelos-1208.html",
+    "titulo": "Anahí regresa al estudio tras 10 años y sorprende con mensaje misterioso",
+    "url": "https://enelensayomedia.com/notas/anahi-regresa-al-estudio-tras-10-anos-y-sorprende-con-mensaje-misterio-1209.html",
     "visitas": 5
    },
    {
-    "titulo": "Anahí regresa al estudio tras 10 años y sorprende con mensaje misterioso",
-    "url": "https://enelensayomedia.com/notas/anahi-regresa-al-estudio-tras-10-anos-y-sorprende-con-mensaje-misterio-1209.html",
+    "titulo": "La China y Icardi en México",
+    "url": "https://enelensayomedia.com/notas/la-china-y-icardi-en-mexico-1209.html",
     "visitas": 4
    },
    {
     "titulo": "Papi Sánchez: 'La música ahora es de alquiler'",
     "url": "https://enelensayomedia.com/notas/papi-sanchez-la-musica-ahora-es-de-alquiler-1205.html",
+    "visitas": 4
+   }
+  ],
+  "música": [
+   {
+    "titulo": "Netón Vega se corona con 4 canciones en el top 10 de Spotify México",
+    "url": "https://enelensayomedia.com/notas/neton-vega-se-corona-con-4-canciones-en-el-top-10-de-spotify-mexico-1204.html",
+    "visitas": 6
+   },
+   {
+    "titulo": "TABULA RASA: de la tragedia a la esperanza en su rock alternativo",
+    "url": "https://enelensayomedia.com/notas/tabula-rasa-de-la-tragedia-a-la-esperanza-en-su-rock-alternativo-1208.html",
+    "visitas": 5
+   },
+   {
+    "titulo": "Fuerza Regida genera polémica al usar el Himno Nacional en su álbum en vivo",
+    "url": "https://enelensayomedia.com/notas/fuerza-regida-genera-polemica-al-usar-el-himno-nacional-en-su-album-en-1205.html",
+    "visitas": 5
+   },
+   {
+    "titulo": "Regional mexicano domina el top 7 de YouTube 2026 según reportes",
+    "url": "https://enelensayomedia.com/notas/regional-mexicano-domina-el-top-7-de-youtube-2026-segun-reportes-1210.html",
     "visitas": 4
    }
   ],
@@ -223,20 +213,20 @@
     "visitas": 4
    }
   ],
-  "cine": [
+  "doblaje": [
    {
-    "titulo": "Los Juegos del Hambre: Amanecer en la Cosecha lidera taquillas de México y Norteamérica por tercera semana",
-    "url": "https://enelensayomedia.com/notas/los-juegos-del-hambre-amanecer-en-la-cosecha-lidera-taquillas-de-mexic-1208.html",
+    "titulo": "Lucía Suárez y Jessica Ángeles alertan sobre IA en el doblaje de Avatar",
+    "url": "https://enelensayomedia.com/notas/lucia-suarez-y-jessica-angeles-alertan-sobre-ia-en-el-doblaje-de-avata-1205.html",
+    "visitas": 5
+   },
+   {
+    "titulo": "Angry Birds 3 revela el elenco de doblaje mexicano con Faisy y Cristina Hernández",
+    "url": "https://enelensayomedia.com/notas/angry-birds-3-revela-el-elenco-de-doblaje-mexicano-con-faisy-y-cristin-1205.html",
     "visitas": 4
    },
    {
-    "titulo": "Prime Video suma a su catálogo películas de Los juegos del hambre",
-    "url": "https://enelensayomedia.com/notas/prime-video-suma-a-su-catalogo-peliculas-de-los-juegos-del-hambre-1205.html",
-    "visitas": 4
-   },
-   {
-    "titulo": "Michael Douglas revela que su padre coqueteara con Catherine Zeta-Jones",
-    "url": "https://enelensayomedia.com/notas/michael-douglas-revela-que-su-padre-coqueteara-con-catherine-zeta-jone-1210.html",
+    "titulo": "James Monroe Iglehart compite contra sí mismo en los Emmy",
+    "url": "https://enelensayomedia.com/notas/james-monroe-iglehart-compite-contra-si-mismo-en-los-emmy-1209.html",
     "visitas": 3
    }
   ],
@@ -257,6 +247,11 @@
     "titulo": "Mario Wellmann lanza 'Saltos del Laja', segundo adelanto de 'Ecos del Sur'",
     "url": "https://enelensayomedia.com/notas/mario-wellmann-lanza-saltos-del-laja-segundo-adelanto-de-ecos-del-sur-1205.html",
     "visitas": 4
+   },
+   {
+    "titulo": "Syot lanza 'Tomorrow Was Nice', sencillo inspirado en Francia",
+    "url": "https://enelensayomedia.com/notas/syot-lanza-tomorrow-was-nice-sencillo-inspirado-en-francia-1211.html",
+    "visitas": 3
    }
   ],
   "videojuegos": [
@@ -271,22 +266,24 @@
     "visitas": 4
    },
    {
-    "titulo": "Headup anuncia el RPG Second Stone para múltiples plataformas",
-    "url": "https://enelensayomedia.com/notas/headup-anuncia-el-rpg-second-stone-para-multiples-plataformas-1204.html",
-    "visitas": 4
-   },
-   {
     "titulo": "The Game Awards 2026: Todos los ganadores y anuncios",
     "url": "https://enelensayomedia.com/notas/the-game-awards-2026-todos-los-ganadores-y-anuncios-1210.html",
     "visitas": 3
    }
   ],
-  "cultura": [
+  "cine": [
    {
-    "titulo": "Avengers: Doomsday",
-    "url": "https://enelensayomedia.com/notas/avengers-doomsday-1204.html",
+    "titulo": "Prime Video suma a su catálogo películas de Los juegos del hambre",
+    "url": "https://enelensayomedia.com/notas/prime-video-suma-a-su-catalogo-peliculas-de-los-juegos-del-hambre-1205.html",
     "visitas": 4
    },
+   {
+    "titulo": "Michael Douglas revela que su padre coqueteara con Catherine Zeta-Jones",
+    "url": "https://enelensayomedia.com/notas/michael-douglas-revela-que-su-padre-coqueteara-con-catherine-zeta-jone-1210.html",
+    "visitas": 3
+   }
+  ],
+  "cultura": [
    {
     "titulo": "Paul Klee, Picasso y Juan Gris se reúnen en Alicante",
     "url": "https://enelensayomedia.com/notas/paul-klee-picasso-y-juan-gris-se-reunen-en-alicante-1210.html",
