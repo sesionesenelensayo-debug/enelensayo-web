@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Clécio Souto deja el doblaje de Thomas Shelby tras 35 años",
+    "artista": "Thomas Shelby",
+    "intro": "El 6 de diciembre de 2026, el actor de doblaje brasileño Clécio Souto anunció su salida definitiva del pabnón de voz de Thomas Shelby en Peaky Blinders, un papel que ocupaba desde 1991.",
+    "telegraph_url": "https://telegra.ph/Clécio-Souto-deja-el-doblaje-de-Thomas-Shelby-tras-35-años-12-11",
+    "url": "https://enelensayomedia.com/notas/clecio-souto-deja-el-doblaje-de-thomas-shelby-tras-35-anos-1210.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/clecio-souto-deja-el-doblaje-de-thomas-shelby-tras-35-anos-1210.jpg",
+    "fecha": "2026-12-10T22:36:57.715965",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reportaje"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Coco Máxima y Wendy Guevara se enfrentarán en Ring Royale 2",
     "artista": "Coco Máxima",
     "intro": "El enfrentamiento entre Coco Máxima y Wendy Guevara en Ring Royale 2 marca uno de los duelos más mediáticos anunciados para la cartelera de boxeo de exhibición del evento organizado por Poncho…",
@@ -5794,19 +5808,5 @@
     "fecha_original": "2026-11-28T01:11:12.218311",
     "ultima_actualizacion": "2026-12-01T12:05:01.654743",
     "actualizada": true
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Centralia: el pueblo fantasma donde el fuego arde desde 1962",
-    "artista": "el pueblo fantasma de Centralia",
-    "intro": "Un incendio subterráneo obligó a evacuar a casi toda la población de este pueblo minero de Pensilvania.",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/centralia-el-pueblo-fantasma-donde-el-fuego-arde-desde-1962-1127.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/centralia-el-pueblo-fantasma-donde-el-fuego-arde-desde-1962-1127.jpg",
-    "fecha": "2026-11-27T23:21:21.813473",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Historias de terror"
   }
 ]
