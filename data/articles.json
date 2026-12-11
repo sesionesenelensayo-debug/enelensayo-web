@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "La Cobra arremeta contra el fútbol chileno en su stream: 'Es la Kings League'",
+    "artista": "La Cobra",
+    "intro": "La Cobra defendió al club histórico, mencionando su título de Copa Libertadores 1991. El debate generó polémica y controversia en redes sociales.",
+    "telegraph_url": "https://telegra.ph/La-Cobra-arremeta-contra-el-fútbol-chileno-en-su-stream-Es-la-Kings-League-12-11",
+    "url": "https://enelensayomedia.com/notas/la-cobra-arremeta-contra-el-futbol-chileno-en-su-stream-es-la-kings-le-1211.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/la-cobra-arremeta-contra-el-futbol-chileno-en-su-stream-es-la-kings-le-1211.jpg",
+    "fecha": "2026-12-11T15:12:36.686073",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Live Streaming"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Estrenan en streaming 'Harry Potter' y otras series en diciembre 2026",
     "artista": "Harry Potter",
     "intro": "HBO Max estrena el 25 de diciembre la serie 'Harry Potter y la piedra filosofal', adaptación de la novela de J.K.",
@@ -5778,20 +5792,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Doblaje"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Latinos y el censo: 43.6% no identifican raza,",
-    "artista": "MITO vs REALIDAD",
-    "intro": "El video 'MITO vs REALIDAD: Los latinos se identifican con blanco, negro u otro', producido por el canal En el Ensayo Media…",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/latinos-y-el-censo-43-6-no-identifican-raza-1128.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/latinos-y-el-censo-43-6-no-identifican-raza-1128.jpg",
-    "fecha": "2026-11-28T12:39:06.732609",
-    "author": "Oliver Ken",
-    "views": 0,
-    "archivo": true,
-    "categoria": "Datos curiosos"
   }
 ]
