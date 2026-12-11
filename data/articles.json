@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "El Hospital Psiquiátrico de Waverly Hills: Un legado de tuberculosis y leyendas",
+    "artista": "el Hospital Psiquiátrico de Waverly Hills",
+    "intro": "Un sanatorio de Louisville, Kentucky, testigo de miles de muertes y múltiples rumores sobrenaturales.",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/el-hospital-psiquiatrico-de-waverly-hills-un-legado-de-tuberculosis-y-1211.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/el-hospital-psiquiatrico-de-waverly-hills-un-legado-de-tuberculosis-y-1211.jpg",
+    "fecha": "2026-12-11T09:26:01.269673",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Historias de terror"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Jesse Huerta estrena videoclip 'Spiritus' con The Supernovas",
     "artista": "Jesse Huerta",
     "intro": "El 10 de diciembre de 2026, Jesse Huerta publicó en YouTube el videoclip oficial de 'Spiritus', su segundo sencillo del álbum 'Sombrero', tras el éxito de 'Interestelar'.",
@@ -5782,21 +5796,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Cine"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Fallece a los 88 años Gustavo Meza, director y dramaturgo chileno",
-    "artista": "Fallece a los 88 años Gustavo Meza, destacado director y dramaturgo chileno",
-    "intro": "El teatro chileno perdió a Gustavo Meza, reconocido director, dramaturgo y Premio Nacional de Artes de la Representación, quien falleció a los 88 años.",
-    "telegraph_url": "https://telegra.ph/Fallece-a-los-88-años-Gustavo-Meza-director-y-dramaturgo-chileno-11-28",
-    "url": "https://enelensayomedia.com/notas/fallece-a-los-88-anos-gustavo-meza-director-y-dramaturgo-chileno-1128.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/fallece-a-los-88-anos-gustavo-meza-director-y-dramaturgo-chileno-1128.jpg",
-    "fecha": "2026-11-28T08:18:04.552865",
-    "author": "Oliver Ken",
-    "views": 0,
-    "nota_dia": true,
-    "ultima_hora": true,
-    "categoria": "In memoriam"
   }
 ]
