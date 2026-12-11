@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "El Museo Moderno prepara una gran exposición histórica de Guillermo Kuitca",
+    "artista": "Guillermo Kuitca",
+    "intro": "El Museo Moderno de Buenos Aires presentará 'Guillermo Kuitca: Un dibujo de mí. Dibujos y obra gráfica 1972-2027', una retrospectiva histórica que reunirá cerca de mil piezas de más de cinco décadas.",
+    "telegraph_url": "https://telegra.ph/El-Museo-Moderno-prepara-una-gran-exposición-histórica-de-Guillermo-Kuitca-12-11",
+    "url": "https://enelensayomedia.com/notas/el-museo-moderno-prepara-una-gran-exposicion-historica-de-guillermo-ku-1210.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/el-museo-moderno-prepara-una-gran-exposicion-historica-de-guillermo-ku-1210.jpg",
+    "fecha": "2026-12-10T21:01:10.582889",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Cultura"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Demi and the Fractured Dream sale en febrero de 2027",
     "artista": "Demi and the Fractured Dream",
     "intro": "El juego Demi and the Fractured Dream fija su estreno para el 11 de febrero de 2027, tras mostrarse en el reciente Day of the Devs: The Game Awards Edition 2026.",
@@ -5797,19 +5811,5 @@
     "fecha_original": "2026-11-26T21:27:17.907197",
     "ultima_actualizacion": "2026-11-27T20:11:58.646559",
     "actualizada": true
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Dave Keuning, guitarrista de The Killers, sufre derrame cerebral",
-    "artista": "The Killers",
-    "intro": "Dave Keuning, guitarrista principal y cofundador de The Killers, reveló que sufrió un accidente cerebrovascular grave dos semanas antes de hacerlo público el Día de Acción de Gracias de 2026.",
-    "telegraph_url": "https://telegra.ph/Dave-Keuning-guitarrista-de-The-Killers-sufre-derrame-cerebral-11-28",
-    "url": "https://enelensayomedia.com/notas/dave-keuning-guitarrista-de-the-killers-sufre-derrame-cerebral-1127.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/dave-keuning-guitarrista-de-the-killers-sufre-derrame-cerebral-1127.jpg",
-    "fecha": "2026-11-27T19:57:42.367395",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Reportaje"
   }
 ]
