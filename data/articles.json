@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "GTA VI y el puritanismo: la eliminación de la prostitución",
+    "artista": "GTA VI",
+    "intro": "Grand Theft Auto VI llegó al mercado el 19 de noviembre de 2026 para PlayStation 5 y Xbox Series X/S, y de inmediato desató una intensa controversia cultural.",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/gta-vi-y-el-puritanismo-la-eliminacion-de-la-prostitucion-1212.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/gta-vi-y-el-puritanismo-la-eliminacion-de-la-prostitucion-1212.jpg",
+    "fecha": "2026-12-12T11:12:55.172948",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Videojuegos"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "The Knight of the Seven Kingdoms lanza teaser y póster de su segunda temporada",
     "artista": "The Knight of the Seven Kingdoms",
     "intro": "HBO publicó este viernes el primer avance oficial y el póster de la segunda temporada de The Knight of the Seven Kingdoms.",
@@ -5790,19 +5804,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Luchas"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Gera MX en el Pepsi Center: detalles del Rich Vago$ Fest",
-    "artista": "Gera MX",
-    "intro": "El rapero mexicano Gera MX se presenta este 28 de noviembre de 2026 en el Pepsi Center WTC de la Ciudad de México.",
-    "telegraph_url": "https://telegra.ph/Gera-MX-en-el-Pepsi-Center-detalles-del-Rich-Vago-Fest-11-29",
-    "url": "https://enelensayomedia.com/notas/gera-mx-en-el-pepsi-center-detalles-del-rich-vago-fest-1129.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/gera-mx-en-el-pepsi-center-detalles-del-rich-vago-fest-1129.jpg",
-    "fecha": "2026-11-29T10:21:08.527430",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Conciertos"
   }
 ]
