@@ -1,6 +1,20 @@
 [
   {
     "opinion": false,
+    "tipo": "reportaje",
+    "titulo": "The Knight of the Seven Kingdoms lanza teaser y póster de su segunda temporada",
+    "artista": "The Knight of the Seven Kingdoms",
+    "intro": "HBO publicó este viernes el primer avance oficial y el póster de la segunda temporada de The Knight of the Seven Kingdoms.",
+    "telegraph_url": "https://telegra.ph/The-Knight-of-the-Seven-Kingdoms-lanza-teaser-y-póster-de-su-segunda-temporada-12-12",
+    "url": "https://enelensayomedia.com/notas/the-knight-of-the-seven-kingdoms-lanza-teaser-y-poster-de-su-segunda-t-1212.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/the-knight-of-the-seven-kingdoms-lanza-teaser-y-poster-de-su-segunda-t-1212.jpg",
+    "fecha": "2026-12-12T11:12:51.637454",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Televisión"
+  },
+  {
+    "opinion": false,
     "tipo": "noticia",
     "titulo": "Luis Miguel anuncia conciertos en CDMX para junio de 2027",
     "artista": "Luis Miguel",
@@ -5790,19 +5804,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Conciertos"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Florence Pugh admite no saber su papel en 'Avengers: Doomsday'",
-    "artista": "Avengers: Doomsday",
-    "intro": "Florence Pugh, actriz de 'Avengers: Doomsday', confesó en una entrevista para Empire que no comprende su rol en la película, a pesar de ser descrito por Kevin Feige como el 'ancla' del filme.",
-    "telegraph_url": "https://telegra.ph/Florence-Pugh-admite-no-saber-su-papel-en-Avengers-Doomsday-11-29",
-    "url": "https://enelensayomedia.com/notas/florence-pugh-admite-no-saber-su-papel-en-avengers-doomsday-1129.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/florence-pugh-admite-no-saber-su-papel-en-avengers-doomsday-1129.jpg",
-    "fecha": "2026-11-29T10:20:06.995974",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Marvel y DCU"
   }
 ]
