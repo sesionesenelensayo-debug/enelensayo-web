@@ -11,7 +11,7 @@
     "fecha": "2026-12-12T07:06:14.919239",
     "author": "Oliver Ken",
     "views": 0,
-    "categoria": "Doblaje",
+    "categoria": "Videojuegos",
     "fecha_original": "2026-12-11T10:13:18.822672",
     "ultima_actualizacion": "2026-12-12T07:06:14.919239",
     "actualizada": true
@@ -595,7 +595,10 @@
     "fecha": "2026-12-10T21:16:33.877381",
     "author": "Oliver Ken",
     "views": 0,
-    "categoria": "Videojuegos"
+    "categoria": "Videojuegos",
+    "fecha_original": "2026-12-10T21:16:33.877381",
+    "ultima_actualizacion": "2026-12-12T07:09:50.041026",
+    "actualizada": true
   },
   {
     "opinion": false,
