@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Lady Gaga anuncia participación en The Witcher 4 como vampira",
+    "artista": "Lady Gaga",
+    "intro": "Durante la ceremonia de los The Game Awards 2026, se anunció que Lady Gaga participará en The Witcher 4, un videojuego de rol desarrollado por CD Projekt Red.",
+    "telegraph_url": "https://telegra.ph/Lady-Gaga-anuncia-participación-en-The-Witcher-4-como-vampira-12-12",
+    "url": "https://enelensayomedia.com/notas/lady-gaga-anuncia-participacion-en-the-witcher-4-como-vampira-1212.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/lady-gaga-anuncia-participacion-en-the-witcher-4-como-vampira-1212.jpg",
+    "fecha": "2026-12-12T07:11:28.714022",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Cine"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "The Witcher 4 muestra tráiler doblado al español latino en The Game Awards 2026",
     "artista": "The Witcher 4",
     "intro": "CD Projekt RED presentó un tráiler cinematográfico de The Witcher 4 en la ceremonia de The Game Awards 2026, transmitida el jueves 10 de diciembre.",
@@ -5790,19 +5804,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Cine"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Sam Smith prueba las fresas con crema en CDMX",
-    "artista": "Sam Smith",
-    "intro": "La visita de Sam Smith a la Ciudad de México ha dejado momentos particulares en su recorrido gastronómico.",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/sam-smith-prueba-las-fresas-con-crema-en-cdmx-1128.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/sam-smith-prueba-las-fresas-con-crema-en-cdmx-1128.jpg",
-    "fecha": "2026-11-28T17:48:06.184237",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Chisme"
   }
 ]
