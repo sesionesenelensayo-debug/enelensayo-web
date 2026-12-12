@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Enrique Guzmán sufre fuerte caída en su domicilio",
+    "artista": "Enrique Guzmán",
+    "intro": "Hasta el momento, trasciende que el cantante Enrique Guzmán sufrió una fuerte caída en su casa durante la madrugada del jueves 10 de diciembre de 2026…",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/enrique-guzman-sufre-fuerte-caida-en-su-domicilio-1211.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/enrique-guzman-sufre-fuerte-caida-en-su-domicilio-1211.jpg",
+    "fecha": "2026-12-11T21:02:29.883787",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Chisme"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "IShowSpeed llega a China y robots humanoides lo escoltan en vivo",
     "artista": "IShowSpeed",
     "intro": "¡Speed ya está en el futuro! El streamer más eléctrico del planeta aterrizó en Shenzhen y la bienvenida fue de otro nivel…",
@@ -5783,19 +5797,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Esports"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Feid y Snoop Dogg estrenan 'Gracias x Todo' en Día de Acción de Gracias",
-    "artista": "Feid y Snoop Dogg",
-    "intro": "El jueves 26 de noviembre, Feid y Snoop Dogg lanzaron su colaboración 'Gracias x Todo', coincidendo con la celebración del Día de Acción de Gracias.",
-    "telegraph_url": "https://telegra.ph/Feid-y-Snoop-Dogg-estrenan-Gracias-x-Todo-en-Día-de-Acción-de-Gracias-11-28",
-    "url": "https://enelensayomedia.com/notas/feid-y-snoop-dogg-estrenan-gracias-x-todo-en-dia-de-accion-de-gracias-1128.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/feid-y-snoop-dogg-estrenan-gracias-x-todo-en-dia-de-accion-de-gracias-1128.jpg",
-    "fecha": "2026-11-28T17:27:43.969759",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Chisme"
   }
 ]
