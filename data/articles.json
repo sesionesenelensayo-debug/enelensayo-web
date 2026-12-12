@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Blanca Suárez y Mario Casas promueven 'En nombre de otro' en 'El Hormiguero'",
+    "artista": "Blanca Suárez",
+    "intro": "Blanca Suárez (38) y Mario Casas promovieron en 'El Hormiguero' su nueva película 'En nombre de otro', un thriller de Oriol Paulo que se estrena en Netflix el viernes 11 de diciembre de 2026.",
+    "telegraph_url": "https://telegra.ph/Blanca-Suárez-y-Mario-Casas-promueven-En-nombre-de-otro-en-El-Hormiguero-12-12",
+    "url": "https://enelensayomedia.com/notas/blanca-suarez-y-mario-casas-promueven-en-nombre-de-otro-en-el-hormigue-1212.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/blanca-suarez-y-mario-casas-promueven-en-nombre-de-otro-en-el-hormigue-1212.jpg",
+    "fecha": "2026-12-12T08:11:51.420980",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Cine"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Lady Gaga anuncia participación en The Witcher 4 como vampira",
     "artista": "Lady Gaga",
     "intro": "Durante la ceremonia de los The Game Awards 2026, se anunció que Lady Gaga participará en The Witcher 4, un videojuego de rol desarrollado por CD Projekt Red.",
@@ -5790,19 +5804,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Chisme internacional"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "'Josephine: Fragmentos de un crimen' llega a México con Channing Tatum",
-    "artista": "Josephine",
-    "intro": "La película 'Josephine: Fragmentos de un crimen', protagonizada por Channing Tatum, se estrena en cines de México el 10 de diciembre de 2026.",
-    "telegraph_url": "https://telegra.ph/Josephine-Fragmentos-de-un-crimen-llega-a-México-con-Channing-Tatum-11-28",
-    "url": "https://enelensayomedia.com/notas/josephine-fragmentos-de-un-crimen-llega-a-mexico-con-channing-tatum-1128.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/josephine-fragmentos-de-un-crimen-llega-a-mexico-con-channing-tatum-1128.jpg",
-    "fecha": "2026-11-28T17:56:42.393540",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Cine"
   }
 ]
