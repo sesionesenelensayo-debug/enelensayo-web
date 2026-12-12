@@ -1,5 +1,19 @@
 [
   {
+    "opinion": false,
+    "tipo": "reportaje",
+    "titulo": "Carlos Baute reedita 'Te quise olvidar' tras 27 años",
+    "artista": "Carlos Baute",
+    "intro": "Carlos Baute lanzó una nueva versión de 'Te quise olvidar', escrita en 1999, como primer sencillo de un álbum de grandes éxitos que planea presentar en 2027.",
+    "telegraph_url": "https://telegra.ph/Carlos-Baute-reedita-Te-quise-olvidar-tras-27-años-12-12",
+    "url": "https://enelensayomedia.com/notas/carlos-baute-reedita-te-quise-olvidar-tras-27-anos-1212.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/carlos-baute-reedita-te-quise-olvidar-tras-27-anos-1212.jpg",
+    "fecha": "2026-12-12T14:47:49.414811",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Chisme"
+  },
+  {
     "opinion": true,
     "tipo": "reportaje",
     "titulo": "Man of Tomorrow: el rumor que no crece en un universo que ya no sirve",
@@ -5784,19 +5798,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Cultura"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "David Fincher asegura que la IA no perjudicará la industria del cine",
-    "artista": "David Fincher",
-    "intro": "El director David Fincher rechazó el miedo a que la inteligencia artificial amenace al cine, afirmando que esta herramienta complementa y potencia la creación artística.",
-    "telegraph_url": "https://telegra.ph/David-Fincher-asegura-que-la-IA-no-perjudicará-la-industria-del-cine-11-29",
-    "url": "https://enelensayomedia.com/notas/david-fincher-asegura-que-la-ia-no-perjudicara-la-industria-del-cine-1129.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/david-fincher-asegura-que-la-ia-no-perjudicara-la-industria-del-cine-1129.jpg",
-    "fecha": "2026-11-29T11:40:46.092969",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Cine"
   }
 ]
