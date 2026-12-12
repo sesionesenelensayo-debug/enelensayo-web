@@ -1,10 +1,15 @@
 {
- "actualizado": "2026-12-11 21:07",
+ "actualizado": "2026-12-12 00:18",
  "general": [
   {
    "titulo": "MITO vs REALIDAD: ¿La Llorona existe?",
    "url": "https://enelensayomedia.com/notas/mito-vs-realidad-la-llorona-existe-1207.html",
    "visitas": 11
+  },
+  {
+   "titulo": "Joy Huerta se presenta como solista en el Auditorio Nacional de México",
+   "url": "https://enelensayomedia.com/notas/joy-huerta-se-presenta-como-solista-en-el-auditorio-nacional-de-mexico-1208.html",
+   "visitas": 10
   },
   {
    "titulo": "Avengers: Secret Wars comienza su rodaje y mantiene fecha de estreno 17/12/2027",
@@ -25,11 +30,6 @@
    "titulo": "David Bowie: los primeros años y su ascenso musical",
    "url": "https://enelensayomedia.com/notas/david-bowie-los-primeros-anos-y-su-ascenso-musical-1209.html",
    "visitas": 6
-  },
-  {
-   "titulo": "Dua Lipa recorre la CDMX y es captada en la Biblioteca Vasconcelos",
-   "url": "https://enelensayomedia.com/notas/dua-lipa-recorre-la-cdmx-y-es-captada-en-la-biblioteca-vasconcelos-1208.html",
-   "visitas": 6
   }
  ],
  "categorias": {
@@ -38,6 +38,28 @@
     "titulo": "MITO vs REALIDAD: ¿La Llorona existe?",
     "url": "https://enelensayomedia.com/notas/mito-vs-realidad-la-llorona-existe-1207.html",
     "visitas": 11
+   }
+  ],
+  "conciertos": [
+   {
+    "titulo": "Joy Huerta se presenta como solista en el Auditorio Nacional de México",
+    "url": "https://enelensayomedia.com/notas/joy-huerta-se-presenta-como-solista-en-el-auditorio-nacional-de-mexico-1208.html",
+    "visitas": 10
+   },
+   {
+    "titulo": "David Bisbal concierto en Auditorio Nacional y anuncia nueva fecha para 2027",
+    "url": "https://enelensayomedia.com/notas/david-bisbal-concierto-en-auditorio-nacional-y-anuncia-nueva-fecha-par-1205.html",
+    "visitas": 6
+   },
+   {
+    "titulo": "Bruno Mars abre The Romantic Tour en CDMX con concierto en Estadio GNP",
+    "url": "https://enelensayomedia.com/notas/bruno-mars-abre-the-romantic-tour-en-cdmx-con-concierto-en-estadio-gnp-1205.html",
+    "visitas": 6
+   },
+   {
+    "titulo": "María José celebra su concierto número 30 en el Auditorio Nacional",
+    "url": "https://enelensayomedia.com/notas/maria-jose-celebra-su-concierto-numero-30-en-el-auditorio-nacional-1210.html",
+    "visitas": 4
    }
   ],
   "marvel y dcu": [
@@ -79,12 +101,58 @@
     "visitas": 6
    }
   ],
-  "chisme": [
+  "streaming": [
    {
-    "titulo": "Dua Lipa recorre la CDMX y es captada en la Biblioteca Vasconcelos",
-    "url": "https://enelensayomedia.com/notas/dua-lipa-recorre-la-cdmx-y-es-captada-en-la-biblioteca-vasconcelos-1208.html",
+    "titulo": "Ibai confirma que Abby peleará sí o sí en La Velada 7",
+    "url": "https://enelensayomedia.com/notas/ibai-confirma-que-abby-peleara-si-o-si-en-la-velada-7-1208.html",
     "visitas": 6
    },
+   {
+    "titulo": "LaCobraaa lidera crecimiento en Kick con +7,273 seguidores",
+    "url": "https://enelensayomedia.com/notas/lacobraaa-lidera-crecimiento-en-kick-con-7-273-seguidores-1208.html",
+    "visitas": 5
+   },
+   {
+    "titulo": "Lonche de Huevito retenido",
+    "url": "https://enelensayomedia.com/notas/lonche-de-huevito-retenido-1205.html",
+    "visitas": 4
+   },
+   {
+    "titulo": "Abby acusa a Zeling de ser marioneta de Xokas en directo",
+    "url": "https://enelensayomedia.com/notas/abby-acusa-a-zeling-de-ser-marioneta-de-xokas-en-directo-1209.html",
+    "visitas": 3
+   }
+  ],
+  "in memoriam": [
+   {
+    "titulo": "Jaime Fernández, actor mexicano, fallece a los 78 años",
+    "url": "https://enelensayomedia.com/notas/jaime-fernandez-actor-mexicano-fallece-a-los-78-anos-1206.html",
+    "visitas": 6
+   }
+  ],
+  "música": [
+   {
+    "titulo": "Iván Villazón lanza 'Por ti', primer sencillo de 'Una huella más'",
+    "url": "https://enelensayomedia.com/notas/ivan-villazon-lanza-por-ti-primer-sencillo-de-una-huella-mas-1210.html",
+    "visitas": 5
+   },
+   {
+    "titulo": "Regional mexicano domina el top 7 de YouTube 2026 según reportes",
+    "url": "https://enelensayomedia.com/notas/regional-mexicano-domina-el-top-7-de-youtube-2026-segun-reportes-1210.html",
+    "visitas": 5
+   },
+   {
+    "titulo": "Natanael Cano aparece por sorpresa y canta con Joel Elizalde en Hermosillo",
+    "url": "https://enelensayomedia.com/notas/natanael-cano-aparece-por-sorpresa-y-canta-con-joel-elizalde-en-hermos-1208.html",
+    "visitas": 5
+   },
+   {
+    "titulo": "TABULA RASA: de la tragedia a la esperanza en su rock alternativo",
+    "url": "https://enelensayomedia.com/notas/tabula-rasa-de-la-tragedia-a-la-esperanza-en-su-rock-alternativo-1208.html",
+    "visitas": 5
+   }
+  ],
+  "chisme": [
    {
     "titulo": "Doña Alegría abandona La Mansión VIP 2 tras visita de Poncho de Nigris",
     "url": "https://enelensayomedia.com/notas/dona-alegria-abandona-la-mansion-vip-2-tras-visita-de-poncho-de-nigris-1209.html",
@@ -99,56 +167,10 @@
     "titulo": "La China y Icardi en México",
     "url": "https://enelensayomedia.com/notas/la-china-y-icardi-en-mexico-1209.html",
     "visitas": 4
-   }
-  ],
-  "in memoriam": [
-   {
-    "titulo": "Jaime Fernández, actor mexicano, fallece a los 78 años",
-    "url": "https://enelensayomedia.com/notas/jaime-fernandez-actor-mexicano-fallece-a-los-78-anos-1206.html",
-    "visitas": 6
-   }
-  ],
-  "conciertos": [
-   {
-    "titulo": "David Bisbal concierto en Auditorio Nacional y anuncia nueva fecha para 2027",
-    "url": "https://enelensayomedia.com/notas/david-bisbal-concierto-en-auditorio-nacional-y-anuncia-nueva-fecha-par-1205.html",
-    "visitas": 6
    },
    {
-    "titulo": "Bruno Mars abre The Romantic Tour en CDMX con concierto en Estadio GNP",
-    "url": "https://enelensayomedia.com/notas/bruno-mars-abre-the-romantic-tour-en-cdmx-con-concierto-en-estadio-gnp-1205.html",
-    "visitas": 6
-   },
-   {
-    "titulo": "María José celebra su concierto número 30 en el Auditorio Nacional",
-    "url": "https://enelensayomedia.com/notas/maria-jose-celebra-su-concierto-numero-30-en-el-auditorio-nacional-1210.html",
-    "visitas": 4
-   },
-   {
-    "titulo": "Indie Rocks! en la Ciudad de México: cartelera y su historia",
-    "url": "https://enelensayomedia.com/notas/indie-rocks-en-la-ciudad-de-mexico-cartelera-y-su-historia-1209.html",
-    "visitas": 4
-   }
-  ],
-  "música": [
-   {
-    "titulo": "Iván Villazón lanza 'Por ti', primer sencillo de 'Una huella más'",
-    "url": "https://enelensayomedia.com/notas/ivan-villazon-lanza-por-ti-primer-sencillo-de-una-huella-mas-1210.html",
-    "visitas": 5
-   },
-   {
-    "titulo": "TABULA RASA: de la tragedia a la esperanza en su rock alternativo",
-    "url": "https://enelensayomedia.com/notas/tabula-rasa-de-la-tragedia-a-la-esperanza-en-su-rock-alternativo-1208.html",
-    "visitas": 5
-   },
-   {
-    "titulo": "Regional mexicano domina el top 7 de YouTube 2026 según reportes",
-    "url": "https://enelensayomedia.com/notas/regional-mexicano-domina-el-top-7-de-youtube-2026-segun-reportes-1210.html",
-    "visitas": 4
-   },
-   {
-    "titulo": "Marco Antonio Solís cierra la gira de Karol G en Bogotá con emotivo doble",
-    "url": "https://enelensayomedia.com/notas/marco-antonio-solis-cierra-la-gira-de-karol-g-en-bogota-con-emotivo-do-1208.html",
+    "titulo": "Papi Sánchez: 'La música ahora es de alquiler'",
+    "url": "https://enelensayomedia.com/notas/papi-sanchez-la-musica-ahora-es-de-alquiler-1205.html",
     "visitas": 4
    }
   ],
@@ -171,23 +193,6 @@
    {
     "titulo": "Natalia Alcocer criticó a Adal Ramones por su gestión en La Granja VIP",
     "url": "https://enelensayomedia.com/notas/natalia-alcocer-critico-a-adal-ramones-por-su-gestion-en-la-granja-vip-1209.html",
-    "visitas": 3
-   }
-  ],
-  "streaming": [
-   {
-    "titulo": "LaCobraaa lidera crecimiento en Kick con +7,273 seguidores",
-    "url": "https://enelensayomedia.com/notas/lacobraaa-lidera-crecimiento-en-kick-con-7-273-seguidores-1208.html",
-    "visitas": 5
-   },
-   {
-    "titulo": "Lonche de Huevito retenido",
-    "url": "https://enelensayomedia.com/notas/lonche-de-huevito-retenido-1205.html",
-    "visitas": 4
-   },
-   {
-    "titulo": "Abby acusa a Zeling de ser marioneta de Xokas en directo",
-    "url": "https://enelensayomedia.com/notas/abby-acusa-a-zeling-de-ser-marioneta-de-xokas-en-directo-1209.html",
     "visitas": 3
    }
   ],
@@ -237,23 +242,6 @@
     "visitas": 3
    }
   ],
-  "cine": [
-   {
-    "titulo": "Los Juegos del Hambre: Amanecer en la Cosecha lidera taquillas de México y Norteamérica por tercera semana",
-    "url": "https://enelensayomedia.com/notas/los-juegos-del-hambre-amanecer-en-la-cosecha-lidera-taquillas-de-mexic-1208.html",
-    "visitas": 4
-   },
-   {
-    "titulo": "Prime Video suma a su catálogo películas de Los juegos del hambre",
-    "url": "https://enelensayomedia.com/notas/prime-video-suma-a-su-catalogo-peliculas-de-los-juegos-del-hambre-1205.html",
-    "visitas": 4
-   },
-   {
-    "titulo": "Michael Douglas revela que su padre coqueteara con Catherine Zeta-Jones",
-    "url": "https://enelensayomedia.com/notas/michael-douglas-revela-que-su-padre-coqueteara-con-catherine-zeta-jone-1210.html",
-    "visitas": 3
-   }
-  ],
   "luchas": [
    {
     "titulo": "Cody Rhodes regresa",
@@ -280,6 +268,18 @@
    {
     "titulo": "The Game Awards 2026: Todos los ganadores y anuncios",
     "url": "https://enelensayomedia.com/notas/the-game-awards-2026-todos-los-ganadores-y-anuncios-1210.html",
+    "visitas": 3
+   }
+  ],
+  "cine": [
+   {
+    "titulo": "Prime Video suma a su catálogo películas de Los juegos del hambre",
+    "url": "https://enelensayomedia.com/notas/prime-video-suma-a-su-catalogo-peliculas-de-los-juegos-del-hambre-1205.html",
+    "visitas": 4
+   },
+   {
+    "titulo": "Michael Douglas revela que su padre coqueteara con Catherine Zeta-Jones",
+    "url": "https://enelensayomedia.com/notas/michael-douglas-revela-que-su-padre-coqueteara-con-catherine-zeta-jone-1210.html",
     "visitas": 3
    }
   ],
