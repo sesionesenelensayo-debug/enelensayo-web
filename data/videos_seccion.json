@@ -1,26 +1,27 @@
 {
- "Reportaje": {
+ "Chisme": {
   "shorts": [
    {
-    "id": "M-LwX9v3B4w",
-    "titulo": "Christian Nodal y sus breves romances con Belinda, Ángela Aguilar y Cazzu",
-    "fecha": "2026-12-11",
-    "nota": "https://enelensayomedia.com/notas/christian-nodal-y-sus-breves-romances-con-belinda-angela-aguilar-y-caz-1211.html"
-   },
-   {
-    "id": "qYtzqqUM0BQ",
-    "titulo": "John Lennon: la historia tras la muerte que marcó la cultura",
-    "fecha": "2026-12-08",
-    "nota": "https://enelensayomedia.com/notas/john-lennon-la-historia-tras-la-muerte-que-marco-la-cultura-1208.html"
-   },
-   {
-    "id": "xRbwlu3fQoI",
-    "titulo": "«Thriller» de Michael Jackson cumpliría 44 años con su legado de 30 millones de copias vendidas",
-    "fecha": "2026-11-29",
-    "nota": "https://enelensayomedia.com/notas/thriller-de-michael-jackson-cumpliria-44-anos-con-su-legado-de-30-mill-1129.html"
+    "id": "mNC8hWstSNE",
+    "titulo": "Chisme de pasillo: Christian Nodal y Ángela Aguilar eliminan cuenta conjunta",
+    "fecha": "2026-12-05",
+    "nota": "https://enelensayomedia.com/notas/chisme-de-pasillo-christian-nodal-y-angela-aguilar-eliminan-cuenta-con-1205.html"
    }
   ],
-  "longs": []
+  "longs": [
+   {
+    "id": "M-LwX9v3B4w",
+    "titulo": "Chisme de Nodal: Belinda, Cazzu y Ángela, tres mujeres y un romance conturbado",
+    "fecha": "2026-12-11",
+    "nota": "https://enelensayomedia.com/notas/chisme-de-nodal-belinda-cazzu-y-angela-tres-mujeres-y-un-romance-contu-1211.html"
+   },
+   {
+    "id": "N9zQcAScvvo",
+    "titulo": "Las comadres de las lavanderas: el chisme que dividió a Carla Panini y Carla Luna",
+    "fecha": "2026-12-03",
+    "nota": "https://enelensayomedia.com/notas/las-comadres-de-las-lavanderas-el-chisme-que-dividio-a-carla-panini-y-1203.html"
+   }
+  ]
  },
  "Marvel y DCU": {
   "shorts": [
@@ -67,6 +68,23 @@
    }
   ]
  },
+ "Reportaje": {
+  "shorts": [
+   {
+    "id": "qYtzqqUM0BQ",
+    "titulo": "John Lennon: la historia tras la muerte que marcó la cultura",
+    "fecha": "2026-12-08",
+    "nota": "https://enelensayomedia.com/notas/john-lennon-la-historia-tras-la-muerte-que-marco-la-cultura-1208.html"
+   },
+   {
+    "id": "xRbwlu3fQoI",
+    "titulo": "«Thriller» de Michael Jackson cumpliría 44 años con su legado de 30 millones de copias vendidas",
+    "fecha": "2026-11-29",
+    "nota": "https://enelensayomedia.com/notas/thriller-de-michael-jackson-cumpliria-44-anos-con-su-legado-de-30-mill-1129.html"
+   }
+  ],
+  "longs": []
+ },
  "Misterio": {
   "shorts": [
    {
@@ -94,24 +112,6 @@
    }
   ],
   "longs": []
- },
- "Chisme": {
-  "shorts": [
-   {
-    "id": "mNC8hWstSNE",
-    "titulo": "Chisme de pasillo: Christian Nodal y Ángela Aguilar eliminan cuenta conjunta",
-    "fecha": "2026-12-05",
-    "nota": "https://enelensayomedia.com/notas/chisme-de-pasillo-christian-nodal-y-angela-aguilar-eliminan-cuenta-con-1205.html"
-   }
-  ],
-  "longs": [
-   {
-    "id": "N9zQcAScvvo",
-    "titulo": "Las comadres de las lavanderas: el chisme que dividió a Carla Panini y Carla Luna",
-    "fecha": "2026-12-03",
-    "nota": "https://enelensayomedia.com/notas/las-comadres-de-las-lavanderas-el-chisme-que-dividio-a-carla-panini-y-1203.html"
-   }
-  ]
  },
  "Música": {
   "shorts": [

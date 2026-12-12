@@ -2,6 +2,21 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Chisme de Nodal: Belinda, Cazzu y Ángela, tres mujeres y un romance conturbado",
+    "artista": "Nodal",
+    "intro": "En el video 'El chisme de Nodal: Belinda, Cazzu y Ángela: así dicen que pasó todo' del canal En el Ensayo Media se narra el romance del cantante Christian Nodal con tres mujeres públicas…",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/chisme-de-nodal-belinda-cazzu-y-angela-tres-mujeres-y-un-romance-contu-1211.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/chisme-de-nodal-belinda-cazzu-y-angela-tres-mujeres-y-un-romance-contu-1211.jpg",
+    "fecha": "2026-12-11T21:49:12.477395",
+    "author": "Oliver Ken",
+    "views": 0,
+    "archivo": true,
+    "categoria": "Chisme"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Enrique Guzmán sufre fuerte caída en su domicilio",
     "artista": "Enrique Guzmán",
     "intro": "Hasta el momento, trasciende que el cantante Enrique Guzmán sufrió una fuerte caída en su casa durante la madrugada del jueves 10 de diciembre de 2026…",
@@ -5783,19 +5798,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Chisme"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Counter-Strike 2 confirma su presencia en el Esports World Cup 2027 y 2028",
-    "artista": "Counter-Strike 2 en la Esports World Cup 2027 y 2028",
-    "intro": "El popular juego de Valve asegura su participación consecutiva en las próximas ediciones del Esports World Cup con sedes y premios definidos.",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/counter-strike-2-confirma-su-presencia-en-el-esports-world-cup-2027-y-1128.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/counter-strike-2-confirma-su-presencia-en-el-esports-world-cup-2027-y-1128.jpg",
-    "fecha": "2026-11-28T17:30:20.011744",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Esports"
   }
 ]
