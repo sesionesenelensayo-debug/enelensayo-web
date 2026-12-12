@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "IShowSpeed llega a China y robots humanoides lo escoltan en vivo",
+    "artista": "IShowSpeed",
+    "intro": "¡Speed ya está en el futuro! El streamer más eléctrico del planeta aterrizó en Shenzhen y la bienvenida fue de otro nivel…",
+    "telegraph_url": "https://telegra.ph/IShowSpeed-llega-a-China-y-robots-humanoides-lo-escoltan-en-vivo-12-12",
+    "url": "https://enelensayomedia.com/notas/ishowspeed-llega-a-china-y-robots-humanoides-lo-escoltan-en-vivo-1211.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/ishowspeed-llega-a-china-y-robots-humanoides-lo-escoltan-en-vivo-1211.jpg",
+    "fecha": "2026-12-11T19:47:49.491126",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Live Streaming"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Templario y Difunto lucharán por el Campeonato Mundial Medio del CMLL este domingo",
     "artista": "Templario",
     "intro": "Este domingo 13 de diciembre de 2026, Templario defenderá su Campeonato Mundial Medio del CMLL frente a Difunto en la Arena México durante la función del Domingo Familiar.",
@@ -5783,19 +5797,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Chisme"
-  },
-  {
-    "opinion": true,
-    "tipo": "reportaje",
-    "titulo": "Clayface en China: el espejismo de una mediocre cinta de horror del DCU",
-    "artista": "Clayface",
-    "intro": "La pretendida hazaña de Clayface al superar en su primer día a una producción animada de Disney en China no pasa de ser un espejismo estadístico.",
-    "telegraph_url": "https://telegra.ph/Clayface-en-China-el-espejismo-de-una-mediocre-cinta-de-horror-del-DCU-11-28",
-    "url": "https://enelensayomedia.com/notas/clayface-en-china-el-espejismo-de-una-mediocre-cinta-de-horror-del-dcu-1128.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/clayface-en-china-el-espejismo-de-una-mediocre-cinta-de-horror-del-dcu-1128.jpg",
-    "fecha": "2026-11-28T17:20:59.698778",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Marvel y DCU"
   }
 ]
