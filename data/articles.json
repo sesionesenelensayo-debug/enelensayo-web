@@ -1,5 +1,19 @@
 [
   {
+    "opinion": false,
+    "tipo": "reportaje",
+    "titulo": "Templario y Difunto lucharán por el Campeonato Mundial Medio del CMLL este domingo",
+    "artista": "Templario",
+    "intro": "Este domingo 13 de diciembre de 2026, Templario defenderá su Campeonato Mundial Medio del CMLL frente a Difunto en la Arena México durante la función del Domingo Familiar.",
+    "telegraph_url": "https://telegra.ph/Templario-y-Difunto-lucharán-por-el-Campeonato-Mundial-Medio-del-CMLL-este-domingo-12-12",
+    "url": "https://enelensayomedia.com/notas/templario-y-difunto-lucharan-por-el-campeonato-mundial-medio-del-cmll-1211.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/templario-y-difunto-lucharan-por-el-campeonato-mundial-medio-del-cmll-1211.jpg",
+    "fecha": "2026-12-11T19:45:11.220112",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reportaje"
+  },
+  {
     "opinion": true,
     "tipo": "reportaje",
     "titulo": "Frank Grillo confirma nuevas escenas en Superman: Man of Tomorrow",
@@ -5783,19 +5797,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Marvel y DCU"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Las 10 mayores decepciones cinematográficas de 2026: películas que no recuperaron su inversión",
-    "artista": "las 10 grandes decepciones de 2026 según la crítica (peor calificadas con más expectativa)",
-    "intro": "Un ranking basado en la diferencia entre presupuesto y recaudación mundial, según reportes de Teleamazonas y Notimercio.",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/las-10-mayores-decepciones-cinematograficas-de-2026-peliculas-que-no-r-1128.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/las-10-mayores-decepciones-cinematograficas-de-2026-peliculas-que-no-r-1128.jpg",
-    "fecha": "2026-11-28T17:19:18.135807",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Cine"
   }
 ]
