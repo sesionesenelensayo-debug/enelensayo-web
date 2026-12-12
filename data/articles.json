@@ -1,5 +1,19 @@
 [
   {
+    "opinion": true,
+    "tipo": "reportaje",
+    "titulo": "Injustice 3: el último intento de DC de salvar su legado fallido",
+    "artista": "Injustice 3",
+    "intro": "DC vuelve a lanzar un título de lucha bajo la bandera de Injustice, pero la noticia no es más que otro grito desesperado de un universo que se hunde bajo su propio peso.",
+    "telegraph_url": "https://telegra.ph/Injustice-3-el-último-intento-de-DC-de-salvar-su-legado-fallido-12-12",
+    "url": "https://enelensayomedia.com/notas/injustice-3-el-ultimo-intento-de-dc-de-salvar-su-legado-fallido-1212.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/injustice-3-el-ultimo-intento-de-dc-de-salvar-su-legado-fallido-1212.jpg",
+    "fecha": "2026-12-12T16:38:44.700963",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Marvel y DCU"
+  },
+  {
     "opinion": false,
     "tipo": "reportaje",
     "titulo": "Carlos Baute reedita 'Te quise olvidar' tras 27 años",
@@ -5784,19 +5798,5 @@
     "fecha_original": "2026-11-29T13:36:52.584119",
     "ultima_actualizacion": "2026-11-30T16:45:43.238213",
     "actualizada": true
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Carlos Amorales expone \"Anteparaíso\" en kurimanzutto",
-    "artista": "Carlos Amorales",
-    "intro": "El artista multidisciplinario mexicano Carlos Amorales presenta su exposición \"Anteparaíso\" en la galería kurimanzutto, ubicada en la Ciudad de México.",
-    "telegraph_url": "https://telegra.ph/Carlos-Amorales-expone-Anteparaíso-en-kurimanzutto-11-29",
-    "url": "https://enelensayomedia.com/notas/carlos-amorales-expone-anteparaiso-en-kurimanzutto-1129.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/carlos-amorales-expone-anteparaiso-en-kurimanzutto-1129.jpg",
-    "fecha": "2026-11-29T11:43:58.193080",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Cultura"
   }
 ]
