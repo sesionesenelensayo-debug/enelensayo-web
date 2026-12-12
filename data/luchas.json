@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-12 02:27",
+ "actualizado": "2026-12-12 08:34",
  "campeones": {
   "WWE": [
    {
@@ -18,10 +18,10 @@
    },
    {
     "titulo": "WWE Intercontinental Championship",
-    "campeon": "Ethan Page",
-    "img": "img/luchas/w-ethan-page.jpg",
-    "credito": "Foto: Brandon Oliver · CC BY 2.0 · Wikimedia Commons",
-    "credito_url": "https://commons.wikimedia.org/wiki/File:Ethan_Page_Josh_Alexander_celebrating_Impact_Tag_Team_Championship_win_(cropped).jpg"
+    "campeon": "Chad Gable",
+    "img": "img/luchas/w-chad-gable.jpg",
+    "credito": "Foto: Noon Plastic · CC BY 4.0 · Wikimedia Commons",
+    "credito_url": "https://commons.wikimedia.org/wiki/File:WWE_Live_Road_To_WrestleMania,_Toronto,_2022_90_(cropped).jpg"
    },
    {
     "titulo": "WWE Women's Intercontinental Championship",
@@ -377,12 +377,22 @@
    "fecha": "2026-12-12",
    "lugar": "ARENA COLISEO",
    "ciudad": "",
-   "precio": "",
+   "precio": "Boletos →",
    "campeonatos": [],
-   "fuente": "https://cmll.com/cartelera/",
+   "fuente": "https://cmll.com/cartelera",
    "img": "img/luchas/o-cmll-arena-coliseo.jpg",
    "credito": "Imagen: CMLL · cmll.com (sitio oficial)",
    "credito_url": "https://cmll.com/cartelera/"
+  },
+  {
+   "nombre": "Wrestlepalooza: Perth",
+   "promocion": "WWE",
+   "fecha": "2026-12-12",
+   "lugar": "RAC Arena",
+   "ciudad": "Perth, Australia",
+   "precio": "",
+   "campeonatos": [],
+   "fuente": "https://wrestleseek.com/upcoming-ples/"
   },
   {
    "nombre": "Alejandra Guzman",
@@ -399,34 +409,14 @@
    "credito_url": "https://conciertosenmonterrey.com/cartelera/aew-dynamite-collision-arena-monterrey-2026"
   },
   {
-   "nombre": "é¸æã¸ã®ãã¡ã³ã¬ã¿ã¼",
-   "promocion": "DRAGONGATE",
-   "fecha": "2026-12-12",
-   "lugar": "",
-   "ciudad": "",
-   "precio": "",
-   "campeonatos": [],
-   "fuente": "https://www.gaora.co.jp/dragongate/"
-  },
-  {
-   "nombre": "æ ªå¼ä¼ç¤¾",
-   "promocion": "DRAGONGATE",
-   "fecha": "2026-12-12",
-   "lugar": "ä¸­å¤®åºä¸å®®çº1ä¸ç®6-10-2F",
-   "ciudad": "å¥å·",
-   "precio": "",
-   "campeonatos": [],
-   "fuente": "https://www.gaora.co.jp/dragongate/"
-  },
-  {
    "nombre": "ARENA MÉXICO",
    "promocion": "CMLL",
    "fecha": "2026-12-13",
    "lugar": "ARENA MÉXICO",
    "ciudad": "",
-   "precio": "",
+   "precio": "Boletos →",
    "campeonatos": [],
-   "fuente": "https://cmll.com/cartelera/",
+   "fuente": "https://cmll.com/cartelera",
    "img": "img/luchas/o-cmll-arena-mexico.jpg",
    "credito": "Imagen: CMLL · cmll.com (sitio oficial)",
    "credito_url": "https://cmll.com/cartelera/"
@@ -450,9 +440,9 @@
    "fecha": "2026-12-14",
    "lugar": "ARENA PUEBLA",
    "ciudad": "",
-   "precio": "",
+   "precio": "Boletos →",
    "campeonatos": [],
-   "fuente": "https://cmll.com/cartelera/",
+   "fuente": "https://cmll.com/cartelera",
    "img": "img/luchas/o-cmll-arena-puebla.jpg",
    "credito": "Imagen: CMLL · cmll.com (sitio oficial)",
    "credito_url": "https://cmll.com/cartelera"
@@ -463,9 +453,9 @@
    "fecha": "2026-12-15",
    "lugar": "ARENA COLISEO DE OCCIDENTE",
    "ciudad": "",
-   "precio": "",
+   "precio": "Boletos →",
    "campeonatos": [],
-   "fuente": "https://cmll.com/cartelera/",
+   "fuente": "https://cmll.com/cartelera",
    "img": "img/luchas/o-cmll-arena-coliseo-de-occidente.jpg",
    "credito": "Imagen: CMLL · cmll.com (sitio oficial)",
    "credito_url": "https://cmll.com/cartelera/"
@@ -489,9 +479,10 @@
    "fecha": "2026-12-17",
    "lugar": "Arena Monterrey",
    "ciudad": "Monterrey",
-   "precio": "",
+   "precio": "desde $650",
    "campeonatos": [],
    "fuente": "https://conciertosenmonterrey.com/cartelera/aew-dynamite-collision-arena-monterrey-2026",
+   "precio_fuente": "https://conciertosenmonterrey.com/cartelera/grupo-frontera-arena-monterrey-2026",
    "img": "img/luchas/o-otras-grupo-frontera.jpg",
    "credito": "Imagen: Otras · conciertosenmonterrey.com (sitio oficial)",
    "credito_url": "https://conciertosenmonterrey.com/cartelera/aew-dynamite-collision-arena-monterrey-2026"
@@ -502,9 +493,10 @@
    "fecha": "2026-12-19",
    "lugar": "Arena Monterrey",
    "ciudad": "Monterrey",
-   "precio": "",
+   "precio": "desde $628",
    "campeonatos": [],
    "fuente": "https://conciertosenmonterrey.com/cartelera/aew-dynamite-collision-arena-monterrey-2026",
+   "precio_fuente": "https://conciertosenmonterrey.com/cartelera/la-firma-arena-monterrey-2026",
    "img": "img/luchas/o-otras-la-firma.jpg",
    "credito": "Imagen: Otras · conciertosenmonterrey.com (sitio oficial)",
    "credito_url": "https://conciertosenmonterrey.com/cartelera/aew-dynamite-collision-arena-monterrey-2026"
@@ -534,6 +526,50 @@
    "img": "img/luchas/o-aew-aew-dynamite-collision-holiday-bash.jpg",
    "credito": "Imagen: AEW · allelitewrestling.com (sitio oficial)",
    "credito_url": "https://www.allelitewrestling.com/aew-events?lang=es"
+  },
+  {
+   "nombre": "January 2, 2027 New Year Party!",
+   "promocion": "NJPW",
+   "fecha": "2027-01-02",
+   "lugar": "",
+   "ciudad": "",
+   "precio": "",
+   "campeonatos": [],
+   "fuente": "https://wrestlekingdom.njpw.co.jp/en/",
+   "img": "img/luchas/o-njpw-january-2-2027-new-year-party.jpg",
+   "credito": "Imagen: NJPW · wrestlekingdom.njpw.co.jp (sitio oficial)",
+   "credito_url": "https://wrestlekingdom.njpw.co.jp/en/"
+  },
+  {
+   "nombre": "NJPW Fan Fest",
+   "promocion": "NJPW",
+   "fecha": "2027-01-03",
+   "lugar": "Tokyo Dome",
+   "ciudad": "Tokyo",
+   "precio": "",
+   "campeonatos": [],
+   "fuente": "https://www.wrestleplan.com/guides/njpw-wrestle-kingdom-21-2027-guide",
+   "img": "img/luchas/o-njpw-njpw-fan-fest.jpg",
+   "credito": "Imagen: NJPW · wrestleplan.com (sitio oficial)",
+   "credito_url": "https://www.wrestleplan.com/guides/njpw-wrestle-kingdom-21-2027-guide"
+  },
+  {
+   "nombre": "WRESTLE KINGDOM 21 in TOKYO DOME",
+   "promocion": "NJPW",
+   "fecha": "2027-01-04",
+   "lugar": "TOKYO DOME",
+   "ciudad": "Tokyo",
+   "precio": "",
+   "campeonatos": [
+    "IWGP Heavyweight Championship",
+    "IWGP Global Heavyweight Championship",
+    "IWGP Junior Heavyweight Championship",
+    "IWGP Junior Heavyweight Tag Team Championship"
+   ],
+   "fuente": "https://wrestlekingdom.njpw.co.jp/en/",
+   "img": "img/luchas/o-njpw-wrestle-kingdom-21-in-tokyo-dome.jpg",
+   "credito": "Imagen: NJPW · wrestlekingdom.njpw.co.jp (sitio oficial)",
+   "credito_url": "https://wrestlekingdom.njpw.co.jp/en/"
   },
   {
    "nombre": "AEW Dynamite: Cedar Park",
@@ -601,19 +637,6 @@
    "credito_url": "https://www.allelitewrestling.com/aew-events"
   },
   {
-   "nombre": "AEW Dynamite: Maximum Carnage",
-   "promocion": "AEW",
-   "fecha": "2027-01-20",
-   "lugar": "Lakefront Arena",
-   "ciudad": "New Orleans, LA",
-   "precio": "",
-   "campeonatos": [],
-   "fuente": "https://www.allelitewrestling.com/aew-events",
-   "img": "img/luchas/o-aew-aew-dynamite-maximum-carnage.jpg",
-   "credito": "Imagen: AEW · allelitewrestling.com (sitio oficial)",
-   "credito_url": "https://www.allelitewrestling.com/aew-events"
-  },
-  {
    "nombre": "AEW Collision: Arlington",
    "promocion": "AEW",
    "fecha": "2027-01-23",
@@ -625,6 +648,32 @@
    "img": "img/luchas/o-aew-aew-collision-arlington.jpg",
    "credito": "Imagen: AEW · allelitewrestling.com (sitio oficial)",
    "credito_url": "https://www.allelitewrestling.com/aew-events"
+  },
+  {
+   "nombre": "Royal Rumble 2027",
+   "promocion": "WWE",
+   "fecha": "2027-02-06",
+   "lugar": "State Farm Stadium",
+   "ciudad": "Glendale, AZ",
+   "precio": "",
+   "campeonatos": [],
+   "fuente": "https://wrestleseek.com/upcoming-ples/",
+   "img": "img/luchas/o-wwe-royal-rumble-2027.jpg",
+   "credito": "Imagen: WWE · wrestleseek.com (sitio oficial)",
+   "credito_url": "https://wrestleseek.com/upcoming-ples/"
+  },
+  {
+   "nombre": "Elimination Chamber 2027",
+   "promocion": "WWE",
+   "fecha": "2027-02-27",
+   "lugar": "Prudential Center",
+   "ciudad": "Newark, NJ",
+   "precio": "",
+   "campeonatos": [],
+   "fuente": "https://wrestleseek.com/upcoming-ples/",
+   "img": "img/luchas/o-wwe-elimination-chamber-2027.jpg",
+   "credito": "Imagen: WWE · wrestleseek.com (sitio oficial)",
+   "credito_url": "https://wrestleseek.com/upcoming-ples/"
   },
   {
    "nombre": "AEW Revolution",
