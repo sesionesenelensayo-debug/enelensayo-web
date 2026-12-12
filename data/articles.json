@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "El Poltergeist de Enfield",
+    "artista": "el caso Enfield Poltergeist",
+    "intro": "Fenómenos paranormales en una casa de Londres",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/el-poltergeist-de-enfield-1212.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/el-poltergeist-de-enfield-1212.jpg",
+    "fecha": "2026-12-12T08:21:41.657948",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Historias de terror"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Mario Casas revela su ritual navideño: 'Ver sagas de películas enteras'",
     "artista": "Mario Casas",
     "intro": "El 9 de diciembre de 2026, El Español publicó una entrevista con Mario Casas, actor de 40 años y protagonista de 'No matarás'…",
@@ -5790,19 +5804,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Chisme internacional"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Chuy Lizárraga en La Mansión VIP 2 pone ambiente con banda sinaloense",
-    "artista": "Chuy Lizárraga",
-    "intro": "Chuy Lizárraga se presentó el viernes 27 de noviembre en La Mansión VIP 2, un reality show de HotSpanish, para ambientar con música de banda sinaloense durante una fiesta temática hawaiana.",
-    "telegraph_url": "https://telegra.ph/Chuy-Lizárraga-en-La-Mansión-VIP-2-pone-ambiente-con-banda-sinaloense-11-29",
-    "url": "https://enelensayomedia.com/notas/chuy-lizarraga-en-la-mansion-vip-2-pone-ambiente-con-banda-sinaloense-1128.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/chuy-lizarraga-en-la-mansion-vip-2-pone-ambiente-con-banda-sinaloense-1128.jpg",
-    "fecha": "2026-11-28T18:12:29.963159",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Reality"
   }
 ]
