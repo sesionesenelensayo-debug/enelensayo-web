@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-11 22:44",
+ "actualizado": "2026-12-12 01:14",
  "eventos": [],
  "api": false,
  "ticketmaster": {
@@ -169,12 +169,6 @@
    "fecha": "2026-12-09 00:00"
   },
   {
-   "titulo": "Estas son las fechas de venta de boletas para el concierto de Luis Miguel",
-   "fuente": "Diario Libre",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxObl9BUE9kQ1hZV0dlNzVGQmJ5NUg3aEtiSy03MUgzQVRNWlljaURSZHBVLXBVLW41VmFzNFNkRVhCeGVCSEd0dGJ1NHk0dVpNcTREaVRuZ3RaVTFBNkw0YlF4RXZiOS1RZnBMRV9XUktOMTZvOUtaZU50Z1RTSWlNMmh3Yzh0bnluc2VuaEwxMTZYWHJOMVVVcFZ1M2txTV9TTkd0Q3RxSHpUSnF3VWUwaS1xZjBSR1hHVEp1NFRJRTJvN053eTRN0gHMAUFVX3lxTE4zZVoxbHZyeWNRcGpySEhseldTbU9IcG96NG1palVTNThabXNfQXN6ZloxSzNlU2JzaFVXeXZuOThnWEVrZnliNkpaaTZCRE0zWnpuRFo3dWJkZEpDcldDdmJ0a1lRc3c2Yld5OFg3YXI0S29reklwRTZNUDA3aDRlVUlnbml3WnpNMi1VS2V4a3ZCLXFZUmYxSmVzMEJMeURsRWpBdkNfTF9OdmFPMjBPZVcwbC1zOXBHaWtOc1dZNFRHSnl0ckt1dXBHQw?oc=5",
-   "fecha": "2026-12-08 02:22"
-  },
-  {
    "titulo": "Luis Miguel gira 2027: fechas y horarios de preventa en el Estadio GNP",
    "fuente": "El Informador",
    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQWFQzWUlZcWhQbmN4bGlvQS1wTExmZ21nVDJiVW1WS1J0NFNVMEY3SHo3a2xPYW43X3kwVWpVTUhWNkE1MlRELTBFekozVENUU3EzeGxCLUw2cGFFX0pLdnNVSnRQcnhsWUY5N1dmdjJ3UFJOQy1BM1hENmdfZWJ2WlczQk5fQUpiNTNpN1lHa01qTnpqZDhRRFlFbTNhX3JjR1VTYk54MmhrbDBfbEFhVTc0TXVQZTY0M2c0SFc3V3JuSTZrZUExUWx30gHPAUFVX3lxTE5vWVEzUmpZNm4zejZfWVRFWTdmbEhueExncHlqeVF5azN3X18wbEVSZ3YwcTdtWERUcHFTSjJfd1Q5Qm9yVHk3U2Y1Sk9Vam1UX2pHYTRyOU5WMlRFMHZwaTNZQWdlVlA0RnZNNmttdGtleUE0M1NBcm9BaGxFYl9RbHhtaWJOakl6andIODJVV1lZRjQwTTBzZWU4OXFpalBnTDhRTHRoN0xkcXhMWjN6V2dtQUlGYWlqZlRvYlhLM2trRTYzSHVHTTRSTUpXNA?oc=5",
@@ -191,6 +185,12 @@
    "fuente": "N+",
    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOa3VfWjIyS2pvNUptVUxha0dKcTJiTnFhb0k1RVpQa21PVU0zeVRjMElYSzJwTnBBRjN1WFBEOGRITHN1TjVEaG5NUGRpX0VDRklvWWFUNDBwV3JCcU1qN0RrVi1YN2d0V1RLN0U3Z3dQSGg1X2NGQklqU21HSFBSdXpDRXJoRVdYLWwyTGRDNUhOXzVYeW9RZEZiNjIwU3FSRGdjcjN2T1l6cDJyX0ZpQ2s3Y2d6T2xyRDdLbWNNbkNMd1ZnaW12N1BuMmhKeTJUeWhWTmZtSEY2T0FxRkxjYnpn?oc=5",
    "fecha": "2026-12-07 22:02"
+  },
+  {
+   "titulo": "Joji anuncia concierto en el Palacio de los Deportes: fecha y cuándo será la preventa de boletos",
+   "fuente": "MILENIO",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQY092SmNOd1Z4VmRDMjVTMUVjWWNRQWlNUXpXU3NQMlk0blJaa3lvTThOeG1SX0lkOWJ6Ri1NLXBHMGxpclpPbmZqQmR2b0ZmczZrekItdUR0aXoxM01UeWhpcFFjX1ZSc21NU2FZYWdhSzRlU3JsT0NZajZ2OURnTnI2NE9kYUl3ZFl2ZERVY0lqc3JrUzFRLXcxeWdra1duNzc0MWtuc3pjWDjSAasBQVVfeXFMUEY3X2t4SVNvNUpSSm5BVzgwMDB0eGc3TXNXU2x1Z0Rmdi1tbENmMWZKaVpNRVRNZV9iNXZxTFNqcUpSXzRPaEFvMzZ4eTBWMktKUVBudWJhUWV6UnAxekJxQWJ6TWJNQk8tY21rT3RoNUU2VGczR3R2ckxCWUVwXzBFaG5GamRyb21ScWlRcnJzeFFlYWNPQ2dJeUYzZUpGMXZ5cTdheDhCR1pJ?oc=5",
+   "fecha": "2026-12-03 08:00"
   }
  ]
 }
