@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Multiforo Cultural Alicia presenta conciertos de fin de año en CDMX",
+    "artista": "Multiforo Cultural Alicia",
+    "intro": "La cartelera del Multiforo Cultural Alicia para los próximos siete días incluye tributos y celebraciones de fin de año.",
+    "telegraph_url": "https://telegra.ph/Multiforo-Cultural-Alicia-presenta-conciertos-de-fin-de-año-en-CDMX-12-12",
+    "url": "https://enelensayomedia.com/notas/multiforo-cultural-alicia-presenta-conciertos-de-fin-de-ano-en-cdmx-1212.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/multiforo-cultural-alicia-presenta-conciertos-de-fin-de-ano-en-cdmx-1212.jpg",
+    "fecha": "2026-12-12T08:45:22.371158",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reportaje"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "El Poltergeist de Enfield",
     "artista": "el caso Enfield Poltergeist",
     "intro": "Fenómenos paranormales en una casa de Londres",
@@ -5790,19 +5804,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Doblaje"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Stephen Baldwin abandona Hollywood para dedicarse al cristianismo evangélico",
-    "artista": "Stephen Baldwin",
-    "intro": "El actor de 60 años dejó su carrera por una vida terrenal y compromiso con la fe.",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/stephen-baldwin-abandona-hollywood-para-dedicarse-al-cristianismo-evan-1128.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/stephen-baldwin-abandona-hollywood-para-dedicarse-al-cristianismo-evan-1128.jpg",
-    "fecha": "2026-11-28T18:39:27.404238",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Chisme internacional"
   }
 ]
