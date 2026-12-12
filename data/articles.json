@@ -1,6 +1,20 @@
 [
   {
     "opinion": false,
+    "tipo": "noticia",
+    "titulo": "Violenta pelea y reto en la Casa de Cristal de Gran Hermano Chile",
+    "artista": "Big Brother",
+    "intro": "Una acalorada disputa estalló en la Casa de Cristal de Gran Hermano Chile cuando el influencer Diego Pánico se acercó al recinto y dejó un mensaje provocador en una pizarra.",
+    "telegraph_url": "https://telegra.ph/Violenta-pelea-y-reto-en-la-Casa-de-Cristal-de-Gran-Hermano-Chile-12-12",
+    "url": "https://enelensayomedia.com/notas/violenta-pelea-y-reto-en-la-casa-de-cristal-de-gran-hermano-chile-1212.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/violenta-pelea-y-reto-en-la-casa-de-cristal-de-gran-hermano-chile-1212.jpg",
+    "fecha": "2026-12-12T09:13:44.749558",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reality"
+  },
+  {
+    "opinion": false,
     "tipo": "reportaje",
     "titulo": "Natanael Cano muestra cover de 'A mis enemigos' y asiste a 'Pura Leyenda' en Hermosillo",
     "artista": "Natanael Cano",
@@ -5790,19 +5804,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Chisme"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Luis Chaparro admite infidelidad y pide disculpas en pódcast",
-    "artista": "Exparticipante de La Casa de los Famosos México 2026",
-    "intro": "Luis Chaparro, quinto eliminado de La Casa de los Famosos México 2026 el 30 de agosto, admitió en el pódcast 5mentarios haberle sido infiel a su novia Andrea Mextli…",
-    "telegraph_url": "https://telegra.ph/Luis-Chaparro-admite-infidelidad-y-pide-disculpas-en-pódcast-11-29",
-    "url": "https://enelensayomedia.com/notas/luis-chaparro-admite-infidelidad-y-pide-disculpas-en-podcast-1128.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/luis-chaparro-admite-infidelidad-y-pide-disculpas-en-podcast-1128.jpg",
-    "fecha": "2026-11-28T21:39:07.515824",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Reality"
   }
 ]
