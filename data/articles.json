@@ -1,6 +1,20 @@
 [
   {
     "opinion": false,
+    "tipo": "reportaje",
+    "titulo": "Tarantino destaca la falta de actores con vivencias de época dorada del cine",
+    "artista": "Quentin Tarantino",
+    "intro": "El director resalta la importancia de la experiencia de vida en actores como Bronson y Marvin, contrastando con la actualidad del séptimo arte.",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/tarantino-destaca-la-falta-de-actores-con-vivencias-de-epoca-dorada-de-1212.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/tarantino-destaca-la-falta-de-actores-con-vivencias-de-epoca-dorada-de-1212.jpg",
+    "fecha": "2026-12-12T09:14:58.249357",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Chisme internacional"
+  },
+  {
+    "opinion": false,
     "tipo": "noticia",
     "titulo": "Violenta pelea y reto en la Casa de Cristal de Gran Hermano Chile",
     "artista": "Big Brother",
@@ -5790,19 +5804,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Cine"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Macarena Gómez se pronuncia sobre Loles León: 'Discrepo con ella pero la amo profundamente'",
-    "artista": "Macarena Gómez",
-    "intro": "Macarena Gómez, actriz de La que se avecina, manifestó el 28 de noviembre en 'Herrera en COPE' su desacuerdo con Loles León en temas políticos, aunque la amó profundamente.",
-    "telegraph_url": "https://telegra.ph/Macarena-Gómez-se-pronuncia-sobre-Loles-León-Discrepo-con-ella-pero-la-amo-profundamente-11-29",
-    "url": "https://enelensayomedia.com/notas/macarena-gomez-se-pronuncia-sobre-loles-leon-discrepo-con-ella-pero-la-1128.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/macarena-gomez-se-pronuncia-sobre-loles-leon-discrepo-con-ella-pero-la-1128.jpg",
-    "fecha": "2026-11-28T22:08:52.119097",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Chisme"
   }
 ]
