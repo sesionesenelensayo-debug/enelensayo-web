@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-12 07:13",
+ "actualizado": "2026-12-12 08:14",
  "destacado": {
   "pelicula": "Wildwood: El bosque salvaje",
   "estudio": "LAIKA Studios",
@@ -166,6 +166,27 @@
    ],
    "estado": "anunciado",
    "resumen": "Luisito Comunica regresa en Sonic 4 La Película con doblaje latino",
+   "anio": "2026",
+   "auto": true
+  },
+  {
+   "pelicula": "The Witcher 4",
+   "star_talents": [
+    "Lady Gaga"
+   ],
+   "estado": "anunciado",
+   "resumen": "Lady Gaga participará en el elenco de The Witcher 4 mediante doblaje y captura de movimiento",
+   "anio": "2026",
+   "auto": true
+  },
+  {
+   "pelicula": "¿Quién Será?",
+   "star_talents": [
+    "Willy Chirino",
+    "13 artistas cubanos"
+   ],
+   "estado": "celebrado",
+   "resumen": "Willy Chirino y otros 13 artistas cubanos hacen un llamado a la conciencia con '¿Quién será?'",
    "anio": "2026",
    "auto": true
   }
