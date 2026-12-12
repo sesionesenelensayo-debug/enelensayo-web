@@ -1,5 +1,19 @@
 [
   {
+    "opinion": true,
+    "tipo": "reportaje",
+    "titulo": "Man of Tomorrow: el rumor que no crece en un universo que ya no sirve",
+    "artista": "Man of Tomorrow",
+    "intro": "Se rumorea que DC Studios está considerando un nuevo proyecto titulado 'Man of Tomorrow' para Superman & Lois. Pero este eco no es nueva vida, es desespero.",
+    "telegraph_url": "https://telegra.ph/Man-of-Tomorrow-el-rumor-que-no-crece-en-un-universo-que-ya-no-sirve-12-12",
+    "url": "https://enelensayomedia.com/notas/man-of-tomorrow-el-rumor-que-no-crece-en-un-universo-que-ya-no-sirve-1212.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/man-of-tomorrow-el-rumor-que-no-crece-en-un-universo-que-ya-no-sirve-1212.jpg",
+    "fecha": "2026-12-12T14:28:43.014211",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Marvel y DCU"
+  },
+  {
     "opinion": false,
     "tipo": "reportaje",
     "titulo": "Exatlón México 2026: Rojos y Azules dividen la Supervivencia en edición del 11 de diciembre",
@@ -5784,22 +5798,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Cine"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Harry Potter vuelve",
-    "artista": "Harry Potter",
-    "intro": "Harry Potter regresa en Navidad con una nueva adaptación de la primera novela en la plataforma HBO Max.",
-    "telegraph_url": "https://telegra.ph/Harry-Potter-vuelve-11-29",
-    "url": "https://enelensayomedia.com/notas/harry-potter-vuelve-1129.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/harry-potter-vuelve-1129.jpg",
-    "fecha": "2026-11-29T11:14:16.790666",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Televisión",
-    "fecha_original": "2026-11-29T09:04:26.645765",
-    "ultima_actualizacion": "2026-12-02T20:17:25.165796",
-    "actualizada": true
   }
 ]
