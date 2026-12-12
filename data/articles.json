@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Alicia Villarreal",
+    "artista": "Alicia Villarreal",
+    "intro": "Alicia Villarreal, cantante de regional mexicano, generó rumores sobre su relación con Cibad Hernández después de un comentario en su concierto en el YouTube Theater de Los Ángeles.",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/alicia-villarreal-1212.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/alicia-villarreal-1212.jpg",
+    "fecha": "2026-12-12T09:03:28.052022",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Chisme"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Multiforo Cultural Alicia presenta conciertos de fin de año en CDMX",
     "artista": "Multiforo Cultural Alicia",
     "intro": "La cartelera del Multiforo Cultural Alicia para los próximos siete días incluye tributos y celebraciones de fin de año.",
@@ -5790,19 +5804,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Marvel y DCU"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Ricardo Mendoza defiende actuación humana frente a IA en doblaje mexicano",
-    "artista": "Ricardo Mendoza",
-    "intro": "El actor Ricardo Mendoza, conocido como 'El Coyote', reiteró en una entrevista a TV4 Noticias Guanajuato que la inteligencia artificial no puede reemplazar la sensibilidad y las intenciones…",
-    "telegraph_url": "https://telegra.ph/Ricardo-Mendoza-defiende-actuación-humana-frente-a-IA-en-doblaje-mexicano-11-29",
-    "url": "https://enelensayomedia.com/notas/ricardo-mendoza-defiende-actuacion-humana-frente-a-ia-en-doblaje-mexic-1128.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/ricardo-mendoza-defiende-actuacion-humana-frente-a-ia-en-doblaje-mexic-1128.jpg",
-    "fecha": "2026-11-28T18:42:48.799190",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Doblaje"
   }
 ]
