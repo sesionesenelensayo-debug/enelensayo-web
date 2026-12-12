@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Banda El Recodo regresa al Auditorio Nacional en agosto de 2027",
+    "artista": "Banda El Recodo",
+    "intro": "Banda El Recodo anunció su regreso al Auditorio Nacional el 7 de agosto de 2027, 24 años después de su última actuación en el recinto.",
+    "telegraph_url": "https://telegra.ph/Banda-El-Recodo-regresa-al-Auditorio-Nacional-en-agosto-de-2027-12-12",
+    "url": "https://enelensayomedia.com/notas/banda-el-recodo-regresa-al-auditorio-nacional-en-agosto-de-2027-1212.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/banda-el-recodo-regresa-al-auditorio-nacional-en-agosto-de-2027-1212.jpg",
+    "fecha": "2026-12-12T11:49:28.743442",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reportaje"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "GTA VI y el puritanismo: la eliminación de la prostitución",
     "artista": "GTA VI",
     "intro": "Grand Theft Auto VI llegó al mercado el 19 de noviembre de 2026 para PlayStation 5 y Xbox Series X/S, y de inmediato desató una intensa controversia cultural.",
@@ -5790,19 +5804,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Doblaje"
-  },
-  {
-    "opinion": false,
-    "tipo": "noticia",
-    "titulo": "Bandido y Último Guerrero protagonizan el fin de semana de alarido en CDMX",
-    "artista": "Bandido y Último Guerrero",
-    "intro": "Este fin de semana la Arena Coliseo y la Arena México se convierten en el epicentro del espectáculo de lucha libre, con Bandido y Último Guerrero como figuras centrales.",
-    "telegraph_url": "https://telegra.ph/Bandido-y-Último-Guerrero-protagonizan-el-fin-de-semana-de-alarido-en-CDMX-11-29",
-    "url": "https://enelensayomedia.com/notas/bandido-y-ultimo-guerrero-protagonizan-el-fin-de-semana-de-alarido-en-1129.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/bandido-y-ultimo-guerrero-protagonizan-el-fin-de-semana-de-alarido-en-1129.jpg",
-    "fecha": "2026-11-29T10:25:37.121147",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Luchas"
   }
 ]
