@@ -1,6 +1,20 @@
 [
   {
     "opinion": false,
+    "tipo": "noticia",
+    "titulo": "Luis Miguel anuncia conciertos en CDMX para junio de 2027",
+    "artista": "Luis Miguel",
+    "intro": "Luis Miguel regresará a la Ciudad de México con dos presentaciones en el Estadio GNP Seguros los días 3 y 5 de junio de 2027.",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/luis-miguel-anuncia-conciertos-en-cdmx-para-junio-de-2027-1212.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/luis-miguel-anuncia-conciertos-en-cdmx-para-junio-de-2027-1212.jpg",
+    "fecha": "2026-12-12T11:07:52.700076",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Conciertos"
+  },
+  {
+    "opinion": false,
     "tipo": "reportaje",
     "titulo": "Luisito Comunica lidera la lista de los 9 streamers mexicanos más ricos, según Debate",
     "artista": "Debate",
@@ -5790,19 +5804,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Marvel y DCU"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Ibai Llanos denuncia dificultad para vivir en Madrid a los 30 años",
-    "artista": "Ibai Llanos",
-    "intro": "Ibai Llanos estalló contra el precio de la vivienda en Madrid durante un directo, preguntándose cómo es posible que una persona de 30 años con carrera y trabajo tenga que compartir piso…",
-    "telegraph_url": "https://telegra.ph/Ibai-Llanos-denuncia-dificultad-para-vivir-en-Madrid-a-los-30-años-11-29",
-    "url": "https://enelensayomedia.com/notas/ibai-llanos-denuncia-dificultad-para-vivir-en-madrid-a-los-30-anos-1129.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/ibai-llanos-denuncia-dificultad-para-vivir-en-madrid-a-los-30-anos-1129.jpg",
-    "fecha": "2026-11-29T10:18:22.969103",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Streaming"
   }
 ]
