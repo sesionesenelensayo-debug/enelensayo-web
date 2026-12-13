@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-13 11:21",
+ "actualizado": "2026-12-13 14:30",
  "fuente": "Rankings de Streams Charts (vía Infobae, Movistar eSports, Dexerto y El Universal, 2026)",
  "streamers": [
   {
@@ -19,48 +19,6 @@
    "noticias": []
   },
   {
-   "slug": "werevertumorro",
-   "nombre": "Werevertumorro",
-   "pais": "México",
-   "bandera": "🇲🇽",
-   "grupo": "mexico",
-   "plataformas": [
-    {
-     "nombre": "YouTube",
-     "url": "https://www.youtube.com/@werevertumorro",
-     "seguidores": 16500000
-    },
-    {
-     "nombre": "Twitch",
-     "url": "https://www.twitch.tv/werevertumorro",
-     "seguidores": 360368
-    }
-   ],
-   "dato": "",
-   "noticias": []
-  },
-  {
-   "slug": "elabrahaham",
-   "nombre": "ElAbrahaham",
-   "pais": "México",
-   "bandera": "🇲🇽",
-   "grupo": "mexico",
-   "plataformas": [
-    {
-     "nombre": "YouTube",
-     "url": "https://www.youtube.com/@ElAbrahaham",
-     "seguidores": 14200000
-    },
-    {
-     "nombre": "Twitch",
-     "url": "https://www.twitch.tv/elabrahaham",
-     "seguidores": 1749107
-    }
-   ],
-   "dato": "#7 de LATAM en 2025 por horas vistas (28 M) en YouTube y Twitch.",
-   "noticias": []
-  },
-  {
    "slug": "el-mariana",
    "nombre": "El Mariana",
    "pais": "México",
@@ -70,7 +28,7 @@
     {
      "nombre": "Twitch",
      "url": "https://www.twitch.tv/elmariana",
-     "seguidores": 11259890
+     "seguidores": 11259938
     },
     {
      "nombre": "YouTube",
@@ -91,12 +49,12 @@
     {
      "nombre": "Twitch",
      "url": "https://www.twitch.tv/arigameplays",
-     "seguidores": 7258425
+     "seguidores": 7258441
     },
     {
      "nombre": "YouTube",
      "url": "https://www.youtube.com/@Arigameplays",
-     "seguidores": 4040000
+     "seguidores": 0
     }
    ],
    "dato": "",
@@ -112,7 +70,7 @@
     {
      "nombre": "Twitch",
      "url": "https://www.twitch.tv/rivers_gg",
-     "seguidores": 7138993
+     "seguidores": 7139010
     },
     {
      "nombre": "YouTube",
@@ -133,7 +91,7 @@
     {
      "nombre": "Twitch",
      "url": "https://www.twitch.tv/quackity",
-     "seguidores": 6650698
+     "seguidores": 6650689
     },
     {
      "nombre": "YouTube",
@@ -157,7 +115,7 @@
     {
      "nombre": "Twitch",
      "url": "https://www.twitch.tv/aldo_geo",
-     "seguidores": 2195375
+     "seguidores": 2195369
     },
     {
      "nombre": "YouTube",
@@ -166,6 +124,27 @@
     }
    ],
    "dato": "El mexicano más visto de Twitch: 1.47 M de horas vistas en mayo de 2026, #7 entre los hispanohablantes de ese mes.",
+   "noticias": []
+  },
+  {
+   "slug": "elabrahaham",
+   "nombre": "ElAbrahaham",
+   "pais": "México",
+   "bandera": "🇲🇽",
+   "grupo": "mexico",
+   "plataformas": [
+    {
+     "nombre": "YouTube",
+     "url": "https://www.youtube.com/@ElAbrahaham",
+     "seguidores": 0
+    },
+    {
+     "nombre": "Twitch",
+     "url": "https://www.twitch.tv/elabrahaham",
+     "seguidores": 1749120
+    }
+   ],
+   "dato": "#7 de LATAM en 2025 por horas vistas (28 M) en YouTube y Twitch.",
    "noticias": []
   },
   {
@@ -178,7 +157,7 @@
     {
      "nombre": "Kick",
      "url": "https://kick.com/lonche",
-     "seguidores": 1742748
+     "seguidores": 1743690
     }
    ],
    "dato": "Con 1.2 millones de seguidores es de los canales con más seguidores de Kick (Streams Charts); Víctor Ordóñez tiene 24 años.",
@@ -194,10 +173,31 @@
     {
      "nombre": "Kick",
      "url": "https://kick.com/adrianozendejas32",
-     "seguidores": 1286000
+     "seguidores": 1286420
     }
    ],
    "dato": "El mexicano más visto de Kick: #5 entre los hispanohablantes de 2026 (21 M de horas vistas, ene–sep) y más de 11 millones de seguidores en TikTok.",
+   "noticias": []
+  },
+  {
+   "slug": "werevertumorro",
+   "nombre": "Werevertumorro",
+   "pais": "México",
+   "bandera": "🇲🇽",
+   "grupo": "mexico",
+   "plataformas": [
+    {
+     "nombre": "YouTube",
+     "url": "https://www.youtube.com/@werevertumorro",
+     "seguidores": 0
+    },
+    {
+     "nombre": "Twitch",
+     "url": "https://www.twitch.tv/werevertumorro",
+     "seguidores": 360367
+    }
+   ],
+   "dato": "",
    "noticias": []
   },
   {
@@ -210,7 +210,7 @@
     {
      "nombre": "Kick",
      "url": "https://kick.com/mrstiventc",
-     "seguidores": 2156869
+     "seguidores": 2157197
     },
     {
      "nombre": "YouTube",
@@ -231,10 +231,31 @@
     {
      "nombre": "Twitch",
      "url": "https://www.twitch.tv/juansguarnizo",
-     "seguidores": 11706845
+     "seguidores": 11706822
     }
    ],
    "dato": "Referente de Twitch en español: 1.2 M de horas vistas en mayo de 2026, #10 de ese mes.",
+   "noticias": []
+  },
+  {
+   "slug": "rdjavi",
+   "nombre": "RDJavi",
+   "pais": "República Dominicana",
+   "bandera": "🇩🇴",
+   "grupo": "latam",
+   "plataformas": [
+    {
+     "nombre": "Kick",
+     "url": "https://kick.com/rdjavi",
+     "seguidores": 1566254
+    },
+    {
+     "nombre": "YouTube",
+     "url": "https://www.youtube.com/@RDJavi",
+     "seguidores": 6770000
+    }
+   ],
+   "dato": "#9 de los hispanohablantes de 2026 (15.8 M de horas, ene–sep); 1.16 M de seguidores en Kick.",
    "noticias": []
   },
   {
@@ -247,7 +268,7 @@
     {
      "nombre": "Kick",
      "url": "https://kick.com/westcol",
-     "seguidores": 5805378
+     "seguidores": 5806665
     }
    ],
    "dato": "El canal más seguido de Kick (4.5 M) y #2 de los hispanohablantes de 2026 (46 M de horas vistas, ene–sep).",
@@ -266,7 +287,7 @@
     {
      "nombre": "Kick",
      "url": "https://kick.com/lacobraaa",
-     "seguidores": 3402309
+     "seguidores": 3403951
     }
    ],
    "dato": "2.4 M de seguidores en Kick y #4 de los hispanohablantes de 2026 (27 M de horas vistas, ene–sep).",
@@ -282,7 +303,7 @@
     {
      "nombre": "Kick",
      "url": "https://kick.com/davooxeneize",
-     "seguidores": 3208813
+     "seguidores": 3209734
     }
    ],
    "dato": "2.5 M de seguidores en Kick; #1 de mayo de 2026 (4.3 M de horas vistas) y #3 del año hasta septiembre (34 M).",
@@ -298,7 +319,7 @@
     {
      "nombre": "Kick",
      "url": "https://kick.com/spreen",
-     "seguidores": 2598509
+     "seguidores": 2599619
     }
    ],
    "dato": "2 M de seguidores en Kick; #8 de los hispanohablantes de 2026 (17 M de horas, ene–sep).",
@@ -314,31 +335,10 @@
     {
      "nombre": "Kick",
      "url": "https://kick.com/elzeein",
-     "seguidores": 2411071
+     "seguidores": 2411654
     }
    ],
    "dato": "2 M de seguidores en Kick y #3 de LATAM en 2025 (40.8 M de horas vistas).",
-   "noticias": []
-  },
-  {
-   "slug": "rdjavi",
-   "nombre": "RDJavi",
-   "pais": "República Dominicana",
-   "bandera": "🇩🇴",
-   "grupo": "latam",
-   "plataformas": [
-    {
-     "nombre": "Kick",
-     "url": "https://kick.com/rdjavi",
-     "seguidores": 1565615
-    },
-    {
-     "nombre": "YouTube",
-     "url": "https://www.youtube.com/@RDJavi",
-     "seguidores": 0
-    }
-   ],
-   "dato": "#9 de los hispanohablantes de 2026 (15.8 M de horas, ene–sep); 1.16 M de seguidores en Kick.",
    "noticias": []
   },
   {
@@ -351,7 +351,7 @@
     {
      "nombre": "Kick",
      "url": "https://kick.com/robleis",
-     "seguidores": 1396702
+     "seguidores": 1397427
     }
    ],
    "dato": "Más de 1 M de seguidores en Kick, entre los 20 canales más seguidos de la plataforma.",
@@ -367,30 +367,11 @@
     {
      "nombre": "Kick",
      "url": "https://kick.com/benjaz",
-     "seguidores": 118546
+     "seguidores": 118565
     }
    ],
    "dato": "#9 de los hispanohablantes de mayo de 2026 (1.29 M de horas vistas en Kick).",
    "noticias": []
-  },
-  {
-   "slug": "ishowspeed",
-   "nombre": "IShowSpeed",
-   "pais": "Estados Unidos",
-   "bandera": "🇺🇸",
-   "grupo": "internacional",
-   "plataformas": [
-    {
-     "nombre": "YouTube",
-     "url": "https://www.youtube.com/@IShowSpeed",
-     "seguidores": 63800000
-    }
-   ],
-   "dato": "Streamer del Año en los Esports Awards 2025; en 2026 vuelve a estar nominado.",
-   "noticias": [],
-   "img": "img/luchas/w-ishowspeed.jpg",
-   "credito": "Foto: Chin Yu Chu · CC BY-SA 2.0 · Wikimedia Commons",
-   "credito_url": "https://commons.wikimedia.org/wiki/File:IShowSpeed_at_Chinatown_(Portrait)_04.jpg"
   },
   {
    "slug": "kai-cenat",
@@ -402,7 +383,7 @@
     {
      "nombre": "Twitch",
      "url": "https://www.twitch.tv/kaicenat",
-     "seguidores": 22255343
+     "seguidores": 22256041
     },
     {
      "nombre": "YouTube",
@@ -426,7 +407,7 @@
     {
      "nombre": "Twitch",
      "url": "https://www.twitch.tv/ibai",
-     "seguidores": 20326446
+     "seguidores": 20326390
     },
     {
      "nombre": "YouTube",
@@ -441,30 +422,6 @@
    "credito_url": "https://commons.wikimedia.org/wiki/File:As%C3%AD_fue_la_Presentaci%C3%B3n_de_la_Velada_del_A%C3%B1o_5_24.jpg"
   },
   {
-   "slug": "thegrefg",
-   "nombre": "TheGrefg",
-   "pais": "España",
-   "bandera": "🇪🇸",
-   "grupo": "internacional",
-   "plataformas": [
-    {
-     "nombre": "Twitch",
-     "url": "https://www.twitch.tv/thegrefg",
-     "seguidores": 12361386
-    },
-    {
-     "nombre": "YouTube",
-     "url": "https://www.youtube.com/@TheGrefg",
-     "seguidores": 20000000
-    }
-   ],
-   "dato": "Dueño de uno de los récords históricos de audiencia en Twitch.",
-   "noticias": [],
-   "img": "img/luchas/w-thegrefg.jpg",
-   "credito": "Foto: Original:  TRESCO\nDerivative work:  Artistosteles · CC BY 3.0 · Wikimedia Commons",
-   "credito_url": "https://commons.wikimedia.org/wiki/File:TheGrefg_en_el_torneo_de_p%C3%A1del_de_Ibai_(2021).png"
-  },
-  {
    "slug": "auronplay",
    "nombre": "AuronPlay",
    "pais": "España",
@@ -474,7 +431,7 @@
     {
      "nombre": "Twitch",
      "url": "https://www.twitch.tv/auronplay",
-     "seguidores": 17232338
+     "seguidores": 17232322
     },
     {
      "nombre": "YouTube",
@@ -498,7 +455,7 @@
     {
      "nombre": "Twitch",
      "url": "https://www.twitch.tv/rubius",
-     "seguidores": 16942451
+     "seguidores": 16942583
     }
    ],
    "dato": "#6 de los hispanohablantes de 2026 (19.9 M de horas, ene–sep) y gran audiencia latinoamericana.",
@@ -517,12 +474,12 @@
     {
      "nombre": "Kick",
      "url": "https://kick.com/xqc",
-     "seguidores": 1980850
+     "seguidores": 1982541
     },
     {
      "nombre": "Twitch",
      "url": "https://www.twitch.tv/xqc",
-     "seguidores": 12690125
+     "seguidores": 12690840
     }
    ],
    "dato": "1.4 M de seguidores en Kick, entre los 15 más seguidos.",
@@ -530,6 +487,30 @@
    "img": "img/luchas/w-xqc.jpg",
    "credito": "Foto: Esfand · CC BY 3.0 · Wikimedia Commons",
    "credito_url": "https://commons.wikimedia.org/wiki/File:XQc_July_4_2023.jpg"
+  },
+  {
+   "slug": "thegrefg",
+   "nombre": "TheGrefg",
+   "pais": "España",
+   "bandera": "🇪🇸",
+   "grupo": "internacional",
+   "plataformas": [
+    {
+     "nombre": "Twitch",
+     "url": "https://www.twitch.tv/thegrefg",
+     "seguidores": 12361459
+    },
+    {
+     "nombre": "YouTube",
+     "url": "https://www.youtube.com/@TheGrefg",
+     "seguidores": 0
+    }
+   ],
+   "dato": "Dueño de uno de los récords históricos de audiencia en Twitch.",
+   "noticias": [],
+   "img": "img/luchas/w-thegrefg.jpg",
+   "credito": "Foto: Original:  TRESCO\nDerivative work:  Artistosteles · CC BY 3.0 · Wikimedia Commons",
+   "credito_url": "https://commons.wikimedia.org/wiki/File:TheGrefg_en_el_torneo_de_p%C3%A1del_de_Ibai_(2021).png"
   },
   {
    "slug": "adin-ross",
@@ -541,7 +522,7 @@
     {
      "nombre": "Kick",
      "url": "https://kick.com/adinross",
-     "seguidores": 3527112
+     "seguidores": 3529603
     }
    ],
    "dato": "El segundo canal más seguido de Kick (2.8 M) y la cara de la plataforma en EE. UU.",
@@ -549,6 +530,25 @@
    "img": "img/luchas/w-adin-ross.jpg",
    "credito": "Foto: LOU WOP · CC BY 3.0 · Wikimedia Commons",
    "credito_url": "https://commons.wikimedia.org/wiki/File:Adin_Ross_in_2025.png"
+  },
+  {
+   "slug": "ishowspeed",
+   "nombre": "IShowSpeed",
+   "pais": "Estados Unidos",
+   "bandera": "🇺🇸",
+   "grupo": "internacional",
+   "plataformas": [
+    {
+     "nombre": "YouTube",
+     "url": "https://www.youtube.com/@IShowSpeed",
+     "seguidores": 0
+    }
+   ],
+   "dato": "Streamer del Año en los Esports Awards 2025; en 2026 vuelve a estar nominado.",
+   "noticias": [],
+   "img": "img/luchas/w-ishowspeed.jpg",
+   "credito": "Foto: Chin Yu Chu · CC BY-SA 2.0 · Wikimedia Commons",
+   "credito_url": "https://commons.wikimedia.org/wiki/File:IShowSpeed_at_Chinatown_(Portrait)_04.jpg"
   }
  ],
  "chisme": [],
@@ -570,28 +570,15 @@
  },
  "comparativa": [
   {
-   "slug": "ishowspeed",
-   "nombre": "IShowSpeed",
-   "pais": "Estados Unidos",
-   "bandera": "🇺🇸",
-   "mexicano": false,
-   "twitch": 0,
-   "kick": 0,
-   "youtube": 63800000,
-   "total": 63800000,
-   "url": "https://www.youtube.com/@IShowSpeed",
-   "img": "img/luchas/w-ishowspeed.jpg"
-  },
-  {
    "slug": "ibai",
    "nombre": "Ibai",
    "pais": "España",
    "bandera": "🇪🇸",
    "mexicano": false,
-   "twitch": 20326446,
+   "twitch": 20326390,
    "kick": 0,
    "youtube": 17500000,
-   "total": 37826446,
+   "total": 37826390,
    "url": "https://www.twitch.tv/ibai",
    "img": "img/luchas/w-ibai-llanos.jpg"
   },
@@ -601,10 +588,10 @@
    "pais": "Estados Unidos",
    "bandera": "🇺🇸",
    "mexicano": false,
-   "twitch": 22255343,
+   "twitch": 22256041,
    "kick": 0,
    "youtube": 8300000,
-   "total": 30555343,
+   "total": 30556041,
    "url": "https://www.twitch.tv/kaicenat",
    "img": "img/luchas/w-kai-cenat.jpg"
   },
@@ -614,10 +601,10 @@
    "pais": "España",
    "bandera": "🇪🇸",
    "mexicano": false,
-   "twitch": 17232338,
+   "twitch": 17232322,
    "kick": 0,
    "youtube": 0,
-   "total": 17232338,
+   "total": 17232322,
    "url": "https://www.twitch.tv/auronplay",
    "img": "img/luchas/w-auronplay.jpg"
   },
@@ -627,10 +614,10 @@
    "pais": "España",
    "bandera": "🇪🇸",
    "mexicano": false,
-   "twitch": 16942451,
+   "twitch": 16942583,
    "kick": 0,
    "youtube": 0,
-   "total": 16942451,
+   "total": 16942583,
    "url": "https://www.twitch.tv/rubius",
    "img": "img/luchas/w-rubius.jpg"
   },
@@ -640,10 +627,10 @@
    "pais": "México",
    "bandera": "🇲🇽",
    "mexicano": true,
-   "twitch": 11259890,
+   "twitch": 11259938,
    "kick": 0,
    "youtube": 1650000,
-   "total": 12909890,
+   "total": 12909938,
    "url": "https://www.twitch.tv/elmariana",
    "img": ""
   },
@@ -653,10 +640,10 @@
    "pais": "México",
    "bandera": "🇲🇽",
    "mexicano": true,
-   "twitch": 6650698,
+   "twitch": 6650689,
    "kick": 0,
    "youtube": 6160000,
-   "total": 12810698,
+   "total": 12810689,
    "url": "https://www.twitch.tv/quackity",
    "img": "img/luchas/w-quackity.jpg"
   },
@@ -666,10 +653,10 @@
    "pais": "México",
    "bandera": "🇲🇽",
    "mexicano": true,
-   "twitch": 7138993,
+   "twitch": 7139010,
    "kick": 0,
    "youtube": 4680000,
-   "total": 11818993,
+   "total": 11819010,
    "url": "https://www.twitch.tv/rivers_gg",
    "img": ""
   },
@@ -679,10 +666,10 @@
    "pais": "México",
    "bandera": "🇲🇽",
    "mexicano": true,
-   "twitch": 7258425,
+   "twitch": 7258441,
    "kick": 0,
-   "youtube": 4040000,
-   "total": 11298425,
+   "youtube": 0,
+   "total": 7258441,
    "url": "https://www.twitch.tv/arigameplays",
    "img": ""
   },
@@ -692,12 +679,25 @@
    "pais": "México",
    "bandera": "🇲🇽",
    "mexicano": true,
-   "twitch": 2195375,
+   "twitch": 2195369,
    "kick": 0,
    "youtube": 789000,
-   "total": 2984375,
+   "total": 2984369,
    "url": "https://www.twitch.tv/aldo_geo",
    "img": ""
+  },
+  {
+   "slug": "ishowspeed",
+   "nombre": "IShowSpeed",
+   "pais": "Estados Unidos",
+   "bandera": "🇺🇸",
+   "mexicano": false,
+   "twitch": 0,
+   "kick": 0,
+   "youtube": 0,
+   "total": 0,
+   "url": "https://www.youtube.com/@IShowSpeed",
+   "img": "img/luchas/w-ishowspeed.jpg"
   }
  ],
  "tops": {
@@ -707,7 +707,7 @@
     "pais": "Colombia",
     "bandera": "🇨🇴",
     "mexicano": false,
-    "seguidores": 11706845,
+    "seguidores": 11706822,
     "url": "https://www.twitch.tv/juansguarnizo"
    },
    {
@@ -715,7 +715,7 @@
     "pais": "México",
     "bandera": "🇲🇽",
     "mexicano": true,
-    "seguidores": 11259890,
+    "seguidores": 11259939,
     "url": "https://www.twitch.tv/elmariana"
    },
    {
@@ -723,7 +723,7 @@
     "pais": "México",
     "bandera": "🇲🇽",
     "mexicano": true,
-    "seguidores": 7258425,
+    "seguidores": 7258441,
     "url": "https://www.twitch.tv/arigameplays"
    },
    {
@@ -731,7 +731,7 @@
     "pais": "México",
     "bandera": "🇲🇽",
     "mexicano": true,
-    "seguidores": 7138993,
+    "seguidores": 7139010,
     "url": "https://www.twitch.tv/rivers_gg"
    },
    {
@@ -739,7 +739,7 @@
     "pais": "México",
     "bandera": "🇲🇽",
     "mexicano": true,
-    "seguidores": 6650698,
+    "seguidores": 6650689,
     "url": "https://www.twitch.tv/quackity"
    },
    {
@@ -747,7 +747,7 @@
     "pais": "Argentina",
     "bandera": "🇦🇷",
     "mexicano": false,
-    "seguidores": 5937731,
+    "seguidores": 5937735,
     "url": "https://www.twitch.tv/robleis"
    },
    {
@@ -755,7 +755,7 @@
     "pais": "Argentina",
     "bandera": "🇦🇷",
     "mexicano": false,
-    "seguidores": 3832867,
+    "seguidores": 3832854,
     "url": "https://www.twitch.tv/coscu"
    },
    {
@@ -763,7 +763,7 @@
     "pais": "El Salvador",
     "bandera": "🇸🇻",
     "mexicano": false,
-    "seguidores": 3459985,
+    "seguidores": 3459982,
     "url": "https://www.twitch.tv/fernanfloo"
    },
    {
@@ -771,7 +771,7 @@
     "pais": "México",
     "bandera": "🇲🇽",
     "mexicano": true,
-    "seguidores": 2195375,
+    "seguidores": 2195369,
     "url": "https://www.twitch.tv/aldo_geo"
    },
    {
@@ -779,7 +779,7 @@
     "pais": "Argentina",
     "bandera": "🇦🇷",
     "mexicano": false,
-    "seguidores": 2057225,
+    "seguidores": 2057224,
     "url": "https://www.twitch.tv/davooxeneize"
    }
   ],
@@ -789,7 +789,7 @@
     "pais": "Colombia",
     "bandera": "🇨🇴",
     "mexicano": false,
-    "seguidores": 5805380,
+    "seguidores": 5806670,
     "url": "https://kick.com/westcol"
    },
    {
@@ -797,7 +797,7 @@
     "pais": "Argentina",
     "bandera": "🇦🇷",
     "mexicano": false,
-    "seguidores": 3402310,
+    "seguidores": 3403955,
     "url": "https://kick.com/lacobraaa"
    },
    {
@@ -805,7 +805,7 @@
     "pais": "Argentina",
     "bandera": "🇦🇷",
     "mexicano": false,
-    "seguidores": 3208812,
+    "seguidores": 3209736,
     "url": "https://kick.com/davooxeneize"
    },
    {
@@ -813,7 +813,7 @@
     "pais": "Argentina",
     "bandera": "🇦🇷",
     "mexicano": false,
-    "seguidores": 2598511,
+    "seguidores": 2599625,
     "url": "https://kick.com/spreen"
    },
    {
@@ -821,7 +821,7 @@
     "pais": "Perú",
     "bandera": "🇵🇪",
     "mexicano": false,
-    "seguidores": 2411072,
+    "seguidores": 2411657,
     "url": "https://kick.com/elzeein"
    },
    {
@@ -829,7 +829,7 @@
     "pais": "Colombia",
     "bandera": "🇨🇴",
     "mexicano": false,
-    "seguidores": 2156870,
+    "seguidores": 2157198,
     "url": "https://kick.com/mrstiventc"
    },
    {
@@ -837,7 +837,7 @@
     "pais": "México",
     "bandera": "🇲🇽",
     "mexicano": true,
-    "seguidores": 1742750,
+    "seguidores": 1743700,
     "url": "https://kick.com/lonche"
    },
    {
@@ -845,7 +845,7 @@
     "pais": "República Dominicana",
     "bandera": "🇩🇴",
     "mexicano": false,
-    "seguidores": 1565617,
+    "seguidores": 1566257,
     "url": "https://kick.com/rdjavi"
    },
    {
@@ -853,7 +853,7 @@
     "pais": "Argentina",
     "bandera": "🇦🇷",
     "mexicano": false,
-    "seguidores": 1396702,
+    "seguidores": 1397427,
     "url": "https://kick.com/robleis"
    },
    {
@@ -861,7 +861,7 @@
     "pais": "México",
     "bandera": "🇲🇽",
     "mexicano": true,
-    "seguidores": 1286001,
+    "seguidores": 1286421,
     "url": "https://kick.com/adrianozendejas32"
    }
   ],
@@ -875,36 +875,28 @@
     "url": "https://www.youtube.com/@JuegaGerman"
    },
    {
-    "nombre": "Werevertumorro",
+    "nombre": "Fernanfloo",
+    "pais": "El Salvador",
+    "bandera": "🇸🇻",
+    "mexicano": false,
+    "seguidores": 50900000,
+    "url": "https://www.youtube.com/@Fernanfloo"
+   },
+   {
+    "nombre": "Luisito Comunica",
     "pais": "México",
     "bandera": "🇲🇽",
     "mexicano": true,
-    "seguidores": 16500000,
-    "url": "https://www.youtube.com/@Werevertumorro"
+    "seguidores": 46100000,
+    "url": "https://www.youtube.com/@Luisitocomunica"
    },
    {
-    "nombre": "ElAbrahaham",
+    "nombre": "Quackity",
     "pais": "México",
     "bandera": "🇲🇽",
     "mexicano": true,
-    "seguidores": 14200000,
-    "url": "https://www.youtube.com/@ElAbrahaham"
-   },
-   {
-    "nombre": "Spreen",
-    "pais": "Argentina",
-    "bandera": "🇦🇷",
-    "mexicano": false,
-    "seguidores": 8510000,
-    "url": "https://www.youtube.com/@Spreen"
-   },
-   {
-    "nombre": "Juan Guarnizo",
-    "pais": "Colombia",
-    "bandera": "🇨🇴",
-    "mexicano": false,
-    "seguidores": 6220000,
-    "url": "https://www.youtube.com/@juansguarnizo"
+    "seguidores": 6160000,
+    "url": "https://www.youtube.com/@Quackity"
    },
    {
     "nombre": "Coscu",
@@ -913,22 +905,6 @@
     "mexicano": false,
     "seguidores": 4870000,
     "url": "https://www.youtube.com/@Coscu"
-   },
-   {
-    "nombre": "Rivers_gg",
-    "pais": "México",
-    "bandera": "🇲🇽",
-    "mexicano": true,
-    "seguidores": 4680000,
-    "url": "https://www.youtube.com/@Rivers_gg"
-   },
-   {
-    "nombre": "AriGameplays",
-    "pais": "México",
-    "bandera": "🇲🇽",
-    "mexicano": true,
-    "seguidores": 4040000,
-    "url": "https://www.youtube.com/@Arigameplays"
    },
    {
     "nombre": "El Mariana",
