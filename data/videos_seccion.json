@@ -1,4 +1,27 @@
 {
+ "Reportaje": {
+  "shorts": [
+   {
+    "id": "7n39-gQhaN8",
+    "titulo": "Beyoncé celebra 13 años de su álbum homónimo con temática postfeminista y producción experimental",
+    "fecha": "2026-12-13",
+    "nota": "https://enelensayomedia.com/notas/beyonce-celebra-13-anos-de-su-album-homonimo-con-tematica-postfeminist-1213.html"
+   },
+   {
+    "id": "qYtzqqUM0BQ",
+    "titulo": "John Lennon: la historia tras la muerte que marcó la cultura",
+    "fecha": "2026-12-08",
+    "nota": "https://enelensayomedia.com/notas/john-lennon-la-historia-tras-la-muerte-que-marco-la-cultura-1208.html"
+   },
+   {
+    "id": "xRbwlu3fQoI",
+    "titulo": "«Thriller» de Michael Jackson cumpliría 44 años con su legado de 30 millones de copias vendidas",
+    "fecha": "2026-11-29",
+    "nota": "https://enelensayomedia.com/notas/thriller-de-michael-jackson-cumpliria-44-anos-con-su-legado-de-30-mill-1129.html"
+   }
+  ],
+  "longs": []
+ },
  "Chisme": {
   "shorts": [
    {
@@ -67,23 +90,6 @@
     "nota": "https://enelensayomedia.com/notas/72-dias-a-30c-el-terror-oculto-del-vuelo-571-en-los-andes-1130.html"
    }
   ]
- },
- "Reportaje": {
-  "shorts": [
-   {
-    "id": "qYtzqqUM0BQ",
-    "titulo": "John Lennon: la historia tras la muerte que marcó la cultura",
-    "fecha": "2026-12-08",
-    "nota": "https://enelensayomedia.com/notas/john-lennon-la-historia-tras-la-muerte-que-marco-la-cultura-1208.html"
-   },
-   {
-    "id": "xRbwlu3fQoI",
-    "titulo": "«Thriller» de Michael Jackson cumpliría 44 años con su legado de 30 millones de copias vendidas",
-    "fecha": "2026-11-29",
-    "nota": "https://enelensayomedia.com/notas/thriller-de-michael-jackson-cumpliria-44-anos-con-su-legado-de-30-mill-1129.html"
-   }
-  ],
-  "longs": []
  },
  "Misterio": {
   "shorts": [
