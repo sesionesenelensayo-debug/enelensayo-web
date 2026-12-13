@@ -1,15 +1,10 @@
 {
- "actualizado": "2026-12-13 12:39",
+ "actualizado": "2026-12-13 16:13",
  "general": [
   {
    "titulo": "MITO vs REALIDAD: ¿La Llorona existe?",
    "url": "https://enelensayomedia.com/notas/mito-vs-realidad-la-llorona-existe-1207.html",
    "visitas": 11
-  },
-  {
-   "titulo": "Joy Huerta se presenta como solista en el Auditorio Nacional de México",
-   "url": "https://enelensayomedia.com/notas/joy-huerta-se-presenta-como-solista-en-el-auditorio-nacional-de-mexico-1208.html",
-   "visitas": 10
   },
   {
    "titulo": "Avengers: Secret Wars comienza su rodaje y mantiene fecha de estreno 17/12/2027",
@@ -30,6 +25,11 @@
    "titulo": "Estrenan en streaming 'Harry Potter' y otras series en diciembre 2026",
    "url": "https://enelensayomedia.com/notas/estrenan-en-streaming-harry-potter-y-otras-series-en-diciembre-2026-1210.html",
    "visitas": 6
+  },
+  {
+   "titulo": "Iván Villazón lanza 'Por ti', primer sencillo de 'Una huella más'",
+   "url": "https://enelensayomedia.com/notas/ivan-villazon-lanza-por-ti-primer-sencillo-de-una-huella-mas-1210.html",
+   "visitas": 6
   }
  ],
  "categorias": {
@@ -40,33 +40,16 @@
     "visitas": 11
    }
   ],
-  "conciertos": [
-   {
-    "titulo": "Joy Huerta se presenta como solista en el Auditorio Nacional de México",
-    "url": "https://enelensayomedia.com/notas/joy-huerta-se-presenta-como-solista-en-el-auditorio-nacional-de-mexico-1208.html",
-    "visitas": 10
-   },
-   {
-    "titulo": "María José celebra su concierto número 30 en el Auditorio Nacional",
-    "url": "https://enelensayomedia.com/notas/maria-jose-celebra-su-concierto-numero-30-en-el-auditorio-nacional-1210.html",
-    "visitas": 4
-   },
-   {
-    "titulo": "Indie Rocks! en la Ciudad de México: cartelera y su historia",
-    "url": "https://enelensayomedia.com/notas/indie-rocks-en-la-ciudad-de-mexico-cartelera-y-su-historia-1209.html",
-    "visitas": 4
-   },
-   {
-    "titulo": "Multiforo Cultural Alicia presenta conciertos de fin de año en CDMX",
-    "url": "https://enelensayomedia.com/notas/multiforo-cultural-alicia-presenta-conciertos-de-fin-de-ano-en-cdmx-1212.html",
-    "visitas": 3
-   }
-  ],
   "marvel y dcu": [
    {
     "titulo": "Avengers: Secret Wars comienza su rodaje y mantiene fecha de estreno 17/12/2027",
     "url": "https://enelensayomedia.com/notas/avengers-secret-wars-comienza-su-rodaje-y-mantiene-fecha-de-estreno-17-1208.html",
     "visitas": 8
+   },
+   {
+    "titulo": "Stan: 'The Batman 2' es mi trabajo más difícil, pero el DCU sigue en el fracaso",
+    "url": "https://enelensayomedia.com/notas/stan-the-batman-2-es-mi-trabajo-mas-dificil-pero-el-dcu-sigue-en-el-fr-1207.html",
+    "visitas": 6
    },
    {
     "titulo": "Robert Pattinson y el colapso creativo de Hollywood",
@@ -77,11 +60,6 @@
     "titulo": "El estéril y sobrevalorado universo de Matt Reeves en DC",
     "url": "https://enelensayomedia.com/notas/el-esteril-y-sobrevalorado-universo-de-matt-reeves-en-dc-1209.html",
     "visitas": 4
-   },
-   {
-    "titulo": "Rumor: Denis Villeneuve quería posponer Dune 3 para evitar choque con Avengers: Doomsday",
-    "url": "https://enelensayomedia.com/notas/rumor-denis-villeneuve-queria-posponer-dune-3-para-evitar-choque-con-a-1210.html",
-    "visitas": 3
    }
   ],
   "reportaje": [
@@ -181,11 +159,6 @@
   ],
   "streaming": [
    {
-    "titulo": "Ibai confirma que Abby peleará sí o sí en La Velada 7",
-    "url": "https://enelensayomedia.com/notas/ibai-confirma-que-abby-peleara-si-o-si-en-la-velada-7-1208.html",
-    "visitas": 6
-   },
-   {
     "titulo": "LaCobraaa lidera crecimiento en Kick con +7,273 seguidores",
     "url": "https://enelensayomedia.com/notas/lacobraaa-lidera-crecimiento-en-kick-con-7-273-seguidores-1208.html",
     "visitas": 5
@@ -205,6 +178,52 @@
    {
     "titulo": "Paul Klee, Picasso y Juan Gris se reúnen en Alicante",
     "url": "https://enelensayomedia.com/notas/paul-klee-picasso-y-juan-gris-se-reunen-en-alicante-1210.html",
+    "visitas": 4
+   }
+  ],
+  "cine": [
+   {
+    "titulo": "Michael Douglas revela que su padre coqueteara con Catherine Zeta-Jones",
+    "url": "https://enelensayomedia.com/notas/michael-douglas-revela-que-su-padre-coqueteara-con-catherine-zeta-jone-1210.html",
+    "visitas": 4
+   },
+   {
+    "titulo": "Los Juegos del Hambre: Amanecer en la Cosecha lidera taquillas de México y Norteamérica por tercera semana",
+    "url": "https://enelensayomedia.com/notas/los-juegos-del-hambre-amanecer-en-la-cosecha-lidera-taquillas-de-mexic-1208.html",
+    "visitas": 4
+   },
+   {
+    "titulo": "Mario Casas revela su ritual navideño: 'Ver sagas de películas enteras'",
+    "url": "https://enelensayomedia.com/notas/mario-casas-revela-su-ritual-navideno-ver-sagas-de-peliculas-enteras-1212.html",
+    "visitas": 3
+   }
+  ],
+  "conciertos": [
+   {
+    "titulo": "San Venus alista el show más grande de su carrera en el Lunario",
+    "url": "https://enelensayomedia.com/notas/san-venus-alista-el-show-mas-grande-de-su-carrera-en-el-lunario-1210.html",
+    "visitas": 4
+   },
+   {
+    "titulo": "María José celebra su concierto número 30 en el Auditorio Nacional",
+    "url": "https://enelensayomedia.com/notas/maria-jose-celebra-su-concierto-numero-30-en-el-auditorio-nacional-1210.html",
+    "visitas": 4
+   },
+   {
+    "titulo": "Indie Rocks! en la Ciudad de México: cartelera y su historia",
+    "url": "https://enelensayomedia.com/notas/indie-rocks-en-la-ciudad-de-mexico-cartelera-y-su-historia-1209.html",
+    "visitas": 4
+   },
+   {
+    "titulo": "Multiforo Cultural Alicia presenta conciertos de fin de año en CDMX",
+    "url": "https://enelensayomedia.com/notas/multiforo-cultural-alicia-presenta-conciertos-de-fin-de-ano-en-cdmx-1212.html",
+    "visitas": 3
+   }
+  ],
+  "in memoriam": [
+   {
+    "titulo": "Edith González, actriz mexicana y reina del grito, fallece a los 54 años",
+    "url": "https://enelensayomedia.com/notas/edith-gonzalez-actriz-mexicana-y-reina-del-grito-fallece-a-los-54-anos-1210.html",
     "visitas": 4
    }
   ],
@@ -244,34 +263,15 @@
     "visitas": 3
    }
   ],
-  "cine": [
-   {
-    "titulo": "Los Juegos del Hambre: Amanecer en la Cosecha lidera taquillas de México y Norteamérica por tercera semana",
-    "url": "https://enelensayomedia.com/notas/los-juegos-del-hambre-amanecer-en-la-cosecha-lidera-taquillas-de-mexic-1208.html",
-    "visitas": 4
-   },
-   {
-    "titulo": "Mario Casas revela su ritual navideño: 'Ver sagas de películas enteras'",
-    "url": "https://enelensayomedia.com/notas/mario-casas-revela-su-ritual-navideno-ver-sagas-de-peliculas-enteras-1212.html",
-    "visitas": 3
-   },
-   {
-    "titulo": "Michael Douglas revela que su padre coqueteara con Catherine Zeta-Jones",
-    "url": "https://enelensayomedia.com/notas/michael-douglas-revela-que-su-padre-coqueteara-con-catherine-zeta-jone-1210.html",
-    "visitas": 3
-   }
-  ],
   "videojuegos": [
+   {
+    "titulo": "Tales of the Abyss Reprise",
+    "url": "https://enelensayomedia.com/notas/tales-of-the-abyss-reprise-1211.html",
+    "visitas": 3
+   },
    {
     "titulo": "The Game Awards 2026: Todos los ganadores y anuncios",
     "url": "https://enelensayomedia.com/notas/the-game-awards-2026-todos-los-ganadores-y-anuncios-1210.html",
-    "visitas": 3
-   }
-  ],
-  "in memoriam": [
-   {
-    "titulo": "Edith González, actriz mexicana y reina del grito, fallece a los 54 años",
-    "url": "https://enelensayomedia.com/notas/edith-gonzalez-actriz-mexicana-y-reina-del-grito-fallece-a-los-54-anos-1210.html",
     "visitas": 3
    }
   ]
