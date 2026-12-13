@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Fallece Lee Majors, actor de 'El hombre nuclear', a los 87 años",
+    "artista": "Lee Majors",
+    "intro": "El actor Lee Majors, reconocido por su interpretación de Steve Austin en 'El hombre nuclear' y Colt Seavers en 'The Fall Guy', falleció el 12 de diciembre de 2026 a la edad de 87 años.",
+    "telegraph_url": "https://telegra.ph/Fallece-Lee-Majors-actor-de-El-hombre-nuclear-a-los-87-años-12-13",
+    "url": "https://enelensayomedia.com/notas/fallece-lee-majors-actor-de-el-hombre-nuclear-a-los-87-anos-1213.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/fallece-lee-majors-actor-de-el-hombre-nuclear-a-los-87-anos-1213.jpg",
+    "fecha": "2026-12-13T06:43:44.989263",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "In memoriam"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Kenny Avilés hospitalizada de emergencia por apendicitis perforada",
     "artista": "Kenny Avilés",
     "intro": "La cantante Kenny Avilés fue hospitalizada de emergencia el viernes 11 de diciembre de 2026 tras presentar fuertes dolores abdominales.",
@@ -5780,20 +5794,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Historias de terror"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Brann Dailor de Mastodon anuncia cirugía cardíaca",
-    "artista": "Mastodon",
-    "intro": "El baterista y covocalista de Mastodon, Brann Dailor, anunció el domingo 29 de noviembre de 2026 que la semana anterior se sometió a una cirugía a corazón abierto para reparar un aneurisma de 5,2…",
-    "telegraph_url": "https://telegra.ph/Brann-Dailor-de-Mastodon-anuncia-cirugía-cardíaca-11-29",
-    "url": "https://enelensayomedia.com/notas/brann-dailor-de-mastodon-anuncia-cirugia-cardiaca-1129.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/brann-dailor-de-mastodon-anuncia-cirugia-cardiaca-1129.jpg",
-    "fecha": "2026-11-29T14:03:56.274758",
-    "author": "Oliver Ken",
-    "views": 0,
-    "nota_dia": true,
-    "categoria": "Internacional"
   }
 ]
