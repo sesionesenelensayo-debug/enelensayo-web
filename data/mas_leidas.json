@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-13 02:58",
+ "actualizado": "2026-12-13 06:09",
  "general": [
   {
    "titulo": "MITO vs REALIDAD: ¿La Llorona existe?",
@@ -7,9 +7,9 @@
    "visitas": 11
   },
   {
-   "titulo": "Joy Huerta se presenta como solista en el Auditorio Nacional de México",
-   "url": "https://enelensayomedia.com/notas/joy-huerta-se-presenta-como-solista-en-el-auditorio-nacional-de-mexico-1208.html",
-   "visitas": 10
+   "titulo": "Avengers: Secret Wars comienza su rodaje y mantiene fecha de estreno 17/12/2027",
+   "url": "https://enelensayomedia.com/notas/avengers-secret-wars-comienza-su-rodaje-y-mantiene-fecha-de-estreno-17-1208.html",
+   "visitas": 8
   },
   {
    "titulo": "John Lennon: la historia tras la muerte que marcó la cultura",
@@ -27,8 +27,8 @@
    "visitas": 7
   },
   {
-   "titulo": "Paola Suárez agrede a Aldo Arturo en el jacuzzi de La Mansión VIP 2",
-   "url": "https://enelensayomedia.com/notas/paola-suarez-agrede-a-aldo-arturo-en-el-jacuzzi-de-la-mansion-vip-2-1209.html",
+   "titulo": "Dua Lipa recorre la CDMX y es captada en la Biblioteca Vasconcelos",
+   "url": "https://enelensayomedia.com/notas/dua-lipa-recorre-la-cdmx-y-es-captada-en-la-biblioteca-vasconcelos-1208.html",
    "visitas": 6
   }
  ],
@@ -40,26 +40,26 @@
     "visitas": 11
    }
   ],
-  "conciertos": [
+  "marvel y dcu": [
    {
-    "titulo": "Joy Huerta se presenta como solista en el Auditorio Nacional de México",
-    "url": "https://enelensayomedia.com/notas/joy-huerta-se-presenta-como-solista-en-el-auditorio-nacional-de-mexico-1208.html",
-    "visitas": 10
+    "titulo": "Avengers: Secret Wars comienza su rodaje y mantiene fecha de estreno 17/12/2027",
+    "url": "https://enelensayomedia.com/notas/avengers-secret-wars-comienza-su-rodaje-y-mantiene-fecha-de-estreno-17-1208.html",
+    "visitas": 8
    },
    {
-    "titulo": "María José celebra su concierto número 30 en el Auditorio Nacional",
-    "url": "https://enelensayomedia.com/notas/maria-jose-celebra-su-concierto-numero-30-en-el-auditorio-nacional-1210.html",
+    "titulo": "Stan: 'The Batman 2' es mi trabajo más difícil, pero el DCU sigue en el fracaso",
+    "url": "https://enelensayomedia.com/notas/stan-the-batman-2-es-mi-trabajo-mas-dificil-pero-el-dcu-sigue-en-el-fr-1207.html",
+    "visitas": 6
+   },
+   {
+    "titulo": "Robert Pattinson y el colapso creativo de Hollywood",
+    "url": "https://enelensayomedia.com/notas/robert-pattinson-y-el-colapso-creativo-de-hollywood-1210.html",
     "visitas": 4
    },
    {
-    "titulo": "Indie Rocks! en la Ciudad de México: cartelera y su historia",
-    "url": "https://enelensayomedia.com/notas/indie-rocks-en-la-ciudad-de-mexico-cartelera-y-su-historia-1209.html",
+    "titulo": "El estéril y sobrevalorado universo de Matt Reeves en DC",
+    "url": "https://enelensayomedia.com/notas/el-esteril-y-sobrevalorado-universo-de-matt-reeves-en-dc-1209.html",
     "visitas": 4
-   },
-   {
-    "titulo": "Multiforo Cultural Alicia presenta conciertos de fin de año en CDMX",
-    "url": "https://enelensayomedia.com/notas/multiforo-cultural-alicia-presenta-conciertos-de-fin-de-ano-en-cdmx-1212.html",
-    "visitas": 3
    }
   ],
   "reportaje": [
@@ -79,33 +79,16 @@
     "visitas": 7
    }
   ],
-  "reality": [
-   {
-    "titulo": "Paola Suárez agrede a Aldo Arturo en el jacuzzi de La Mansión VIP 2",
-    "url": "https://enelensayomedia.com/notas/paola-suarez-agrede-a-aldo-arturo-en-el-jacuzzi-de-la-mansion-vip-2-1209.html",
-    "visitas": 6
-   },
-   {
-    "titulo": "Violenta pelea y reto en la Casa de Cristal de Gran Hermano Chile",
-    "url": "https://enelensayomedia.com/notas/violenta-pelea-y-reto-en-la-casa-de-cristal-de-gran-hermano-chile-1212.html",
-    "visitas": 4
-   },
-   {
-    "titulo": "Natalia Alcocer criticó a Adal Ramones por su gestión en La Granja VIP",
-    "url": "https://enelensayomedia.com/notas/natalia-alcocer-critico-a-adal-ramones-por-su-gestion-en-la-granja-vip-1209.html",
-    "visitas": 4
-   },
-   {
-    "titulo": "Yann Lobo llama “manteca” a Adolfo Valero y desata polémica en La Granja VIP",
-    "url": "https://enelensayomedia.com/notas/yann-lobo-llama-manteca-a-adolfo-valero-y-desata-polemica-en-la-granja-1208.html",
-    "visitas": 4
-   }
-  ],
   "chisme": [
    {
     "titulo": "Dua Lipa recorre la CDMX y es captada en la Biblioteca Vasconcelos",
     "url": "https://enelensayomedia.com/notas/dua-lipa-recorre-la-cdmx-y-es-captada-en-la-biblioteca-vasconcelos-1208.html",
     "visitas": 6
+   },
+   {
+    "titulo": "Doña Alegría abandona La Mansión VIP 2 tras visita de Poncho de Nigris",
+    "url": "https://enelensayomedia.com/notas/dona-alegria-abandona-la-mansion-vip-2-tras-visita-de-poncho-de-nigris-1209.html",
+    "visitas": 5
    },
    {
     "titulo": "Anahí regresa al estudio tras 10 años y sorprende con mensaje misterioso",
@@ -116,11 +99,6 @@
     "titulo": "La China y Icardi en México",
     "url": "https://enelensayomedia.com/notas/la-china-y-icardi-en-mexico-1209.html",
     "visitas": 5
-   },
-   {
-    "titulo": "Coco Máxima y Wendy Guevara se enfrentarán en Ring Royale 2",
-    "url": "https://enelensayomedia.com/notas/coco-maxima-y-wendy-guevara-se-enfrentaran-en-ring-royale-2-1210.html",
-    "visitas": 4
    }
   ],
   "streaming": [
@@ -138,28 +116,6 @@
     "titulo": "Abby acusa a Zeling de ser marioneta de Xokas en directo",
     "url": "https://enelensayomedia.com/notas/abby-acusa-a-zeling-de-ser-marioneta-de-xokas-en-directo-1209.html",
     "visitas": 4
-   }
-  ],
-  "marvel y dcu": [
-   {
-    "titulo": "Stan: 'The Batman 2' es mi trabajo más difícil, pero el DCU sigue en el fracaso",
-    "url": "https://enelensayomedia.com/notas/stan-the-batman-2-es-mi-trabajo-mas-dificil-pero-el-dcu-sigue-en-el-fr-1207.html",
-    "visitas": 6
-   },
-   {
-    "titulo": "Robert Pattinson y el colapso creativo de Hollywood",
-    "url": "https://enelensayomedia.com/notas/robert-pattinson-y-el-colapso-creativo-de-hollywood-1210.html",
-    "visitas": 4
-   },
-   {
-    "titulo": "El estéril y sobrevalorado universo de Matt Reeves en DC",
-    "url": "https://enelensayomedia.com/notas/el-esteril-y-sobrevalorado-universo-de-matt-reeves-en-dc-1209.html",
-    "visitas": 4
-   },
-   {
-    "titulo": "Rumor: Denis Villeneuve quería posponer Dune 3 para evitar choque con Avengers: Doomsday",
-    "url": "https://enelensayomedia.com/notas/rumor-denis-villeneuve-queria-posponer-dune-3-para-evitar-choque-con-a-1210.html",
-    "visitas": 3
    }
   ],
   "in memoriam": [
@@ -208,11 +164,55 @@
     "visitas": 4
    }
   ],
+  "reality": [
+   {
+    "titulo": "Violenta pelea y reto en la Casa de Cristal de Gran Hermano Chile",
+    "url": "https://enelensayomedia.com/notas/violenta-pelea-y-reto-en-la-casa-de-cristal-de-gran-hermano-chile-1212.html",
+    "visitas": 4
+   },
+   {
+    "titulo": "Natalia Alcocer criticó a Adal Ramones por su gestión en La Granja VIP",
+    "url": "https://enelensayomedia.com/notas/natalia-alcocer-critico-a-adal-ramones-por-su-gestion-en-la-granja-vip-1209.html",
+    "visitas": 4
+   },
+   {
+    "titulo": "Yann Lobo llama “manteca” a Adolfo Valero y desata polémica en La Granja VIP",
+    "url": "https://enelensayomedia.com/notas/yann-lobo-llama-manteca-a-adolfo-valero-y-desata-polemica-en-la-granja-1208.html",
+    "visitas": 4
+   },
+   {
+    "titulo": "Manelyk acepta ser pareja de baile de Valero en La Granja VIP",
+    "url": "https://enelensayomedia.com/notas/manelyk-acepta-ser-pareja-de-baile-de-valero-en-la-granja-vip-1211.html",
+    "visitas": 3
+   }
+  ],
   "cultura": [
    {
     "titulo": "Paul Klee, Picasso y Juan Gris se reúnen en Alicante",
     "url": "https://enelensayomedia.com/notas/paul-klee-picasso-y-juan-gris-se-reunen-en-alicante-1210.html",
     "visitas": 4
+   }
+  ],
+  "conciertos": [
+   {
+    "titulo": "María José celebra su concierto número 30 en el Auditorio Nacional",
+    "url": "https://enelensayomedia.com/notas/maria-jose-celebra-su-concierto-numero-30-en-el-auditorio-nacional-1210.html",
+    "visitas": 4
+   },
+   {
+    "titulo": "Indie Rocks! en la Ciudad de México: cartelera y su historia",
+    "url": "https://enelensayomedia.com/notas/indie-rocks-en-la-ciudad-de-mexico-cartelera-y-su-historia-1209.html",
+    "visitas": 4
+   },
+   {
+    "titulo": "Multiforo Cultural Alicia presenta conciertos de fin de año en CDMX",
+    "url": "https://enelensayomedia.com/notas/multiforo-cultural-alicia-presenta-conciertos-de-fin-de-ano-en-cdmx-1212.html",
+    "visitas": 3
+   },
+   {
+    "titulo": "San Venus alista el show más grande de su carrera en el Lunario",
+    "url": "https://enelensayomedia.com/notas/san-venus-alista-el-show-mas-grande-de-su-carrera-en-el-lunario-1210.html",
+    "visitas": 3
    }
   ],
   "televisión": [
