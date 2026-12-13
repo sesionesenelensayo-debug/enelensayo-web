@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-12 20:34",
+ "actualizado": "2026-12-12 23:46",
  "general": [
   {
    "titulo": "MITO vs REALIDAD: ¿La Llorona existe?",
@@ -108,6 +108,11 @@
     "visitas": 6
    },
    {
+    "titulo": "Violenta pelea y reto en la Casa de Cristal de Gran Hermano Chile",
+    "url": "https://enelensayomedia.com/notas/violenta-pelea-y-reto-en-la-casa-de-cristal-de-gran-hermano-chile-1212.html",
+    "visitas": 4
+   },
+   {
     "titulo": "Natalia Alcocer criticó a Adal Ramones por su gestión en La Granja VIP",
     "url": "https://enelensayomedia.com/notas/natalia-alcocer-critico-a-adal-ramones-por-su-gestion-en-la-granja-vip-1209.html",
     "visitas": 4
@@ -116,11 +121,6 @@
     "titulo": "Yann Lobo llama “manteca” a Adolfo Valero y desata polémica en La Granja VIP",
     "url": "https://enelensayomedia.com/notas/yann-lobo-llama-manteca-a-adolfo-valero-y-desata-polemica-en-la-granja-1208.html",
     "visitas": 4
-   },
-   {
-    "titulo": "Violenta pelea y reto en la Casa de Cristal de Gran Hermano Chile",
-    "url": "https://enelensayomedia.com/notas/violenta-pelea-y-reto-en-la-casa-de-cristal-de-gran-hermano-chile-1212.html",
-    "visitas": 3
    }
   ],
   "chisme": [
@@ -140,9 +140,9 @@
     "visitas": 5
    },
    {
-    "titulo": "Ingrid Grudke confirma su nuevo romance con el empresario Silvio Pomar",
-    "url": "https://enelensayomedia.com/notas/ingrid-grudke-confirma-su-nuevo-romance-con-el-empresario-silvio-pomar-1210.html",
-    "visitas": 4
+    "titulo": "La China y Icardi en México",
+    "url": "https://enelensayomedia.com/notas/la-china-y-icardi-en-mexico-1209.html",
+    "visitas": 5
    }
   ],
   "streaming": [
@@ -162,18 +162,6 @@
     "visitas": 4
    }
   ],
-  "in memoriam": [
-   {
-    "titulo": "Jaime Fernández, actor mexicano, fallece a los 78 años",
-    "url": "https://enelensayomedia.com/notas/jaime-fernandez-actor-mexicano-fallece-a-los-78-anos-1206.html",
-    "visitas": 6
-   },
-   {
-    "titulo": "Edith González, actriz mexicana y reina del grito, fallece a los 54 años",
-    "url": "https://enelensayomedia.com/notas/edith-gonzalez-actriz-mexicana-y-reina-del-grito-fallece-a-los-54-anos-1210.html",
-    "visitas": 3
-   }
-  ],
   "música": [
    {
     "titulo": "Iván Villazón lanza 'Por ti', primer sencillo de 'Una huella más'",
@@ -186,14 +174,14 @@
     "visitas": 5
    },
    {
-    "titulo": "Natanael Cano aparece por sorpresa y canta con Joel Elizalde en Hermosillo",
-    "url": "https://enelensayomedia.com/notas/natanael-cano-aparece-por-sorpresa-y-canta-con-joel-elizalde-en-hermos-1208.html",
-    "visitas": 5
-   },
-   {
     "titulo": "TABULA RASA: de la tragedia a la esperanza en su rock alternativo",
     "url": "https://enelensayomedia.com/notas/tabula-rasa-de-la-tragedia-a-la-esperanza-en-su-rock-alternativo-1208.html",
     "visitas": 5
+   },
+   {
+    "titulo": "Cartel del Ozzfest 2027: edad media, países y quiénes están en el top 100",
+    "url": "https://enelensayomedia.com/notas/cartel-del-ozzfest-2027-edad-media-paises-y-quienes-estan-en-el-top-10-1211.html",
+    "visitas": 4
    }
   ],
   "luchas": [
@@ -206,23 +194,6 @@
     "titulo": "MJF: 'Nunca habrá colaboración entre WWE y AEW, y es culpa de ellos'",
     "url": "https://enelensayomedia.com/notas/mjf-nunca-habra-colaboracion-entre-wwe-y-aew-y-es-culpa-de-ellos-1209.html",
     "visitas": 4
-   }
-  ],
-  "doblaje": [
-   {
-    "titulo": "Lucía Suárez y Jessica Ángeles alertan sobre IA en el doblaje de Avatar",
-    "url": "https://enelensayomedia.com/notas/lucia-suarez-y-jessica-angeles-alertan-sobre-ia-en-el-doblaje-de-avata-1205.html",
-    "visitas": 5
-   },
-   {
-    "titulo": "James Monroe Iglehart compite contra sí mismo en los Emmy",
-    "url": "https://enelensayomedia.com/notas/james-monroe-iglehart-compite-contra-si-mismo-en-los-emmy-1209.html",
-    "visitas": 4
-   },
-   {
-    "titulo": "Crunchyroll confirma redoblaje en el episodio 5 de 'Dragon Ball Super: Beerus'",
-    "url": "https://enelensayomedia.com/notas/crunchyroll-confirma-redoblaje-en-el-episodio-5-de-dragon-ball-super-b-1212.html",
-    "visitas": 3
    }
   ],
   "cultura": [
@@ -242,6 +213,23 @@
     "titulo": "Only Murders in the Building estrena su sexta temporada",
     "url": "https://enelensayomedia.com/notas/only-murders-in-the-building-estrena-su-sexta-temporada-1208.html",
     "visitas": 4
+   }
+  ],
+  "doblaje": [
+   {
+    "titulo": "James Monroe Iglehart compite contra sí mismo en los Emmy",
+    "url": "https://enelensayomedia.com/notas/james-monroe-iglehart-compite-contra-si-mismo-en-los-emmy-1209.html",
+    "visitas": 4
+   },
+   {
+    "titulo": "Crunchyroll confirma redoblaje en el episodio 5 de 'Dragon Ball Super: Beerus'",
+    "url": "https://enelensayomedia.com/notas/crunchyroll-confirma-redoblaje-en-el-episodio-5-de-dragon-ball-super-b-1212.html",
+    "visitas": 3
+   },
+   {
+    "titulo": "Prime Video estrena doblaje de 'Los Anillos de Poder' al cherokee",
+    "url": "https://enelensayomedia.com/notas/prime-video-estrena-doblaje-de-los-anillos-de-poder-al-cherokee-1209.html",
+    "visitas": 3
    }
   ],
   "escena local": [
@@ -277,6 +265,13 @@
    {
     "titulo": "The Game Awards 2026: Todos los ganadores y anuncios",
     "url": "https://enelensayomedia.com/notas/the-game-awards-2026-todos-los-ganadores-y-anuncios-1210.html",
+    "visitas": 3
+   }
+  ],
+  "in memoriam": [
+   {
+    "titulo": "Edith González, actriz mexicana y reina del grito, fallece a los 54 años",
+    "url": "https://enelensayomedia.com/notas/edith-gonzalez-actriz-mexicana-y-reina-del-grito-fallece-a-los-54-anos-1210.html",
     "visitas": 3
    }
   ]
