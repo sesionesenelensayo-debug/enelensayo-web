@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-12 14:37",
+ "actualizado": "2026-12-12 20:43",
  "campeones": {
   "WWE": [
    {
@@ -98,7 +98,7 @@
    },
    {
     "titulo": "NXT Tag Team Championship",
-    "campeon": "The Vanity Project ( Brad Baylor and Ricky Smokes )"
+    "campeon": "Ultranueva ( Noam Dar and Romeo Moreno )"
    },
    {
     "titulo": "WWE Evolve Men's Championship",
@@ -372,67 +372,71 @@
  },
  "eventos": [
   {
-   "nombre": "Sábado",
+   "nombre": "Cartelera",
    "promocion": "CMLL",
    "fecha": "2026-12-12",
    "lugar": "ARENA COLISEO",
-   "ciudad": "",
-   "precio": "",
+   "ciudad": "Ciudad de México",
+   "precio": "desde $500",
    "campeonatos": [],
    "fuente": "https://cmll.com/cartelera/",
-   "img": "img/luchas/o-cmll-sabado.jpg",
+   "precio_fuente": "https://ctxplorer.com/blog/conciertos-en-cdmx-2026-cartelera-recintos",
+   "img": "img/luchas/o-cmll-cartelera.jpg",
    "credito": "Imagen: CMLL · cmll.com (sitio oficial)",
    "credito_url": "https://cmll.com/cartelera/"
   },
   {
-   "nombre": "Wrestlepalooza: Perth",
+   "nombre": "Wrestlepalooza",
    "promocion": "WWE",
    "fecha": "2026-12-12",
    "lugar": "RAC Arena",
-   "ciudad": "Perth Western Australia",
+   "ciudad": "Perth, Australia",
    "precio": "",
    "campeonatos": [],
-   "fuente": "https://wrestlebig.com/wwe-live-events-schedule-2026/"
+   "fuente": "https://khelnow.com/wwe/all-wwe-ples-date-venue-202601",
+   "img": "img/luchas/w-wrestlepalooza.jpg",
+   "credito": "Foto: Johnmaxmena2 · CC BY-SA 3.0 · Wikimedia Commons",
+   "credito_url": "https://commons.wikimedia.org/wiki/File:Familyarenastcharlesmo.jpg"
   },
   {
-   "nombre": "Alejandra Guzman",
-   "promocion": "Otras",
+   "nombre": "NXT TLC",
+   "promocion": "WWE",
    "fecha": "2026-12-12",
-   "lugar": "Arena Monterrey",
-   "ciudad": "Monterrey",
-   "precio": "desde $810",
+   "lugar": "WWE Performance Center",
+   "ciudad": "Orlando, Florida",
+   "precio": "",
    "campeonatos": [],
-   "fuente": "https://conciertosenmonterrey.com/cartelera/aew-dynamite-collision-arena-monterrey-2026",
-   "precio_fuente": "https://conciertosenmonterrey.com/cartelera/concierto-alejandra-guzman-arena-monterrey-2026",
-   "img": "img/luchas/o-otras-alejandra-guzman.jpg",
-   "credito": "Imagen: Otras · conciertosenmonterrey.com (sitio oficial)",
-   "credito_url": "https://conciertosenmonterrey.com/cartelera/aew-dynamite-collision-arena-monterrey-2026"
+   "fuente": "https://khelnow.com/wwe/all-wwe-ples-date-venue-202601",
+   "img": "img/luchas/o-wwe-nxt-tlc.jpg",
+   "credito": "Imagen: WWE · khelnow.com (sitio oficial)",
+   "credito_url": "https://khelnow.com/wwe/all-wwe-ples-date-venue-202601"
   },
   {
-   "nombre": "Domingo Familiar",
+   "nombre": "Cartelera",
    "promocion": "CMLL",
    "fecha": "2026-12-13",
    "lugar": "ARENA MÉXICO",
-   "ciudad": "",
-   "precio": "",
+   "ciudad": "Ciudad de México",
+   "precio": "desde $500",
    "campeonatos": [],
    "fuente": "https://cmll.com/cartelera/",
-   "img": "img/luchas/o-cmll-domingo-familiar.jpg",
+   "precio_fuente": "https://ctxplorer.com/blog/conciertos-en-cdmx-2026-cartelera-recintos",
+   "img": "img/luchas/o-cmll-cartelera.jpg",
    "credito": "Imagen: CMLL · cmll.com (sitio oficial)",
    "credito_url": "https://cmll.com/cartelera/"
   },
   {
-   "nombre": "Concierto gratuito de Majo Aguilar",
-   "promocion": "AAA",
+   "nombre": "ROH HonorClub Taping",
+   "promocion": "ROH",
    "fecha": "2026-12-13",
-   "lugar": "Zócalo capitalino",
-   "ciudad": "Ciudad de México",
+   "lugar": "WJCT Studios",
+   "ciudad": "Jacksonville, FL",
    "precio": "",
    "campeonatos": [],
-   "fuente": "https://www.infobae.com/mexico/deportes/2026/06/02/triplemania-34-estos-son-los-precios-de-los-boletos-para-ver-el-evento-mas-importante-de-aaa-en-la-arena-cdmx/",
-   "img": "img/luchas/o-aaa-concierto-gratuito-de-majo-aguilar.jpg",
-   "credito": "Imagen: AAA · infobae.com (sitio oficial)",
-   "credito_url": "https://www.infobae.com/mexico/deportes/2026/06/02/triplemania-34-estos-son-los-precios-de-los-boletos-para-ver-el-evento-mas-importante-de-aaa-en-la-arena-cdmx/"
+   "fuente": "https://www.allelitewrestling.com/aew-events",
+   "img": "img/luchas/o-roh-roh-honorclub-taping.jpg",
+   "credito": "Imagen: ROH · allelitewrestling.com (sitio oficial)",
+   "credito_url": "https://www.allelitewrestling.com/events"
   },
   {
    "nombre": "ROH HonorClub Taping",
@@ -442,79 +446,38 @@
    "ciudad": "Jacksonville, FL",
    "precio": "",
    "campeonatos": [],
-   "fuente": "https://www.allelitewrestling.com/aew-events",
+   "fuente": "https://www.allelitewrestling.com/events",
    "img": "img/luchas/o-ring-of-honor-roh-honorclub-taping.jpg",
    "credito": "Imagen: Ring of Honor · allelitewrestling.com (sitio oficial)",
    "credito_url": "https://www.allelitewrestling.com/events"
   },
   {
-   "nombre": "Lunes Clásico",
+   "nombre": "Cartelera",
    "promocion": "CMLL",
    "fecha": "2026-12-14",
    "lugar": "ARENA PUEBLA",
-   "ciudad": "",
-   "precio": "",
+   "ciudad": "Puebla",
+   "precio": "desde $690",
    "campeonatos": [],
    "fuente": "https://cmll.com/cartelera/",
-   "img": "img/luchas/o-cmll-lunes-clasico.jpg",
+   "precio_fuente": "https://poblanos.tv/2026/03/18/guia-de-la-feria-de-puebla-2026-artistas-boletos-y-todo-lo-que-debes-saber/",
+   "img": "img/luchas/o-cmll-cartelera.jpg",
    "credito": "Imagen: CMLL · cmll.com (sitio oficial)",
    "credito_url": "https://cmll.com/cartelera/"
   },
   {
-   "nombre": "John Cena Classic",
-   "promocion": "WWE",
-   "fecha": "2026-12-14",
-   "lugar": "ESPN Wide World of Sports",
-   "ciudad": "Orlando Florida, USA",
-   "precio": "desde $94",
-   "campeonatos": [],
-   "fuente": "https://wrestlebig.com/wwe-live-events-schedule-2026/",
-   "precio_fuente": "https://www.ticketdata.com/events/216632271"
-  },
-  {
-   "nombre": "Monday Night RAW",
-   "promocion": "WWE",
-   "fecha": "2026-12-14",
-   "lugar": "RAC Arena",
-   "ciudad": "Perth Western Australia",
-   "precio": "",
-   "campeonatos": [],
-   "fuente": "https://wrestlebig.com/wwe-live-events-schedule-2026/"
-  },
-  {
-   "nombre": "Martes",
+   "nombre": "Cartelera",
    "promocion": "CMLL",
    "fecha": "2026-12-15",
    "lugar": "ARENA COLISEO DE OCCIDENTE",
-   "ciudad": "",
-   "precio": "",
+   "ciudad": "Ciudad de México",
+   "precio": "desde $500",
    "campeonatos": [],
    "fuente": "https://cmll.com/cartelera/",
-   "img": "img/luchas/o-cmll-martes.jpg",
+   "precio_fuente": "https://ctxplorer.com/blog/conciertos-en-cdmx-2026-cartelera-recintos",
+   "img": "img/luchas/o-cmll-cartelera.jpg",
    "credito": "Imagen: CMLL · cmll.com (sitio oficial)",
    "credito_url": "https://cmll.com/cartelera/"
-  },
-  {
-   "nombre": "Australia Live Tour",
-   "promocion": "WWE",
-   "fecha": "2026-12-15",
-   "lugar": "Brisbane Entertainment Centre",
-   "ciudad": "Brisbane Queensland, Australia",
-   "precio": "desde $811",
-   "campeonatos": [],
-   "fuente": "https://wrestlebig.com/wwe-live-events-schedule-2026/",
-   "precio_fuente": "https://www.koobit.com/australia-live-tour-brisbane-e251519"
-  },
-  {
-   "nombre": "Worlds Collide: Doomsday",
-   "promocion": "WWE",
-   "fecha": "2026-12-15",
-   "lugar": "ESPN Wide World of Sports",
-   "ciudad": "Orlando Florida, USA",
-   "precio": "desde $80",
-   "campeonatos": [],
-   "fuente": "https://wrestlebig.com/wwe-live-events-schedule-2026/",
-   "precio_fuente": "https://www.rateyourseats.com/tickets/events/wwe-worlds-collide-doomsday-tickets-espn-wide-world-of-sports-complex-december-15-2026-7861871"
   },
   {
    "nombre": "AEW Dynamite/Collision: Oklahoma City",
@@ -528,52 +491,6 @@
    "img": "img/luchas/o-aew-aew-dynamite-collision-oklahoma-city.jpg",
    "credito": "Imagen: AEW · allelitewrestling.com (sitio oficial)",
    "credito_url": "https://www.allelitewrestling.com/aew-events?lang=es"
-  },
-  {
-   "nombre": "New Zealand Live Tour",
-   "promocion": "WWE",
-   "fecha": "2026-12-17",
-   "lugar": "Spark Arena",
-   "ciudad": "Auckland New Zealand",
-   "precio": "",
-   "campeonatos": [],
-   "fuente": "https://wrestlebig.com/wwe-live-events-schedule-2026/"
-  },
-  {
-   "nombre": "Holiday Live Tour",
-   "promocion": "WWE",
-   "fecha": "2026-12-17",
-   "lugar": "CURE Insurance Arena",
-   "ciudad": "Trenton New Jersey, USA",
-   "precio": "",
-   "campeonatos": [],
-   "fuente": "https://wrestlebig.com/wwe-live-events-schedule-2026/"
-  },
-  {
-   "nombre": "Grupo Frontera",
-   "promocion": "Otras",
-   "fecha": "2026-12-17",
-   "lugar": "Arena Monterrey",
-   "ciudad": "Monterrey",
-   "precio": "",
-   "campeonatos": [],
-   "fuente": "https://conciertosenmonterrey.com/cartelera/aew-dynamite-collision-arena-monterrey-2026",
-   "img": "img/luchas/o-otras-grupo-frontera.jpg",
-   "credito": "Imagen: Otras · conciertosenmonterrey.com (sitio oficial)",
-   "credito_url": "https://conciertosenmonterrey.com/cartelera/aew-dynamite-collision-arena-monterrey-2026"
-  },
-  {
-   "nombre": "La Firma",
-   "promocion": "Otras",
-   "fecha": "2026-12-19",
-   "lugar": "Arena Monterrey",
-   "ciudad": "Monterrey",
-   "precio": "",
-   "campeonatos": [],
-   "fuente": "https://conciertosenmonterrey.com/cartelera/aew-dynamite-collision-arena-monterrey-2026",
-   "img": "img/luchas/o-otras-la-firma.jpg",
-   "credito": "Imagen: Otras · conciertosenmonterrey.com (sitio oficial)",
-   "credito_url": "https://conciertosenmonterrey.com/cartelera/aew-dynamite-collision-arena-monterrey-2026"
   },
   {
    "nombre": "AEW: Worlds End",
@@ -602,11 +519,63 @@
    "credito_url": "https://www.allelitewrestling.com/aew-events?lang=es"
   },
   {
+   "nombre": "AEW Dynamite: New Year's Smash",
+   "promocion": "AEW",
+   "fecha": "2027-01-01",
+   "lugar": "Gateway Arena",
+   "ciudad": "Atlanta, GA",
+   "precio": "",
+   "campeonatos": [],
+   "fuente": "https://www.allelitewrestling.com/events",
+   "img": "img/luchas/o-aew-aew-dynamite-new-year-s-smash.jpg",
+   "credito": "Imagen: AEW · allelitewrestling.com (sitio oficial)",
+   "credito_url": "https://www.allelitewrestling.com/aew-events?lang=es"
+  },
+  {
+   "nombre": "New Year Party!",
+   "promocion": "NJPW",
+   "fecha": "2027-01-02",
+   "lugar": "",
+   "ciudad": "",
+   "precio": "",
+   "campeonatos": [],
+   "fuente": "https://wrestlekingdom.njpw.co.jp/en/",
+   "img": "img/luchas/o-njpw-new-year-party.jpg",
+   "credito": "Imagen: NJPW · wrestlekingdom.njpw.co.jp (sitio oficial)",
+   "credito_url": "https://wrestlekingdom.njpw.co.jp/en/"
+  },
+  {
+   "nombre": "New Year Party!",
+   "promocion": "NJPW",
+   "fecha": "2027-01-02",
+   "lugar": "TOKYO DOME",
+   "ciudad": "TOKYO",
+   "precio": "",
+   "campeonatos": [],
+   "fuente": "https://wrestlekingdom.njpw.co.jp/en/",
+   "img": "img/luchas/o-njpw-new-year-party.jpg",
+   "credito": "Imagen: NJPW · wrestlekingdom.njpw.co.jp (sitio oficial)",
+   "credito_url": "https://wrestlekingdom.njpw.co.jp/en/"
+  },
+  {
+   "nombre": "AEW Collision: New Year's Smash",
+   "promocion": "AEW",
+   "fecha": "2027-01-02",
+   "lugar": "Gateway Arena",
+   "ciudad": "Atlanta, GA",
+   "precio": "",
+   "campeonatos": [],
+   "fuente": "https://www.allelitewrestling.com/events",
+   "img": "img/luchas/o-aew-aew-collision-new-year-s-smash.jpg",
+   "credito": "Imagen: AEW · allelitewrestling.com (sitio oficial)",
+   "credito_url": "https://www.allelitewrestling.com/aew-events?lang=es"
+  },
+  {
    "nombre": "WRESTLE KINGDOM 21 in TOKYO DOME",
    "promocion": "NJPW",
    "fecha": "2027-01-04",
    "lugar": "TOKYO DOME",
-   "ciudad": "Tokyo",
+   "ciudad": "TOKYO",
    "precio": "",
    "campeonatos": [
     "IWGP Heavyweight Championship",
@@ -709,19 +678,6 @@
    "img": "img/luchas/o-aew-aew-revolution.jpg",
    "credito": "Imagen: AEW · allelitewrestling.com (sitio oficial)",
    "credito_url": "https://www.allelitewrestling.com/events"
-  },
-  {
-   "nombre": "Hot Wheels Monster Trucks Live",
-   "promocion": "Otras",
-   "fecha": "2027-07-03",
-   "lugar": "Arena Monterrey",
-   "ciudad": "Monterrey",
-   "precio": "",
-   "campeonatos": [],
-   "fuente": "https://conciertosenmonterrey.com/cartelera/aew-dynamite-collision-arena-monterrey-2026",
-   "img": "img/luchas/o-otras-hot-wheels-monster-trucks-live.jpg",
-   "credito": "Imagen: Otras · conciertosenmonterrey.com (sitio oficial)",
-   "credito_url": "https://conciertosenmonterrey.com/cartelera/aew-dynamite-collision-arena-monterrey-2026"
   }
  ],
  "fuentes": "Campeones: Wikipedia. Funciones: páginas oficiales y de boletos citadas en cada tarjeta. Fotos: Wikimedia Commons (licencias libres) y sitios oficiales, con crédito en cada imagen."
