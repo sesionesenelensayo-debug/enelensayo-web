@@ -1,10 +1,15 @@
 {
- "actualizado": "2026-12-13 09:21",
+ "actualizado": "2026-12-13 12:39",
  "general": [
   {
    "titulo": "MITO vs REALIDAD: ¿La Llorona existe?",
    "url": "https://enelensayomedia.com/notas/mito-vs-realidad-la-llorona-existe-1207.html",
    "visitas": 11
+  },
+  {
+   "titulo": "Joy Huerta se presenta como solista en el Auditorio Nacional de México",
+   "url": "https://enelensayomedia.com/notas/joy-huerta-se-presenta-como-solista-en-el-auditorio-nacional-de-mexico-1208.html",
+   "visitas": 10
   },
   {
    "titulo": "Avengers: Secret Wars comienza su rodaje y mantiene fecha de estreno 17/12/2027",
@@ -22,13 +27,8 @@
    "visitas": 7
   },
   {
-   "titulo": "La muerte de Roy Orbison: un corazón roto y un legado inmortal",
-   "url": "https://enelensayomedia.com/notas/la-muerte-de-roy-orbison-un-corazon-roto-y-un-legado-inmortal-1206.html",
-   "visitas": 7
-  },
-  {
-   "titulo": "Paola Suárez agrede a Aldo Arturo en el jacuzzi de La Mansión VIP 2",
-   "url": "https://enelensayomedia.com/notas/paola-suarez-agrede-a-aldo-arturo-en-el-jacuzzi-de-la-mansion-vip-2-1209.html",
+   "titulo": "Estrenan en streaming 'Harry Potter' y otras series en diciembre 2026",
+   "url": "https://enelensayomedia.com/notas/estrenan-en-streaming-harry-potter-y-otras-series-en-diciembre-2026-1210.html",
    "visitas": 6
   }
  ],
@@ -40,6 +40,28 @@
     "visitas": 11
    }
   ],
+  "conciertos": [
+   {
+    "titulo": "Joy Huerta se presenta como solista en el Auditorio Nacional de México",
+    "url": "https://enelensayomedia.com/notas/joy-huerta-se-presenta-como-solista-en-el-auditorio-nacional-de-mexico-1208.html",
+    "visitas": 10
+   },
+   {
+    "titulo": "María José celebra su concierto número 30 en el Auditorio Nacional",
+    "url": "https://enelensayomedia.com/notas/maria-jose-celebra-su-concierto-numero-30-en-el-auditorio-nacional-1210.html",
+    "visitas": 4
+   },
+   {
+    "titulo": "Indie Rocks! en la Ciudad de México: cartelera y su historia",
+    "url": "https://enelensayomedia.com/notas/indie-rocks-en-la-ciudad-de-mexico-cartelera-y-su-historia-1209.html",
+    "visitas": 4
+   },
+   {
+    "titulo": "Multiforo Cultural Alicia presenta conciertos de fin de año en CDMX",
+    "url": "https://enelensayomedia.com/notas/multiforo-cultural-alicia-presenta-conciertos-de-fin-de-ano-en-cdmx-1212.html",
+    "visitas": 3
+   }
+  ],
   "marvel y dcu": [
    {
     "titulo": "Avengers: Secret Wars comienza su rodaje y mantiene fecha de estreno 17/12/2027",
@@ -47,19 +69,19 @@
     "visitas": 8
    },
    {
-    "titulo": "Stan: 'The Batman 2' es mi trabajo más difícil, pero el DCU sigue en el fracaso",
-    "url": "https://enelensayomedia.com/notas/stan-the-batman-2-es-mi-trabajo-mas-dificil-pero-el-dcu-sigue-en-el-fr-1207.html",
-    "visitas": 6
-   },
-   {
     "titulo": "Robert Pattinson y el colapso creativo de Hollywood",
     "url": "https://enelensayomedia.com/notas/robert-pattinson-y-el-colapso-creativo-de-hollywood-1210.html",
-    "visitas": 4
+    "visitas": 5
    },
    {
     "titulo": "El estéril y sobrevalorado universo de Matt Reeves en DC",
     "url": "https://enelensayomedia.com/notas/el-esteril-y-sobrevalorado-universo-de-matt-reeves-en-dc-1209.html",
     "visitas": 4
+   },
+   {
+    "titulo": "Rumor: Denis Villeneuve quería posponer Dune 3 para evitar choque con Avengers: Doomsday",
+    "url": "https://enelensayomedia.com/notas/rumor-denis-villeneuve-queria-posponer-dune-3-para-evitar-choque-con-a-1210.html",
+    "visitas": 3
    }
   ],
   "reportaje": [
@@ -72,11 +94,45 @@
     "titulo": "David Bowie: los primeros años y su ascenso musical",
     "url": "https://enelensayomedia.com/notas/david-bowie-los-primeros-anos-y-su-ascenso-musical-1209.html",
     "visitas": 7
+   }
+  ],
+  "televisión": [
+   {
+    "titulo": "Estrenan en streaming 'Harry Potter' y otras series en diciembre 2026",
+    "url": "https://enelensayomedia.com/notas/estrenan-en-streaming-harry-potter-y-otras-series-en-diciembre-2026-1210.html",
+    "visitas": 6
    },
    {
-    "titulo": "La muerte de Roy Orbison: un corazón roto y un legado inmortal",
-    "url": "https://enelensayomedia.com/notas/la-muerte-de-roy-orbison-un-corazon-roto-y-un-legado-inmortal-1206.html",
-    "visitas": 7
+    "titulo": "Dragon Ball Super: Beerus lidera streaming en México y 12 países",
+    "url": "https://enelensayomedia.com/notas/dragon-ball-super-beerus-lidera-streaming-en-mexico-y-12-paises-1209.html",
+    "visitas": 4
+   },
+   {
+    "titulo": "Only Murders in the Building estrena su sexta temporada",
+    "url": "https://enelensayomedia.com/notas/only-murders-in-the-building-estrena-su-sexta-temporada-1208.html",
+    "visitas": 4
+   }
+  ],
+  "música": [
+   {
+    "titulo": "Iván Villazón lanza 'Por ti', primer sencillo de 'Una huella más'",
+    "url": "https://enelensayomedia.com/notas/ivan-villazon-lanza-por-ti-primer-sencillo-de-una-huella-mas-1210.html",
+    "visitas": 6
+   },
+   {
+    "titulo": "Regional mexicano domina el top 7 de YouTube 2026 según reportes",
+    "url": "https://enelensayomedia.com/notas/regional-mexicano-domina-el-top-7-de-youtube-2026-segun-reportes-1210.html",
+    "visitas": 6
+   },
+   {
+    "titulo": "Natanael Cano aparece por sorpresa y canta con Joel Elizalde en Hermosillo",
+    "url": "https://enelensayomedia.com/notas/natanael-cano-aparece-por-sorpresa-y-canta-con-joel-elizalde-en-hermos-1208.html",
+    "visitas": 5
+   },
+   {
+    "titulo": "TABULA RASA: de la tragedia a la esperanza en su rock alternativo",
+    "url": "https://enelensayomedia.com/notas/tabula-rasa-de-la-tragedia-a-la-esperanza-en-su-rock-alternativo-1208.html",
+    "visitas": 5
    }
   ],
   "reality": [
@@ -138,52 +194,11 @@
     "titulo": "Abby acusa a Zeling de ser marioneta de Xokas en directo",
     "url": "https://enelensayomedia.com/notas/abby-acusa-a-zeling-de-ser-marioneta-de-xokas-en-directo-1209.html",
     "visitas": 4
-   }
-  ],
-  "in memoriam": [
-   {
-    "titulo": "Jaime Fernández, actor mexicano, fallece a los 78 años",
-    "url": "https://enelensayomedia.com/notas/jaime-fernandez-actor-mexicano-fallece-a-los-78-anos-1206.html",
-    "visitas": 6
    },
    {
-    "titulo": "Edith González, actriz mexicana y reina del grito, fallece a los 54 años",
-    "url": "https://enelensayomedia.com/notas/edith-gonzalez-actriz-mexicana-y-reina-del-grito-fallece-a-los-54-anos-1210.html",
+    "titulo": "Luisito Comunica lidera la lista de los 9 streamers mexicanos más ricos, según Debate",
+    "url": "https://enelensayomedia.com/notas/luisito-comunica-lidera-la-lista-de-los-9-streamers-mexicanos-mas-rico-1212.html",
     "visitas": 3
-   }
-  ],
-  "música": [
-   {
-    "titulo": "Iván Villazón lanza 'Por ti', primer sencillo de 'Una huella más'",
-    "url": "https://enelensayomedia.com/notas/ivan-villazon-lanza-por-ti-primer-sencillo-de-una-huella-mas-1210.html",
-    "visitas": 5
-   },
-   {
-    "titulo": "Natanael Cano aparece por sorpresa y canta con Joel Elizalde en Hermosillo",
-    "url": "https://enelensayomedia.com/notas/natanael-cano-aparece-por-sorpresa-y-canta-con-joel-elizalde-en-hermos-1208.html",
-    "visitas": 5
-   },
-   {
-    "titulo": "TABULA RASA: de la tragedia a la esperanza en su rock alternativo",
-    "url": "https://enelensayomedia.com/notas/tabula-rasa-de-la-tragedia-a-la-esperanza-en-su-rock-alternativo-1208.html",
-    "visitas": 5
-   },
-   {
-    "titulo": "Cartel del Ozzfest 2027: edad media, países y quiénes están en el top 100",
-    "url": "https://enelensayomedia.com/notas/cartel-del-ozzfest-2027-edad-media-paises-y-quienes-estan-en-el-top-10-1211.html",
-    "visitas": 4
-   }
-  ],
-  "luchas": [
-   {
-    "titulo": "Cody Rhodes regresa",
-    "url": "https://enelensayomedia.com/notas/cody-rhodes-regresa-1206.html",
-    "visitas": 5
-   },
-   {
-    "titulo": "MJF: 'Nunca habrá colaboración entre WWE y AEW, y es culpa de ellos'",
-    "url": "https://enelensayomedia.com/notas/mjf-nunca-habra-colaboracion-entre-wwe-y-aew-y-es-culpa-de-ellos-1209.html",
-    "visitas": 4
    }
   ],
   "cultura": [
@@ -193,37 +208,10 @@
     "visitas": 4
    }
   ],
-  "conciertos": [
+  "luchas": [
    {
-    "titulo": "María José celebra su concierto número 30 en el Auditorio Nacional",
-    "url": "https://enelensayomedia.com/notas/maria-jose-celebra-su-concierto-numero-30-en-el-auditorio-nacional-1210.html",
-    "visitas": 4
-   },
-   {
-    "titulo": "Indie Rocks! en la Ciudad de México: cartelera y su historia",
-    "url": "https://enelensayomedia.com/notas/indie-rocks-en-la-ciudad-de-mexico-cartelera-y-su-historia-1209.html",
-    "visitas": 4
-   },
-   {
-    "titulo": "Multiforo Cultural Alicia presenta conciertos de fin de año en CDMX",
-    "url": "https://enelensayomedia.com/notas/multiforo-cultural-alicia-presenta-conciertos-de-fin-de-ano-en-cdmx-1212.html",
-    "visitas": 3
-   },
-   {
-    "titulo": "San Venus alista el show más grande de su carrera en el Lunario",
-    "url": "https://enelensayomedia.com/notas/san-venus-alista-el-show-mas-grande-de-su-carrera-en-el-lunario-1210.html",
-    "visitas": 3
-   }
-  ],
-  "televisión": [
-   {
-    "titulo": "Dragon Ball Super: Beerus lidera streaming en México y 12 países",
-    "url": "https://enelensayomedia.com/notas/dragon-ball-super-beerus-lidera-streaming-en-mexico-y-12-paises-1209.html",
-    "visitas": 4
-   },
-   {
-    "titulo": "Only Murders in the Building estrena su sexta temporada",
-    "url": "https://enelensayomedia.com/notas/only-murders-in-the-building-estrena-su-sexta-temporada-1208.html",
+    "titulo": "MJF: 'Nunca habrá colaboración entre WWE y AEW, y es culpa de ellos'",
+    "url": "https://enelensayomedia.com/notas/mjf-nunca-habra-colaboracion-entre-wwe-y-aew-y-es-culpa-de-ellos-1209.html",
     "visitas": 4
    }
   ],
@@ -277,6 +265,13 @@
    {
     "titulo": "The Game Awards 2026: Todos los ganadores y anuncios",
     "url": "https://enelensayomedia.com/notas/the-game-awards-2026-todos-los-ganadores-y-anuncios-1210.html",
+    "visitas": 3
+   }
+  ],
+  "in memoriam": [
+   {
+    "titulo": "Edith González, actriz mexicana y reina del grito, fallece a los 54 años",
+    "url": "https://enelensayomedia.com/notas/edith-gonzalez-actriz-mexicana-y-reina-del-grito-fallece-a-los-54-anos-1210.html",
     "visitas": 3
    }
   ]
