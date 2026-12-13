@@ -7,6 +7,7 @@
 <url><loc>https://enelensayomedia.com/como-trabajamos.html</loc><changefreq>monthly</changefreq><priority>0.4</priority></url>
 <url><loc>https://enelensayomedia.com/correcciones.html</loc><changefreq>weekly</changefreq><priority>0.3</priority></url>
 <url><loc>https://enelensayomedia.com/privacy.html</loc><changefreq>yearly</changefreq><priority>0.2</priority></url>
+<url><loc>https://enelensayomedia.com/notas/aterciopelados-toca-esta-noche-en-el-teatro-metropolitan-1213.html</loc><lastmod>2026-12-13</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
 <url><loc>https://enelensayomedia.com/notas/top-gun-maverick-elimina-banderas-de-japon-y-taiwan-de-chaqueta-tras-c-1213.html</loc><lastmod>2026-12-13</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
 <url><loc>https://enelensayomedia.com/notas/man-of-tomorrow-el-rumor-que-no-crece-en-un-universo-que-ya-no-sirve-1212.html</loc><lastmod>2026-12-13</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
 <url><loc>https://enelensayomedia.com/notas/nicky-hilton-se-disculpa-por-comentarios-insensibles-sobre-su-exninera-1213.html</loc><lastmod>2026-12-13</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
@@ -406,7 +407,6 @@
 <url><loc>https://enelensayomedia.com/notas/emilio-trevino-defiende-el-doblaje-humano-ante-la-inteligencia-artific-1129.html</loc><lastmod>2026-11-29</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
 <url><loc>https://enelensayomedia.com/notas/thriller-de-michael-jackson-cumpliria-44-anos-con-su-legado-de-30-mill-1129.html</loc><lastmod>2026-11-29</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
 <url><loc>https://enelensayomedia.com/notas/penta-salva-a-mexico-en-survivor-series-con-victoria-epica-en-wargames-1129.html</loc><lastmod>2026-11-29</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-<url><loc>https://enelensayomedia.com/notas/peacock-transmitira-las-5-peliculas-de-james-bond-con-daniel-craig-a-p-1129.html</loc><lastmod>2026-11-29</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
 <url><loc>https://enelensayomedia.com/notas/18-000-fanaticos-asisten-a-final-slam-en-paris-1116.html</loc><lastmod>2026-11-16</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
 <url><loc>https://enelensayomedia.com/notas/2pac-shakur-se-pensaba-accidente-era-asesinato-1031.html</loc><lastmod>2026-10-31</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
 <url><loc>https://enelensayomedia.com/notas/4-de-octubre-de-2009-5-15-am-se-apago-la-negra-1029.html</loc><lastmod>2026-10-29</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
@@ -536,7 +536,6 @@
 <url><loc>https://enelensayomedia.com/notas/asesinan-al-director-de-policia-de-pueblo-nuevo-en-emboscada-1120.html</loc><lastmod>2026-11-20</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
 <url><loc>https://enelensayomedia.com/notas/astrid-hadad-brilla-en-el-festival-de-dia-de-muertos-de-zacatecas-2026-1101.html</loc><lastmod>2026-11-01</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
 <url><loc>https://enelensayomedia.com/notas/atacan-en-plena-presentacion-a-cantante-de-doble-blindaje-recibe-7-dis-1126.html</loc><lastmod>2026-11-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-<url><loc>https://enelensayomedia.com/notas/aterciopelados-toca-esta-noche-en-el-teatro-metropolitan-1213.html</loc><lastmod>2026-12-13</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
 <url><loc>https://enelensayomedia.com/notas/atresplayer-anuncia-septima-temporada-de-drag-race-espana-1123.html</loc><lastmod>2026-11-23</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
 <url><loc>https://enelensayomedia.com/notas/attack-on-titan-3-abre-preventa-en-nintendo-switch-2-y-revela-nuevo-tr-1031.html</loc><lastmod>2026-10-31</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
 <url><loc>https://enelensayomedia.com/notas/avengers-doomsday-revela-elenco-de-doblaje-latino-con-voces-veteranas-1126.html</loc><lastmod>2026-11-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
@@ -1562,6 +1561,7 @@
 <url><loc>https://enelensayomedia.com/notas/patrick-swayze-habria-cumplido-17-1030.html</loc><lastmod>2026-10-30</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
 <url><loc>https://enelensayomedia.com/notas/patrick-swayze-la-historia-completa-1030.html</loc><lastmod>2026-10-30</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
 <url><loc>https://enelensayomedia.com/notas/pattinson-habria-escapado-de-la-trilogia-de-reeves-pesima-senal-1124.html</loc><lastmod>2026-11-24</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+<url><loc>https://enelensayomedia.com/notas/peacock-transmitira-las-5-peliculas-de-james-bond-con-daniel-craig-a-p-1129.html</loc><lastmod>2026-11-29</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
 <url><loc>https://enelensayomedia.com/notas/pearl-jam-el-caso-de-manuel-blanco-romasanta-el-primer-asesino-serial-1120.html</loc><lastmod>2026-11-20</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
 <url><loc>https://enelensayomedia.com/notas/pearl-jam-la-gira-que-salvo-al-grupo-del-colapso-en-1994-1120.html</loc><lastmod>2026-11-20</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
 <url><loc>https://enelensayomedia.com/notas/pearl-jam-sin-baterista-permanente-tras-salida-de-matt-cameron-1115.html</loc><lastmod>2026-11-15</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>

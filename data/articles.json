@@ -1,5 +1,19 @@
 [
   {
+    "opinion": false,
+    "tipo": "reportaje",
+    "titulo": "Aterciopelados toca esta noche en el Teatro Metropólitan",
+    "artista": "Aterciopelados",
+    "intro": "Aterciopelados ofrecerá esta noche (13 de diciembre) un concierto en el Teatro Metropolitano de la Ciudad de México.",
+    "telegraph_url": "https://telegra.ph/Aterciopelados-toca-esta-noche-en-el-Teatro-Metropólitan-12-13",
+    "url": "https://enelensayomedia.com/notas/aterciopelados-toca-esta-noche-en-el-teatro-metropolitan-1213.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/aterciopelados-toca-esta-noche-en-el-teatro-metropolitan-1213.jpg",
+    "fecha": "2026-12-13T13:16:46.433478",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reportaje"
+  },
+  {
     "opinion": true,
     "tipo": "reportaje",
     "titulo": "Top Gun: Maverick elimina banderas de Japón y Taiwán de chaqueta tras censura china",
@@ -5786,19 +5800,5 @@
     "fecha_original": "2026-11-29T15:10:43.730835",
     "ultima_actualizacion": "2026-11-29T16:43:08.360401",
     "actualizada": true
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Peacock transmitirá las 5 películas de James Bond con Daniel Craig a partir del 1 de diciembre",
-    "artista": "Daniel Craig",
-    "intro": "Se confirmó que la plataforma Peacock de NBCUniversal incorporará el 1 de diciembre de 2026 las cinco películas de James Bond protagonizadas por Daniel Craig…",
-    "telegraph_url": "https://telegra.ph/Peacock-transmitirá-las-5-películas-de-James-Bond-con-Daniel-Craig-a-partir-del-1-de-diciembre-11-29",
-    "url": "https://enelensayomedia.com/notas/peacock-transmitira-las-5-peliculas-de-james-bond-con-daniel-craig-a-p-1129.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/peacock-transmitira-las-5-peliculas-de-james-bond-con-daniel-craig-a-p-1129.jpg",
-    "fecha": "2026-11-29T16:33:48.492104",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Cine"
   }
 ]
