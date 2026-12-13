@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Kenny Avilés hospitalizada de emergencia por apendicitis perforada",
+    "artista": "Kenny Avilés",
+    "intro": "La cantante Kenny Avilés fue hospitalizada de emergencia el viernes 11 de diciembre de 2026 tras presentar fuertes dolores abdominales.",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/kenny-aviles-hospitalizada-de-emergencia-por-apendicitis-perforada-1212.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/kenny-aviles-hospitalizada-de-emergencia-por-apendicitis-perforada-1212.jpg",
+    "fecha": "2026-12-12T21:03:11.308743",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Chisme"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Keanu Reeves anuncia Cyberpunk: Night City Stories en The Game Awards 2026",
     "artista": "Cyberpunk 2077: Night City Stories",
     "intro": "El 10 de diciembre, durante la ceremonia de The Game Awards 2026, Keanu Reeves subió al escenario para presentar la nueva serie animada de la franquicia Cyberpunk, titulada Night City Stories.",
@@ -5781,19 +5795,5 @@
     "views": 0,
     "nota_dia": true,
     "categoria": "Internacional"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Diane Lane: De 'Rebeldes' a la saga DC, una carrera de 40 años en el cine",
-    "artista": "Diane Lane",
-    "intro": "La actriz estadounidense recuerda su debut juvenil en películas de Francis Ford Coppola y su evolución hacia papeles icónicos.",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/diane-lane-de-rebeldes-a-la-saga-dc-una-carrera-de-40-anos-en-el-cine-1129.html",
-    "imagen_url": "https://enelensayomedia.com/img/og.jpg",
-    "fecha": "2026-11-29T13:54:09.193576",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Chisme internacional"
   }
 ]
