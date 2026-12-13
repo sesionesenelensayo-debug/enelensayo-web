@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "El Palacio de Lecumberri: historia de una cárcel y sus extraños fenómenos",
+    "artista": "el Palacio de Lecumberri",
+    "intro": "Inaugurado en 1900, el edificio albergó a miles de presos y hoy es un archivo histórico con relatos de actividad paranormal.",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/el-palacio-de-lecumberri-historia-de-una-carcel-y-sus-extranos-fenomen-1213.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/el-palacio-de-lecumberri-historia-de-una-carcel-y-sus-extranos-fenomen-1213.jpg",
+    "fecha": "2026-12-13T08:09:04.236646",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Historias de terror"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Fallece Lee Majors, actor de 'El hombre nuclear', a los 87 años",
     "artista": "Lee Majors",
     "intro": "El actor Lee Majors, reconocido por su interpretación de Steve Austin en 'El hombre nuclear' y Colt Seavers en 'The Fall Guy', falleció el 12 de diciembre de 2026 a la edad de 87 años.",
@@ -5780,19 +5794,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Doblaje"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "El Castillo de Houska: historia, leyendas y el misterio de la grieta subterránea",
-    "artista": "el Castillo de Houska",
-    "intro": "Descubre la construcción medieval, su paso por la Segunda Guerra Mundial y las leyendas que lo convierten en un destino de terror.",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/el-castillo-de-houska-historia-leyendas-y-el-misterio-de-la-grieta-sub-1129.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/el-castillo-de-houska-historia-leyendas-y-el-misterio-de-la-grieta-sub-1129.jpg",
-    "fecha": "2026-11-29T14:12:51.683687",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Historias de terror"
   }
 ]
