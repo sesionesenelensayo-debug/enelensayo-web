@@ -1,5 +1,19 @@
 [
   {
+    "opinion": false,
+    "tipo": "reportaje",
+    "titulo": "Cosmopolitan: de la revista femenina al cóctel icónico y su relevancia actual",
+    "artista": "Cosmopolitan",
+    "intro": "Un recorrido por la historia de Cosmopolitan, desde su fundación en 1886 hasta su evolución como marca global y su presencia en el cine español.",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/cosmopolitan-de-la-revista-femenina-al-coctel-iconico-y-su-relevancia-1213.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/cosmopolitan-de-la-revista-femenina-al-coctel-iconico-y-su-relevancia-1213.jpg",
+    "fecha": "2026-12-13T16:20:06.654294",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Chisme internacional"
+  },
+  {
     "opinion": true,
     "tipo": "reportaje",
     "titulo": "Top Gun: Maverick elimina banderas de Japón y Taiwán de chaqueta tras censura china",
