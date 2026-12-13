@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-12 23:46",
+ "actualizado": "2026-12-13 02:58",
  "general": [
   {
    "titulo": "MITO vs REALIDAD: ¿La Llorona existe?",
@@ -10,11 +10,6 @@
    "titulo": "Joy Huerta se presenta como solista en el Auditorio Nacional de México",
    "url": "https://enelensayomedia.com/notas/joy-huerta-se-presenta-como-solista-en-el-auditorio-nacional-de-mexico-1208.html",
    "visitas": 10
-  },
-  {
-   "titulo": "Avengers: Secret Wars comienza su rodaje y mantiene fecha de estreno 17/12/2027",
-   "url": "https://enelensayomedia.com/notas/avengers-secret-wars-comienza-su-rodaje-y-mantiene-fecha-de-estreno-17-1208.html",
-   "visitas": 8
   },
   {
    "titulo": "John Lennon: la historia tras la muerte que marcó la cultura",
@@ -30,6 +25,11 @@
    "titulo": "La muerte de Roy Orbison: un corazón roto y un legado inmortal",
    "url": "https://enelensayomedia.com/notas/la-muerte-de-roy-orbison-un-corazon-roto-y-un-legado-inmortal-1206.html",
    "visitas": 7
+  },
+  {
+   "titulo": "Paola Suárez agrede a Aldo Arturo en el jacuzzi de La Mansión VIP 2",
+   "url": "https://enelensayomedia.com/notas/paola-suarez-agrede-a-aldo-arturo-en-el-jacuzzi-de-la-mansion-vip-2-1209.html",
+   "visitas": 6
   }
  ],
  "categorias": {
@@ -60,28 +60,6 @@
     "titulo": "Multiforo Cultural Alicia presenta conciertos de fin de año en CDMX",
     "url": "https://enelensayomedia.com/notas/multiforo-cultural-alicia-presenta-conciertos-de-fin-de-ano-en-cdmx-1212.html",
     "visitas": 3
-   }
-  ],
-  "marvel y dcu": [
-   {
-    "titulo": "Avengers: Secret Wars comienza su rodaje y mantiene fecha de estreno 17/12/2027",
-    "url": "https://enelensayomedia.com/notas/avengers-secret-wars-comienza-su-rodaje-y-mantiene-fecha-de-estreno-17-1208.html",
-    "visitas": 8
-   },
-   {
-    "titulo": "Stan: 'The Batman 2' es mi trabajo más difícil, pero el DCU sigue en el fracaso",
-    "url": "https://enelensayomedia.com/notas/stan-the-batman-2-es-mi-trabajo-mas-dificil-pero-el-dcu-sigue-en-el-fr-1207.html",
-    "visitas": 6
-   },
-   {
-    "titulo": "Robert Pattinson y el colapso creativo de Hollywood",
-    "url": "https://enelensayomedia.com/notas/robert-pattinson-y-el-colapso-creativo-de-hollywood-1210.html",
-    "visitas": 4
-   },
-   {
-    "titulo": "El estéril y sobrevalorado universo de Matt Reeves en DC",
-    "url": "https://enelensayomedia.com/notas/el-esteril-y-sobrevalorado-universo-de-matt-reeves-en-dc-1209.html",
-    "visitas": 4
    }
   ],
   "reportaje": [
@@ -130,11 +108,6 @@
     "visitas": 6
    },
    {
-    "titulo": "Doña Alegría abandona La Mansión VIP 2 tras visita de Poncho de Nigris",
-    "url": "https://enelensayomedia.com/notas/dona-alegria-abandona-la-mansion-vip-2-tras-visita-de-poncho-de-nigris-1209.html",
-    "visitas": 5
-   },
-   {
     "titulo": "Anahí regresa al estudio tras 10 años y sorprende con mensaje misterioso",
     "url": "https://enelensayomedia.com/notas/anahi-regresa-al-estudio-tras-10-anos-y-sorprende-con-mensaje-misterio-1209.html",
     "visitas": 5
@@ -143,6 +116,11 @@
     "titulo": "La China y Icardi en México",
     "url": "https://enelensayomedia.com/notas/la-china-y-icardi-en-mexico-1209.html",
     "visitas": 5
+   },
+   {
+    "titulo": "Coco Máxima y Wendy Guevara se enfrentarán en Ring Royale 2",
+    "url": "https://enelensayomedia.com/notas/coco-maxima-y-wendy-guevara-se-enfrentaran-en-ring-royale-2-1210.html",
+    "visitas": 4
    }
   ],
   "streaming": [
@@ -162,6 +140,40 @@
     "visitas": 4
    }
   ],
+  "marvel y dcu": [
+   {
+    "titulo": "Stan: 'The Batman 2' es mi trabajo más difícil, pero el DCU sigue en el fracaso",
+    "url": "https://enelensayomedia.com/notas/stan-the-batman-2-es-mi-trabajo-mas-dificil-pero-el-dcu-sigue-en-el-fr-1207.html",
+    "visitas": 6
+   },
+   {
+    "titulo": "Robert Pattinson y el colapso creativo de Hollywood",
+    "url": "https://enelensayomedia.com/notas/robert-pattinson-y-el-colapso-creativo-de-hollywood-1210.html",
+    "visitas": 4
+   },
+   {
+    "titulo": "El estéril y sobrevalorado universo de Matt Reeves en DC",
+    "url": "https://enelensayomedia.com/notas/el-esteril-y-sobrevalorado-universo-de-matt-reeves-en-dc-1209.html",
+    "visitas": 4
+   },
+   {
+    "titulo": "Rumor: Denis Villeneuve quería posponer Dune 3 para evitar choque con Avengers: Doomsday",
+    "url": "https://enelensayomedia.com/notas/rumor-denis-villeneuve-queria-posponer-dune-3-para-evitar-choque-con-a-1210.html",
+    "visitas": 3
+   }
+  ],
+  "in memoriam": [
+   {
+    "titulo": "Jaime Fernández, actor mexicano, fallece a los 78 años",
+    "url": "https://enelensayomedia.com/notas/jaime-fernandez-actor-mexicano-fallece-a-los-78-anos-1206.html",
+    "visitas": 6
+   },
+   {
+    "titulo": "Edith González, actriz mexicana y reina del grito, fallece a los 54 años",
+    "url": "https://enelensayomedia.com/notas/edith-gonzalez-actriz-mexicana-y-reina-del-grito-fallece-a-los-54-anos-1210.html",
+    "visitas": 3
+   }
+  ],
   "música": [
    {
     "titulo": "Iván Villazón lanza 'Por ti', primer sencillo de 'Una huella más'",
@@ -174,14 +186,14 @@
     "visitas": 5
    },
    {
-    "titulo": "TABULA RASA: de la tragedia a la esperanza en su rock alternativo",
-    "url": "https://enelensayomedia.com/notas/tabula-rasa-de-la-tragedia-a-la-esperanza-en-su-rock-alternativo-1208.html",
+    "titulo": "Natanael Cano aparece por sorpresa y canta con Joel Elizalde en Hermosillo",
+    "url": "https://enelensayomedia.com/notas/natanael-cano-aparece-por-sorpresa-y-canta-con-joel-elizalde-en-hermos-1208.html",
     "visitas": 5
    },
    {
-    "titulo": "Cartel del Ozzfest 2027: edad media, países y quiénes están en el top 100",
-    "url": "https://enelensayomedia.com/notas/cartel-del-ozzfest-2027-edad-media-paises-y-quienes-estan-en-el-top-10-1211.html",
-    "visitas": 4
+    "titulo": "TABULA RASA: de la tragedia a la esperanza en su rock alternativo",
+    "url": "https://enelensayomedia.com/notas/tabula-rasa-de-la-tragedia-a-la-esperanza-en-su-rock-alternativo-1208.html",
+    "visitas": 5
    }
   ],
   "luchas": [
@@ -265,13 +277,6 @@
    {
     "titulo": "The Game Awards 2026: Todos los ganadores y anuncios",
     "url": "https://enelensayomedia.com/notas/the-game-awards-2026-todos-los-ganadores-y-anuncios-1210.html",
-    "visitas": 3
-   }
-  ],
-  "in memoriam": [
-   {
-    "titulo": "Edith González, actriz mexicana y reina del grito, fallece a los 54 años",
-    "url": "https://enelensayomedia.com/notas/edith-gonzalez-actriz-mexicana-y-reina-del-grito-fallece-a-los-54-anos-1210.html",
     "visitas": 3
    }
   ]
