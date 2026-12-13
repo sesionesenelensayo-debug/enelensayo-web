@@ -1,5 +1,22 @@
 [
   {
+    "opinion": true,
+    "tipo": "reportaje",
+    "titulo": "Man of Tomorrow: el rumor que no crece en un universo que ya no sirve",
+    "artista": "Man of Tomorrow",
+    "intro": "Se rumorea que DC Studios está considerando un nuevo proyecto titulado 'Man of Tomorrow' para Superman & Lois. Pero este eco no es nueva vida, es desespero.",
+    "telegraph_url": "https://telegra.ph/Man-of-Tomorrow-el-rumor-que-no-crece-en-un-universo-que-ya-no-sirve-12-12",
+    "url": "https://enelensayomedia.com/notas/man-of-tomorrow-el-rumor-que-no-crece-en-un-universo-que-ya-no-sirve-1212.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/man-of-tomorrow-el-rumor-que-no-crece-en-un-universo-que-ya-no-sirve-1212.jpg",
+    "fecha": "2026-12-13T11:47:39.650171",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Marvel y DCU",
+    "fecha_original": "2026-12-12T14:28:43.014211",
+    "ultima_actualizacion": "2026-12-13T11:47:39.650171",
+    "actualizada": true
+  },
+  {
     "opinion": false,
     "tipo": "reportaje",
     "titulo": "Nicky Hilton se disculpa por comentarios insensibles sobre su exniñera",
@@ -110,20 +127,6 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Chisme"
-  },
-  {
-    "opinion": true,
-    "tipo": "reportaje",
-    "titulo": "Man of Tomorrow: el rumor que no crece en un universo que ya no sirve",
-    "artista": "Man of Tomorrow",
-    "intro": "Se rumorea que DC Studios está considerando un nuevo proyecto titulado 'Man of Tomorrow' para Superman & Lois. Pero este eco no es nueva vida, es desespero.",
-    "telegraph_url": "https://telegra.ph/Man-of-Tomorrow-el-rumor-que-no-crece-en-un-universo-que-ya-no-sirve-12-12",
-    "url": "https://enelensayomedia.com/notas/man-of-tomorrow-el-rumor-que-no-crece-en-un-universo-que-ya-no-sirve-1212.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/man-of-tomorrow-el-rumor-que-no-crece-en-un-universo-que-ya-no-sirve-1212.jpg",
-    "fecha": "2026-12-12T14:28:43.014211",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Marvel y DCU"
   },
   {
     "opinion": false,
