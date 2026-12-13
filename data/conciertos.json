@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-13 01:45",
+ "actualizado": "2026-12-13 04:15",
  "eventos": [],
  "api": false,
  "ticketmaster": {
@@ -109,12 +109,6 @@
  ],
  "noticias": [
   {
-   "titulo": "Santos Bravos en el Auditorio Nacional: ¿Cuánto cuestan los boletos?",
-   "fuente": "Revista Fama",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSHd6OFQyUzd4UHlwb2pQSmhKNUxtd3dEMW1LQVRvVFJ2NFh1SjBNNnFEV3M5ZTVvZ3VJMXNteU0xOEZoaDFVcUpSWHNqNTFQNEJ1R1o0RkFSTlIySU5NTnNLaVVfYU44UmhTS19MTUp5QmlZRmx1T0h4RV8wVG5fSHZKZVpyYmZ2X2x0Qm9kal9yTmowbzNTaE82LUt0N0tB?oc=5",
-   "fecha": "2026-12-11 20:58"
-  },
-  {
    "titulo": "Santos Bravos en México: Fechas de conciertos y precio de boletos",
    "fuente": "Chic Magazine",
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZENwTlAxQjFndHR2cmhFYW9ta0lMYmZCbnFuaUdrR0tQTER6LXdKenNFSXZWUjlwN0tHUWJGcnVMNVRocTZ6TmQ4Q2pmMS1FQl9pbXpsWXB5WlIxSWtYdnYzb2Q4ZmtZTlVPSXp2b1lESTRUTmpZclJRM1Z2ckVnTHhpNU1qU0RhWTA3V2Ria29NZS16Vm1VUFBleXEtU3FGVnA3MDRGWGJEUDJ5?oc=5",
@@ -131,12 +125,6 @@
    "fuente": "Cadena Politica",
    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbWZQcWVnSVB3ZjRmUXJJSUEySFZmQjlWb3dpbXdDNHhlbkNTbXcwQ2VHbk1acTZHQmFNdE9obEE2bUdZSXlSSldMV1ZuSHlTbWV2QklZTHlVV0Vkb213T3ctRUFqbjlLeWFsLTRaX3YzRDZYaVhVMUoxUnktdHppNUswNEpqd0hCYzBvSFdzRHBqWjlaV3J4ZXkwb0hUU1gwNjF1SnAtR0xVVVpTYVBxSG9GWU5mUU9wZzZMQ0dGM3dzZ3c?oc=5",
    "fecha": "2026-12-10 22:01"
-  },
-  {
-   "titulo": "¡Precios, mapa y paquetes para ver a Backstreet Boys en México!",
-   "fuente": "Dónde Ir",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONFFDaUlZYWItM3FmbFRJcExySW85clNyZnZkajVCV1hwdkRtNFBNa2wyM1RndzFoVXJscmhfWWlJM0ZOekFiaTBwQW41ZjZSeGRiTlFGX0haRUw3ZDFDM1VJb0JoWTdoMUZjSjFyRkc1RWRxUE9TQ25FNGJCQ0gzRUhMaXMtMnk0Zk9wb2MwcGdRYTZXdVVBcGtwcmk?oc=5",
-   "fecha": "2026-12-10 21:55"
   },
   {
    "titulo": "Arranca venta general de Cazzú en México: precios, detalles y horarios de sus conciertos en CDMX, Guadalajara y Monterrey",
@@ -191,6 +179,18 @@
    "fuente": "La Crónica de Hoy",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRGxRWHEyQTNqQzd1MG42VTZEa0xKMTdLUGZZc2VCNndFQkhlU1NSMlc1SjNGUzUzUkxKczd3anFDYnRRZjBoMzVhaUFmSXhKVGZsdXVzcGdyOVpTRVhCSzVmV0M4Szk5cVVkR0FybV96QkZ6ZUhna25CRG9FUE5xMVRubWdvb1pUUlZKY3RrNWM3Qms5N2tvZ2xSRVhjZnlFTEx5VVV5ZlVwUnlURGEzMC1HaFpnZWZq?oc=5",
    "fecha": "2026-12-07 20:34"
+  },
+  {
+   "titulo": "Luis Miguel vuelve a casa: el cantante anuncia dos conciertos en el Estadio GNP de la CDMX para el 2027",
+   "fuente": "Infobae",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQUVlyVE9iTVRSYTZvWVh4c0lkZHZ4M21yUFljS1Q1NjdPTUdFdlBXeDVaelF4RXNvVlRUZFBFOU5NVVNCMmlzX2VPOEExdkx1cVV1YzRXaHBCbFl4TndKaGd3dy05OXd2Y3pRYnlmQXd6NFMzYTJPYjhiLTNNVkxJR0w3QWg4OHpCdC0yTmFjTDFPdmJCamdzSFNOMmFTejNmUEZtYmZTbDRnTWgxN2IwVTd5Z2N5Y1NpdHUtdUlUcFJ1Um42QnFWc1NEbUVhNXpsRWp5ZUV6Y2FieXQ5UVHSAfgBQVVfeXFMT2hvUlhQQXg1Y2E5OU94c3V5aERBSUVIV3RBaGRzcWpWc1ZTYUw3THRkS21RTUdwa1lfUVlFVjl1amRHWUxwLWUwWlVkNDVsbXV0UFFlUnJFWDVzTnUtR2RWU00zT1hmMmw2VnF1MElHTWswM2ZSMzhfUHlaVGdCZkFUWkhqaEdCc1hINmhnak1DMXN1MUFUbTRZa0F5UDl1U1dxbFZpTGhHQU95bjU1MThtcHd5M0tfdUpKUEhaMXVCR2p3NHVoal9LdUt3NjJVc1RnakFjYk1KV3JkZ3hLTjU0b3p1eVFIcS04aTRTSTVIa2tWbE1XRlo?oc=5",
+   "fecha": "2026-12-07 19:46"
+  },
+  {
+   "titulo": "‘Tell me why’... tan caro: Lista de precios oficiales para concierto de Backstreet Boys en México",
+   "fuente": "El Financiero",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPbXotc0NGLXd3WmlEMTdTZTFYS2t6TzQyQkhJa0NNZ19zQ1hhT0hGY3hOSnQ3OGRwUjFjUDcwS3hRbkV4bG5wcWh6aTExLUNxVEI2NkVvZlYzWEVmeVUxWW52VUI3aUxYeVZsQ3kwYmJmMDF5LVFBRkZpREw1bnR1TUZPeEloZlM5OGRSUW11LXppSXhhQ0RucE1DSHhlX0R2eGZLM08yZE5uWHJkRjBrUlpkWThfSlVheHJrYjk4Z3JKX1dPVzhiNTM2N2VtR3VITkJj?oc=5",
+   "fecha": "2026-12-06 16:20"
   }
  ]
 }
