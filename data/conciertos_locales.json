@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-13 06:36",
+ "actualizado": "2026-12-13 09:01",
  "eventos": [
   {
    "id": "will-of-one|san-luis-potosi||x",
@@ -24183,6 +24183,86 @@
    "fuente": "Sitio de Landó Foro Cultural",
    "tipo": "show",
    "fuente_url": "https://landoforo.myportfolio.com/cartelera-y-boletos"
+  },
+  {
+   "id": "kchiporros|ciudad-de-mexico|foro-indie-rocks|x",
+   "banda": "Kchiporros",
+   "ciudad": "Ciudad de México",
+   "estado": "CDMX",
+   "lat": 19.4326,
+   "lon": -99.1332,
+   "recinto": "Foro Indie Rocks",
+   "fecha": "",
+   "hora": "19:00",
+   "boletos": "https://www.shazam.com/event/2b0e1ae3-c73b-461f-95ee-c1424f00e019",
+   "precio": "",
+   "genero": "",
+   "fuente": "búsqueda de bandas EEM",
+   "tipo": "banda"
+  },
+  {
+   "id": "kchiporros|ciudad-de-mexico|estadio-alfredo-harp-helu|x",
+   "banda": "Kchiporros",
+   "ciudad": "Ciudad de México",
+   "estado": "CDMX",
+   "lat": 19.4326,
+   "lon": -99.1332,
+   "recinto": "Estadio Alfredo Harp Helú",
+   "fecha": "",
+   "hora": "",
+   "boletos": "https://www.bandsintown.com/es/e/107548546-kchiporros-at-estadio-alfredo-harp-helu",
+   "precio": "",
+   "genero": "",
+   "fuente": "búsqueda de bandas EEM",
+   "tipo": "banda"
+  },
+  {
+   "id": "kchiporros|puebla||x",
+   "banda": "Kchiporros",
+   "ciudad": "Puebla",
+   "estado": "Puebla",
+   "lat": 19.0414,
+   "lon": -98.2063,
+   "recinto": "",
+   "fecha": "",
+   "hora": "",
+   "boletos": "",
+   "precio": "",
+   "genero": "",
+   "fuente": "búsqueda de bandas EEM",
+   "tipo": "banda"
+  },
+  {
+   "id": "arsaga|puebla||x",
+   "banda": "ARSAGA",
+   "ciudad": "Puebla",
+   "estado": "Puebla",
+   "lat": 19.0414,
+   "lon": -98.2063,
+   "recinto": "",
+   "fecha": "",
+   "hora": "",
+   "boletos": "",
+   "precio": "",
+   "genero": "",
+   "fuente": "búsqueda de bandas EEM",
+   "tipo": "banda"
+  },
+  {
+   "id": "bill-bala|puebla||x",
+   "banda": "Bill Bala",
+   "ciudad": "Puebla",
+   "estado": "Puebla",
+   "lat": 19.0414,
+   "lon": -98.2063,
+   "recinto": "",
+   "fecha": "",
+   "hora": "",
+   "boletos": "",
+   "precio": "",
+   "genero": "",
+   "fuente": "búsqueda de bandas EEM",
+   "tipo": "banda"
   }
  ]
 }
