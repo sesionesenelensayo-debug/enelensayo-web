@@ -1,5 +1,19 @@
 [
   {
+    "opinion": true,
+    "tipo": "reportaje",
+    "titulo": "Rumor: La debacle del DCU con Deathstroke y Bane",
+    "artista": "Deathstroke/Bane",
+    "intro": "El cine de superhéroes cruza por una fase de absoluta decadencia creativa, sostenida por ocurrencias desesperadas y filtraciones de pasillo que confirman el desastre operativo en DC Studios.",
+    "telegraph_url": "https://telegra.ph/Rumor-La-debacle-del-DCU-con-Deathstroke-y-Bane-12-14",
+    "url": "https://enelensayomedia.com/notas/rumor-la-debacle-del-dcu-con-deathstroke-y-bane-1213.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/rumor-la-debacle-del-dcu-con-deathstroke-y-bane-1213.jpg",
+    "fecha": "2026-12-13T21:16:34.984203",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Marvel y DCU"
+  },
+  {
     "opinion": false,
     "tipo": "reportaje",
     "titulo": "La Casa de los Azulejos: crónica de un edificio cargado de historia y leyendas",
@@ -5784,19 +5798,5 @@
     "fecha_original": "2026-11-29T13:37:23.637358",
     "ultima_actualizacion": "2026-11-29T17:41:24.178728",
     "actualizada": true
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Emilio Treviño defiende el doblaje humano ante la inteligencia artificial",
-    "artista": "Emilio Treviño",
-    "intro": "El actor de doblaje Emilio Treviño se pronuncia sobre la polémica del doblaje al español de 'Wildwood…",
-    "telegraph_url": "https://telegra.ph/Emilio-Treviño-defiende-el-doblaje-humano-ante-la-inteligencia-artificial-11-29",
-    "url": "https://enelensayomedia.com/notas/emilio-trevino-defiende-el-doblaje-humano-ante-la-inteligencia-artific-1129.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/emilio-trevino-defiende-el-doblaje-humano-ante-la-inteligencia-artific-1129.jpg",
-    "fecha": "2026-11-29T17:12:10.912364",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Doblaje"
   }
 ]
