@@ -1,5 +1,19 @@
 [
   {
+    "opinion": false,
+    "tipo": "reportaje",
+    "titulo": "Taylor Swift celebra su cumpleaños 37 con cena íntima en Nueva York",
+    "artista": "Taylor Swift birthday party",
+    "intro": "La artista desayunó con amigos cercanos en el Waverly Inn mientras Travis Kelce jugaba un partido de fútbol americano.",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/taylor-swift-celebra-su-cumpleanos-37-con-cena-intima-en-nueva-york-1214.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/taylor-swift-celebra-su-cumpleanos-37-con-cena-intima-en-nueva-york-1214.jpg",
+    "fecha": "2026-12-14T16:07:32.402642",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Chisme internacional"
+  },
+  {
     "opinion": true,
     "tipo": "reportaje",
     "titulo": "Rumor: DiCaprio podría ser el Joker del nuevo DCU, pero el proyecto ya está en crisis",
@@ -5779,19 +5793,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Conciertos"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "72 días a -30°C: El terror oculto del Vuelo 571 en los Andes",
-    "artista": "Vuelo 571 de la Fuerza Aérea Uruguaya, 'la tragedia de los Andes', 13 de octubre de 1972, cordillera de los Andes (Argentina-Chile): un avión con un equipo de rugby, familiares y amigos se estrelló en la alta montaña. Los sobrevivientes resistieron 72 días de frío extremo y avalanchas, y tuvieron que recurrir al canibalismo. Dos de ellos cruzaron la cordillera a pie para pedir ayuda y fueron rescatados 16 supervivientes. Ha tenido cobertura mundial constante en prensa, libros y cine.",
-    "intro": "El Accidente del Vuelo 571 de la Fuerza Aérea Uruguaya ocurrió el viernes 13 de octubre de 1972, cuando un avión se estrelló en el glaciar Las Lágrimas…",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/72-dias-a-30c-el-terror-oculto-del-vuelo-571-en-los-andes-1130.html",
-    "imagen_url": "https://enelensayomedia.com/img/og.jpg",
-    "fecha": "2026-11-30T08:13:08.938079",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Terror y misterio"
   }
 ]
