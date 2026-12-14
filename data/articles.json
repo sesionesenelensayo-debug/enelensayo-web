@@ -1,5 +1,19 @@
 [
   {
+    "opinion": true,
+    "tipo": "reportaje",
+    "titulo": "Mito vs realidad: Los videojuegos no han sido censurados en México",
+    "artista": "Tom Clancy's Ghost Recon Advanced Warfighter 2",
+    "intro": "El mito: Los videojuegos no han sido censurados en México. La realidad: México prohibió venta de shooters clásicos por representar al país como violento. Esta nota reúne los datos con sus fuentes.",
+    "telegraph_url": "https://telegra.ph/Mito-vs-realidad-Los-videojuegos-no-han-sido-censurados-en-México-12-14",
+    "url": "https://enelensayomedia.com/notas/mito-vs-realidad-los-videojuegos-no-han-sido-censurados-en-mexico-1214.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/mito-vs-realidad-los-videojuegos-no-han-sido-censurados-en-mexico-1214.jpg",
+    "fecha": "2026-12-14T11:17:19.976021",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Cultura"
+  },
+  {
     "opinion": false,
     "tipo": "reportaje",
     "titulo": "Suspensión de dos años a MASTER ONE por supuesto uso de herramientas externas",
@@ -5782,19 +5796,5 @@
     "fecha_original": "2026-11-30T07:07:52.789355",
     "ultima_actualizacion": "2026-11-30T07:52:38.590497",
     "actualizada": true
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Judi Dench: 'Me puse mucha presión' al ser la primera M en Bond",
-    "artista": "Judi Dench",
-    "intro": "Judi Dench, fallecida en 2023, dejó un legado como la primera mujer en interpretar al director del MI6 en la saga James Bond.",
-    "telegraph_url": "https://telegra.ph/Judi-Dench-Me-puse-mucha-presión-al-ser-la-primera-M-en-Bond-11-30",
-    "url": "https://enelensayomedia.com/notas/judi-dench-me-puse-mucha-presion-al-ser-la-primera-m-en-bond-1130.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/judi-dench-me-puse-mucha-presion-al-ser-la-primera-m-en-bond-1130.jpg",
-    "fecha": "2026-11-30T07:32:04.175490",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Cine"
   }
 ]
