@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-13 14:03",
+ "actualizado": "2026-12-13 19:00",
  "eventos": [
   {
    "id": "will-of-one|san-luis-potosi||x",
@@ -24735,6 +24735,38 @@
    "estado": "Guanajuato",
    "lat": 21.125,
    "lon": -101.686,
+   "recinto": "",
+   "fecha": "",
+   "hora": "",
+   "boletos": "",
+   "precio": "",
+   "genero": "",
+   "fuente": "búsqueda de bandas EEM",
+   "tipo": "banda"
+  },
+  {
+   "id": "alamo-rock|merida||x",
+   "banda": "Álamo Rock",
+   "ciudad": "Mérida",
+   "estado": "Yucatán",
+   "lat": 20.9674,
+   "lon": -89.5926,
+   "recinto": "",
+   "fecha": "",
+   "hora": "",
+   "boletos": "",
+   "precio": "",
+   "genero": "",
+   "fuente": "búsqueda de bandas EEM",
+   "tipo": "banda"
+  },
+  {
+   "id": "orquesta-roy-luis|oaxaca||x",
+   "banda": "Orquesta Roy Luis",
+   "ciudad": "Oaxaca",
+   "estado": "Oaxaca",
+   "lat": 17.0732,
+   "lon": -96.7266,
    "recinto": "",
    "fecha": "",
    "hora": "",
