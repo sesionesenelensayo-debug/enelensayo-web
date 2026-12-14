@@ -2,6 +2,21 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Warren Buffett (1930–2026): la vida completa",
+    "artista": "Warren Buffett",
+    "intro": "El video 'Warren Buffett (1930–2026): la vida completa', producido por el canal En el Ensayo Media, presenta una síntesis de la vida y legado del famoso inversor estadounidense.",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/warren-buffett-19302026-la-vida-completa-1214.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/warren-buffett-19302026-la-vida-completa-1214.jpg",
+    "fecha": "2026-12-14T09:01:45.171120",
+    "author": "Oliver Ken",
+    "views": 0,
+    "archivo": true,
+    "categoria": "Biografía"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "El Sanatorio Durán: historia médica y leyendas de un hospital abandonado en Cartago",
     "artista": "el Hospital Abandonado de Sanatorio Duran",
     "intro": "Este antiguo centro de tuberculosis, fundado en 1918, combina testimonios documentados con rumores sobre espíritus y aislamiento.",
@@ -5781,19 +5796,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Videojuegos"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Roca Rey corta dos orejas y salva un coso frío en La Luz",
-    "artista": "Andrés Roca Rey",
-    "intro": "Andrés Roca Rey derrotó a tres toros en la Plaza de Toros La Luz de León el sábado 28 de noviembre, coronándose mejor torero de la tarde con dos orejas y el rabo del sexto, 'Trascendente'.",
-    "telegraph_url": "https://telegra.ph/Roca-Rey-corta-dos-orejas-y-salva-un-coso-frío-en-La-Luz-11-30",
-    "url": "https://enelensayomedia.com/notas/roca-rey-corta-dos-orejas-y-salva-un-coso-frio-en-la-luz-1129.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/roca-rey-corta-dos-orejas-y-salva-un-coso-frio-en-la-luz-1129.jpg",
-    "fecha": "2026-11-29T18:06:50.804236",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Chisme"
   }
 ]
