@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-13 15:05",
+ "actualizado": "2026-12-13 21:20",
  "campeones": {
   "WWE": [
    {
@@ -375,9 +375,9 @@
    "nombre": "Domingo Familiar",
    "promocion": "CMLL",
    "fecha": "2026-12-13",
-   "lugar": "ARENA MÉXICO",
-   "ciudad": "",
-   "precio": "",
+   "lugar": "Arena México",
+   "ciudad": "Ciudad de México",
+   "precio": "Boletos →",
    "campeonatos": [],
    "fuente": "https://cmll.com/cartelera/",
    "img": "img/luchas/o-cmll-domingo-familiar.jpg",
@@ -385,15 +385,15 @@
    "credito_url": "https://cmll.com/cartelera/"
   },
   {
-   "nombre": "Lunes Clásico",
+   "nombre": "Clásico",
    "promocion": "CMLL",
    "fecha": "2026-12-14",
-   "lugar": "ARENA PUEBLA",
-   "ciudad": "",
-   "precio": "",
+   "lugar": "Arena Puebla",
+   "ciudad": "Puebla",
+   "precio": "Boletos →",
    "campeonatos": [],
    "fuente": "https://cmll.com/cartelera/",
-   "img": "img/luchas/o-cmll-lunes-clasico.jpg",
+   "img": "img/luchas/o-cmll-clasico.jpg",
    "credito": "Imagen: CMLL · cmll.com (sitio oficial)",
    "credito_url": "https://cmll.com/cartelera/"
   },
@@ -401,9 +401,9 @@
    "nombre": "Martes",
    "promocion": "CMLL",
    "fecha": "2026-12-15",
-   "lugar": "ARENA COLISEO DE OCCIDENTE",
-   "ciudad": "",
-   "precio": "",
+   "lugar": "Arena Coliseo de Occidente",
+   "ciudad": "Ciudad de México",
+   "precio": "Boletos →",
    "campeonatos": [],
    "fuente": "https://cmll.com/cartelera/",
    "img": "img/luchas/o-cmll-martes.jpg",
@@ -411,7 +411,7 @@
    "credito_url": "https://cmll.com/cartelera/"
   },
   {
-   "nombre": "AEW Dynamite/Collision",
+   "nombre": "AEW Dynamite/Collision: Oklahoma City",
    "promocion": "AEW",
    "fecha": "2026-12-16",
    "lugar": "OG&E Coliseum",
@@ -419,9 +419,9 @@
    "precio": "",
    "campeonatos": [],
    "fuente": "https://www.allelitewrestling.com/events",
-   "img": "img/luchas/o-aew-aew-dynamite-collision.jpg",
+   "img": "img/luchas/o-aew-aew-dynamite-collision-oklahoma-city.jpg",
    "credito": "Imagen: AEW · allelitewrestling.com (sitio oficial)",
-   "credito_url": "https://www.allelitewrestling.com/"
+   "credito_url": "https://www.allelitewrestling.com/aew-events?lang=es"
   },
   {
    "nombre": "Grupo Frontera",
@@ -470,24 +470,10 @@
    "fecha": "2026-12-23",
    "lugar": "Wintrust Arena",
    "ciudad": "Chicago",
-   "precio": "desde $93",
-   "campeonatos": [],
-   "fuente": "https://www.allelitewrestling.com/events",
-   "precio_fuente": "https://www.ticketdata.com/events/198417044",
-   "img": "img/luchas/o-aew-aew-dynamite-collision-holiday-bash.jpg",
-   "credito": "Imagen: AEW · allelitewrestling.com (sitio oficial)",
-   "credito_url": "https://www.allelitewrestling.com/aew-events?lang=es"
-  },
-  {
-   "nombre": "AEW Dynamite: New Year's Smash",
-   "promocion": "AEW",
-   "fecha": "2027-01-01",
-   "lugar": "Gateway Arena",
-   "ciudad": "Atlanta, GA",
    "precio": "",
    "campeonatos": [],
-   "fuente": "https://www.allelitewrestling.com/aew-events",
-   "img": "img/luchas/o-aew-aew-dynamite-new-year-s-smash.jpg",
+   "fuente": "https://www.allelitewrestling.com/events",
+   "img": "img/luchas/o-aew-aew-dynamite-collision-holiday-bash.jpg",
    "credito": "Imagen: AEW · allelitewrestling.com (sitio oficial)",
    "credito_url": "https://www.allelitewrestling.com/aew-events?lang=es"
   },
@@ -503,19 +489,6 @@
    "img": "img/luchas/o-njpw-new-year-party.jpg",
    "credito": "Imagen: NJPW · wrestlekingdom.njpw.co.jp (sitio oficial)",
    "credito_url": "https://wrestlekingdom.njpw.co.jp/en/"
-  },
-  {
-   "nombre": "AEW Collision: New Year's Smash",
-   "promocion": "AEW",
-   "fecha": "2027-01-02",
-   "lugar": "Gateway Arena",
-   "ciudad": "Atlanta, GA",
-   "precio": "",
-   "campeonatos": [],
-   "fuente": "https://www.allelitewrestling.com/aew-events",
-   "img": "img/luchas/o-aew-aew-collision-new-year-s-smash.jpg",
-   "credito": "Imagen: AEW · allelitewrestling.com (sitio oficial)",
-   "credito_url": "https://www.allelitewrestling.com/aew-events?lang=es"
   },
   {
    "nombre": "WRESTLE KINGDOM 21 in TOKYO DOME",
@@ -541,9 +514,10 @@
    "fecha": "2027-01-06",
    "lugar": "H-E-B Center",
    "ciudad": "Cedar Park",
-   "precio": "",
+   "precio": "desde $83",
    "campeonatos": [],
    "fuente": "https://www.allelitewrestling.com/events",
+   "precio_fuente": "https://www.ticketdata.com/events/218692612",
    "img": "img/luchas/o-aew-aew-dynamite-cedar-park.jpg",
    "credito": "Imagen: AEW · allelitewrestling.com (sitio oficial)",
    "credito_url": "https://www.allelitewrestling.com/aew-events"
