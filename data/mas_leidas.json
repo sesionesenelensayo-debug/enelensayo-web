@@ -1,16 +1,6 @@
 {
- "actualizado": "2026-12-14 12:24",
+ "actualizado": "2026-12-14 15:37",
  "general": [
-  {
-   "titulo": "MITO vs REALIDAD: ¿La Llorona existe?",
-   "url": "https://enelensayomedia.com/notas/mito-vs-realidad-la-llorona-existe-1207.html",
-   "visitas": 11
-  },
-  {
-   "titulo": "Joy Huerta se presenta como solista en el Auditorio Nacional de México",
-   "url": "https://enelensayomedia.com/notas/joy-huerta-se-presenta-como-solista-en-el-auditorio-nacional-de-mexico-1208.html",
-   "visitas": 10
-  },
   {
    "titulo": "Avengers: Secret Wars comienza su rodaje y mantiene fecha de estreno 17/12/2027",
    "url": "https://enelensayomedia.com/notas/avengers-secret-wars-comienza-su-rodaje-y-mantiene-fecha-de-estreno-17-1208.html",
@@ -30,38 +20,19 @@
    "titulo": "Iván Villazón lanza 'Por ti', primer sencillo de 'Una huella más'",
    "url": "https://enelensayomedia.com/notas/ivan-villazon-lanza-por-ti-primer-sencillo-de-una-huella-mas-1210.html",
    "visitas": 7
+  },
+  {
+   "titulo": "David Bowie: los primeros años y su ascenso musical",
+   "url": "https://enelensayomedia.com/notas/david-bowie-los-primeros-anos-y-su-ascenso-musical-1209.html",
+   "visitas": 7
+  },
+  {
+   "titulo": "Estrenan en streaming 'Harry Potter' y otras series en diciembre 2026",
+   "url": "https://enelensayomedia.com/notas/estrenan-en-streaming-harry-potter-y-otras-series-en-diciembre-2026-1210.html",
+   "visitas": 6
   }
  ],
  "categorias": {
-  "misterio": [
-   {
-    "titulo": "MITO vs REALIDAD: ¿La Llorona existe?",
-    "url": "https://enelensayomedia.com/notas/mito-vs-realidad-la-llorona-existe-1207.html",
-    "visitas": 11
-   }
-  ],
-  "conciertos": [
-   {
-    "titulo": "Joy Huerta se presenta como solista en el Auditorio Nacional de México",
-    "url": "https://enelensayomedia.com/notas/joy-huerta-se-presenta-como-solista-en-el-auditorio-nacional-de-mexico-1208.html",
-    "visitas": 10
-   },
-   {
-    "titulo": "San Venus alista el show más grande de su carrera en el Lunario",
-    "url": "https://enelensayomedia.com/notas/san-venus-alista-el-show-mas-grande-de-su-carrera-en-el-lunario-1210.html",
-    "visitas": 4
-   },
-   {
-    "titulo": "Indie Rocks! en la Ciudad de México: cartelera y su historia",
-    "url": "https://enelensayomedia.com/notas/indie-rocks-en-la-ciudad-de-mexico-cartelera-y-su-historia-1209.html",
-    "visitas": 4
-   },
-   {
-    "titulo": "Multiforo Cultural Alicia presenta conciertos de fin de año en CDMX",
-    "url": "https://enelensayomedia.com/notas/multiforo-cultural-alicia-presenta-conciertos-de-fin-de-ano-en-cdmx-1212.html",
-    "visitas": 3
-   }
-  ],
   "marvel y dcu": [
    {
     "titulo": "Avengers: Secret Wars comienza su rodaje y mantiene fecha de estreno 17/12/2027",
@@ -108,11 +79,6 @@
     "visitas": 7
    },
    {
-    "titulo": "Regional mexicano domina el top 7 de YouTube 2026 según reportes",
-    "url": "https://enelensayomedia.com/notas/regional-mexicano-domina-el-top-7-de-youtube-2026-segun-reportes-1210.html",
-    "visitas": 7
-   },
-   {
     "titulo": "Cartel del Ozzfest 2027: edad media, países y quiénes están en el top 100",
     "url": "https://enelensayomedia.com/notas/cartel-del-ozzfest-2027-edad-media-paises-y-quienes-estan-en-el-top-10-1211.html",
     "visitas": 5
@@ -121,6 +87,28 @@
     "titulo": "Natanael Cano aparece por sorpresa y canta con Joel Elizalde en Hermosillo",
     "url": "https://enelensayomedia.com/notas/natanael-cano-aparece-por-sorpresa-y-canta-con-joel-elizalde-en-hermos-1208.html",
     "visitas": 5
+   },
+   {
+    "titulo": "TABULA RASA: de la tragedia a la esperanza en su rock alternativo",
+    "url": "https://enelensayomedia.com/notas/tabula-rasa-de-la-tragedia-a-la-esperanza-en-su-rock-alternativo-1208.html",
+    "visitas": 5
+   }
+  ],
+  "televisión": [
+   {
+    "titulo": "Estrenan en streaming 'Harry Potter' y otras series en diciembre 2026",
+    "url": "https://enelensayomedia.com/notas/estrenan-en-streaming-harry-potter-y-otras-series-en-diciembre-2026-1210.html",
+    "visitas": 6
+   },
+   {
+    "titulo": "Dragon Ball Super: Beerus lidera streaming en México y 12 países",
+    "url": "https://enelensayomedia.com/notas/dragon-ball-super-beerus-lidera-streaming-en-mexico-y-12-paises-1209.html",
+    "visitas": 4
+   },
+   {
+    "titulo": "Only Murders in the Building estrena su sexta temporada",
+    "url": "https://enelensayomedia.com/notas/only-murders-in-the-building-estrena-su-sexta-temporada-1208.html",
+    "visitas": 4
    }
   ],
   "reality": [
@@ -167,28 +155,6 @@
     "visitas": 5
    }
   ],
-  "streaming": [
-   {
-    "titulo": "Ibai confirma que Abby peleará sí o sí en La Velada 7",
-    "url": "https://enelensayomedia.com/notas/ibai-confirma-que-abby-peleara-si-o-si-en-la-velada-7-1208.html",
-    "visitas": 6
-   },
-   {
-    "titulo": "LaCobraaa lidera crecimiento en Kick con +7,273 seguidores",
-    "url": "https://enelensayomedia.com/notas/lacobraaa-lidera-crecimiento-en-kick-con-7-273-seguidores-1208.html",
-    "visitas": 5
-   },
-   {
-    "titulo": "Abby acusa a Zeling de ser marioneta de Xokas en directo",
-    "url": "https://enelensayomedia.com/notas/abby-acusa-a-zeling-de-ser-marioneta-de-xokas-en-directo-1209.html",
-    "visitas": 4
-   },
-   {
-    "titulo": "IShowSpeed llega a China y robots humanoides lo escoltan en vivo",
-    "url": "https://enelensayomedia.com/notas/ishowspeed-llega-a-china-y-robots-humanoides-lo-escoltan-en-vivo-1211.html",
-    "visitas": 3
-   }
-  ],
   "escena local": [
    {
     "titulo": "Syot lanza 'Tomorrow Was Nice', sencillo inspirado en Francia",
@@ -198,6 +164,35 @@
    {
     "titulo": "Chris Lahera incursiona en el regional mexicano con el estreno de 'Sustituto'",
     "url": "https://enelensayomedia.com/notas/chris-lahera-incursiona-en-el-regional-mexicano-con-el-estreno-de-sust-1208.html",
+    "visitas": 4
+   }
+  ],
+  "streaming": [
+   {
+    "titulo": "LaCobraaa lidera crecimiento en Kick con +7,273 seguidores",
+    "url": "https://enelensayomedia.com/notas/lacobraaa-lidera-crecimiento-en-kick-con-7-273-seguidores-1208.html",
+    "visitas": 5
+   },
+   {
+    "titulo": "IShowSpeed llega a China y robots humanoides lo escoltan en vivo",
+    "url": "https://enelensayomedia.com/notas/ishowspeed-llega-a-china-y-robots-humanoides-lo-escoltan-en-vivo-1211.html",
+    "visitas": 4
+   },
+   {
+    "titulo": "Abby acusa a Zeling de ser marioneta de Xokas en directo",
+    "url": "https://enelensayomedia.com/notas/abby-acusa-a-zeling-de-ser-marioneta-de-xokas-en-directo-1209.html",
+    "visitas": 4
+   },
+   {
+    "titulo": "Luisito Comunica lidera la lista de los 9 streamers mexicanos más ricos, según Debate",
+    "url": "https://enelensayomedia.com/notas/luisito-comunica-lidera-la-lista-de-los-9-streamers-mexicanos-mas-rico-1212.html",
+    "visitas": 3
+   }
+  ],
+  "cultura": [
+   {
+    "titulo": "Paul Klee, Picasso y Juan Gris se reúnen en Alicante",
+    "url": "https://enelensayomedia.com/notas/paul-klee-picasso-y-juan-gris-se-reunen-en-alicante-1210.html",
     "visitas": 4
    }
   ],
@@ -230,22 +225,27 @@
     "visitas": 3
    }
   ],
+  "conciertos": [
+   {
+    "titulo": "San Venus alista el show más grande de su carrera en el Lunario",
+    "url": "https://enelensayomedia.com/notas/san-venus-alista-el-show-mas-grande-de-su-carrera-en-el-lunario-1210.html",
+    "visitas": 4
+   },
+   {
+    "titulo": "Indie Rocks! en la Ciudad de México: cartelera y su historia",
+    "url": "https://enelensayomedia.com/notas/indie-rocks-en-la-ciudad-de-mexico-cartelera-y-su-historia-1209.html",
+    "visitas": 4
+   },
+   {
+    "titulo": "Multiforo Cultural Alicia presenta conciertos de fin de año en CDMX",
+    "url": "https://enelensayomedia.com/notas/multiforo-cultural-alicia-presenta-conciertos-de-fin-de-ano-en-cdmx-1212.html",
+    "visitas": 3
+   }
+  ],
   "in memoriam": [
    {
     "titulo": "Edith González, actriz mexicana y reina del grito, fallece a los 54 años",
     "url": "https://enelensayomedia.com/notas/edith-gonzalez-actriz-mexicana-y-reina-del-grito-fallece-a-los-54-anos-1210.html",
-    "visitas": 4
-   }
-  ],
-  "televisión": [
-   {
-    "titulo": "Dragon Ball Super: Beerus lidera streaming en México y 12 países",
-    "url": "https://enelensayomedia.com/notas/dragon-ball-super-beerus-lidera-streaming-en-mexico-y-12-paises-1209.html",
-    "visitas": 4
-   },
-   {
-    "titulo": "Only Murders in the Building estrena su sexta temporada",
-    "url": "https://enelensayomedia.com/notas/only-murders-in-the-building-estrena-su-sexta-temporada-1208.html",
     "visitas": 4
    }
   ],
