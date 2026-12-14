@@ -1,5 +1,19 @@
 [
   {
+    "opinion": true,
+    "tipo": "reportaje",
+    "titulo": "Constantine 2 recupera esperanza mientras el DCU se hunde en la oscuridad",
+    "artista": "Constantine 2",
+    "intro": "Constantine 2, con Keanu Reeves, muestra que aún hay espacio para la esperanza en un sector donde las películas de DC Studios se hunden en la desesperación.",
+    "telegraph_url": "https://telegra.ph/Constantine-2-recupera-esperanza-mientras-el-DCU-se-hunde-en-la-oscuridad-12-14",
+    "url": "https://enelensayomedia.com/notas/constantine-2-recupera-esperanza-mientras-el-dcu-se-hunde-en-la-oscuri-1214.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/constantine-2-recupera-esperanza-mientras-el-dcu-se-hunde-en-la-oscuri-1214.jpg",
+    "fecha": "2026-12-14T16:32:30.016521",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Marvel y DCU"
+  },
+  {
     "opinion": false,
     "tipo": "reportaje",
     "titulo": "Taylor Swift celebra su cumpleaños 37 con cena íntima en Nueva York",
@@ -5779,19 +5793,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Marvel y DCU"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Gloria Trevi invita a Majo Aguilar al Auditorio Nacional",
-    "artista": "Gloria Trevi y Majo Aguilar",
-    "intro": "El sábado 28 de noviembre de 2026, Gloria Trevi ofreció un concierto en el Auditorio Nacional de la Ciudad de México ante unas 10 mil personas.",
-    "telegraph_url": "https://telegra.ph/Gloria-Trevi-invita-a-Majo-Aguilar-al-Auditorio-Nacional-11-30",
-    "url": "https://enelensayomedia.com/notas/gloria-trevi-invita-a-majo-aguilar-al-auditorio-nacional-1130.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/gloria-trevi-invita-a-majo-aguilar-al-auditorio-nacional-1130.jpg",
-    "fecha": "2026-11-30T10:27:55.878466",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Conciertos"
   }
 ]
