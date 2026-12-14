@@ -1,6 +1,20 @@
 [
   {
     "opinion": false,
+    "tipo": "noticia",
+    "titulo": "Backstreet Boys presenta conciertos en CDMX en abril de 2027",
+    "artista": "Backstreet Boys",
+    "intro": "La banda estadounidense regresa a México con shows en el Estadio GNP Seguros.",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/backstreet-boys-presenta-conciertos-en-cdmx-en-abril-de-2027-1214.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/backstreet-boys-presenta-conciertos-en-cdmx-en-abril-de-2027-1214.jpg",
+    "fecha": "2026-12-14T11:09:31.110420",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Conciertos"
+  },
+  {
+    "opinion": false,
     "tipo": "reportaje",
     "titulo": "GIFT estrena 'The Fly', el tercer adelanto de Frenzy For The Thrill",
     "artista": "GIFT",
@@ -877,7 +891,7 @@
     "views": 0,
     "categoria": "Conciertos",
     "fecha_original": "2026-12-11T11:05:53.102708",
-    "ultima_actualizacion": "2026-12-13T12:53:55.849316",
+    "ultima_actualizacion": "2026-12-14T11:10:45.172600",
     "actualizada": true
   },
   {
@@ -5782,19 +5796,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Historias de terror"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Fool Night estrena en Netflix con 12 episodios; doblaje latino sin confirmar",
-    "artista": "Fool Night",
-    "intro": "Netflix estrenó mundialmente la serie anime Fool Night el jueves 26 de noviembre de 2026 con sus 12 episodios completos. La producción de los estudios Sunrise y Shaft adapta el manga de Kasumi Yasuda.",
-    "telegraph_url": "https://telegra.ph/Fool-Night-estrena-en-Netflix-con-12-episodios-doblaje-latino-sin-confirmar-11-30",
-    "url": "https://enelensayomedia.com/notas/fool-night-estrena-en-netflix-con-12-episodios-doblaje-latino-sin-conf-1129.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/fool-night-estrena-en-netflix-con-12-episodios-doblaje-latino-sin-conf-1129.jpg",
-    "fecha": "2026-11-29T20:54:08.670697",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Doblaje"
   }
 ]
