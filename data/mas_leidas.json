@@ -1,10 +1,15 @@
 {
- "actualizado": "2026-12-13 16:13",
+ "actualizado": "2026-12-13 19:58",
  "general": [
   {
    "titulo": "MITO vs REALIDAD: ¿La Llorona existe?",
    "url": "https://enelensayomedia.com/notas/mito-vs-realidad-la-llorona-existe-1207.html",
    "visitas": 11
+  },
+  {
+   "titulo": "Joy Huerta se presenta como solista en el Auditorio Nacional de México",
+   "url": "https://enelensayomedia.com/notas/joy-huerta-se-presenta-como-solista-en-el-auditorio-nacional-de-mexico-1208.html",
+   "visitas": 10
   },
   {
    "titulo": "Avengers: Secret Wars comienza su rodaje y mantiene fecha de estreno 17/12/2027",
@@ -17,18 +22,13 @@
    "visitas": 8
   },
   {
-   "titulo": "David Bowie: los primeros años y su ascenso musical",
-   "url": "https://enelensayomedia.com/notas/david-bowie-los-primeros-anos-y-su-ascenso-musical-1209.html",
+   "titulo": "Beyoncé celebra 13 años de su álbum homónimo con temática postfeminista y producción experimental",
+   "url": "https://enelensayomedia.com/notas/beyonce-celebra-13-anos-de-su-album-homonimo-con-tematica-postfeminist-1213.html",
    "visitas": 7
   },
   {
    "titulo": "Estrenan en streaming 'Harry Potter' y otras series en diciembre 2026",
    "url": "https://enelensayomedia.com/notas/estrenan-en-streaming-harry-potter-y-otras-series-en-diciembre-2026-1210.html",
-   "visitas": 6
-  },
-  {
-   "titulo": "Iván Villazón lanza 'Por ti', primer sencillo de 'Una huella más'",
-   "url": "https://enelensayomedia.com/notas/ivan-villazon-lanza-por-ti-primer-sencillo-de-una-huella-mas-1210.html",
    "visitas": 6
   }
  ],
@@ -38,6 +38,28 @@
     "titulo": "MITO vs REALIDAD: ¿La Llorona existe?",
     "url": "https://enelensayomedia.com/notas/mito-vs-realidad-la-llorona-existe-1207.html",
     "visitas": 11
+   }
+  ],
+  "conciertos": [
+   {
+    "titulo": "Joy Huerta se presenta como solista en el Auditorio Nacional de México",
+    "url": "https://enelensayomedia.com/notas/joy-huerta-se-presenta-como-solista-en-el-auditorio-nacional-de-mexico-1208.html",
+    "visitas": 10
+   },
+   {
+    "titulo": "San Venus alista el show más grande de su carrera en el Lunario",
+    "url": "https://enelensayomedia.com/notas/san-venus-alista-el-show-mas-grande-de-su-carrera-en-el-lunario-1210.html",
+    "visitas": 4
+   },
+   {
+    "titulo": "María José celebra su concierto número 30 en el Auditorio Nacional",
+    "url": "https://enelensayomedia.com/notas/maria-jose-celebra-su-concierto-numero-30-en-el-auditorio-nacional-1210.html",
+    "visitas": 4
+   },
+   {
+    "titulo": "Indie Rocks! en la Ciudad de México: cartelera y su historia",
+    "url": "https://enelensayomedia.com/notas/indie-rocks-en-la-ciudad-de-mexico-cartelera-y-su-historia-1209.html",
+    "visitas": 4
    }
   ],
   "marvel y dcu": [
@@ -69,8 +91,8 @@
     "visitas": 8
    },
    {
-    "titulo": "David Bowie: los primeros años y su ascenso musical",
-    "url": "https://enelensayomedia.com/notas/david-bowie-los-primeros-anos-y-su-ascenso-musical-1209.html",
+    "titulo": "Beyoncé celebra 13 años de su álbum homónimo con temática postfeminista y producción experimental",
+    "url": "https://enelensayomedia.com/notas/beyonce-celebra-13-anos-de-su-album-homonimo-con-tematica-postfeminist-1213.html",
     "visitas": 7
    }
   ],
@@ -89,6 +111,11 @@
     "titulo": "Only Murders in the Building estrena su sexta temporada",
     "url": "https://enelensayomedia.com/notas/only-murders-in-the-building-estrena-su-sexta-temporada-1208.html",
     "visitas": 4
+   },
+   {
+    "titulo": "MGM+ renueva 'The Westies' para segunda temporada",
+    "url": "https://enelensayomedia.com/notas/mgm-renueva-the-westies-para-segunda-temporada-1210.html",
+    "visitas": 3
    }
   ],
   "música": [
@@ -125,13 +152,13 @@
     "visitas": 4
    },
    {
-    "titulo": "Natalia Alcocer criticó a Adal Ramones por su gestión en La Granja VIP",
-    "url": "https://enelensayomedia.com/notas/natalia-alcocer-critico-a-adal-ramones-por-su-gestion-en-la-granja-vip-1209.html",
+    "titulo": "Manelyk acepta ser pareja de baile de Valero en La Granja VIP",
+    "url": "https://enelensayomedia.com/notas/manelyk-acepta-ser-pareja-de-baile-de-valero-en-la-granja-vip-1211.html",
     "visitas": 4
    },
    {
-    "titulo": "Yann Lobo llama “manteca” a Adolfo Valero y desata polémica en La Granja VIP",
-    "url": "https://enelensayomedia.com/notas/yann-lobo-llama-manteca-a-adolfo-valero-y-desata-polemica-en-la-granja-1208.html",
+    "titulo": "Natalia Alcocer criticó a Adal Ramones por su gestión en La Granja VIP",
+    "url": "https://enelensayomedia.com/notas/natalia-alcocer-critico-a-adal-ramones-por-su-gestion-en-la-granja-vip-1209.html",
     "visitas": 4
    }
   ],
@@ -158,6 +185,11 @@
    }
   ],
   "streaming": [
+   {
+    "titulo": "Ibai confirma que Abby peleará sí o sí en La Velada 7",
+    "url": "https://enelensayomedia.com/notas/ibai-confirma-que-abby-peleara-si-o-si-en-la-velada-7-1208.html",
+    "visitas": 6
+   },
    {
     "titulo": "LaCobraaa lidera crecimiento en Kick con +7,273 seguidores",
     "url": "https://enelensayomedia.com/notas/lacobraaa-lidera-crecimiento-en-kick-con-7-273-seguidores-1208.html",
@@ -191,46 +223,12 @@
     "titulo": "Los Juegos del Hambre: Amanecer en la Cosecha lidera taquillas de México y Norteamérica por tercera semana",
     "url": "https://enelensayomedia.com/notas/los-juegos-del-hambre-amanecer-en-la-cosecha-lidera-taquillas-de-mexic-1208.html",
     "visitas": 4
-   },
-   {
-    "titulo": "Mario Casas revela su ritual navideño: 'Ver sagas de películas enteras'",
-    "url": "https://enelensayomedia.com/notas/mario-casas-revela-su-ritual-navideno-ver-sagas-de-peliculas-enteras-1212.html",
-    "visitas": 3
-   }
-  ],
-  "conciertos": [
-   {
-    "titulo": "San Venus alista el show más grande de su carrera en el Lunario",
-    "url": "https://enelensayomedia.com/notas/san-venus-alista-el-show-mas-grande-de-su-carrera-en-el-lunario-1210.html",
-    "visitas": 4
-   },
-   {
-    "titulo": "María José celebra su concierto número 30 en el Auditorio Nacional",
-    "url": "https://enelensayomedia.com/notas/maria-jose-celebra-su-concierto-numero-30-en-el-auditorio-nacional-1210.html",
-    "visitas": 4
-   },
-   {
-    "titulo": "Indie Rocks! en la Ciudad de México: cartelera y su historia",
-    "url": "https://enelensayomedia.com/notas/indie-rocks-en-la-ciudad-de-mexico-cartelera-y-su-historia-1209.html",
-    "visitas": 4
-   },
-   {
-    "titulo": "Multiforo Cultural Alicia presenta conciertos de fin de año en CDMX",
-    "url": "https://enelensayomedia.com/notas/multiforo-cultural-alicia-presenta-conciertos-de-fin-de-ano-en-cdmx-1212.html",
-    "visitas": 3
    }
   ],
   "in memoriam": [
    {
     "titulo": "Edith González, actriz mexicana y reina del grito, fallece a los 54 años",
     "url": "https://enelensayomedia.com/notas/edith-gonzalez-actriz-mexicana-y-reina-del-grito-fallece-a-los-54-anos-1210.html",
-    "visitas": 4
-   }
-  ],
-  "luchas": [
-   {
-    "titulo": "MJF: 'Nunca habrá colaboración entre WWE y AEW, y es culpa de ellos'",
-    "url": "https://enelensayomedia.com/notas/mjf-nunca-habra-colaboracion-entre-wwe-y-aew-y-es-culpa-de-ellos-1209.html",
     "visitas": 4
    }
   ],
