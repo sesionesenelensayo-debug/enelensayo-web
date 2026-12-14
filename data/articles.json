@@ -1,5 +1,19 @@
 [
   {
+    "opinion": false,
+    "tipo": "reportaje",
+    "titulo": "El Sanatorio Durán: historia médica y leyendas de un hospital abandonado en Cartago",
+    "artista": "el Hospital Abandonado de Sanatorio Duran",
+    "intro": "Este antiguo centro de tuberculosis, fundado en 1918, combina testimonios documentados con rumores sobre espíritus y aislamiento.",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/el-sanatorio-duran-historia-medica-y-leyendas-de-un-hospital-abandonad-1214.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/el-sanatorio-duran-historia-medica-y-leyendas-de-un-hospital-abandonad-1214.jpg",
+    "fecha": "2026-12-14T08:25:38.317190",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Historias de terror"
+  },
+  {
     "opinion": true,
     "tipo": "reportaje",
     "titulo": "Rumor: La debacle del DCU con Deathstroke y Bane",
@@ -5781,22 +5795,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Chisme"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "IShowSpeed apunta al espacio: transmitirá en vivo fuera del planeta",
-    "artista": "IShowSpeed",
-    "intro": "¡Prepárense para la transmisión más loca de la historia del streaming! IShowSpeed tiene la mira puesta en las estrellas y planea transmitir en vivo directamente desde el espacio exterior.",
-    "telegraph_url": "https://telegra.ph/IShowSpeed-apunta-al-espacio-transmitirá-en-vivo-fuera-del-planeta-11-29",
-    "url": "https://enelensayomedia.com/notas/ishowspeed-apunta-al-espacio-transmitira-en-vivo-fuera-del-planeta-1129.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/ishowspeed-apunta-al-espacio-transmitira-en-vivo-fuera-del-planeta-1129.jpg",
-    "fecha": "2026-11-29T17:41:24.178728",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Streaming",
-    "fecha_original": "2026-11-29T13:37:23.637358",
-    "ultima_actualizacion": "2026-11-29T17:41:24.178728",
-    "actualizada": true
   }
 ]
