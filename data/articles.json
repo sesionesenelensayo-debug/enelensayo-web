@@ -1,5 +1,19 @@
 [
   {
+    "opinion": true,
+    "tipo": "reportaje",
+    "titulo": "Reshoots de 'Man of Tomorrow' confirman la crisis del nuevo DCU",
+    "artista": "Man of Tomorrow",
+    "intro": "Esta semana se reanudan los rodajes de nuevas escenas de \"Man of Tomorrow\" en Atlanta, marcando el tercer intento de rescatar un Superman 2 que ya lleva años tambaleándose.",
+    "telegraph_url": "https://telegra.ph/Reshoots-de-Man-of-Tomorrow-confirman-la-crisis-del-nuevo-DCU-12-14",
+    "url": "https://enelensayomedia.com/notas/reshoots-de-man-of-tomorrow-confirman-la-crisis-del-nuevo-dcu-1214.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/reshoots-de-man-of-tomorrow-confirman-la-crisis-del-nuevo-dcu-1214.jpg",
+    "fecha": "2026-12-14T10:15:52.235046",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Marvel y DCU"
+  },
+  {
     "opinion": false,
     "tipo": "reportaje",
     "titulo": "Winona Ryder y Richard Gere: 23 años de diferencia en 'Otoño en Nueva York'",
@@ -5782,19 +5796,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Marvel y DCU"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "The Eminence in Shadow: Phantom Echoes llega el 13 de mayo de 2027",
-    "artista": "The Eminence in Shadow: Phantom Echoes",
-    "intro": "The Eminence in Shadow: Phantom Echoes anuncia su fecha de lanzamiento para el 13 de mayo de 2027 en PlayStation 5, Nintendo Switch 2 y PC.",
-    "telegraph_url": "https://telegra.ph/The-Eminence-in-Shadow-Phantom-Echoes-llega-el-13-de-mayo-de-2027-11-30",
-    "url": "https://enelensayomedia.com/notas/the-eminence-in-shadow-phantom-echoes-llega-el-13-de-mayo-de-2027-1129.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/the-eminence-in-shadow-phantom-echoes-llega-el-13-de-mayo-de-2027-1129.jpg",
-    "fecha": "2026-11-29T19:27:32.271961",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Videojuegos"
   }
 ]
