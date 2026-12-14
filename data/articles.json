@@ -1,6 +1,20 @@
 [
   {
     "opinion": false,
+    "tipo": "reportaje",
+    "titulo": "Suspensión de dos años a MASTER ONE por supuesto uso de herramientas externas",
+    "artista": "De campeones a suspendidos por dos años de los esports",
+    "intro": "El equipo venezolano MASTER ONE fue prohibido por NSTLGA y CROSSFIRE por presunto uso de programas no autorizados en Counter-Strike 2.",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/suspension-de-dos-anos-a-master-one-por-supuesto-uso-de-herramientas-e-1214.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/suspension-de-dos-anos-a-master-one-por-supuesto-uso-de-herramientas-e-1214.jpg",
+    "fecha": "2026-12-14T11:15:12.277735",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Esports"
+  },
+  {
+    "opinion": false,
     "tipo": "noticia",
     "titulo": "Backstreet Boys presenta conciertos en CDMX en abril de 2027",
     "artista": "Backstreet Boys",
@@ -5782,19 +5796,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Cine"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "El Sanatorio Waverly Hills: 6.000 muertos y el misterio del túnel de la muerte",
-    "artista": "el Hospital Psiquiátrico de Waverly Hills",
-    "intro": "Historia de un hospital de tuberculosis que convirtió su pasado trágico en leyenda paranormal.",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/el-sanatorio-waverly-hills-6-000-muertos-y-el-misterio-del-tunel-de-la-1129.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/el-sanatorio-waverly-hills-6-000-muertos-y-el-misterio-del-tunel-de-la-1129.jpg",
-    "fecha": "2026-11-29T20:57:10.423351",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Historias de terror"
   }
 ]
