@@ -1,4 +1,21 @@
 {
+ "Cultura": {
+  "shorts": [
+   {
+    "id": "U9CmhQw_h80",
+    "titulo": "Mito vs realidad: Los videojuegos no han sido censurados en México",
+    "fecha": "2026-12-14",
+    "nota": "https://enelensayomedia.com/notas/mito-vs-realidad-los-videojuegos-no-han-sido-censurados-en-mexico-1214.html"
+   },
+   {
+    "id": "WZxG3PcHeaw",
+    "titulo": "MITO vs REALIDAD: ¿Cortés conquistó solo a los aztecas?",
+    "fecha": "2026-11-30",
+    "nota": "https://enelensayomedia.com/notas/mito-vs-realidad-cortes-conquisto-solo-a-los-aztecas-1130.html"
+   }
+  ],
+  "longs": []
+ },
  "Biografía": {
   "shorts": [
    {
@@ -162,17 +179,6 @@
     "titulo": "Muere Warren Buffett, magnate financiero y líder de Berkshire Hathaway, a los 96 años",
     "fecha": "2026-12-01",
     "nota": "https://enelensayomedia.com/notas/muere-warren-buffett-magnate-financiero-y-lider-de-berkshire-hathaway-1201.html"
-   }
-  ],
-  "longs": []
- },
- "Cultura": {
-  "shorts": [
-   {
-    "id": "WZxG3PcHeaw",
-    "titulo": "MITO vs REALIDAD: ¿Cortés conquistó solo a los aztecas?",
-    "fecha": "2026-11-30",
-    "nota": "https://enelensayomedia.com/notas/mito-vs-realidad-cortes-conquisto-solo-a-los-aztecas-1130.html"
    }
   ],
   "longs": []
