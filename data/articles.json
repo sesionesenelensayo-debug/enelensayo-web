@@ -1,5 +1,19 @@
 [
   {
+    "opinion": false,
+    "tipo": "reportaje",
+    "titulo": "GIFT estrena 'The Fly', el tercer adelanto de Frenzy For The Thrill",
+    "artista": "GIFT",
+    "intro": "GIFT lanzó hoy 'The Fly' como el tercer adelanto de su próximo álbum Frenzy For The Thrill, previsto para el 15 de enero de 2027 bajo el sello Captured Tracks.",
+    "telegraph_url": "https://telegra.ph/GIFT-estrena-The-Fly-el-tercer-adelanto-de-Frenzy-For-The-Thrill-12-14",
+    "url": "https://enelensayomedia.com/notas/gift-estrena-the-fly-el-tercer-adelanto-de-frenzy-for-the-thrill-1214.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/gift-estrena-the-fly-el-tercer-adelanto-de-frenzy-for-the-thrill-1214.jpg",
+    "fecha": "2026-12-14T10:16:14.606565",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Escena local"
+  },
+  {
     "opinion": true,
     "tipo": "reportaje",
     "titulo": "Reshoots de 'Man of Tomorrow' confirman la crisis del nuevo DCU",
@@ -5782,19 +5796,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Doblaje"
-  },
-  {
-    "opinion": true,
-    "tipo": "reportaje",
-    "titulo": "Clayface supera a Supergirl, pero el DCU sigue en el fracaso",
-    "artista": "Clayface",
-    "intro": "Clayface logró superar a Supergirl en taquilla y consolidarse como la segunda película más taquillera del DCU…",
-    "telegraph_url": "https://telegra.ph/Clayface-supera-a-Supergirl-pero-el-DCU-sigue-en-el-fracaso-11-30",
-    "url": "https://enelensayomedia.com/notas/clayface-supera-a-supergirl-pero-el-dcu-sigue-en-el-fracaso-1129.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/clayface-supera-a-supergirl-pero-el-dcu-sigue-en-el-fracaso-1129.jpg",
-    "fecha": "2026-11-29T19:55:38.050464",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Marvel y DCU"
   }
 ]
