@@ -1,276 +1,119 @@
 {
- "actualizado": "2026-12-14 15:37",
+ "actualizado": "2026-12-14 20:48",
  "general": [
-  {
-   "titulo": "Avengers: Secret Wars comienza su rodaje y mantiene fecha de estreno 17/12/2027",
-   "url": "https://enelensayomedia.com/notas/avengers-secret-wars-comienza-su-rodaje-y-mantiene-fecha-de-estreno-17-1208.html",
-   "visitas": 8
-  },
-  {
-   "titulo": "John Lennon: la historia tras la muerte que marcó la cultura",
-   "url": "https://enelensayomedia.com/notas/john-lennon-la-historia-tras-la-muerte-que-marco-la-cultura-1208.html",
-   "visitas": 8
-  },
   {
    "titulo": "Beyoncé celebra 13 años de su álbum homónimo con temática postfeminista y producción experimental",
    "url": "https://enelensayomedia.com/notas/beyonce-celebra-13-anos-de-su-album-homonimo-con-tematica-postfeminist-1213.html",
    "visitas": 7
   },
   {
-   "titulo": "Iván Villazón lanza 'Por ti', primer sencillo de 'Una huella más'",
-   "url": "https://enelensayomedia.com/notas/ivan-villazon-lanza-por-ti-primer-sencillo-de-una-huella-mas-1210.html",
-   "visitas": 7
+   "titulo": "Tito Double P reparte comida solidaria en Hospital Civil de Guadalajara",
+   "url": "https://enelensayomedia.com/notas/tito-double-p-reparte-comida-solidaria-en-hospital-civil-de-guadalajar-1212.html",
+   "visitas": 4
   },
   {
-   "titulo": "David Bowie: los primeros años y su ascenso musical",
-   "url": "https://enelensayomedia.com/notas/david-bowie-los-primeros-anos-y-su-ascenso-musical-1209.html",
-   "visitas": 7
+   "titulo": "Crunchyroll confirma redoblaje en el episodio 5 de 'Dragon Ball Super: Beerus'",
+   "url": "https://enelensayomedia.com/notas/crunchyroll-confirma-redoblaje-en-el-episodio-5-de-dragon-ball-super-b-1212.html",
+   "visitas": 3
   },
   {
-   "titulo": "Estrenan en streaming 'Harry Potter' y otras series en diciembre 2026",
-   "url": "https://enelensayomedia.com/notas/estrenan-en-streaming-harry-potter-y-otras-series-en-diciembre-2026-1210.html",
-   "visitas": 6
+   "titulo": "Luisito Comunica lidera la lista de los 9 streamers mexicanos más ricos, según Debate",
+   "url": "https://enelensayomedia.com/notas/luisito-comunica-lidera-la-lista-de-los-9-streamers-mexicanos-mas-rico-1212.html",
+   "visitas": 3
+  },
+  {
+   "titulo": "The Batman 2 rueda en orden cronológico: una locura creativa en un universo caído",
+   "url": "https://enelensayomedia.com/notas/the-batman-2-rueda-en-orden-cronologico-una-locura-creativa-en-un-univ-1214.html",
+   "visitas": 2
+  },
+  {
+   "titulo": "Silvana Estrada conquista al Auditorio Nacional con su gira «Vendrán Suaves Lluvias Tour»",
+   "url": "https://enelensayomedia.com/notas/silvana-estrada-conquista-al-auditorio-nacional-con-su-gira-vendran-su-1214.html",
+   "visitas": 2
   }
  ],
  "categorias": {
-  "marvel y dcu": [
-   {
-    "titulo": "Avengers: Secret Wars comienza su rodaje y mantiene fecha de estreno 17/12/2027",
-    "url": "https://enelensayomedia.com/notas/avengers-secret-wars-comienza-su-rodaje-y-mantiene-fecha-de-estreno-17-1208.html",
-    "visitas": 8
-   },
-   {
-    "titulo": "Stan: 'The Batman 2' es mi trabajo más difícil, pero el DCU sigue en el fracaso",
-    "url": "https://enelensayomedia.com/notas/stan-the-batman-2-es-mi-trabajo-mas-dificil-pero-el-dcu-sigue-en-el-fr-1207.html",
-    "visitas": 6
-   },
-   {
-    "titulo": "Robert Pattinson y el colapso creativo de Hollywood",
-    "url": "https://enelensayomedia.com/notas/robert-pattinson-y-el-colapso-creativo-de-hollywood-1210.html",
-    "visitas": 5
-   },
-   {
-    "titulo": "Rumor: Denis Villeneuve quería posponer Dune 3 para evitar choque con Avengers: Doomsday",
-    "url": "https://enelensayomedia.com/notas/rumor-denis-villeneuve-queria-posponer-dune-3-para-evitar-choque-con-a-1210.html",
-    "visitas": 4
-   }
-  ],
   "reportaje": [
-   {
-    "titulo": "John Lennon: la historia tras la muerte que marcó la cultura",
-    "url": "https://enelensayomedia.com/notas/john-lennon-la-historia-tras-la-muerte-que-marco-la-cultura-1208.html",
-    "visitas": 8
-   },
    {
     "titulo": "Beyoncé celebra 13 años de su álbum homónimo con temática postfeminista y producción experimental",
     "url": "https://enelensayomedia.com/notas/beyonce-celebra-13-anos-de-su-album-homonimo-con-tematica-postfeminist-1213.html",
-    "visitas": 7
-   },
-   {
-    "titulo": "David Bowie: los primeros años y su ascenso musical",
-    "url": "https://enelensayomedia.com/notas/david-bowie-los-primeros-anos-y-su-ascenso-musical-1209.html",
     "visitas": 7
    }
   ],
   "música": [
    {
-    "titulo": "Iván Villazón lanza 'Por ti', primer sencillo de 'Una huella más'",
-    "url": "https://enelensayomedia.com/notas/ivan-villazon-lanza-por-ti-primer-sencillo-de-una-huella-mas-1210.html",
-    "visitas": 7
-   },
-   {
-    "titulo": "Cartel del Ozzfest 2027: edad media, países y quiénes están en el top 100",
-    "url": "https://enelensayomedia.com/notas/cartel-del-ozzfest-2027-edad-media-paises-y-quienes-estan-en-el-top-10-1211.html",
-    "visitas": 5
-   },
-   {
-    "titulo": "Natanael Cano aparece por sorpresa y canta con Joel Elizalde en Hermosillo",
-    "url": "https://enelensayomedia.com/notas/natanael-cano-aparece-por-sorpresa-y-canta-con-joel-elizalde-en-hermos-1208.html",
-    "visitas": 5
-   },
-   {
-    "titulo": "TABULA RASA: de la tragedia a la esperanza en su rock alternativo",
-    "url": "https://enelensayomedia.com/notas/tabula-rasa-de-la-tragedia-a-la-esperanza-en-su-rock-alternativo-1208.html",
-    "visitas": 5
-   }
-  ],
-  "televisión": [
-   {
-    "titulo": "Estrenan en streaming 'Harry Potter' y otras series en diciembre 2026",
-    "url": "https://enelensayomedia.com/notas/estrenan-en-streaming-harry-potter-y-otras-series-en-diciembre-2026-1210.html",
-    "visitas": 6
-   },
-   {
-    "titulo": "Dragon Ball Super: Beerus lidera streaming en México y 12 países",
-    "url": "https://enelensayomedia.com/notas/dragon-ball-super-beerus-lidera-streaming-en-mexico-y-12-paises-1209.html",
-    "visitas": 4
-   },
-   {
-    "titulo": "Only Murders in the Building estrena su sexta temporada",
-    "url": "https://enelensayomedia.com/notas/only-murders-in-the-building-estrena-su-sexta-temporada-1208.html",
+    "titulo": "Tito Double P reparte comida solidaria en Hospital Civil de Guadalajara",
+    "url": "https://enelensayomedia.com/notas/tito-double-p-reparte-comida-solidaria-en-hospital-civil-de-guadalajar-1212.html",
     "visitas": 4
    }
   ],
-  "reality": [
+  "doblaje": [
    {
-    "titulo": "Paola Suárez agrede a Aldo Arturo en el jacuzzi de La Mansión VIP 2",
-    "url": "https://enelensayomedia.com/notas/paola-suarez-agrede-a-aldo-arturo-en-el-jacuzzi-de-la-mansion-vip-2-1209.html",
-    "visitas": 6
-   },
-   {
-    "titulo": "Exatlón México 2026: Rojos y Azules dividen la Supervivencia en edición del 11 de diciembre",
-    "url": "https://enelensayomedia.com/notas/exatlon-mexico-2026-rojos-y-azules-dividen-la-supervivencia-en-edicion-1212.html",
-    "visitas": 4
-   },
-   {
-    "titulo": "Violenta pelea y reto en la Casa de Cristal de Gran Hermano Chile",
-    "url": "https://enelensayomedia.com/notas/violenta-pelea-y-reto-en-la-casa-de-cristal-de-gran-hermano-chile-1212.html",
-    "visitas": 4
-   },
-   {
-    "titulo": "Manelyk acepta ser pareja de baile de Valero en La Granja VIP",
-    "url": "https://enelensayomedia.com/notas/manelyk-acepta-ser-pareja-de-baile-de-valero-en-la-granja-vip-1211.html",
-    "visitas": 4
-   }
-  ],
-  "chisme": [
-   {
-    "titulo": "Dua Lipa recorre la CDMX y es captada en la Biblioteca Vasconcelos",
-    "url": "https://enelensayomedia.com/notas/dua-lipa-recorre-la-cdmx-y-es-captada-en-la-biblioteca-vasconcelos-1208.html",
-    "visitas": 6
-   },
-   {
-    "titulo": "Doña Alegría abandona La Mansión VIP 2 tras visita de Poncho de Nigris",
-    "url": "https://enelensayomedia.com/notas/dona-alegria-abandona-la-mansion-vip-2-tras-visita-de-poncho-de-nigris-1209.html",
-    "visitas": 5
-   },
-   {
-    "titulo": "Anahí regresa al estudio tras 10 años y sorprende con mensaje misterioso",
-    "url": "https://enelensayomedia.com/notas/anahi-regresa-al-estudio-tras-10-anos-y-sorprende-con-mensaje-misterio-1209.html",
-    "visitas": 5
-   },
-   {
-    "titulo": "La China y Icardi en México",
-    "url": "https://enelensayomedia.com/notas/la-china-y-icardi-en-mexico-1209.html",
-    "visitas": 5
-   }
-  ],
-  "escena local": [
-   {
-    "titulo": "Syot lanza 'Tomorrow Was Nice', sencillo inspirado en Francia",
-    "url": "https://enelensayomedia.com/notas/syot-lanza-tomorrow-was-nice-sencillo-inspirado-en-francia-1211.html",
-    "visitas": 5
-   },
-   {
-    "titulo": "Chris Lahera incursiona en el regional mexicano con el estreno de 'Sustituto'",
-    "url": "https://enelensayomedia.com/notas/chris-lahera-incursiona-en-el-regional-mexicano-con-el-estreno-de-sust-1208.html",
-    "visitas": 4
+    "titulo": "Crunchyroll confirma redoblaje en el episodio 5 de 'Dragon Ball Super: Beerus'",
+    "url": "https://enelensayomedia.com/notas/crunchyroll-confirma-redoblaje-en-el-episodio-5-de-dragon-ball-super-b-1212.html",
+    "visitas": 3
    }
   ],
   "streaming": [
-   {
-    "titulo": "LaCobraaa lidera crecimiento en Kick con +7,273 seguidores",
-    "url": "https://enelensayomedia.com/notas/lacobraaa-lidera-crecimiento-en-kick-con-7-273-seguidores-1208.html",
-    "visitas": 5
-   },
-   {
-    "titulo": "IShowSpeed llega a China y robots humanoides lo escoltan en vivo",
-    "url": "https://enelensayomedia.com/notas/ishowspeed-llega-a-china-y-robots-humanoides-lo-escoltan-en-vivo-1211.html",
-    "visitas": 4
-   },
-   {
-    "titulo": "Abby acusa a Zeling de ser marioneta de Xokas en directo",
-    "url": "https://enelensayomedia.com/notas/abby-acusa-a-zeling-de-ser-marioneta-de-xokas-en-directo-1209.html",
-    "visitas": 4
-   },
    {
     "titulo": "Luisito Comunica lidera la lista de los 9 streamers mexicanos más ricos, según Debate",
     "url": "https://enelensayomedia.com/notas/luisito-comunica-lidera-la-lista-de-los-9-streamers-mexicanos-mas-rico-1212.html",
     "visitas": 3
    }
   ],
-  "cultura": [
+  "marvel y dcu": [
    {
-    "titulo": "Paul Klee, Picasso y Juan Gris se reúnen en Alicante",
-    "url": "https://enelensayomedia.com/notas/paul-klee-picasso-y-juan-gris-se-reunen-en-alicante-1210.html",
-    "visitas": 4
-   }
-  ],
-  "videojuegos": [
-   {
-    "titulo": "The Game Awards 2026: Todos los ganadores y anuncios",
-    "url": "https://enelensayomedia.com/notas/the-game-awards-2026-todos-los-ganadores-y-anuncios-1210.html",
-    "visitas": 4
+    "titulo": "The Batman 2 rueda en orden cronológico: una locura creativa en un universo caído",
+    "url": "https://enelensayomedia.com/notas/the-batman-2-rueda-en-orden-cronologico-una-locura-creativa-en-un-univ-1214.html",
+    "visitas": 2
    },
    {
-    "titulo": "Tales of the Abyss Reprise",
-    "url": "https://enelensayomedia.com/notas/tales-of-the-abyss-reprise-1211.html",
-    "visitas": 3
-   }
-  ],
-  "cine": [
-   {
-    "titulo": "Michael Douglas revela que su padre coqueteara con Catherine Zeta-Jones",
-    "url": "https://enelensayomedia.com/notas/michael-douglas-revela-que-su-padre-coqueteara-con-catherine-zeta-jone-1210.html",
-    "visitas": 4
+    "titulo": "Constantine 2 recupera esperanza mientras el DCU se hunde en la oscuridad",
+    "url": "https://enelensayomedia.com/notas/constantine-2-recupera-esperanza-mientras-el-dcu-se-hunde-en-la-oscuri-1214.html",
+    "visitas": 2
    },
    {
-    "titulo": "Los Juegos del Hambre: Amanecer en la Cosecha lidera taquillas de México y Norteamérica por tercera semana",
-    "url": "https://enelensayomedia.com/notas/los-juegos-del-hambre-amanecer-en-la-cosecha-lidera-taquillas-de-mexic-1208.html",
-    "visitas": 4
+    "titulo": "Rumor: DiCaprio podría ser el Joker del nuevo DCU, pero el proyecto ya está en crisis",
+    "url": "https://enelensayomedia.com/notas/rumor-dicaprio-podria-ser-el-joker-del-nuevo-dcu-pero-el-proyecto-ya-e-1214.html",
+    "visitas": 2
    },
    {
-    "titulo": "Mario Casas revela su ritual navideño: 'Ver sagas de películas enteras'",
-    "url": "https://enelensayomedia.com/notas/mario-casas-revela-su-ritual-navideno-ver-sagas-de-peliculas-enteras-1212.html",
-    "visitas": 3
+    "titulo": "Rumor: La debacle del DCU con Deathstroke y Bane",
+    "url": "https://enelensayomedia.com/notas/rumor-la-debacle-del-dcu-con-deathstroke-y-bane-1213.html",
+    "visitas": 2
    }
   ],
   "conciertos": [
    {
-    "titulo": "San Venus alista el show más grande de su carrera en el Lunario",
-    "url": "https://enelensayomedia.com/notas/san-venus-alista-el-show-mas-grande-de-su-carrera-en-el-lunario-1210.html",
-    "visitas": 4
+    "titulo": "Silvana Estrada conquista al Auditorio Nacional con su gira «Vendrán Suaves Lluvias Tour»",
+    "url": "https://enelensayomedia.com/notas/silvana-estrada-conquista-al-auditorio-nacional-con-su-gira-vendran-su-1214.html",
+    "visitas": 2
    },
    {
-    "titulo": "Indie Rocks! en la Ciudad de México: cartelera y su historia",
-    "url": "https://enelensayomedia.com/notas/indie-rocks-en-la-ciudad-de-mexico-cartelera-y-su-historia-1209.html",
-    "visitas": 4
-   },
+    "titulo": "Motel en el Teatro Metropólitan: Todo sobre el concierto",
+    "url": "https://enelensayomedia.com/notas/motel-en-el-teatro-metropolitan-todo-sobre-el-concierto-1212.html",
+    "visitas": 2
+   }
+  ],
+  "escena local": [
    {
-    "titulo": "Multiforo Cultural Alicia presenta conciertos de fin de año en CDMX",
-    "url": "https://enelensayomedia.com/notas/multiforo-cultural-alicia-presenta-conciertos-de-fin-de-ano-en-cdmx-1212.html",
-    "visitas": 3
+    "titulo": "GIFT estrena 'The Fly', el tercer adelanto de Frenzy For The Thrill",
+    "url": "https://enelensayomedia.com/notas/gift-estrena-the-fly-el-tercer-adelanto-de-frenzy-for-the-thrill-1214.html",
+    "visitas": 2
    }
   ],
   "in memoriam": [
    {
-    "titulo": "Edith González, actriz mexicana y reina del grito, fallece a los 54 años",
-    "url": "https://enelensayomedia.com/notas/edith-gonzalez-actriz-mexicana-y-reina-del-grito-fallece-a-los-54-anos-1210.html",
-    "visitas": 4
+    "titulo": "Fallece Lee Majors, actor de 'El hombre nuclear', a los 87 años",
+    "url": "https://enelensayomedia.com/notas/fallece-lee-majors-actor-de-el-hombre-nuclear-a-los-87-anos-1213.html",
+    "visitas": 2
    }
   ],
-  "luchas": [
+  "televisión": [
    {
-    "titulo": "MJF: 'Nunca habrá colaboración entre WWE y AEW, y es culpa de ellos'",
-    "url": "https://enelensayomedia.com/notas/mjf-nunca-habra-colaboracion-entre-wwe-y-aew-y-es-culpa-de-ellos-1209.html",
-    "visitas": 4
-   }
-  ],
-  "doblaje": [
-   {
-    "titulo": "James Monroe Iglehart compite contra sí mismo en los Emmy",
-    "url": "https://enelensayomedia.com/notas/james-monroe-iglehart-compite-contra-si-mismo-en-los-emmy-1209.html",
-    "visitas": 4
-   },
-   {
-    "titulo": "Crunchyroll confirma redoblaje en el episodio 5 de 'Dragon Ball Super: Beerus'",
-    "url": "https://enelensayomedia.com/notas/crunchyroll-confirma-redoblaje-en-el-episodio-5-de-dragon-ball-super-b-1212.html",
-    "visitas": 3
-   },
-   {
-    "titulo": "Marta Salas busca este viernes el pase a la final de 'La Voz'",
-    "url": "https://enelensayomedia.com/notas/marta-salas-busca-este-viernes-el-pase-a-la-final-de-la-voz-1210.html",
-    "visitas": 3
+    "titulo": "Keanu Reeves anuncia Cyberpunk: Night City Stories en The Game Awards 2026",
+    "url": "https://enelensayomedia.com/notas/keanu-reeves-anuncia-cyberpunk-night-city-stories-en-the-game-awards-2-1212.html",
+    "visitas": 2
    }
   ]
  }
