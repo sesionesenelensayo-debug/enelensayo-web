@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Master One suspendido dos años tras acusaciones de software externo",
+    "artista": "Escándalo de suspensiones en Venezuela",
+    "intro": "El equipo venezolano campeón Counter‑Strike 2 enfrenta una suspensión de dos años después de que los organizadores detectaran el uso de programas externos durante partidos.",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/master-one-suspendido-dos-anos-tras-acusaciones-de-software-externo-1215.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/master-one-suspendido-dos-anos-tras-acusaciones-de-software-externo-1215.jpg",
+    "fecha": "2026-12-15T10:37:08.476957",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Esports"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Los Bukis cierran gira 'Tuyos por Siempre' ante 65 mil en CDMX",
     "artista": "Los Bukis – Despedida de gira",
     "intro": "El 12 de diciembre de 2026 Los Bukis cerraron su gira “Tuyos por Siempre” en el Estadio GNP Seguros de la Ciudad de México.",
@@ -5775,20 +5789,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Conciertos"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "MITO vs REALIDAD: ¿Cortés conquistó solo a los aztecas?",
-    "artista": "Hernán Cortés",
-    "intro": "En el video «MITO vs REALIDAD: ¿Cortés conquistó solo a los aztecas?», el canal En el Ensayo Media analiza el mito de que Hernán Cortés conquistó el Imperio Azteca únicamente con un puñado…",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/mito-vs-realidad-cortes-conquisto-solo-a-los-aztecas-1130.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/mito-vs-realidad-cortes-conquisto-solo-a-los-aztecas-1130.jpg",
-    "fecha": "2026-11-30T11:38:39.453381",
-    "author": "Oliver Ken",
-    "views": 0,
-    "archivo": true,
-    "categoria": "Cultura"
   }
 ]
