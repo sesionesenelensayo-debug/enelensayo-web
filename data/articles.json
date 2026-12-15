@@ -1,5 +1,19 @@
 [
   {
+    "opinion": true,
+    "tipo": "reportaje",
+    "titulo": "The Batman 2 rueda en orden cronológico: una locura creativa en un universo caído",
+    "artista": "The Batman 2",
+    "intro": "The Batman 2 se rueda en orden cronológico, una decisión poco habitual en Hollywood que revela la desesperación creativa de un estudio en crisis.",
+    "telegraph_url": "https://telegra.ph/The-Batman-2-rueda-en-orden-cronológico-una-locura-creativa-en-un-universo-caído-12-15",
+    "url": "https://enelensayomedia.com/notas/the-batman-2-rueda-en-orden-cronologico-una-locura-creativa-en-un-univ-1214.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/the-batman-2-rueda-en-orden-cronologico-una-locura-creativa-en-un-univ-1214.jpg",
+    "fecha": "2026-12-14T20:38:13.601053",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Marvel y DCU"
+  },
+  {
     "opinion": false,
     "tipo": "reportaje",
     "titulo": "Silvana Estrada conquista al Auditorio Nacional con su gira «Vendrán Suaves Lluvias Tour»",
@@ -5779,19 +5793,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Doblaje"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "UCAM Esports y Tan'i Esports se coronan campeones en la final del Circuito Tormenta 2026",
-    "artista": "UCAM Esports y Tan\"i Esports",
-    "intro": "Dos equipos españoles lideran la clasificación general al culminar la novena parada del circuito en Madrid in Game.",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/ucam-esports-y-tan-i-esports-se-coronan-campeones-en-la-final-del-circ-1130.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/ucam-esports-y-tan-i-esports-se-coronan-campeones-en-la-final-del-circ-1130.jpg",
-    "fecha": "2026-11-30T10:33:28.963085",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Esports"
   }
 ]
