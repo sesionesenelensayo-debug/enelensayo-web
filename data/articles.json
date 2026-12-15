@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Kevyn Contreras se deslinda de ataques a Ivonne Montero y denuncia supuesto bullying en La Granja VIP",
+    "artista": "Kevyn Contreras",
+    "intro": "Kevyn Contreras, comediante de La Granja VIP, se pronunció sobre los comentarios en contra de Ivonne Montero, calificándolos de 'a nada' de bullying y afirmando que hay límites.",
+    "telegraph_url": "https://telegra.ph/Kevyn-Contreras-se-deslinda-de-ataques-a-Ivonne-Montero-y-denuncia-supuesto-bullying-en-La-Granja-VIP-12-15",
+    "url": "https://enelensayomedia.com/notas/kevyn-contreras-se-deslinda-de-ataques-a-ivonne-montero-y-denuncia-sup-1215.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/kevyn-contreras-se-deslinda-de-ataques-a-ivonne-montero-y-denuncia-sup-1215.jpg",
+    "fecha": "2026-12-15T17:26:46.154908",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reality"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Atacan a balazos el autobús de El Bebeto en Puebla",
     "artista": "El Bebeto",
     "intro": "El autobús del cantante regional mexicano Carlos Alberto García Villanueva, conocido como El Bebeto…",
@@ -5782,19 +5796,5 @@
     "categoria": "Música",
     "escena_local": true,
     "portada_parcial": true
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "No Man's Sky recibe QSSR en PS5, mejora imagen como 'la noche y el día'",
-    "artista": "No Man's Sky",
-    "intro": "El 13 de noviembre de 2026, Sony anunció en PlayStation Blog que No Man's Sky recibirá soporte para QSSR (Quick Spectral Super Resolution) en PS5…",
-    "telegraph_url": "https://telegra.ph/No-Mans-Sky-recibe-QSSR-en-PS5-mejora-imagen-como-la-noche-y-el-día-12-01",
-    "url": "https://enelensayomedia.com/notas/no-man-s-sky-recibe-qssr-en-ps5-mejora-imagen-como-la-noche-y-el-dia-1130.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/no-man-s-sky-recibe-qssr-en-ps5-mejora-imagen-como-la-noche-y-el-dia-1130.jpg",
-    "fecha": "2026-11-30T22:36:20.436876",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Videojuegos"
   }
 ]
