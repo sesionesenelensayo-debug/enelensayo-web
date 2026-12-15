@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14 15:37",
+ "actualizado": "2026-12-14 21:45",
  "campeones": {
   "WWE": [
    {
@@ -411,24 +411,24 @@
    "credito_url": "https://cmll.com/cartelera/"
   },
   {
-   "nombre": "AEW Dynamite/Collision: Oklahoma City",
+   "nombre": "AEW Dynamite/Collision",
    "promocion": "AEW",
    "fecha": "2026-12-16",
    "lugar": "OG&E Coliseum",
-   "ciudad": "Oklahoma City",
+   "ciudad": "Oklahoma City, OK",
    "precio": "",
    "campeonatos": [],
    "fuente": "https://www.allelitewrestling.com/events",
-   "img": "img/luchas/o-aew-aew-dynamite-collision-oklahoma-city.jpg",
+   "img": "img/luchas/o-aew-aew-dynamite-collision.jpg",
    "credito": "Imagen: AEW · allelitewrestling.com (sitio oficial)",
-   "credito_url": "https://www.allelitewrestling.com/aew-events?lang=es"
+   "credito_url": "https://www.allelitewrestling.com/"
   },
   {
    "nombre": "AEW: Worlds End",
    "promocion": "AEW",
    "fecha": "2026-12-19",
    "lugar": "Target Center",
-   "ciudad": "Minneapolis",
+   "ciudad": "Minneapolis, MN",
    "precio": "",
    "campeonatos": [],
    "fuente": "https://www.allelitewrestling.com/events",
@@ -441,7 +441,7 @@
    "promocion": "AEW",
    "fecha": "2026-12-23",
    "lugar": "Wintrust Arena",
-   "ciudad": "Chicago",
+   "ciudad": "Chicago, IL",
    "precio": "",
    "campeonatos": [],
    "fuente": "https://www.allelitewrestling.com/events",
@@ -450,12 +450,25 @@
    "credito_url": "https://www.allelitewrestling.com/aew-events?lang=es"
   },
   {
+   "nombre": "New Year Party!",
+   "promocion": "NJPW",
+   "fecha": "2027-01-02",
+   "lugar": "TOKYO DOME",
+   "ciudad": "TOKYO",
+   "precio": "",
+   "campeonatos": [],
+   "fuente": "https://wrestlekingdom.njpw.co.jp/en/",
+   "img": "img/luchas/o-njpw-new-year-party.jpg",
+   "credito": "Imagen: NJPW · wrestlekingdom.njpw.co.jp (sitio oficial)",
+   "credito_url": "https://wrestlekingdom.njpw.co.jp/en/"
+  },
+  {
    "nombre": "WRESTLE KINGDOM 21 in TOKYO DOME",
    "promocion": "NJPW",
    "fecha": "2027-01-04",
-   "lugar": "TOKYO DOME",
+   "lugar": "Tokyo Dome",
    "ciudad": "Tokyo",
-   "precio": "",
+   "precio": "ADVANCE ¥28,500 EVENT DAY ¥29,000",
    "campeonatos": [
     "IWGP Heavyweight Championship",
     "IWGP Global Heavyweight Championship",
@@ -468,64 +481,64 @@
    "credito_url": "https://wrestlekingdom.njpw.co.jp/en/"
   },
   {
-   "nombre": "AEW Dynamite: Cedar Park",
+   "nombre": "AEW Dynamite",
    "promocion": "AEW",
    "fecha": "2027-01-06",
    "lugar": "H-E-B Center",
-   "ciudad": "Cedar Park",
+   "ciudad": "Cedar Park, TX",
    "precio": "",
    "campeonatos": [],
    "fuente": "https://www.allelitewrestling.com/events",
-   "img": "img/luchas/o-aew-aew-dynamite-cedar-park.jpg",
+   "img": "img/luchas/o-aew-aew-dynamite.jpg",
    "credito": "Imagen: AEW · allelitewrestling.com (sitio oficial)",
-   "credito_url": "https://www.allelitewrestling.com/aew-events"
+   "credito_url": "https://www.allelitewrestling.com/"
   },
   {
-   "nombre": "AEW Collision: Arlington",
+   "nombre": "AEW Collision",
    "promocion": "AEW",
    "fecha": "2027-01-09",
    "lugar": "Arlington Expo Center",
-   "ciudad": "Arlington",
+   "ciudad": "Arlington, TX",
    "precio": "",
    "campeonatos": [],
    "fuente": "https://www.allelitewrestling.com/events",
-   "img": "img/luchas/o-aew-aew-collision-arlington.jpg",
+   "img": "img/luchas/o-aew-aew-collision.jpg",
    "credito": "Imagen: AEW · allelitewrestling.com (sitio oficial)",
-   "credito_url": "https://www.allelitewrestling.com/aew-events"
+   "credito_url": "https://www.allelitewrestling.com/"
   },
   {
-   "nombre": "AEW Dynamite: Hidalgo",
+   "nombre": "AEW Dynamite",
    "promocion": "AEW",
    "fecha": "2027-01-13",
    "lugar": "Payne Arena",
-   "ciudad": "Hidalgo",
+   "ciudad": "Hidalgo, TX",
    "precio": "desde $131",
    "campeonatos": [],
    "fuente": "https://www.allelitewrestling.com/events",
    "precio_fuente": "https://www.ticketdata.com/events/219969389",
-   "img": "img/luchas/o-aew-aew-dynamite-hidalgo.jpg",
+   "img": "img/luchas/o-aew-aew-dynamite.jpg",
    "credito": "Imagen: AEW · allelitewrestling.com (sitio oficial)",
-   "credito_url": "https://www.allelitewrestling.com/aew-events"
+   "credito_url": "https://www.allelitewrestling.com/"
   },
   {
-   "nombre": "AEW Collision: Arlington",
+   "nombre": "AEW Collision",
    "promocion": "AEW",
    "fecha": "2027-01-16",
    "lugar": "Arlington Expo Center",
-   "ciudad": "Arlington",
+   "ciudad": "Arlington, TX",
    "precio": "",
    "campeonatos": [],
    "fuente": "https://www.allelitewrestling.com/events",
-   "img": "img/luchas/o-aew-aew-collision-arlington.jpg",
+   "img": "img/luchas/o-aew-aew-collision.jpg",
    "credito": "Imagen: AEW · allelitewrestling.com (sitio oficial)",
-   "credito_url": "https://www.allelitewrestling.com/aew-events"
+   "credito_url": "https://www.allelitewrestling.com/"
   },
   {
    "nombre": "AEW Dynamite: Maximum Carnage",
    "promocion": "AEW",
    "fecha": "2027-01-20",
    "lugar": "UNO Lakefront Arena",
-   "ciudad": "New Orleans",
+   "ciudad": "New Orleans, LA",
    "precio": "",
    "campeonatos": [],
    "fuente": "https://www.allelitewrestling.com/events",
@@ -534,37 +547,37 @@
    "credito_url": "https://www.allelitewrestling.com/aew-events"
   },
   {
-   "nombre": "AEW Collision: Arlington",
+   "nombre": "AEW Collision",
    "promocion": "AEW",
    "fecha": "2027-01-23",
    "lugar": "Arlington Expo Center",
-   "ciudad": "Arlington",
+   "ciudad": "Arlington, TX",
    "precio": "",
    "campeonatos": [],
    "fuente": "https://www.allelitewrestling.com/events",
-   "img": "img/luchas/o-aew-aew-collision-arlington.jpg",
+   "img": "img/luchas/o-aew-aew-collision.jpg",
    "credito": "Imagen: AEW · allelitewrestling.com (sitio oficial)",
-   "credito_url": "https://www.allelitewrestling.com/aew-events"
+   "credito_url": "https://www.allelitewrestling.com/"
   },
   {
-   "nombre": "AEW Dynamite: Tucson",
+   "nombre": "AEW Dynamite",
    "promocion": "AEW",
    "fecha": "2027-01-27",
    "lugar": "Tucson Arena",
-   "ciudad": "Tucson",
+   "ciudad": "Tucson, AZ",
    "precio": "",
    "campeonatos": [],
    "fuente": "https://www.allelitewrestling.com/events",
-   "img": "img/luchas/o-aew-aew-dynamite-tucson.jpg",
+   "img": "img/luchas/o-aew-aew-dynamite.jpg",
    "credito": "Imagen: AEW · allelitewrestling.com (sitio oficial)",
-   "credito_url": "https://www.allelitewrestling.com/aew-events"
+   "credito_url": "https://www.allelitewrestling.com/"
   },
   {
    "nombre": "AEW Revolution",
    "promocion": "AEW",
    "fecha": "2027-04-10",
    "lugar": "SoFi Stadium",
-   "ciudad": "Los Angeles",
+   "ciudad": "Los Angeles, CA",
    "precio": "",
    "campeonatos": [],
    "fuente": "https://www.allelitewrestling.com/events",
