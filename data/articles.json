@@ -2,6 +2,21 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Los detalles del aniversario 34 de The Chronic de Dr. Dre",
+    "artista": "Dr. Dre",
+    "intro": "En el video del canal En el Ensayo Media se conmemora el trigésimo cuarto aniversario del lanzamiento del álbum The Chronic de Dr. Dre.",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/los-detalles-del-aniversario-34-de-the-chronic-de-dr-dre-1215.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/los-detalles-del-aniversario-34-de-the-chronic-de-dr-dre-1215.jpg",
+    "fecha": "2026-12-15T17:44:30.665163",
+    "author": "Oliver Ken",
+    "views": 0,
+    "archivo": true,
+    "categoria": "Música"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "AMC cancela 'The Walking Dead: Dead City' y prepara spin‑off de Negan",
     "artista": "The Walking Dead",
     "intro": "AMC anunció la cancelación de 'The Walking Dead: Dead City' tras tres temporadas, dejando sin cuarta temporada al proyecto que culminó su tercera entrega en septiembre de 2026.",
@@ -5780,19 +5795,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Streaming"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "La Arrolladora Banda El Limón estrena 'Último Aviso' con video musical",
-    "artista": "La Arrolladora Banda El Limón",
-    "intro": "La Arrolladora Banda El Limón de René Camacho lanzó su nuevo sencillo 'Último Aviso' el 27 de noviembre de 2026.",
-    "telegraph_url": "https://telegra.ph/La-Arrolladora-Banda-El-Limón-estrena-Último-Aviso-con-video-musical-12-01",
-    "url": "https://enelensayomedia.com/notas/la-arrolladora-banda-el-limon-estrena-ultimo-aviso-con-video-musical-1201.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/la-arrolladora-banda-el-limon-estrena-ultimo-aviso-con-video-musical-1201.jpg",
-    "fecha": "2026-12-01T11:55:50.945791",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Escena local"
   }
 ]

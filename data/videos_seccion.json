@@ -1,17 +1,29 @@
 {
- "Reportaje": {
+ "Música": {
   "shorts": [
    {
     "id": "avE2Bsl6hMo",
-    "titulo": "«The Chronic» de Dr. Dre celebra 34 años con legado imborrable",
+    "titulo": "Los detalles del aniversario 34 de The Chronic de Dr. Dre",
     "fecha": "2026-12-15",
-    "nota": "https://enelensayomedia.com/notas/the-chronic-de-dr-dre-celebra-34-anos-con-legado-imborrable-1215.html"
+    "nota": "https://enelensayomedia.com/notas/los-detalles-del-aniversario-34-de-the-chronic-de-dr-dre-1215.html"
    },
    {
-    "id": "qYtzqqUM0BQ",
-    "titulo": "John Lennon: la historia tras la muerte que marcó la cultura",
-    "fecha": "2026-12-08",
-    "nota": "https://enelensayomedia.com/notas/john-lennon-la-historia-tras-la-muerte-que-marco-la-cultura-1208.html"
+    "id": "7n39-gQhaN8",
+    "titulo": "Beyoncé celebra 13 años de carrera profesional con su álbum homónimo",
+    "fecha": "2026-12-13",
+    "nota": "https://enelensayomedia.com/notas/beyonce-celebra-13-anos-de-carrera-profesional-con-su-album-homonimo-1213.html"
+   },
+   {
+    "id": "bnErkT7_5mM",
+    "titulo": "Top 10 semanal: lo más escuchado en México y en el mundo (4 de diciembre)",
+    "fecha": "2026-12-04",
+    "nota": "https://enelensayomedia.com/notas/top-10-semanal-lo-mas-escuchado-en-mexico-y-en-el-mundo-4-de-diciembre-1204.html"
+   },
+   {
+    "id": "pLnpdJlI1ek",
+    "titulo": "En el Ensayo Media celebra el 59 aniversario de 'Axis: Bold as Love'",
+    "fecha": "2026-12-04",
+    "nota": "https://enelensayomedia.com/notas/en-el-ensayo-media-celebra-el-59-aniversario-de-axis-bold-as-love-1204.html"
    }
   ],
   "longs": []
@@ -75,29 +87,6 @@
    }
   ]
  },
- "Música": {
-  "shorts": [
-   {
-    "id": "7n39-gQhaN8",
-    "titulo": "Beyoncé celebra 13 años de carrera profesional con su álbum homónimo",
-    "fecha": "2026-12-13",
-    "nota": "https://enelensayomedia.com/notas/beyonce-celebra-13-anos-de-carrera-profesional-con-su-album-homonimo-1213.html"
-   },
-   {
-    "id": "bnErkT7_5mM",
-    "titulo": "Top 10 semanal: lo más escuchado en México y en el mundo (4 de diciembre)",
-    "fecha": "2026-12-04",
-    "nota": "https://enelensayomedia.com/notas/top-10-semanal-lo-mas-escuchado-en-mexico-y-en-el-mundo-4-de-diciembre-1204.html"
-   },
-   {
-    "id": "pLnpdJlI1ek",
-    "titulo": "En el Ensayo Media celebra el 59 aniversario de 'Axis: Bold as Love'",
-    "fecha": "2026-12-04",
-    "nota": "https://enelensayomedia.com/notas/en-el-ensayo-media-celebra-el-59-aniversario-de-axis-bold-as-love-1204.html"
-   }
-  ],
-  "longs": []
- },
  "Chisme": {
   "shorts": [
    {
@@ -160,6 +149,17 @@
     "nota": "https://enelensayomedia.com/notas/30-anos-despues-el-misil-radiactivo-que-destruyo-la-comunicacion-en-zo-1208.html"
    }
   ]
+ },
+ "Reportaje": {
+  "shorts": [
+   {
+    "id": "qYtzqqUM0BQ",
+    "titulo": "John Lennon: la historia tras la muerte que marcó la cultura",
+    "fecha": "2026-12-08",
+    "nota": "https://enelensayomedia.com/notas/john-lennon-la-historia-tras-la-muerte-que-marco-la-cultura-1208.html"
+   }
+  ],
+  "longs": []
  },
  "Misterio": {
   "shorts": [
