@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15 05:03",
+ "actualizado": "2026-12-15 08:03",
  "destacado": {
   "pelicula": "Wildwood: El bosque salvaje",
   "estudio": "LAIKA Studios",
@@ -187,6 +187,16 @@
    ],
    "estado": "celebrado",
    "resumen": "Willy Chirino y otros 13 artistas cubanos hacen un llamado a la conciencia con '¿Quién será?'",
+   "anio": "2026",
+   "auto": true
+  },
+  {
+   "pelicula": "The Simpsons: Hit & Run",
+   "star_talents": [
+    "Humberto Vélez"
+   ],
+   "estado": "anunciado",
+   "resumen": "'Los Simpson' presentan tráiler de su nueva película con Humberto Vélez como Homero",
    "anio": "2026",
    "auto": true
   }
