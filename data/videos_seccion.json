@@ -1,4 +1,21 @@
 {
+ "Reportaje": {
+  "shorts": [
+   {
+    "id": "avE2Bsl6hMo",
+    "titulo": "«The Chronic» de Dr. Dre celebra 34 años con legado imborrable",
+    "fecha": "2026-12-15",
+    "nota": "https://enelensayomedia.com/notas/the-chronic-de-dr-dre-celebra-34-anos-con-legado-imborrable-1215.html"
+   },
+   {
+    "id": "qYtzqqUM0BQ",
+    "titulo": "John Lennon: la historia tras la muerte que marcó la cultura",
+    "fecha": "2026-12-08",
+    "nota": "https://enelensayomedia.com/notas/john-lennon-la-historia-tras-la-muerte-que-marco-la-cultura-1208.html"
+   }
+  ],
+  "longs": []
+ },
  "Cine": {
   "shorts": [
    {
@@ -143,17 +160,6 @@
     "nota": "https://enelensayomedia.com/notas/30-anos-despues-el-misil-radiactivo-que-destruyo-la-comunicacion-en-zo-1208.html"
    }
   ]
- },
- "Reportaje": {
-  "shorts": [
-   {
-    "id": "qYtzqqUM0BQ",
-    "titulo": "John Lennon: la historia tras la muerte que marcó la cultura",
-    "fecha": "2026-12-08",
-    "nota": "https://enelensayomedia.com/notas/john-lennon-la-historia-tras-la-muerte-que-marco-la-cultura-1208.html"
-   }
-  ],
-  "longs": []
  },
  "Misterio": {
   "shorts": [
