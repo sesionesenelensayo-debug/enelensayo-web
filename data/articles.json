@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Hit & Run remaster listaría doblaje al español latino y de España",
+    "artista": "The Simpsons: Hit & Run",
+    "intro": "El remaster de The Simpsons: Hit & Run tendría voces en español latino y en español de España, aunque Activision aún no lo confirma en un comunicado oficial.",
+    "telegraph_url": "https://telegra.ph/Hit--Run-remaster-listaría-doblaje-al-español-latino-y-de-España-12-15",
+    "url": "https://enelensayomedia.com/notas/hit-run-remaster-listaria-doblaje-al-espanol-latino-y-de-espana-1215.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/hit-run-remaster-listaria-doblaje-al-espanol-latino-y-de-espana-1215.jpg",
+    "fecha": "2026-12-15T10:21:05.811394",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reportaje"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Paulina Villarreal nominada a Drumeo Awards 2026",
     "artista": "Paulina Villarreal",
     "intro": "Paulina Villarreal, baterista de The Warning, fue nominada a los Drumeo Awards 2026 en la categoría Rock Drummer of the Year.",
@@ -5776,19 +5790,5 @@
     "fecha_original": "2026-11-30T11:23:04.021955",
     "ultima_actualizacion": "2026-12-03T20:40:54.533032",
     "actualizada": true
-  },
-  {
-    "opinion": false,
-    "tipo": "noticia",
-    "titulo": "Mon Laferte anuncia gira 'Femme Fatale Tour 2027' con concierto en CDMX el 22 de mayo",
-    "artista": "Mon Laferte",
-    "intro": "La artista chilena presentará su nueva obra musical en México con fechas confirmadas en Ciudad de México y Guadalajara.",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/mon-laferte-anuncia-gira-femme-fatale-tour-2027-con-concierto-en-cdmx-1130.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/mon-laferte-anuncia-gira-femme-fatale-tour-2027-con-concierto-en-cdmx-1130.jpg",
-    "fecha": "2026-11-30T11:09:46.609320",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Conciertos"
   }
 ]
