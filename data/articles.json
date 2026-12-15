@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "G2 Esports vence a Vitality 2-1 en PGL Major Singapore 2026",
+    "artista": "G2 Esports vence a Vitality 2-1 en PGL Major Singapore",
+    "intro": "G2 Esports supera a Team Vitality en tres mapas, consolidándose como favorita en la competencia.",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/g2-esports-vence-a-vitality-2-1-en-pgl-major-singapore-2026-1215.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/g2-esports-vence-a-vitality-2-1-en-pgl-major-singapore-2026-1215.jpg",
+    "fecha": "2026-12-15T17:08:12.510033",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Esports"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Muere Gran Cochisse, leyenda del CMLL, a los 74 años",
     "artista": "Gran Cochisse",
     "intro": "El Consejo Mundial de Lucha Libre confirmó el fallecimiento de Juan José Barrón Medina, mejor conocido como Gran Cochisse, a los 74 años de edad.",
@@ -5779,19 +5793,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Cultura"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Voces de Black Clover desmenten que la IA reemplace el doblaje artesanal",
-    "artista": "'Black Clover'",
-    "intro": "Los actores de doblaje latino de Black Clover, Alberto Bernal y Alberto Meléndez, afirmaron que la inteligencia artificial no podrá reemplazar el trabajo artesanal del doblaje.",
-    "telegraph_url": "https://telegra.ph/Voces-de-Black-Clover-desmenten-que-la-IA-reemplace-el-doblaje-artesanal-12-01",
-    "url": "https://enelensayomedia.com/notas/voces-de-black-clover-desmenten-que-la-ia-reemplace-el-doblaje-artesan-1130.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/voces-de-black-clover-desmenten-que-la-ia-reemplace-el-doblaje-artesan-1130.jpg",
-    "fecha": "2026-11-30T20:39:40.971863",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Doblaje"
   }
 ]
