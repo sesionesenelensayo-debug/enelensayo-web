@@ -1,20 +1,27 @@
 {
- "Marvel y DCU": {
+ "Cine": {
   "shorts": [
    {
     "id": "J8tVBeraBCE",
-    "titulo": "The Batman 2 rueda en orden cronológico: una locura creativa en un universo caído",
-    "fecha": "2026-12-14",
-    "nota": "https://enelensayomedia.com/notas/the-batman-2-rueda-en-orden-cronologico-una-locura-creativa-en-un-univ-1214.html"
+    "titulo": "El mito de rodar en orden cronológico en Hollywood",
+    "fecha": "2026-12-15",
+    "nota": "https://enelensayomedia.com/notas/el-mito-de-rodar-en-orden-cronologico-en-hollywood-1215.html"
    },
    {
-    "id": "76EL1n5w9xI",
-    "titulo": "Robert Pattinson y el colapso creativo de Hollywood",
-    "fecha": "2026-12-10",
-    "nota": "https://enelensayomedia.com/notas/robert-pattinson-y-el-colapso-creativo-de-hollywood-1210.html"
+    "id": "P8TKRBpiwEI",
+    "titulo": "Muere Michael Caine a los 93 años, según reporte de En el Ensayo Media",
+    "fecha": "2026-12-02",
+    "nota": "https://enelensayomedia.com/notas/muere-michael-caine-a-los-93-anos-segun-reporte-de-en-el-ensayo-media-1202.html"
    }
   ],
-  "longs": []
+  "longs": [
+   {
+    "id": "M4e9Vl10jZM",
+    "titulo": "La trayectoria y vida de Michael Caine",
+    "fecha": "2026-12-03",
+    "nota": "https://enelensayomedia.com/notas/la-trayectoria-y-vida-de-michael-caine-1203.html"
+   }
+  ]
  },
  "Cultura": {
   "shorts": [
@@ -98,6 +105,17 @@
    }
   ]
  },
+ "Marvel y DCU": {
+  "shorts": [
+   {
+    "id": "76EL1n5w9xI",
+    "titulo": "Robert Pattinson y el colapso creativo de Hollywood",
+    "fecha": "2026-12-10",
+    "nota": "https://enelensayomedia.com/notas/robert-pattinson-y-el-colapso-creativo-de-hollywood-1210.html"
+   }
+  ],
+  "longs": []
+ },
  "Datos curiosos": {
   "shorts": [
    {
@@ -147,24 +165,6 @@
    }
   ],
   "longs": []
- },
- "Cine": {
-  "shorts": [
-   {
-    "id": "P8TKRBpiwEI",
-    "titulo": "Muere Michael Caine a los 93 años, según reporte de En el Ensayo Media",
-    "fecha": "2026-12-02",
-    "nota": "https://enelensayomedia.com/notas/muere-michael-caine-a-los-93-anos-segun-reporte-de-en-el-ensayo-media-1202.html"
-   }
-  ],
-  "longs": [
-   {
-    "id": "M4e9Vl10jZM",
-    "titulo": "La trayectoria y vida de Michael Caine",
-    "fecha": "2026-12-03",
-    "nota": "https://enelensayomedia.com/notas/la-trayectoria-y-vida-de-michael-caine-1203.html"
-   }
-  ]
  },
  "In memoriam": {
   "shorts": [
