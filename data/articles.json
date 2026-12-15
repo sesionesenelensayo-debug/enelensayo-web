@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Joana Vidal es eliminada de Exatlón México tras duelo contra Tanya Núñez",
+    "artista": "Joana (Exatlón México)",
+    "intro": "El domingo 13 de diciembre, Joana Vidal, integrante del Equipo Rojo, abandonó la décima temporada de Exatlón México tras perder el duelo decisivo contra Tanya Núñez del Equipo Azul.",
+    "telegraph_url": "https://telegra.ph/Joana-Vidal-es-eliminada-de-Exatlón-México-tras-duelo-contra-Tanya-Núñez-12-15",
+    "url": "https://enelensayomedia.com/notas/joana-vidal-es-eliminada-de-exatlon-mexico-tras-duelo-contra-tanya-nun-1215.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/joana-vidal-es-eliminada-de-exatlon-mexico-tras-duelo-contra-tanya-nun-1215.jpg",
+    "fecha": "2026-12-15T09:17:19.614258",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reality"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "El Panteón de San Fernando: historia, homenajes y leyendas que rodean sus tumbas",
     "artista": "el Panteón de San Fernando y sus leyendas",
     "intro": "Un recorrido por el cementerio más emblemático de la Ciudad de México, sus restos de héroes y las historias que circulan sobre sus espíritus.",
@@ -5776,22 +5790,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Escena local"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "¡Byking rompe el internet! De la gloria en el streaming al romance",
-    "artista": "Byking",
-    "intro": "¡El mundo del streaming está que arde y el protagonista absoluto es Byking! Con apenas 22 años, este crack chileno no para de romperla…",
-    "telegraph_url": "https://telegra.ph/Byking-rompe-el-internet-De-la-gloria-en-el-streaming-al-romance-11-30",
-    "url": "https://enelensayomedia.com/notas/byking-rompe-el-internet-de-la-gloria-en-el-streaming-al-romance-1130.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/byking-rompe-el-internet-de-la-gloria-en-el-streaming-al-romance-1130.jpg",
-    "fecha": "2026-11-30T10:57:40.299949",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Streaming",
-    "fecha_original": "2026-11-30T10:57:40.299949",
-    "ultima_actualizacion": "2026-12-01T20:25:33.792337",
-    "actualizada": true
   }
 ]
