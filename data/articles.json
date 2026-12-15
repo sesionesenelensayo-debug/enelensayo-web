@@ -1,5 +1,19 @@
 [
   {
+    "opinion": false,
+    "tipo": "reportaje",
+    "titulo": "Earth, Wind & Fire Experience se presenta hoy en el Pepsi Center WTC",
+    "artista": "Earth, Wind & Fire Experience",
+    "intro": "Earth, Wind & Fire Experience toca hoy en la Ciudad de México. El espectáculo tiene como sede el Pepsi Center WTC…",
+    "telegraph_url": "https://telegra.ph/Earth-Wind--Fire-Experience-se-presenta-hoy-en-el-Pepsi-Center-WTC-12-15",
+    "url": "https://enelensayomedia.com/notas/earth-wind-fire-experience-se-presenta-hoy-en-el-pepsi-center-wtc-1215.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/earth-wind-fire-experience-se-presenta-hoy-en-el-pepsi-center-wtc-1215.jpg",
+    "fecha": "2026-12-15T13:27:39.917249",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reportaje"
+  },
+  {
     "opinion": true,
     "tipo": "reportaje",
     "titulo": "The Batman 2 confirma rodaje cronológico: una película más en el agujero negro del DCU",
@@ -5775,19 +5789,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Chisme internacional"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Marina Rodríguez es diputada por Zaragoza con CHA-Frente Amplio",
-    "artista": "Marina Rodríguez",
-    "intro": "Marina Rodríguez, activista feminista y ex presidenta de Choventut, fue elegida diputada por CHA-Frente Amplio Aragón en las elecciones generales del 29 de noviembre de 2026.",
-    "telegraph_url": "https://telegra.ph/Marina-Rodríguez-es-diputada-por-Zaragoza-con-CHA-Frente-Amplio-11-30",
-    "url": "https://enelensayomedia.com/notas/marina-rodriguez-es-diputada-por-zaragoza-con-cha-frente-amplio-1130.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/marina-rodriguez-es-diputada-por-zaragoza-con-cha-frente-amplio-1130.jpg",
-    "fecha": "2026-11-30T16:21:01.248559",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Doblaje"
   }
 ]
