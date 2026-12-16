@@ -1,9 +1,19 @@
 {
- "actualizado": "2026-12-16 09:01",
+ "actualizado": "2026-12-16 12:42",
  "general": [
+  {
+   "titulo": "Beyoncé celebra 13 años de su álbum homónimo con temática postfeminista y producción experimental",
+   "url": "https://enelensayomedia.com/notas/beyonce-celebra-13-anos-de-su-album-homonimo-con-tematica-postfeminist-1213.html",
+   "visitas": 8
+  },
   {
    "titulo": "Estrenan en streaming 'Harry Potter' y otras series en diciembre 2026",
    "url": "https://enelensayomedia.com/notas/estrenan-en-streaming-harry-potter-y-otras-series-en-diciembre-2026-1210.html",
+   "visitas": 7
+  },
+  {
+   "titulo": "Aterciopelados celebra 30 años de 'La Pipa de la Paz' en el Teatro Metropólitan",
+   "url": "https://enelensayomedia.com/notas/aterciopelados-celebra-30-anos-de-la-pipa-de-la-paz-en-el-teatro-metro-1211.html",
    "visitas": 7
   },
   {
@@ -12,27 +22,29 @@
    "visitas": 7
   },
   {
-   "titulo": "David Bowie: los primeros años y su ascenso musical",
-   "url": "https://enelensayomedia.com/notas/david-bowie-los-primeros-anos-y-su-ascenso-musical-1209.html",
+   "titulo": "Regional mexicano domina el top 7 de YouTube 2026 según reportes",
+   "url": "https://enelensayomedia.com/notas/regional-mexicano-domina-el-top-7-de-youtube-2026-segun-reportes-1210.html",
    "visitas": 7
   },
   {
    "titulo": "«The Chronic» de Dr. Dre celebra 34 años con legado imborrable",
    "url": "https://enelensayomedia.com/notas/the-chronic-de-dr-dre-celebra-34-anos-con-legado-imborrable-1215.html",
    "visitas": 6
-  },
-  {
-   "titulo": "Doña Alegría abandona La Mansión VIP 2 tras visita de Poncho de Nigris",
-   "url": "https://enelensayomedia.com/notas/dona-alegria-abandona-la-mansion-vip-2-tras-visita-de-poncho-de-nigris-1209.html",
-   "visitas": 6
-  },
-  {
-   "titulo": "Paola Suárez agrede a Aldo Arturo en el jacuzzi de La Mansión VIP 2",
-   "url": "https://enelensayomedia.com/notas/paola-suarez-agrede-a-aldo-arturo-en-el-jacuzzi-de-la-mansion-vip-2-1209.html",
-   "visitas": 6
   }
  ],
  "categorias": {
+  "reportaje": [
+   {
+    "titulo": "Beyoncé celebra 13 años de su álbum homónimo con temática postfeminista y producción experimental",
+    "url": "https://enelensayomedia.com/notas/beyonce-celebra-13-anos-de-su-album-homonimo-con-tematica-postfeminist-1213.html",
+    "visitas": 8
+   },
+   {
+    "titulo": "«The Chronic» de Dr. Dre celebra 34 años con legado imborrable",
+    "url": "https://enelensayomedia.com/notas/the-chronic-de-dr-dre-celebra-34-anos-con-legado-imborrable-1215.html",
+    "visitas": 6
+   }
+  ],
   "televisión": [
    {
     "titulo": "Estrenan en streaming 'Harry Potter' y otras series en diciembre 2026",
@@ -55,10 +67,37 @@
     "visitas": 3
    }
   ],
+  "conciertos": [
+   {
+    "titulo": "Aterciopelados celebra 30 años de 'La Pipa de la Paz' en el Teatro Metropólitan",
+    "url": "https://enelensayomedia.com/notas/aterciopelados-celebra-30-anos-de-la-pipa-de-la-paz-en-el-teatro-metro-1211.html",
+    "visitas": 7
+   },
+   {
+    "titulo": "María José celebra su concierto número 30 en el Auditorio Nacional",
+    "url": "https://enelensayomedia.com/notas/maria-jose-celebra-su-concierto-numero-30-en-el-auditorio-nacional-1210.html",
+    "visitas": 5
+   },
+   {
+    "titulo": "Motel en el Teatro Metropólitan: Todo sobre el concierto",
+    "url": "https://enelensayomedia.com/notas/motel-en-el-teatro-metropolitan-todo-sobre-el-concierto-1212.html",
+    "visitas": 4
+   },
+   {
+    "titulo": "San Venus alista el show más grande de su carrera en el Lunario",
+    "url": "https://enelensayomedia.com/notas/san-venus-alista-el-show-mas-grande-de-su-carrera-en-el-lunario-1210.html",
+    "visitas": 4
+   }
+  ],
   "música": [
    {
     "titulo": "Iván Villazón lanza 'Por ti', primer sencillo de 'Una huella más'",
     "url": "https://enelensayomedia.com/notas/ivan-villazon-lanza-por-ti-primer-sencillo-de-una-huella-mas-1210.html",
+    "visitas": 7
+   },
+   {
+    "titulo": "Regional mexicano domina el top 7 de YouTube 2026 según reportes",
+    "url": "https://enelensayomedia.com/notas/regional-mexicano-domina-el-top-7-de-youtube-2026-segun-reportes-1210.html",
     "visitas": 7
    },
    {
@@ -70,23 +109,6 @@
     "titulo": "Cartel del Ozzfest 2027: edad media, países y quiénes están en el top 100",
     "url": "https://enelensayomedia.com/notas/cartel-del-ozzfest-2027-edad-media-paises-y-quienes-estan-en-el-top-10-1211.html",
     "visitas": 5
-   },
-   {
-    "titulo": "Latin Mafia lidera el top 5 de los 50 mejores álbumes latinos de 2026 según reportes",
-    "url": "https://enelensayomedia.com/notas/latin-mafia-lidera-el-top-5-de-los-50-mejores-albumes-latinos-de-2026-1211.html",
-    "visitas": 4
-   }
-  ],
-  "reportaje": [
-   {
-    "titulo": "David Bowie: los primeros años y su ascenso musical",
-    "url": "https://enelensayomedia.com/notas/david-bowie-los-primeros-anos-y-su-ascenso-musical-1209.html",
-    "visitas": 7
-   },
-   {
-    "titulo": "«The Chronic» de Dr. Dre celebra 34 años con legado imborrable",
-    "url": "https://enelensayomedia.com/notas/the-chronic-de-dr-dre-celebra-34-anos-con-legado-imborrable-1215.html",
-    "visitas": 6
    }
   ],
   "chisme": [
@@ -111,12 +133,29 @@
     "visitas": 4
    }
   ],
-  "reality": [
+  "marvel y dcu": [
    {
-    "titulo": "Paola Suárez agrede a Aldo Arturo en el jacuzzi de La Mansión VIP 2",
-    "url": "https://enelensayomedia.com/notas/paola-suarez-agrede-a-aldo-arturo-en-el-jacuzzi-de-la-mansion-vip-2-1209.html",
-    "visitas": 6
+    "titulo": "The Batman 2 rueda en orden cronológico: una locura creativa en un universo caído",
+    "url": "https://enelensayomedia.com/notas/the-batman-2-rueda-en-orden-cronologico-una-locura-creativa-en-un-univ-1214.html",
+    "visitas": 5
    },
+   {
+    "titulo": "Robert Pattinson y el colapso creativo de Hollywood",
+    "url": "https://enelensayomedia.com/notas/robert-pattinson-y-el-colapso-creativo-de-hollywood-1210.html",
+    "visitas": 5
+   },
+   {
+    "titulo": "Rumor: Denis Villeneuve quería posponer Dune 3 para evitar choque con Avengers: Doomsday",
+    "url": "https://enelensayomedia.com/notas/rumor-denis-villeneuve-queria-posponer-dune-3-para-evitar-choque-con-a-1210.html",
+    "visitas": 4
+   },
+   {
+    "titulo": "Rumor: La debacle del DCU con Deathstroke y Bane",
+    "url": "https://enelensayomedia.com/notas/rumor-la-debacle-del-dcu-con-deathstroke-y-bane-1213.html",
+    "visitas": 3
+   }
+  ],
+  "reality": [
    {
     "titulo": "Exatlón México 2026: Rojos y Azules dividen la Supervivencia en edición del 11 de diciembre",
     "url": "https://enelensayomedia.com/notas/exatlon-mexico-2026-rojos-y-azules-dividen-la-supervivencia-en-edicion-1212.html",
@@ -131,27 +170,10 @@
     "titulo": "Violenta pelea y reto en la Casa de Cristal de Gran Hermano Chile",
     "url": "https://enelensayomedia.com/notas/violenta-pelea-y-reto-en-la-casa-de-cristal-de-gran-hermano-chile-1212.html",
     "visitas": 4
-   }
-  ],
-  "marvel y dcu": [
-   {
-    "titulo": "The Batman 2 rueda en orden cronológico: una locura creativa en un universo caído",
-    "url": "https://enelensayomedia.com/notas/the-batman-2-rueda-en-orden-cronologico-una-locura-creativa-en-un-univ-1214.html",
-    "visitas": 5
    },
    {
-    "titulo": "Robert Pattinson y el colapso creativo de Hollywood",
-    "url": "https://enelensayomedia.com/notas/robert-pattinson-y-el-colapso-creativo-de-hollywood-1210.html",
-    "visitas": 5
-   },
-   {
-    "titulo": "El estéril y sobrevalorado universo de Matt Reeves en DC",
-    "url": "https://enelensayomedia.com/notas/el-esteril-y-sobrevalorado-universo-de-matt-reeves-en-dc-1209.html",
-    "visitas": 5
-   },
-   {
-    "titulo": "Rumor: Denis Villeneuve quería posponer Dune 3 para evitar choque con Avengers: Doomsday",
-    "url": "https://enelensayomedia.com/notas/rumor-denis-villeneuve-queria-posponer-dune-3-para-evitar-choque-con-a-1210.html",
+    "titulo": "Natalia Alcocer criticó a Adal Ramones por su gestión en La Granja VIP",
+    "url": "https://enelensayomedia.com/notas/natalia-alcocer-critico-a-adal-ramones-por-su-gestion-en-la-granja-vip-1209.html",
     "visitas": 4
    }
   ],
@@ -167,9 +189,9 @@
     "visitas": 4
    },
    {
-    "titulo": "Abby acusa a Zeling de ser marioneta de Xokas en directo",
-    "url": "https://enelensayomedia.com/notas/abby-acusa-a-zeling-de-ser-marioneta-de-xokas-en-directo-1209.html",
-    "visitas": 4
+    "titulo": "La Cobra arremeta contra el fútbol chileno en su stream: 'Es la Kings League'",
+    "url": "https://enelensayomedia.com/notas/la-cobra-arremeta-contra-el-futbol-chileno-en-su-stream-es-la-kings-le-1211.html",
+    "visitas": 3
    },
    {
     "titulo": "Rumores de visita de Ibai a Guayaquil desatan polémica en redes",
@@ -188,11 +210,6 @@
    {
     "titulo": "Crunchyroll confirma redoblaje en el episodio 5 de 'Dragon Ball Super: Beerus'",
     "url": "https://enelensayomedia.com/notas/crunchyroll-confirma-redoblaje-en-el-episodio-5-de-dragon-ball-super-b-1212.html",
-    "visitas": 4
-   },
-   {
-    "titulo": "James Monroe Iglehart compite contra sí mismo en los Emmy",
-    "url": "https://enelensayomedia.com/notas/james-monroe-iglehart-compite-contra-si-mismo-en-los-emmy-1209.html",
     "visitas": 4
    },
    {
@@ -230,11 +247,6 @@
     "visitas": 4
    },
    {
-    "titulo": "MJF: 'Nunca habrá colaboración entre WWE y AEW, y es culpa de ellos'",
-    "url": "https://enelensayomedia.com/notas/mjf-nunca-habra-colaboracion-entre-wwe-y-aew-y-es-culpa-de-ellos-1209.html",
-    "visitas": 4
-   },
-   {
     "titulo": "Julissa Mexa ficha por AEW tras ser presentada por Tony Khan en Monterrey",
     "url": "https://enelensayomedia.com/notas/julissa-mexa-ficha-por-aew-tras-ser-presentada-por-tony-khan-en-monter-1210.html",
     "visitas": 3
@@ -266,23 +278,6 @@
    {
     "titulo": "Tales of the Abyss Reprise",
     "url": "https://enelensayomedia.com/notas/tales-of-the-abyss-reprise-1211.html",
-    "visitas": 3
-   }
-  ],
-  "conciertos": [
-   {
-    "titulo": "San Venus alista el show más grande de su carrera en el Lunario",
-    "url": "https://enelensayomedia.com/notas/san-venus-alista-el-show-mas-grande-de-su-carrera-en-el-lunario-1210.html",
-    "visitas": 4
-   },
-   {
-    "titulo": "Los Bukis cierran gira 'Tuyos por Siempre' ante 65 mil en CDMX",
-    "url": "https://enelensayomedia.com/notas/los-bukis-cierran-gira-tuyos-por-siempre-ante-65-mil-en-cdmx-1215.html",
-    "visitas": 3
-   },
-   {
-    "titulo": "Motel en el Teatro Metropólitan: Todo sobre el concierto",
-    "url": "https://enelensayomedia.com/notas/motel-en-el-teatro-metropolitan-todo-sobre-el-concierto-1212.html",
     "visitas": 3
    }
   ],
