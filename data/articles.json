@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Manelyk González en LIVO: ¿Logrará conservar el millón de pesos?",
+    "artista": "Manelyk González",
+    "intro": "Manelyk González participa hoy en la transmisión en vivo de La Granja VIP 2026, donde busca conservar el millón de pesos extra que ganó en la gala del 14 de diciembre.",
+    "telegraph_url": "https://telegra.ph/Manelyk-González-en-LIVO-Logrará-conservar-el-millón-de-pesos-12-16",
+    "url": "https://enelensayomedia.com/notas/manelyk-gonzalez-en-livo-lograra-conservar-el-millon-de-pesos-1215.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/manelyk-gonzalez-en-livo-lograra-conservar-el-millon-de-pesos-1215.jpg",
+    "fecha": "2026-12-15T20:34:11.019913",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reality"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "La gala de 'Gran Hermano VIP' cae al 8,6% y salva a Karmele Marchante",
     "artista": "Gran Hermano VIP",
     "intro": "La gala 'GH VIP: Noche de confesiones', emitida el 6 de diciembre en Telecinco, registró un 8,6% de audiencia, la más baja en la historia del programa.",
@@ -5784,19 +5798,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Música"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "La Mansión VIP 2 busca extenderse una semana bajo condición",
-    "artista": "HotSpanish",
-    "intro": "El productor HotSpanish planteó extender el reality show La Mansión VIP 2 siete días más de lo previsto. La gran final estaba programada originalmente para el 8 de diciembre.",
-    "telegraph_url": "https://telegra.ph/La-Mansión-VIP-2-busca-extenderse-una-semana-bajo-condición-12-01",
-    "url": "https://enelensayomedia.com/notas/la-mansion-vip-2-busca-extenderse-una-semana-bajo-condicion-1201.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/la-mansion-vip-2-busca-extenderse-una-semana-bajo-condicion-1201.jpg",
-    "fecha": "2026-12-01T12:00:54.569738",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Reality"
   }
 ]
