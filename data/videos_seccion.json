@@ -1,4 +1,21 @@
 {
+ "Reportaje": {
+  "shorts": [
+   {
+    "id": "TaxEmHtUwbw",
+    "titulo": "«Enamorada de ti» de Selena: la fusión freestyle-tejana que marcó décadas",
+    "fecha": "2026-12-16",
+    "nota": "https://enelensayomedia.com/notas/enamorada-de-ti-de-selena-la-fusion-freestyle-tejana-que-marco-decadas-1216.html"
+   },
+   {
+    "id": "qYtzqqUM0BQ",
+    "titulo": "John Lennon: la historia tras la muerte que marcó la cultura",
+    "fecha": "2026-12-08",
+    "nota": "https://enelensayomedia.com/notas/john-lennon-la-historia-tras-la-muerte-que-marco-la-cultura-1208.html"
+   }
+  ],
+  "longs": []
+ },
  "Biografía": {
   "shorts": [
    {
@@ -155,17 +172,6 @@
     "nota": "https://enelensayomedia.com/notas/30-anos-despues-el-misil-radiactivo-que-destruyo-la-comunicacion-en-zo-1208.html"
    }
   ]
- },
- "Reportaje": {
-  "shorts": [
-   {
-    "id": "qYtzqqUM0BQ",
-    "titulo": "John Lennon: la historia tras la muerte que marcó la cultura",
-    "fecha": "2026-12-08",
-    "nota": "https://enelensayomedia.com/notas/john-lennon-la-historia-tras-la-muerte-que-marco-la-cultura-1208.html"
-   }
-  ],
-  "longs": []
  },
  "Misterio": {
   "shorts": [
