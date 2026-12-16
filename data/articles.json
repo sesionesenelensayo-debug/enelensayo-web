@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Dune: Parte Tres llega a la Cineteca Nacional el 18 de diciembre",
+    "artista": "Dune: Parte Tres",
+    "intro": "La tercera entrega de la saga Dune se proyectará en la Cineteca Nacional a partir del viernes 18 de diciembre de 2026, coincidiendo con su estreno comercial en salas de cine.",
+    "telegraph_url": "https://telegra.ph/Dune-Parte-Tres-llega-a-la-Cineteca-Nacional-el-18-de-diciembre-12-16",
+    "url": "https://enelensayomedia.com/notas/dune-parte-tres-llega-a-la-cineteca-nacional-el-18-de-diciembre-1216.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/dune-parte-tres-llega-a-la-cineteca-nacional-el-18-de-diciembre-1216.jpg",
+    "fecha": "2026-12-16T09:54:38.422883",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Cine"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "The Invincible llega a Nintendo Switch con descuento de lanzamiento",
     "artista": "The Invincible",
     "intro": "El anuncio, realizado por 11 bit studios y Starward Industries, marca la llegada del thriller de ciencia ficción retrofuturista a la plataforma portátil…",
@@ -5767,19 +5781,5 @@
     "fecha_original": "2026-12-01T15:11:08.151563",
     "ultima_actualizacion": "2026-12-04T14:23:01.441223",
     "actualizada": true
-  },
-  {
-    "opinion": true,
-    "tipo": "reportaje",
-    "titulo": "Gunn y Safran se van, el DCU se desmorona",
-    "artista": "James Gunn y Peter Safran",
-    "intro": "James Gunn y Peter Safran anunciaron su salida el 9 de noviembre de 2026, dejando un legado de fracasos contables y creativos.",
-    "telegraph_url": "https://telegra.ph/Gunn-y-Safran-se-van-el-DCU-se-desmorona-12-01",
-    "url": "https://enelensayomedia.com/notas/gunn-y-safran-se-van-el-dcu-se-desmorona-1201.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/gunn-y-safran-se-van-el-dcu-se-desmorona-1201.jpg",
-    "fecha": "2026-12-01T14:19:46.287000",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Marvel y DCU"
   }
 ]
