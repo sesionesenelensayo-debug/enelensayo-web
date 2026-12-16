@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Multiforo Cultural Alicia anuncia su cartelera del 17 al 23 de diciembre",
+    "artista": "Multiforo Cultural Alicia",
+    "intro": "El Multiforo Cultural Alicia ha publicado su programación oficial para los próximos siete días, del 17 al 23 de diciembre.",
+    "telegraph_url": "https://telegra.ph/Multiforo-Cultural-Alicia-anuncia-su-cartelera-del-17-al-23-de-diciembre-12-16",
+    "url": "https://enelensayomedia.com/notas/multiforo-cultural-alicia-anuncia-su-cartelera-del-17-al-23-de-diciemb-1216.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/multiforo-cultural-alicia-anuncia-su-cartelera-del-17-al-23-de-diciemb-1216.jpg",
+    "fecha": "2026-12-16T08:44:07.049938",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reportaje"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "La supuesta maldición de Tutankamón: entre descubrimiento y mito",
     "artista": "la maldición de la tumba de Tutankamón",
     "intro": "Desde el hallazgo de la tumba en 1922 hasta la muerte de sus patrocinadores, la prensa alimentó una leyenda que la ciencia sigue desmintiendo todavía.",
@@ -5771,19 +5785,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Chisme internacional"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Estreno del episodio 5 de 'The Chosen' temporada 6: horarios en Latinoamérica",
-    "artista": "The Chosen",
-    "intro": "El capítulo 5 de la temporada 6 de 'The Chosen' se estrenó el domingo 29 de noviembre de 2026, con horarios diferenciados por zona horaria en México, América Latina y Estados Unidos.",
-    "telegraph_url": "https://telegra.ph/Estreno-del-episodio-5-de-The-Chosen-temporada-6-horarios-en-Latinoamérica-12-01",
-    "url": "https://enelensayomedia.com/notas/estreno-del-episodio-5-de-the-chosen-temporada-6-horarios-en-latinoame-1201.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/estreno-del-episodio-5-de-the-chosen-temporada-6-horarios-en-latinoame-1201.jpg",
-    "fecha": "2026-12-01T14:05:26.424788",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Doblaje"
   }
 ]
