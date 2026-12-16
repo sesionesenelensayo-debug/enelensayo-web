@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Artistas mexicanos en 'La Odisea': núcleo de la producción rumbo a los Oscar 2027",
+    "artista": "Rumbo al Oscar 2027: Artistas de origen MEXICANO que trabajaron en “La Odisea”, una de las",
+    "intro": "Lupita Nyong'o, Jimmy Gonzales y Jesse Garcia forman parte del reparto de la adaptación de Christopher Nolan.",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/artistas-mexicanos-en-la-odisea-nucleo-de-la-produccion-rumbo-a-los-os-1216.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/artistas-mexicanos-en-la-odisea-nucleo-de-la-produccion-rumbo-a-los-os-1216.jpg",
+    "fecha": "2026-12-16T17:04:48.227617",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Chisme internacional"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Twitch Recap 2026 revela 17.000 millones de horas vistas y nuevas oportunidades para DJs",
     "artista": "Twitch",
     "intro": "Twitch publicó su Recap 2026 con datos de crecimiento en streaming y novedades para creadores.",
@@ -11,7 +25,7 @@
     "fecha": "2026-12-16T16:59:16.045655",
     "author": "Oliver Ken",
     "views": 0,
-    "categoria": "Live Streaming"
+    "categoria": "Streaming"
   },
   {
     "opinion": false,
@@ -5768,23 +5782,6 @@
     "categoria": "Conciertos",
     "fecha_original": "2026-12-02T11:58:30.763192",
     "ultima_actualizacion": "2026-12-06T11:15:58.976568",
-    "actualizada": true
-  },
-  {
-    "opinion": false,
-    "tipo": "noticia",
-    "titulo": "Farruko concierto en el Palacio de los Deportes CDMX el 20 de marzo de 2027",
-    "artista": "Farruko",
-    "intro": "Farruko presentará su Resurge Tour 2027 en el Palacio de los Deportes de la Ciudad de México el sábado 20 de marzo de 2027.",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/farruko-concierto-en-el-palacio-de-los-deportes-cdmx-el-20-de-marzo-de-1202.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/farruko-concierto-en-el-palacio-de-los-deportes-cdmx-el-20-de-marzo-de-1202.jpg",
-    "fecha": "2026-12-02T11:57:13.733956",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Conciertos",
-    "fecha_original": "2026-12-02T11:12:01.790127",
-    "ultima_actualizacion": "2026-12-02T11:57:13.733956",
     "actualizada": true
   }
 ]
