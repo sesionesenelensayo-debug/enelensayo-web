@@ -1,6 +1,20 @@
 [
   {
     "opinion": false,
+    "tipo": "reportaje",
+    "titulo": "«Enamorada de ti» de Selena: la fusión freestyle-tejana que marcó décadas",
+    "artista": "Selena Quintanilla",
+    "intro": "La canción «Enamorada de ti», compuesta por A.B. Quintanilla III y Pete Astudillo y producida por Abraham Quintanilla Jr., se grabó en JAG Records para el álbum Ven conmigo (1990-92).",
+    "telegraph_url": "https://telegra.ph/Enamorada-de-ti-de-Selena-la-fusión-freestyle-tejana-que-marcó-décadas-12-16",
+    "url": "https://enelensayomedia.com/notas/enamorada-de-ti-de-selena-la-fusion-freestyle-tejana-que-marco-decadas-1216.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/enamorada-de-ti-de-selena-la-fusion-freestyle-tejana-que-marco-decadas-1216.jpg",
+    "fecha": "2026-12-16T13:04:38.274036",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reportaje"
+  },
+  {
+    "opinion": false,
     "tipo": "noticia",
     "titulo": "Lucero y Yuri anuncian 'Entre Amigas Tour' en México 2027",
     "artista": "Lucero y Yuri",
@@ -5772,19 +5786,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Conciertos"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Netflix y Retiro dos Artistas inauguran estudio de doblaje en Río de Janeiro",
-    "artista": "Retiro Dos Artistas y Netflix",
-    "intro": "Netflix y el Retiro dos Artistas inauguraron el estudio de doblaje 'Vozes do Retiro' el lunes 30 de noviembre de 2026, ubicado en la ciudad de Río de Janeiro.",
-    "telegraph_url": "https://telegra.ph/Netflix-y-Retiro-dos-Artistas-inauguran-estudio-de-doblaje-en-Río-de-Janeiro-12-02",
-    "url": "https://enelensayomedia.com/notas/netflix-y-retiro-dos-artistas-inauguran-estudio-de-doblaje-en-rio-de-j-1201.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/netflix-y-retiro-dos-artistas-inauguran-estudio-de-doblaje-en-rio-de-j-1201.jpg",
-    "fecha": "2026-12-01T23:19:24.117135",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Doblaje"
   }
 ]
