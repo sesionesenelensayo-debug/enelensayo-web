@@ -1,6 +1,20 @@
 [
   {
     "opinion": false,
+    "tipo": "noticia",
+    "titulo": "Lucero y Yuri anuncian 'Entre Amigas Tour' en México 2027",
+    "artista": "Lucero y Yuri",
+    "intro": "Las cantantes mexicanas Lucero y Yuri presentarán conciertos en tres ciudades durante marzo y abril de 2027.",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/lucero-y-yuri-anuncian-entre-amigas-tour-en-mexico-2027-1216.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/lucero-y-yuri-anuncian-entre-amigas-tour-en-mexico-2027-1216.jpg",
+    "fecha": "2026-12-16T12:52:12.657584",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Conciertos"
+  },
+  {
+    "opinion": false,
     "tipo": "reportaje",
     "titulo": "Grupo Selectivo lanza su EP 'Esto no es un disco' en detalle navideño",
     "artista": "Grupo Selectivo",
@@ -5769,20 +5783,6 @@
     "url": "https://enelensayomedia.com/notas/netflix-y-retiro-dos-artistas-inauguran-estudio-de-doblaje-en-rio-de-j-1201.html",
     "imagen_url": "https://enelensayomedia.com/img/notas/netflix-y-retiro-dos-artistas-inauguran-estudio-de-doblaje-en-rio-de-j-1201.jpg",
     "fecha": "2026-12-01T23:19:24.117135",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Doblaje"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "PP y Vox suman 184 escaños y perfilan exterior: fronteras, Marruecos y Mercosur",
-    "artista": "El futuro de la política exterior española",
-    "intro": "El bloque PP-Vox alcanzó 184 escaños en las elecciones del 29 de noviembre, superando la mayoría absoluta de 176.",
-    "telegraph_url": "https://telegra.ph/PP-y-Vox-suman-184-escaños-y-perfilan-exterior-fronteras-Marruecos-y-Mercosur-12-02",
-    "url": "https://enelensayomedia.com/notas/pp-y-vox-suman-184-escanos-y-perfilan-exterior-fronteras-marruecos-y-m-1201.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/pp-y-vox-suman-184-escanos-y-perfilan-exterior-fronteras-marruecos-y-m-1201.jpg",
-    "fecha": "2026-12-01T19:32:59.380381",
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Doblaje"
