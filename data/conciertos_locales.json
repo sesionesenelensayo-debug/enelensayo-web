@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16 05:24",
+ "actualizado": "2026-12-16 09:01",
  "eventos": [
   {
    "id": "will-of-one|san-luis-potosi||x",
@@ -24932,6 +24932,22 @@
    "tipo": "show",
    "fuente_url": "https://www.facebook.com/reel/4548733965442708",
    "zona": "Juárez, Cuauhtémoc"
+  },
+  {
+   "id": "barrio-unido-official|tijuana||x",
+   "banda": "BARRIO UNIDO OFFICIAL",
+   "ciudad": "Tijuana",
+   "estado": "Baja California",
+   "lat": 32.5149,
+   "lon": -117.0382,
+   "recinto": "",
+   "fecha": "",
+   "hora": "",
+   "boletos": "",
+   "precio": "",
+   "genero": "",
+   "fuente": "búsqueda de bandas EEM",
+   "tipo": "banda"
   }
  ]
 }

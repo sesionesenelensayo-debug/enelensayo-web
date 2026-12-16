@@ -1,11 +1,6 @@
 {
- "actualizado": "2026-12-16 05:51",
+ "actualizado": "2026-12-16 09:01",
  "general": [
-  {
-   "titulo": "Beyoncé celebra 13 años de su álbum homónimo con temática postfeminista y producción experimental",
-   "url": "https://enelensayomedia.com/notas/beyonce-celebra-13-anos-de-su-album-homonimo-con-tematica-postfeminist-1213.html",
-   "visitas": 7
-  },
   {
    "titulo": "Estrenan en streaming 'Harry Potter' y otras series en diciembre 2026",
    "url": "https://enelensayomedia.com/notas/estrenan-en-streaming-harry-potter-y-otras-series-en-diciembre-2026-1210.html",
@@ -17,34 +12,27 @@
    "visitas": 7
   },
   {
-   "titulo": "Regional mexicano domina el top 7 de YouTube 2026 según reportes",
-   "url": "https://enelensayomedia.com/notas/regional-mexicano-domina-el-top-7-de-youtube-2026-segun-reportes-1210.html",
-   "visitas": 7
-  },
-  {
    "titulo": "David Bowie: los primeros años y su ascenso musical",
    "url": "https://enelensayomedia.com/notas/david-bowie-los-primeros-anos-y-su-ascenso-musical-1209.html",
    "visitas": 7
   },
   {
+   "titulo": "«The Chronic» de Dr. Dre celebra 34 años con legado imborrable",
+   "url": "https://enelensayomedia.com/notas/the-chronic-de-dr-dre-celebra-34-anos-con-legado-imborrable-1215.html",
+   "visitas": 6
+  },
+  {
    "titulo": "Doña Alegría abandona La Mansión VIP 2 tras visita de Poncho de Nigris",
    "url": "https://enelensayomedia.com/notas/dona-alegria-abandona-la-mansion-vip-2-tras-visita-de-poncho-de-nigris-1209.html",
+   "visitas": 6
+  },
+  {
+   "titulo": "Paola Suárez agrede a Aldo Arturo en el jacuzzi de La Mansión VIP 2",
+   "url": "https://enelensayomedia.com/notas/paola-suarez-agrede-a-aldo-arturo-en-el-jacuzzi-de-la-mansion-vip-2-1209.html",
    "visitas": 6
   }
  ],
  "categorias": {
-  "reportaje": [
-   {
-    "titulo": "Beyoncé celebra 13 años de su álbum homónimo con temática postfeminista y producción experimental",
-    "url": "https://enelensayomedia.com/notas/beyonce-celebra-13-anos-de-su-album-homonimo-con-tematica-postfeminist-1213.html",
-    "visitas": 7
-   },
-   {
-    "titulo": "David Bowie: los primeros años y su ascenso musical",
-    "url": "https://enelensayomedia.com/notas/david-bowie-los-primeros-anos-y-su-ascenso-musical-1209.html",
-    "visitas": 7
-   }
-  ],
   "televisión": [
    {
     "titulo": "Estrenan en streaming 'Harry Potter' y otras series en diciembre 2026",
@@ -60,17 +48,17 @@
     "titulo": "Keanu Reeves anuncia Cyberpunk: Night City Stories en The Game Awards 2026",
     "url": "https://enelensayomedia.com/notas/keanu-reeves-anuncia-cyberpunk-night-city-stories-en-the-game-awards-2-1212.html",
     "visitas": 3
+   },
+   {
+    "titulo": "MGM+ renueva 'The Westies' para segunda temporada",
+    "url": "https://enelensayomedia.com/notas/mgm-renueva-the-westies-para-segunda-temporada-1210.html",
+    "visitas": 3
    }
   ],
   "música": [
    {
     "titulo": "Iván Villazón lanza 'Por ti', primer sencillo de 'Una huella más'",
     "url": "https://enelensayomedia.com/notas/ivan-villazon-lanza-por-ti-primer-sencillo-de-una-huella-mas-1210.html",
-    "visitas": 7
-   },
-   {
-    "titulo": "Regional mexicano domina el top 7 de YouTube 2026 según reportes",
-    "url": "https://enelensayomedia.com/notas/regional-mexicano-domina-el-top-7-de-youtube-2026-segun-reportes-1210.html",
     "visitas": 7
    },
    {
@@ -82,6 +70,23 @@
     "titulo": "Cartel del Ozzfest 2027: edad media, países y quiénes están en el top 100",
     "url": "https://enelensayomedia.com/notas/cartel-del-ozzfest-2027-edad-media-paises-y-quienes-estan-en-el-top-10-1211.html",
     "visitas": 5
+   },
+   {
+    "titulo": "Latin Mafia lidera el top 5 de los 50 mejores álbumes latinos de 2026 según reportes",
+    "url": "https://enelensayomedia.com/notas/latin-mafia-lidera-el-top-5-de-los-50-mejores-albumes-latinos-de-2026-1211.html",
+    "visitas": 4
+   }
+  ],
+  "reportaje": [
+   {
+    "titulo": "David Bowie: los primeros años y su ascenso musical",
+    "url": "https://enelensayomedia.com/notas/david-bowie-los-primeros-anos-y-su-ascenso-musical-1209.html",
+    "visitas": 7
+   },
+   {
+    "titulo": "«The Chronic» de Dr. Dre celebra 34 años con legado imborrable",
+    "url": "https://enelensayomedia.com/notas/the-chronic-de-dr-dre-celebra-34-anos-con-legado-imborrable-1215.html",
+    "visitas": 6
    }
   ],
   "chisme": [
@@ -91,18 +96,18 @@
     "visitas": 6
    },
    {
-    "titulo": "Anahí regresa al estudio tras 10 años y sorprende con mensaje misterioso",
-    "url": "https://enelensayomedia.com/notas/anahi-regresa-al-estudio-tras-10-anos-y-sorprende-con-mensaje-misterio-1209.html",
-    "visitas": 5
-   },
-   {
-    "titulo": "La China y Icardi en México",
-    "url": "https://enelensayomedia.com/notas/la-china-y-icardi-en-mexico-1209.html",
-    "visitas": 5
-   },
-   {
     "titulo": "Ed Sheeran asiste a lucha libre del CMLL en la Arena Coliseo, antes de concierto en CDMX",
     "url": "https://enelensayomedia.com/notas/ed-sheeran-asiste-a-lucha-libre-del-cmll-en-la-arena-coliseo-antes-de-1211.html",
+    "visitas": 4
+   },
+   {
+    "titulo": "Coco Máxima y Wendy Guevara se enfrentarán en Ring Royale 2",
+    "url": "https://enelensayomedia.com/notas/coco-maxima-y-wendy-guevara-se-enfrentaran-en-ring-royale-2-1210.html",
+    "visitas": 4
+   },
+   {
+    "titulo": "Ingrid Grudke confirma su nuevo romance con el empresario Silvio Pomar",
+    "url": "https://enelensayomedia.com/notas/ingrid-grudke-confirma-su-nuevo-romance-con-el-empresario-silvio-pomar-1210.html",
     "visitas": 4
    }
   ],
@@ -118,13 +123,13 @@
     "visitas": 5
    },
    {
-    "titulo": "Violenta pelea y reto en la Casa de Cristal de Gran Hermano Chile",
-    "url": "https://enelensayomedia.com/notas/violenta-pelea-y-reto-en-la-casa-de-cristal-de-gran-hermano-chile-1212.html",
-    "visitas": 4
-   },
-   {
     "titulo": "Manelyk acepta ser pareja de baile de Valero en La Granja VIP",
     "url": "https://enelensayomedia.com/notas/manelyk-acepta-ser-pareja-de-baile-de-valero-en-la-granja-vip-1211.html",
+    "visitas": 5
+   },
+   {
+    "titulo": "Violenta pelea y reto en la Casa de Cristal de Gran Hermano Chile",
+    "url": "https://enelensayomedia.com/notas/violenta-pelea-y-reto-en-la-casa-de-cristal-de-gran-hermano-chile-1212.html",
     "visitas": 4
    }
   ],
@@ -167,8 +172,8 @@
     "visitas": 4
    },
    {
-    "titulo": "La Cobra arremeta contra el fútbol chileno en su stream: 'Es la Kings League'",
-    "url": "https://enelensayomedia.com/notas/la-cobra-arremeta-contra-el-futbol-chileno-en-su-stream-es-la-kings-le-1211.html",
+    "titulo": "Rumores de visita de Ibai a Guayaquil desatan polémica en redes",
+    "url": "https://enelensayomedia.com/notas/rumores-de-visita-de-ibai-a-guayaquil-desatan-polemica-en-redes-1210.html",
     "visitas": 3
    }
   ],
@@ -177,28 +182,6 @@
     "titulo": "Syot lanza 'Tomorrow Was Nice', sencillo inspirado en Francia",
     "url": "https://enelensayomedia.com/notas/syot-lanza-tomorrow-was-nice-sencillo-inspirado-en-francia-1211.html",
     "visitas": 5
-   }
-  ],
-  "conciertos": [
-   {
-    "titulo": "María José celebra su concierto número 30 en el Auditorio Nacional",
-    "url": "https://enelensayomedia.com/notas/maria-jose-celebra-su-concierto-numero-30-en-el-auditorio-nacional-1210.html",
-    "visitas": 5
-   },
-   {
-    "titulo": "Multiforo Cultural Alicia presenta conciertos de fin de año en CDMX",
-    "url": "https://enelensayomedia.com/notas/multiforo-cultural-alicia-presenta-conciertos-de-fin-de-ano-en-cdmx-1212.html",
-    "visitas": 4
-   },
-   {
-    "titulo": "San Venus alista el show más grande de su carrera en el Lunario",
-    "url": "https://enelensayomedia.com/notas/san-venus-alista-el-show-mas-grande-de-su-carrera-en-el-lunario-1210.html",
-    "visitas": 4
-   },
-   {
-    "titulo": "Indie Rocks! en la Ciudad de México: cartelera y su historia",
-    "url": "https://enelensayomedia.com/notas/indie-rocks-en-la-ciudad-de-mexico-cartelera-y-su-historia-1209.html",
-    "visitas": 4
    }
   ],
   "doblaje": [
@@ -250,6 +233,11 @@
     "titulo": "MJF: 'Nunca habrá colaboración entre WWE y AEW, y es culpa de ellos'",
     "url": "https://enelensayomedia.com/notas/mjf-nunca-habra-colaboracion-entre-wwe-y-aew-y-es-culpa-de-ellos-1209.html",
     "visitas": 4
+   },
+   {
+    "titulo": "Julissa Mexa ficha por AEW tras ser presentada por Tony Khan en Monterrey",
+    "url": "https://enelensayomedia.com/notas/julissa-mexa-ficha-por-aew-tras-ser-presentada-por-tony-khan-en-monter-1210.html",
+    "visitas": 3
    }
   ],
   "cultura": [
@@ -281,11 +269,33 @@
     "visitas": 3
    }
   ],
+  "conciertos": [
+   {
+    "titulo": "San Venus alista el show más grande de su carrera en el Lunario",
+    "url": "https://enelensayomedia.com/notas/san-venus-alista-el-show-mas-grande-de-su-carrera-en-el-lunario-1210.html",
+    "visitas": 4
+   },
+   {
+    "titulo": "Los Bukis cierran gira 'Tuyos por Siempre' ante 65 mil en CDMX",
+    "url": "https://enelensayomedia.com/notas/los-bukis-cierran-gira-tuyos-por-siempre-ante-65-mil-en-cdmx-1215.html",
+    "visitas": 3
+   },
+   {
+    "titulo": "Motel en el Teatro Metropólitan: Todo sobre el concierto",
+    "url": "https://enelensayomedia.com/notas/motel-en-el-teatro-metropolitan-todo-sobre-el-concierto-1212.html",
+    "visitas": 3
+   }
+  ],
   "in memoriam": [
    {
     "titulo": "Edith González, actriz mexicana y reina del grito, fallece a los 54 años",
     "url": "https://enelensayomedia.com/notas/edith-gonzalez-actriz-mexicana-y-reina-del-grito-fallece-a-los-54-anos-1210.html",
     "visitas": 4
+   },
+   {
+    "titulo": "Fallece Lee Majors, actor de 'El hombre nuclear', a los 87 años",
+    "url": "https://enelensayomedia.com/notas/fallece-lee-majors-actor-de-el-hombre-nuclear-a-los-87-anos-1213.html",
+    "visitas": 3
    }
   ]
  }
