@@ -152,7 +152,7 @@ function cuadro(t){requestAnimationFrame(cuadro);const dt=t-t0;if(dt<14)return;t
   cx.save();if(estado.sacude>0)cx.translate((Math.random()-.5)*estado.sacude,(Math.random()-.5)*estado.sacude);fondo(t);
   for(const o of estado.obs)dibujaObs(o);
   if(estado.platoX!=null)dibuja(estado.nivel%2?'pescado':'ramen',estado.platoX,SUELO,110*ESC,90*ESC);
-  const g=estado.gato;if(g&&estado.jugando){let n='nashki_corre'+(1+(Math.floor(t/70)%4)),w=120*ESC,h=110*ESC,rot=0;
+  const g=estado.gato;if(g&&estado.jugando){let n='nashki_corre'+[1,4,3,4][Math.floor(t/75)%4],w=120*ESC,h=110*ESC,rot=0;
     if(estado.comiendo){n='nashki_come'}else if(g.choque>0){n='nashki_choca'}else if(g.espantado>0||(!g.suelo&&g.vy<-12*ESC)){n='nashki_espanta';h=130*ESC}
     else if(!g.suelo){n='nashki_salta';rot=Math.max(-.35,Math.min(.35,g.vy*.02))}else if(g.agachado){n='nashki_agacha';h=62*ESC;w=130*ESC}
     else{h=110*ESC*(1+.06*Math.abs(Math.sin(t*.045)));rot=.06*Math.sin(t*.045)}
