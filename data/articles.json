@@ -1,5 +1,19 @@
 [
   {
+    "opinion": true,
+    "tipo": "reportaje",
+    "titulo": "La polémica de Zoë Kravitz como Catwoman: ¿Inclusión o repetición de estereotipos?",
+    "artista": "Selina Kyle de Zoë Kravitz: «ya hubo una versión negra» y por qué el argumento no sirve",
+    "intro": "La elección de una actriz negra para el papel desata debates sobre diversidad y fidelidad al canon original.",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/la-polemica-de-zoe-kravitz-como-catwoman-inclusion-o-repeticion-de-est-1217.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/la-polemica-de-zoe-kravitz-como-catwoman-inclusion-o-repeticion-de-est-1217.jpg",
+    "fecha": "2026-12-17T15:23:53.206300",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Agenda woke"
+  },
+  {
     "opinion": false,
     "tipo": "reportaje",
     "titulo": "Ado publica cover en español de 'La gata bajo la lluvia'",
@@ -5767,19 +5781,5 @@
     "views": 0,
     "nota_dia": true,
     "categoria": "Reportaje"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "OG suspenderá su división de Counter-Strike 2 por resultados decepcionantes",
-    "artista": "OG Esports y CS2",
-    "intro": "La organización rescinde contratos y pausa operaciones en CS2 tras fallar en clasificatorias y recortes económicos.",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/og-suspendera-su-division-de-counter-strike-2-por-resultados-decepcion-1203.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/og-suspendera-su-division-de-counter-strike-2-por-resultados-decepcion-1203.jpg",
-    "fecha": "2026-12-03T10:44:24.893179",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Esports"
   }
 ]
