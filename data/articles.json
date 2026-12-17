@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Mega Man: Dual Override anuncia fecha de lanzamiento para 23 de abril de 2027",
+    "artista": "Mega Man",
+    "intro": "Capcom confirmó la fecha de lanzamiento de Mega Man: Dual Override para el 23 de abril de 2027 durante el stream especial de aniversario de diciembre de 2026.",
+    "telegraph_url": "https://telegra.ph/Mega-Man-Dual-Override-anuncia-fecha-de-lanzamiento-para-23-de-abril-de-2027-12-17",
+    "url": "https://enelensayomedia.com/notas/mega-man-dual-override-anuncia-fecha-de-lanzamiento-para-23-de-abril-d-1216.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/mega-man-dual-override-anuncia-fecha-de-lanzamiento-para-23-de-abril-d-1216.jpg",
+    "fecha": "2026-12-16T18:10:28.155018",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Videojuegos"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "El lista corta 'You Can See Everything' entra en la lista corta de Óscar.",
     "artista": "You Can See Everything",
     "intro": "El 15 de diciembre de 2026, la Academia de Artes y Ciencias incluyó a 'You Can See Everything'', documental de Nathan Fielder sobre Elizabeth Holmes…",
@@ -5766,19 +5780,5 @@
     "fecha_original": "2026-12-01T13:41:06.967070",
     "ultima_actualizacion": "2026-12-03T13:27:52.945928",
     "actualizada": true
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Sara Heras advierte sobre el impacto de la IA en el doblaje profesional",
-    "artista": "Sara Heras",
-    "intro": "Sara Heras, reconocida voz de Campanilla, la Sirenita y Ariana Grande, alertó el 2 de diciembre de 2026 sobre el uso de inteligencia artificial en proyectos de doblaje.",
-    "telegraph_url": "https://telegra.ph/Sara-Heras-advierte-sobre-el-impacto-de-la-IA-en-el-doblaje-profesional-12-02",
-    "url": "https://enelensayomedia.com/notas/sara-heras-advierte-sobre-el-impacto-de-la-ia-en-el-doblaje-profesiona-1202.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/sara-heras-advierte-sobre-el-impacto-de-la-ia-en-el-doblaje-profesiona-1202.jpg",
-    "fecha": "2026-12-02T12:30:38.397507",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Doblaje"
   }
 ]
