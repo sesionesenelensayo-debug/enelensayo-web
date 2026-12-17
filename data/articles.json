@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Grupo Bronco sufre ataque con piedras a su autobús en Monterrey",
+    "artista": "Grupo Bronco",
+    "intro": "El lunes 14 de diciembre de 2026, el autobús que transportaba al Grupo Bronco fue blanco de un ataque con piedras mientras circulaba por el Anillo Periférico de Monterrey…",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/grupo-bronco-sufre-ataque-con-piedras-a-su-autobus-en-monterrey-1217.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/grupo-bronco-sufre-ataque-con-piedras-a-su-autobus-en-monterrey-1217.jpg",
+    "fecha": "2026-12-17T14:14:02.532856",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Chisme"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Ya puedes jugar gratis 'Streamer Brawl', el Super Smash Bros con streamers",
     "artista": "Kai Cenat, IShowSpeed",
     "intro": "El 16 de diciembre se lanzó 'Streamer Brawl', un juego gratuito de navegador inspirado en Super Smash Bros con peleadores basados en creadores de contenido como Kai Cenat, IShowSpeed…",
@@ -11,7 +25,7 @@
     "fecha": "2026-12-17T13:50:34.054841",
     "author": "Oliver Ken",
     "views": 0,
-    "categoria": "Live Streaming"
+    "categoria": "Streaming"
   },
   {
     "opinion": false,
