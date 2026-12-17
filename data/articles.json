@@ -2,6 +2,23 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "La supuesta maldición de Tutankamón: entre descubrimiento y mito",
+    "artista": "la maldición de la tumba de Tutankamón",
+    "intro": "Desde el hallazgo de la tumba en 1922 hasta la muerte de sus patrocinadores, la prensa alimentó una leyenda que la ciencia sigue desmintiendo todavía.",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/la-supuesta-maldicion-de-tutankamon-entre-descubrimiento-y-mito-1216.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/la-supuesta-maldicion-de-tutankamon-entre-descubrimiento-y-mito-1216.jpg",
+    "fecha": "2026-12-16T20:17:54.843531",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Historias de terror",
+    "fecha_original": "2026-12-16T08:30:12.692699",
+    "ultima_actualizacion": "2026-12-16T20:17:54.843531",
+    "actualizada": true
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Sky Team original regresa: Andrade, Místico y Volador Jr. se enfrentarán en triangular",
     "artista": "Sky Team original",
     "intro": "¿Qué pasará este viernes 18 de diciembre en la Arena México? Después de 17 años sin volver a compartir el ring, el Sky Team original –Andrade 'El Ídolo', Místico y Volador Jr.",
@@ -11,7 +28,7 @@
     "fecha": "2026-12-16T20:00:31.951724",
     "author": "Oliver Ken",
     "views": 0,
-    "categoria": "Reportaje"
+    "categoria": "Luchas"
   },
   {
     "opinion": false,
@@ -414,20 +431,6 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Conciertos"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "La supuesta maldición de Tutankamón: entre descubrimiento y mito",
-    "artista": "la maldición de la tumba de Tutankamón",
-    "intro": "Desde el hallazgo de la tumba en 1922 hasta la muerte de sus patrocinadores, la prensa alimentó una leyenda que la ciencia sigue desmintiendo todavía.",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/la-supuesta-maldicion-de-tutankamon-entre-descubrimiento-y-mito-1216.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/la-supuesta-maldicion-de-tutankamon-entre-descubrimiento-y-mito-1216.jpg",
-    "fecha": "2026-12-16T08:30:12.692699",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Historias de terror"
   },
   {
     "opinion": false,
