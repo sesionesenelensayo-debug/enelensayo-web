@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Doctor Doom y el fenómeno cultural tras el tráiler",
+    "artista": "Doctor Doom",
+    "intro": "El villano de Marvel se consolida como un fenómeno viral y cultural que traspasa las pantallas de los cines.",
+    "telegraph_url": "https://telegra.ph/Doctor-Doom-y-el-fenómeno-cultural-tras-el-tráiler-12-17",
+    "url": "https://enelensayomedia.com/notas/doctor-doom-y-el-fenomeno-cultural-tras-el-trailer-1217.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/doctor-doom-y-el-fenomeno-cultural-tras-el-trailer-1217.jpg",
+    "fecha": "2026-12-17T14:58:37.683283",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Cultura"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Grupo Bronco sufre ataque con piedras a su autobús en Monterrey",
     "artista": "Grupo Bronco",
     "intro": "El lunes 14 de diciembre de 2026, el autobús que transportaba al Grupo Bronco fue blanco de un ataque con piedras mientras circulaba por el Anillo Periférico de Monterrey…",
@@ -5770,22 +5784,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Chisme"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Muere Alfredo Ordaz",
-    "artista": "Gomita, Alfredo Ordaz y familia",
-    "intro": "Alfredo Ordaz Barajas, padre de la influencer Araceli Ordaz 'Gomita', murió la madrugada del 2 de diciembre de 2026. Su muerte ocurrió en su domicilio en la alcaldía Coyoacán, Ciudad de México.",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/muere-alfredo-ordaz-1203.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/muere-alfredo-ordaz-1203.jpg",
-    "fecha": "2026-12-03T09:07:06.137435",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Chisme",
-    "fecha_original": "2026-12-03T09:07:06.137435",
-    "ultima_actualizacion": "2026-12-05T21:02:35.936628",
-    "actualizada": true
   }
 ]
