@@ -3,15 +3,15 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
-<title>Gato Ensayo: ¡corre por tu ramen! — Juegos En El Ensayo</title>
-<meta name="description" content="Juego gratis tipo Flash: un gato anime salta, se agacha y pega el brinco espantado para esquivar obstáculos y llegar a su comida. Sin registrarte.">
+<title>Nashki: ¡corre por tu ramen! — Juegos En El Ensayo</title>
+<meta name="description" content="Nashki, la mascota anime de En el Ensayo, salta, se agacha y pega el brinco espantado para esquivar obstáculos y llegar a su comida. Sin registrarte.">
 <link rel="canonical" href="https://enelensayomedia.com/juegos/gato.html">
-<meta property="og:title" content="Gato Ensayo — corre por tu ramen">
+<meta property="og:title" content="Nashki — corre por tu ramen">
 <meta property="og:description" content="Salta, agáchate y pega el brinco espantado. ¿Llegas al final?">
-<meta property="og:image" content="https://enelensayomedia.com/juegos/gato/img/gato_corre.png">
+<meta property="og:image" content="https://enelensayomedia.com/juegos/gato/img/nashki.png">
 <link rel="stylesheet" href="juegos.css?v=1">
 <style>
-/* [claude .leon 2026-12-17] Gato Ensayo: corredor estilo Flash, frenético anime/chino */
+/* [claude .leon 2026-12-17] Nashki (antes Gato Ensayo): corredor estilo Flash, frenético anime/chino */
 body{overflow:hidden;touch-action:none;user-select:none;-webkit-user-select:none}
 #lienzo{display:block;width:100vw;height:calc(100vh - 54px);height:calc(100dvh - 54px)}
 .controles{position:fixed;left:0;right:0;bottom:12px;display:flex;justify-content:center;gap:10px;z-index:10;padding:0 10px}
@@ -27,7 +27,7 @@ body{overflow:hidden;touch-action:none;user-select:none;-webkit-user-select:none
 </style>
 </head>
 <body>
-<div class="barra"><a class="logo" href="/juegos.html">◀ JUEGOS · EN EL <b>ENSAYO</b></a><span class="zh">猫猫快跑</span></div>
+<div class="barra"><a class="logo" href="/juegos.html">◀ JUEGOS · EN EL <b>ENSAYO</b></a><span class="zh">娜什基快跑</span></div>
 <canvas id="lienzo"></canvas>
 <div class="controles" id="controles">
   <button id="bAgacha">⬇ AGÁCHATE<small>↓ / S</small></button>
@@ -36,7 +36,7 @@ body{overflow:hidden;touch-action:none;user-select:none;-webkit-user-select:none
 </div>
 <div class="capa" id="capa">
   <span class="sello">猫</span>
-  <h1 class="titulo">Gato<br>Ensayo</h1>
+  <img src="gato/img/nashki.png" alt="Nashki" style="width:min(220px,50vw)"><h1 class="titulo">Nashki</h1>
   <p class="sub">¡Corre por tu ramen! Esquiva todo y llega al final de cada nivel para comer.</p>
   <div class="ayuda">
     <b>⬆ Saltar</b><span>pepinos, linternas en el piso y bocinas chicas</span>
@@ -53,7 +53,7 @@ let W=0,H=0,SUELO=0,ESC=1;
 function medir(){const r=devicePixelRatio||1;W=cv.clientWidth;H=cv.clientHeight;cv.width=W*r;cv.height=H*r;cx.setTransform(r,0,0,r,0,0);
   ESC=Math.min(1.4,Math.max(.6,H/640));SUELO=H-(innerWidth<700?150:110)}
 addEventListener('resize',medir);medir();
-const IMG={};['gato_corre','gato_salta','gato_agacha','gato_espanta','gato_come','gato_choca','pepino','linterna','bocina','pescado','ramen','petardo']
+const IMG={};['nashki','nashki_corre1','nashki_corre2','nashki_corre3','nashki_corre4','nashki_salta','nashki_agacha','nashki_espanta','nashki_come','nashki_choca','pepino','linterna','bocina','pescado','ramen','petardo']
   .forEach(n=>{const i=new Image();i.src='gato/img/'+n+'.png';i.onload=()=>IMG[n]=i});
 // [claude .leon] fondo colorido por nivel; se repite en espejo para que no se note la unión
 [1,2,3,4,5].forEach(k=>{const i=new Image();i.src='gato/img/fondo'+k+'.jpg';i.onload=()=>IMG['fondo'+k]=i});
@@ -137,7 +137,7 @@ function fondo(t){const N=estado.nivel;const cols=[['#2a0b3d','#12061f'],['#3d0b
   cx.fillStyle='#7a0010';const off=estado.dist%60;for(let x=-off;x<W;x+=60)cx.fillRect(x,SUELO+18,30,8)}
 function dibuja(nombre,x,y,w,h,flip,rot){const i=IMG[nombre];cx.save();cx.translate(x,y);if(rot)cx.rotate(rot);if(flip)cx.scale(-1,1);
   if(i){const r=Math.min(w/i.width,h/i.height),iw=i.width*r,ih=i.height*r;cx.drawImage(i,-iw/2,-ih,iw,ih)}
-  else{cx.fillStyle=nombre.startsWith('gato')?'#ff9a2e':'#00E5FF';cx.fillRect(-w/2,-h,w,h)}cx.restore()}
+  else{cx.fillStyle=nombre.startsWith('nashki')?'#ff9a2e':'#00E5FF';cx.fillRect(-w/2,-h,w,h)}cx.restore()}
 function dibujaObs(o){if(o.tipo==='torre'){for(let k=0;k<o.n;k++)dibuja('bocina',o.x+o.w/2,SUELO-k*o.h/o.n,o.w*1.1,o.h/o.n+6);
     cx.fillStyle='#FFD23F';cx.font=`900 ${18*ESC}px ZCOOL KuaiLe, Poppins`;cx.textAlign='center';cx.fillText('高!',o.x+o.w/2,SUELO-o.h-10);return}
   const b=caja(o);dibuja(o.img,b.x+b.w/2,b.y+b.h+8,o.w*1.15,o.h*1.2,false,o.tipo==='aire'?Math.sin(o.flota)*.2:0);
@@ -145,17 +145,17 @@ function dibujaObs(o){if(o.tipo==='torre'){for(let k=0;k<o.n;k++)dibuja('bocina'
 function hud(){const N=NIVELES[estado.nivel];cx.fillStyle='#0008';cx.fillRect(10,10,W-20,44);cx.fillStyle='#fff';cx.font='800 16px Poppins';cx.textAlign='left';
   cx.fillText('❤️'.repeat(Math.max(0,estado.vidas))+'  '+estado.pts.toLocaleString('es-MX'),20,38);cx.textAlign='right';cx.fillText(`${N.n} · ${N.zh}`,W-20,38);
   const p=Math.min(1,estado.dist/N.largo),bx=W*.3,bw=W*.4;cx.fillStyle='#2a1440';cx.fillRect(bx,24,bw,12);cx.fillStyle='#FFD23F';cx.fillRect(bx,24,bw*p,12);
-  dibuja('ramen',bx+bw+12,42,26,26);dibuja('gato_corre',bx+bw*p,40,22,22);
+  dibuja('ramen',bx+bw+12,42,26,26);dibuja('nashki',bx+bw*p,40,22,22);
   // recarga del susto
   bE.style.opacity=estado.susto>=1?1:.45;bE.firstChild.textContent=estado.susto>=1?'😱 ¡ESPANTADO!':`😱 ${Math.round(estado.susto*100)}%`}
 function cuadro(t){requestAnimationFrame(cuadro);const dt=t-t0;if(dt<14)return;t0=t;paso();
   cx.save();if(estado.sacude>0)cx.translate((Math.random()-.5)*estado.sacude,(Math.random()-.5)*estado.sacude);fondo(t);
   for(const o of estado.obs)dibujaObs(o);
   if(estado.platoX!=null)dibuja(estado.nivel%2?'pescado':'ramen',estado.platoX,SUELO,110*ESC,90*ESC);
-  const g=estado.gato;if(g&&estado.jugando){let n='gato_corre',w=120*ESC,h=110*ESC,rot=0;
-    if(estado.comiendo){n='gato_come'}else if(g.choque>0){n='gato_choca'}else if(g.espantado>0||(!g.suelo&&g.vy<-12*ESC)){n='gato_espanta';h=130*ESC}
-    else if(!g.suelo){n='gato_salta';rot=Math.max(-.35,Math.min(.35,g.vy*.02))}else if(g.agachado){n='gato_agacha';h=62*ESC;w=130*ESC}
-    else{h=110*ESC*(1+.05*Math.sin(t*.04))}
+  const g=estado.gato;if(g&&estado.jugando){let n='nashki_corre'+(1+(Math.floor(t/70)%4)),w=120*ESC,h=110*ESC,rot=0;
+    if(estado.comiendo){n='nashki_come'}else if(g.choque>0){n='nashki_choca'}else if(g.espantado>0||(!g.suelo&&g.vy<-12*ESC)){n='nashki_espanta';h=130*ESC}
+    else if(!g.suelo){n='nashki_salta';rot=Math.max(-.35,Math.min(.35,g.vy*.02))}else if(g.agachado){n='nashki_agacha';h=62*ESC;w=130*ESC}
+    else{h=110*ESC*(1+.06*Math.abs(Math.sin(t*.045)));rot=.06*Math.sin(t*.045)}
     if(!(estado.inv>0&&Math.floor(t/80)%2))dibuja(n,g.x,g.y+4,w,h,false,rot)}
   for(const p of estado.part){cx.fillStyle=p.c;cx.fillRect(p.x,p.y,5,5)}
   for(const s of estado.sellos){const k=Math.min(1,s.t/6),a=1-Math.max(0,(s.t-s.dur*.6)/(s.dur*.4));cx.save();cx.globalAlpha=a;cx.translate(s.x,s.y);cx.rotate(s.rot);
