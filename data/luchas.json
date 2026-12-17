@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16 23:36",
+ "actualizado": "2026-12-17 05:47",
  "campeones": {
   "WWE": [
    {
@@ -376,7 +376,7 @@
    "promocion": "CMLL",
    "fecha": "2026-12-17",
    "lugar": "ARENA COLISEO",
-   "ciudad": "",
+   "ciudad": "Ciudad de México",
    "precio": "Boletos →",
    "campeonatos": [],
    "fuente": "https://cmll.com/cartelera/",
@@ -385,25 +385,31 @@
    "credito_url": "https://cmll.com/cartelera/"
   },
   {
-   "nombre": "Grupo Frontera",
-   "promocion": "Otras",
+   "nombre": "New Zealand Live Tour",
+   "promocion": "WWE",
    "fecha": "2026-12-17",
-   "lugar": "Arena Monterrey",
-   "ciudad": "Monterrey",
-   "precio": "desde $650",
+   "lugar": "Spark Arena",
+   "ciudad": "Auckland New Zealand",
+   "precio": "",
    "campeonatos": [],
-   "fuente": "https://conciertosenmonterrey.com/cartelera/aew-dynamite-collision-arena-monterrey-2026",
-   "precio_fuente": "https://conciertosenmonterrey.com/cartelera/grupo-frontera-arena-monterrey-2026",
-   "img": "img/luchas/o-otras-grupo-frontera.jpg",
-   "credito": "Imagen: Otras · conciertosenmonterrey.com (sitio oficial)",
-   "credito_url": "https://conciertosenmonterrey.com/cartelera/aew-dynamite-collision-arena-monterrey-2026"
+   "fuente": "https://wrestlebig.com/wwe-live-events-schedule-2026/"
+  },
+  {
+   "nombre": "Holiday Live Tour",
+   "promocion": "WWE",
+   "fecha": "2026-12-17",
+   "lugar": "CURE Insurance Arena",
+   "ciudad": "Trenton New Jersey, USA",
+   "precio": "",
+   "campeonatos": [],
+   "fuente": "https://wrestlebig.com/wwe-live-events-schedule-2026/"
   },
   {
    "nombre": "Viernes Espectacular",
    "promocion": "CMLL",
    "fecha": "2026-12-18",
    "lugar": "ARENA MÉXICO",
-   "ciudad": "",
+   "ciudad": "Ciudad de México",
    "precio": "Boletos →",
    "campeonatos": [],
    "fuente": "https://cmll.com/cartelera/",
@@ -416,27 +422,13 @@
    "promocion": "CMLL",
    "fecha": "2026-12-19",
    "lugar": "ARENA COLISEO",
-   "ciudad": "",
+   "ciudad": "Ciudad de México",
    "precio": "Boletos →",
    "campeonatos": [],
    "fuente": "https://cmll.com/cartelera/",
    "img": "img/luchas/o-cmll-sabado.jpg",
    "credito": "Imagen: CMLL · cmll.com (sitio oficial)",
    "credito_url": "https://cmll.com/cartelera/"
-  },
-  {
-   "nombre": "La Firma",
-   "promocion": "Otras",
-   "fecha": "2026-12-19",
-   "lugar": "Arena Monterrey",
-   "ciudad": "Monterrey",
-   "precio": "desde $628",
-   "campeonatos": [],
-   "fuente": "https://conciertosenmonterrey.com/cartelera/aew-dynamite-collision-arena-monterrey-2026",
-   "precio_fuente": "https://conciertosenmonterrey.com/cartelera/la-firma-arena-monterrey-2026",
-   "img": "img/luchas/o-otras-la-firma.jpg",
-   "credito": "Imagen: Otras · conciertosenmonterrey.com (sitio oficial)",
-   "credito_url": "https://conciertosenmonterrey.com/cartelera/aew-dynamite-collision-arena-monterrey-2026"
   },
   {
    "nombre": "AEW: Worlds End",
@@ -588,32 +580,6 @@
    "credito_url": "https://www.allelitewrestling.com/aew-events"
   },
   {
-   "nombre": "Ramón Ayala",
-   "promocion": "Otras",
-   "fecha": "2027-02-05",
-   "lugar": "Arena Monterrey",
-   "ciudad": "Monterrey",
-   "precio": "",
-   "campeonatos": [],
-   "fuente": "https://conciertosenmonterrey.com/cartelera/aew-dynamite-collision-arena-monterrey-2026",
-   "img": "img/luchas/o-otras-ramon-ayala.jpg",
-   "credito": "Imagen: Otras · conciertosenmonterrey.com (sitio oficial)",
-   "credito_url": "https://conciertosenmonterrey.com/cartelera/aew-dynamite-collision-arena-monterrey-2026"
-  },
-  {
-   "nombre": "WrestleMania 43",
-   "promocion": "WWE",
-   "fecha": "2027-04-10",
-   "lugar": "venue TBA",
-   "ciudad": "Riyadh",
-   "precio": "",
-   "campeonatos": [],
-   "fuente": "https://wrestlingheadliner.com/pro-wrestling/wwe/schedule/",
-   "img": "img/luchas/o-wwe-wrestlemania-43.jpg",
-   "credito": "Imagen: WWE · sportsbrackets.net (sitio oficial)",
-   "credito_url": "https://sportsbrackets.net/2026/07/29/2026-wwe-ppv-schedule/"
-  },
-  {
    "nombre": "AEW Revolution",
    "promocion": "AEW",
    "fecha": "2027-04-10",
@@ -625,19 +591,6 @@
    "img": "img/luchas/o-aew-aew-revolution.jpg",
    "credito": "Imagen: AEW · allelitewrestling.com (sitio oficial)",
    "credito_url": "https://www.allelitewrestling.com/events"
-  },
-  {
-   "nombre": "Hot Wheels Monster Trucks Live",
-   "promocion": "Otras",
-   "fecha": "2027-07-03",
-   "lugar": "Arena Monterrey",
-   "ciudad": "Monterrey",
-   "precio": "",
-   "campeonatos": [],
-   "fuente": "https://conciertosenmonterrey.com/cartelera/aew-dynamite-collision-arena-monterrey-2026",
-   "img": "img/luchas/o-otras-hot-wheels-monster-trucks-live.jpg",
-   "credito": "Imagen: Otras · conciertosenmonterrey.com (sitio oficial)",
-   "credito_url": "https://conciertosenmonterrey.com/cartelera/aew-dynamite-collision-arena-monterrey-2026"
   }
  ],
  "fuentes": "Campeones: Wikipedia. Funciones: páginas oficiales y de boletos citadas en cada tarjeta. Fotos: Wikimedia Commons (licencias libres) y sitios oficiales, con crédito en cada imagen."
