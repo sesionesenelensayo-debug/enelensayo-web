@@ -1,5 +1,19 @@
 [
   {
+    "opinion": true,
+    "tipo": "reportaje",
+    "titulo": "Scarlett Johansson y The Batman 2: la deriva gris de un cine fallido",
+    "artista": "The Batman: Part II",
+    "intro": "La maquinaria fallida de DC Studios vuelve a dar de qué hablar con la incorporación de Scarlett Johansson al reparto de «The Batman: Part II».",
+    "telegraph_url": "https://telegra.ph/Scarlett-Johansson-y-The-Batman-2-la-deriva-gris-de-un-cine-fallido-12-17",
+    "url": "https://enelensayomedia.com/notas/scarlett-johansson-y-the-batman-2-la-deriva-gris-de-un-cine-fallido-1217.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/scarlett-johansson-y-the-batman-2-la-deriva-gris-de-un-cine-fallido-1217.jpg",
+    "fecha": "2026-12-17T10:34:16.572833",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Marvel y DCU"
+  },
+  {
     "opinion": false,
     "tipo": "reportaje",
     "titulo": "El Cascanueces 2026 en el Auditorio Nacional",
@@ -5771,22 +5785,5 @@
     "views": 0,
     "archivo": true,
     "categoria": "Cine"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "El descubrimiento de Tutankamón y la leyenda de la maldición",
-    "artista": "la maldición de la tumba de Tutankamón",
-    "intro": "La historia de la famosa tumba del faraón y cómo surgió la conmemoración de una maldición.",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/el-descubrimiento-de-tutankamon-y-la-leyenda-de-la-maldicion-1202.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/el-descubrimiento-de-tutankamon-y-la-leyenda-de-la-maldicion-1202.jpg",
-    "fecha": "2026-12-02T20:34:49.725379",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Historias de terror",
-    "fecha_original": "2026-12-02T08:38:27.786339",
-    "ultima_actualizacion": "2026-12-06T08:22:20.047247",
-    "actualizada": true
   }
 ]
