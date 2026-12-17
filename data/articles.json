@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "El Vaquero de los Dólares: crónica de una leyenda y un cartelista capturado",
+    "artista": "el Vaquero de los Dólares… y otras apariciones de carretera en México",
+    "intro": "Una figura mítica de Tabasco se revela como un líder del Cártel del Golfo, capturado en 2021.",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/el-vaquero-de-los-dolares-cronica-de-una-leyenda-y-un-cartelista-captu-1217.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/el-vaquero-de-los-dolares-cronica-de-una-leyenda-y-un-cartelista-captu-1217.jpg",
+    "fecha": "2026-12-17T09:19:56.839687",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Historias de terror"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Votan en La Granja VIP 2026 para elegir al ganador y revelan planes con el dinero",
     "artista": "La Granja VIP",
     "intro": "El jueves 17 de diciembre se abren las votaciones en La Granja VIP para elegir al ganador de la segunda temporada.",
@@ -5771,19 +5785,5 @@
     "fecha_original": "2026-12-02T17:33:53.088933",
     "ultima_actualizacion": "2026-12-03T23:08:11.720871",
     "actualizada": true
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Nintendo Switch 2 recibe versión mejorada de 'Demon Turf' en diciembre",
-    "artista": "Nintendo Switch 2",
-    "intro": "Nintendo Switch 2 recibirá una versión mejorada de 'Demon Turf' el 22 de diciembre de 2026, con mejor rendimiento, gráficos optimizados y nuevas mecánicas de control.",
-    "telegraph_url": "https://telegra.ph/Nintendo-Switch-2-recibe-versión-mejorada-de-Demon-Turf-en-diciembre-12-03",
-    "url": "https://enelensayomedia.com/notas/nintendo-switch-2-recibe-version-mejorada-de-demon-turf-en-diciembre-1202.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/nintendo-switch-2-recibe-version-mejorada-de-demon-turf-en-diciembre-1202.jpg",
-    "fecha": "2026-12-02T20:20:50.859019",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Videojuegos"
   }
 ]
