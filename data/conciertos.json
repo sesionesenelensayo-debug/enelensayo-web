@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17 11:28",
+ "actualizado": "2026-12-17 13:48",
  "eventos": [],
  "api": false,
  "ticketmaster": {
@@ -109,6 +109,12 @@
  ],
  "noticias": [
   {
+   "titulo": "¡Maná en CDMX! Horario, boletos y lo que debes saber del concierto del 17 de diciembre",
+   "fuente": "CineMedios",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONWVDZkdBWTZBMTNPaURyaFRFM3FPSUpxOVhkMWpSTUZ4RHlueHpYcXZWOFRUS3MycVBNMExEbENYR0JPdTZuQjVkN3VaZ0FGTFVoOGhNWDF5QWJKOFhVTDJIdExoVVN2Z2YxQlQwcXJpR0xTNGo2Y1pnQ1lBbFJwTHZvczNRYnEzUzZCVy0tSHl0QQ?oc=5",
+   "fecha": "2026-12-17 18:35"
+  },
+  {
    "titulo": "Lucero y Yuri se van de gira juntas en 2027: estas son las fechas de \"Entre Amigas Tour\" en Monterrey, CDMX y Querétaro",
    "fuente": "Ella e Online",
    "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQR1ZfSmYtamxNM2RMZGlRaThvTlU4dU50a3pkSmNUNHNWZmdPcndIaFRBdTNyWktHdVdRa3FPa3N1UlhHZUd0SDZpSDBsdXRsa3ZlMjZTT3l4WmRlMlM4VlpDV05ralpEeXVHNmowSFk1WF9uUkdlNlRwMzdVQl9hbDR6R1FkYU53ZThlbGlDLTBMUzloc1M2QktFTlY5a1VWbnd3d3VhUVZPaVNXd0VuM1BNNXlyaHRCeDJZTXBybzNGdjU2WHVkb2pEdmNPQ25kTzloaURTT3pLWG81MUdOOE5xdDlhSXpCbG90OFFyWE5pN3ZEUFVORnhSMFNLS1ZYVlFtNVJPaw?oc=5",
@@ -175,22 +181,16 @@
    "fecha": "2026-12-09 23:24"
   },
   {
-   "titulo": "Ticketmaster llega a la IA de Meta y cambia para siempre la forma de buscar boletos: cómo encontrar conciertos y partidos con Muse",
-   "fuente": "Ambito",
-   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOMG5YNlRZS2tLdG1ldVU4NVRucFFnaGwzbFJ1STVPRGJOZS1aOUZ3T3FzUktsTUwweHc1QTh1cld3cHJYU25BMkhnY05Kd2pVWl9hQS0wU0QzQjh2ckxibmZYQ1ROUmQ1VTgxV29Ta3RTMjhzU2tMaVpEQ3g3ZHhfNHhxWTNZQzFsUFJUM0luaXBhNVh3NHlOcGVoX1FZUUdlb3FOWFViSHkya0dpTXUxOFh1TFMzVk4yRXpyTU45cURfNmdoaEhXTk15dE5pUDJCMGpfRjlXZFdZQW1TWklGVVF5MzZkcDVKWDlrOGhoa19Ncndj0gH6AUFVX3lxTFBqV0hOU1RTOVZiMzY4OTRZckhpU2dnLV9DUXdMeVdXdDk1NGJQd19MY0FReGItVHpUa2FJOW9jUXExM2d2Sm5rZEw5SWFuOFZ5SkVnYTB0M2FLWElnY0dHblFTZ0x2alV6anNueXB2M0FBNk5sT0g4TjRWU3pWam9WNllaU2JPdWtBcDEwRFZEb3ZlalJYU0E1VFVjNnRNbkplektkbWJUNXFYTG95bTRPX2FRVXlBQkQ2c0Nza2NJOW9UX1FUVlJUT3lXVEMzTk8yOWFObVNqSHVndW1zeVd4WVVMTG1zX0x3THB2enBQb0gzb1BFNFd6clE?oc=5",
-   "fecha": "2026-12-09 08:00"
-  },
-  {
    "titulo": "Luis Miguel en México 2027: fechas, ciudades, boletos, preventa y todo sobre su nueva gira",
    "fuente": "Revista Caras México",
    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQY2ZDTXV1bDZiVlJHRTBTdEw0bzlIUmxUaHZyS1NZOVVLZjhxb3E0NFFMLV9Eb1pjdnVBeUpvbG9VZVRBbW4wS0prTTY3Z05sT2pQdWpzX2xvVVJXR0lNMlF5ZXJVN3Vtdk5HV0lYUlFDbzhhQmhMWENOeWxfck9aZVR3b1M3bmZJN0VRcGJYczZxYndtVjI3Y25aQW5PUUt4MFp3dENnSU9HdElEb1JPb2F5WnNOQVRpbFhtV2lCcmg1NExNUXfSAdMBQVVfeXFMTU1ocXphLW5JR3J5M0ExeExoejdoUHI1ZXBkS0tGdGEzMXIycFJ4NjhWT0x3SnM5c19WOWlyUk9SU2kyd3ktclYyZ003NXdZaXFUVXFXSjhzbzNmQ29aTHVQSG5QSFJWZkVZdHZlaEFxbFFnM3Z6ak1ESGNmUzl5UF9na1JXVDY5MjR2RnB2UE1YRlIyN05tbVczMXdXTGNLQUlnQVp1TUR6RGlxcDhCMDFTNGMwRVM4ODlfT2Vlc1lfck01Ml9SUG1VNk82THdSREJ0Zw?oc=5",
    "fecha": "2026-12-09 08:00"
   },
   {
-   "titulo": "Joji en CDMX 2027: precios confirmados y venta de boletos para \"Solaris World Tour\"",
+   "titulo": "Ticketmaster llega a la IA de Meta y cambia para siempre la forma de buscar boletos: cómo encontrar conciertos y partidos con Muse",
    "fuente": "Ambito",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOcldYUUJ1bzlQemRJMF9kNXFoeWpxN2tVMVo5c2FWbmpsNmZ5RXB2VU04QzhPTTVoQzhZNmRmU3p0bHR3TE5yLWNUMHA2R051RDBGTVBCcEpUWkQ0Z3BRNzhDbVp0M01zZ2JLZXlUeERHdXZQUmUwM0pLQUVfMnhqaFFrZ1JYVUpxZEhaSkxHMklhM2dzWUk5MWYwa2xrbWpuSDZOSkx3MjdNaElBVTlIMFdlWjRmSWPSAbwBQVVfeXFMTjJEOEZKN2g1Y0tlWWtCemZ1eDJDQUh0SXc2QjBSQ1ZWRlhiNWtLWXVjTi1pR080QTZmY19RdzJjSkFtSjRHZ1pYNTVqNWwwQkp4X01LTVpRWFJDOGlyd0pVRGF6LVBkSVIzMV9VZFZqeEFVRXpSanZYT1hKbUZlbzlmNEluVGdmaE9OSllzV0ZnSXZZWlVHbmZMYnhMZ0F0d1ZfRGNMdWQ3VEFRUlUyZ00xcW5pa252bXdlRFo?oc=5",
-   "fecha": "2026-12-08 08:00"
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOMG5YNlRZS2tLdG1ldVU4NVRucFFnaGwzbFJ1STVPRGJOZS1aOUZ3T3FzUktsTUwweHc1QTh1cld3cHJYU25BMkhnY05Kd2pVWl9hQS0wU0QzQjh2ckxibmZYQ1ROUmQ1VTgxV29Ta3RTMjhzU2tMaVpEQ3g3ZHhfNHhxWTNZQzFsUFJUM0luaXBhNVh3NHlOcGVoX1FZUUdlb3FOWFViSHkya0dpTXUxOFh1TFMzVk4yRXpyTU45cURfNmdoaEhXTk15dE5pUDJCMGpfRjlXZFdZQW1TWklGVVF5MzZkcDVKWDlrOGhoa19Ncndj0gH6AUFVX3lxTFBqV0hOU1RTOVZiMzY4OTRZckhpU2dnLV9DUXdMeVdXdDk1NGJQd19MY0FReGItVHpUa2FJOW9jUXExM2d2Sm5rZEw5SWFuOFZ5SkVnYTB0M2FLWElnY0dHblFTZ0x2alV6anNueXB2M0FBNk5sT0g4TjRWU3pWam9WNllaU2JPdWtBcDEwRFZEb3ZlalJYU0E1VFVjNnRNbkplektkbWJUNXFYTG95bTRPX2FRVXlBQkQ2c0Nza2NJOW9UX1FUVlJUT3lXVEMzTk8yOWFObVNqSHVndW1zeVd4WVVMTG1zX0x3THB2enBQb0gzb1BFNFd6clE?oc=5",
+   "fecha": "2026-12-09 08:00"
   }
  ]
 }

@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Maná cierra 'Vivir sin Aire tour' en el Estadio GNP este 16 y 17 de diciembre",
+    "artista": "Maná",
+    "intro": "Maná da el cierre de su gira 'Vivir sin Aire tour' con conciertos en el Estadio GNP Seguros en la Ciudad de México los días 16 y 17 de diciembre.",
+    "telegraph_url": "https://telegra.ph/Maná-cierra-Vivir-sin-Aire-tour-en-el-Estadio-GNP-este-16-y-17-de-diciembre-12-17",
+    "url": "https://enelensayomedia.com/notas/mana-cierra-vivir-sin-aire-tour-en-el-estadio-gnp-este-16-y-17-de-dici-1217.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/mana-cierra-vivir-sin-aire-tour-en-el-estadio-gnp-este-16-y-17-de-dici-1217.jpg",
+    "fecha": "2026-12-17T11:45:25.336128",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reportaje"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Trofeo de Campeones 2026: Fecha, sede y detalles del duelo River-Belgrano",
     "artista": "River y Belgrano disputarán el Trofeo de Campeones 2026: fecha, sede y cuándo se juega",
     "intro": "River Plate y Belgrano definirán el Trofeo de Campeones 2026 en Córdoba, en un partido único que cerrará la temporada y otorgará boletos a dos torneos.",
@@ -492,7 +506,10 @@
     "fecha": "2026-12-16T11:33:15.798150",
     "author": "Oliver Ken",
     "views": 0,
-    "categoria": "Videojuegos"
+    "categoria": "Videojuegos",
+    "fecha_original": "2026-12-16T11:33:15.798150",
+    "ultima_actualizacion": "2026-12-17T12:32:13.249379",
+    "actualizada": true
   },
   {
     "opinion": false,
