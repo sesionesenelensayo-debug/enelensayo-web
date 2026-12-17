@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Evi Alba, videojuego de terror sobre idols, confirma estreno en Steam para mayo de 2027",
+    "artista": "Evi Alba",
+    "intro": "El videojuego de terror Evi Alba, inspirado en la cultura de los idols japoneses y con elementos de romance y simulación social, confirmó su lanzamiento en Steam para el 13 de mayo de 2027.",
+    "telegraph_url": "https://telegra.ph/Evi-Alba-videojuego-de-terror-sobre-idols-confirma-estreno-en-Steam-para-mayo-de-2027-12-17",
+    "url": "https://enelensayomedia.com/notas/evi-alba-videojuego-de-terror-sobre-idols-confirma-estreno-en-steam-pa-1217.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/evi-alba-videojuego-de-terror-sobre-idols-confirma-estreno-en-steam-pa-1217.jpg",
+    "fecha": "2026-12-17T15:38:25.307832",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Videojuegos"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "José Riaza presenta su libro 'Llanto de sirenas' con reflexión sobre el feminismo",
     "artista": "José Riaza",
     "intro": "José Riaza presentó en Guadalajara, Jalisco, su libro 'Llanto de sirenas, el que susurra en la noche', una reflexión sobre la posición de los hombres ante el feminismo.",
@@ -5769,19 +5783,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Chisme"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Ryan Gosling estrella en primer tráiler de 'Star Wars: Starfighter'",
-    "artista": "Ryan Gosling",
-    "intro": "Disney y Lucasfilm publicaron el lunes 30 de noviembre el primer tráiler de 'Star Wars: Starfighter', en el que Ryan Gosling da vida a Kade Auberon, un piloto cínico y rebelde.",
-    "telegraph_url": "https://telegra.ph/Ryan-Gosling-estrella-en-primer-tráiler-de-Star-Wars-Starfighter-12-03",
-    "url": "https://enelensayomedia.com/notas/ryan-gosling-estrella-en-primer-trailer-de-star-wars-starfighter-1203.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/ryan-gosling-estrella-en-primer-trailer-de-star-wars-starfighter-1203.jpg",
-    "fecha": "2026-12-03T13:21:50.728193",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Cultura"
   }
 ]
