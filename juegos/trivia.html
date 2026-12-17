@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">
+<title>Trivia musical frenética — Juegos En El Ensayo</title>
+<meta name="description" content="Trivia musical gratis: más de mil preguntas de cultura general de música al azar. Contra reloj, combos y récords. Sin registrarte.">
+<link rel="canonical" href="https://enelensayomedia.com/juegos/trivia.html">
+<meta property="og:title" content="Trivia musical frenética — En El Ensayo">
+<meta property="og:description" content="¿Cuánto sabes de música? Más de mil preguntas al azar, contra reloj.">
+<meta property="og:image" content="https://enelensayomedia.com/img/og.jpg?v=20261103">
+<link rel="stylesheet" href="juegos.css?v=1">
+<style>
+/* [claude .leon 2026-12-17] Trivia musical: 60 s de frenesí, combos x2/x3/x5, sellos chinos, récords locales */
+main{max-width:720px;margin:0 auto;padding:16px}
+.pantalla{display:none;min-height:calc(100vh - 70px);flex-direction:column;align-items:center;justify-content:center;gap:18px;text-align:center}
+.pantalla.on{display:flex}
+.modos{display:grid;gap:14px;width:100%;max-width:420px}
+.modos .boton small{display:block;font:600 12px Poppins;text-transform:none;opacity:.8}
+.hud{display:flex;justify-content:space-between;align-items:center;width:100%;font-weight:900}
+.hud .pts{font-size:28px;color:var(--oro);text-shadow:3px 3px 0 #7a0010}
+.hud .combo{font-family:"ZCOOL KuaiLe";font-size:22px;color:var(--cian)}
+.hud .vidas{font-size:22px}
+.reloj{width:100%;height:14px;background:#2a1440;border-radius:9px;overflow:hidden;border:2px solid var(--oro)}
+.reloj i{display:block;height:100%;width:100%;background:linear-gradient(90deg,var(--rosa),var(--oro));transition:width .1s linear}
+.cat{font:800 13px Poppins;letter-spacing:1px;text-transform:uppercase;background:var(--morado);padding:4px 12px;border-radius:99px}
+.preg{font-weight:800;font-size:clamp(20px,4.6vw,30px);line-height:1.2;min-height:3.6em;display:grid;place-items:center;padding:0 6px}
+.ops{display:grid;gap:12px;width:100%}
+.op{border:3px solid #fff3;background:#1d0d33;color:#fff;font:700 18px Poppins;padding:14px;border-radius:14px;cursor:pointer;
+  text-align:left;transition:transform .08s,background .15s}
+.op:hover{background:#2c1450}
+.op:active{transform:scale(.97)}
+.op.bien{background:#0a8f3c;border-color:#5cff9d}
+.op.mal{background:#8f0a1e;border-color:#ff5c7a}
+.op b{display:inline-grid;place-items:center;width:28px;height:28px;border-radius:8px;background:var(--oro);color:var(--negro);margin-right:10px}
+.estallido{position:fixed;left:50%;top:42%;transform:translate(-50%,-50%);font-family:"ZCOOL KuaiLe";font-size:clamp(60px,18vw,140px);
+  pointer-events:none;z-index:50;text-shadow:6px 6px 0 #7a0010;-webkit-text-stroke:3px #7a0010}
+.dato{font-size:14px;opacity:.85;min-height:1.4em}
+.final .gran{font-size:clamp(60px,16vw,120px);font-weight:900;color:var(--oro);text-shadow:6px 6px 0 #7a0010}
+.recs{font-size:14px;opacity:.9;line-height:1.7}
+.chispa{position:fixed;width:10px;height:10px;border-radius:2px;pointer-events:none;z-index:40}
+</style>
+</head>
+<body>
+<div class="rayos" id="rayos"></div><div class="vineta"></div>
+<div class="barra"><a class="logo" href="/juegos.html">◀ JUEGOS · EN EL <b>ENSAYO</b></a><span class="zh">音乐问答</span></div>
+<main>
+  <section class="pantalla on" id="inicio">
+    <span class="sello">音乐</span>
+    <h1 class="titulo">Trivia<br>musical</h1>
+    <p class="sub" id="total">Más de mil preguntas de cultura general de música, al azar.</p>
+    <div class="modos">
+      <button class="boton" onclick="jugar('frenesi')">⚡ Frenesí 60 s<small>Todas las que puedas · combos x2 x3 x5</small></button>
+      <button class="boton rosa" onclick="jugar('vidas')">❤️ 3 vidas<small>Sin reloj total · 10 s por pregunta</small></button>
+      <button class="boton cian" onclick="jugar('clasica')">🎵 Clásica 15<small>15 preguntas · tómatelo con calma</small></button>
+    </div>
+    <div class="recs" id="recs"></div>
+  </section>
+
+  <section class="pantalla" id="juego">
+    <div class="hud"><span class="pts" id="pts">0</span><span class="combo" id="combo"></span><span class="vidas" id="vidas"></span></div>
+    <div class="reloj"><i id="reloj"></i></div>
+    <span class="cat" id="cat">—</span>
+    <div class="preg" id="preg">…</div>
+    <div class="ops" id="ops"></div>
+    <div class="dato" id="dato"></div>
+  </section>
+
+  <section class="pantalla final" id="final">
+    <span class="sello" id="selloFin">完成</span>
+    <div class="gran" id="finPts">0</div>
+    <p id="finTxt"></p>
+    <div style="display:flex;gap:12px;flex-wrap:wrap;justify-content:center">
+      <button class="boton" onclick="jugar(modo)">Otra vez</button>
+      <button class="boton rosa" onclick="compartir()">Compartir</button>
+      <a class="boton cian" href="/juegos.html">Más juegos</a>
+    </div>
+    <div class="recs" id="recs2"></div>
+  </section>
+</main>
+<p class="pie">Preguntas armadas con datos de Wikidata (países, discos, canciones, instrumentos, géneros e integrantes). ¿Ves un error? Escríbenos en <a href="/contacto.html">contacto</a>.</p>
+<script>
+// [claude .leon 2026-12-17] Trivia musical — todo en el navegador (récords en este dispositivo; las cuentas llegan en la fase 2)
+const $=id=>document.getElementById(id);
+let BANCO=[],orden=[],pos=0,modo='frenesi',pts=0,combo=0,vidas=3,hechas=0,aciertos=0,tFin=0,tPreg=0,timer=null,bloqueado=false;
+const SELLOS_BIEN=['对!','好!','太棒了','厉害','完美'],SELLOS_MAL=['错!','哎呀','不对'];
+const AC=window.AudioContext?new AudioContext():null;
+function tono(f,d=.09,tipo='square',v=.05){if(!AC)return;const o=AC.createOscillator(),g=AC.createGain();o.type=tipo;o.frequency.value=f;g.gain.value=v;
+  o.connect(g);g.connect(AC.destination);o.start();g.gain.exponentialRampToValueAtTime(.0001,AC.currentTime+d);o.stop(AC.currentTime+d)}
+const PENTA=[587,659,740,880,988,1175,1319];
+function recs(){const r=JSON.parse(localStorage.getItem('eem_trivia')||'{}');
+  const t=`🏆 Récords en este dispositivo · Frenesí: <b>${r.frenesi||0}</b> · 3 vidas: <b>${r.vidas||0}</b> · Clásica: <b>${r.clasica||0}</b>`;
+  $('recs').innerHTML=t;$('recs2').innerHTML=t;return r}
+async function cargar(){
+  try{const d=await (await fetch('data/trivia_musica.json?v='+new Date().toISOString().slice(0,10))).json();BANCO=d.preguntas||[];
+    $('total').textContent=`${BANCO.length.toLocaleString('es-MX')} preguntas de cultura general de música, al azar. Sin registrarte.`}
+  catch(e){$('total').textContent='No pude cargar las preguntas. Recarga la página.'}
+  recs()}
+function mezclar(){orden=[...BANCO.keys()];for(let i=orden.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[orden[i],orden[j]]=[orden[j],orden[i]]}pos=0}
+function pantalla(id){document.querySelectorAll('.pantalla').forEach(s=>s.classList.toggle('on',s.id===id))}
+function jugar(m){if(!BANCO.length)return;if(AC&&AC.state==='suspended')AC.resume();modo=m;pts=0;combo=0;vidas=3;hechas=0;aciertos=0;mezclar();
+  pantalla('juego');$('rayos').classList.add('rapido');tFin=m==='frenesi'?performance.now()+60000:0;siguiente();
+  clearInterval(timer);timer=setInterval(tic,100)}
+function mult(){return combo>=10?5:combo>=6?3:combo>=3?2:1}
+function hud(){$('pts').textContent=pts;$('combo').textContent=combo>=3?`连击 x${mult()} · ${combo}`:'';
+  $('vidas').textContent=modo==='vidas'?'❤️'.repeat(vidas)+'🖤'.repeat(3-vidas):modo==='clasica'?`${hechas}/15`:''}
+function siguiente(){
+  if(modo==='clasica'&&hechas>=15)return fin();
+  if(pos>=orden.length)mezclar();
+  const p=BANCO[orden[pos++]];bloqueado=false;$('dato').textContent='';
+  $('cat').textContent=p.c;$('preg').textContent=p.q;$('preg').classList.remove('pop');void $('preg').offsetWidth;$('preg').classList.add('pop');
+  $('ops').innerHTML='';p.o.forEach((o,i)=>{const b=document.createElement('button');b.className='op';b.innerHTML=`<b>${'ABCD'[i]}</b>`;
+    b.appendChild(document.createTextNode(o));b.onclick=()=>responder(i,p,b);$('ops').appendChild(b)});
+  tPreg=performance.now()+(modo==='clasica'?20000:10000);hud()}
+function tic(){const now=performance.now();
+  if(modo==='frenesi'){const r=Math.max(0,tFin-now);$('reloj').style.width=(r/600)+'%';if(r<=0)return fin()}
+  else{const r=Math.max(0,tPreg-now);$('reloj').style.width=(r/(modo==='clasica'?200:100))+'%';if(r<=0&&!bloqueado)responder(-1,null,null)}}
+function estallido(txt,color){const e=document.createElement('div');e.className='estallido pop';e.textContent=txt;e.style.color=color;
+  document.body.appendChild(e);setTimeout(()=>e.remove(),520)}
+function chispas(n){for(let i=0;i<n;i++){const c=document.createElement('div');c.className='chispa';
+  c.style.background=['#FFD23F','#FF3EA5','#00E5FF','#E4002B'][i%4];c.style.left='50%';c.style.top='45%';document.body.appendChild(c);
+  const a=Math.random()*6.28,v=120+Math.random()*260;c.animate([{transform:'translate(0,0) rotate(0)',opacity:1},
+  {transform:`translate(${Math.cos(a)*v}px,${Math.sin(a)*v+120}px) rotate(${720*Math.random()}deg)`,opacity:0}],{duration:700,easing:'cubic-bezier(.2,.8,.3,1)'});
+  setTimeout(()=>c.remove(),700)}}
+function responder(i,p,b){if(bloqueado)return;bloqueado=true;hechas++;
+  p=p||BANCO[orden[pos-1]];const btns=[...$('ops').children];btns[p.a].classList.add('bien');
+  if(i===p.a){combo++;aciertos++;const m=mult();pts+=100*m+(modo!=='clasica'?Math.round(Math.max(0,tPreg-performance.now())/100):0);
+    estallido(SELLOS_BIEN[Math.min(4,m-1+(Math.random()*2|0))],'#FFD23F');chispas(10+combo*2);
+    tono(PENTA[Math.min(6,combo%7)],.12);setTimeout(()=>tono(PENTA[Math.min(6,(combo+2)%7)],.12),70)}
+  else{combo=0;if(b)b.classList.add('mal');estallido(SELLOS_MAL[Math.random()*3|0],'#ff5c7a');document.querySelector('main').classList.remove('sacude');
+    void document.body.offsetWidth;document.querySelector('main').classList.add('sacude');tono(140,.25,'sawtooth',.06);
+    if(modo==='vidas')vidas--;$('dato').textContent='Respuesta: '+p.o[p.a]}
+  hud();setTimeout(()=>{if(modo==='vidas'&&vidas<=0)return fin();if(modo!=='frenesi'||performance.now()<tFin)siguiente()},
+    i===p.a?(modo==='frenesi'?380:650):1300)}
+function fin(){clearInterval(timer);$('rayos').classList.remove('rapido');pantalla('final');
+  const r=recs(),nuevo=pts>(r[modo]||0);if(nuevo){r[modo]=pts;localStorage.setItem('eem_trivia',JSON.stringify(r))}
+  $('finPts').textContent=pts;$('selloFin').textContent=nuevo?'新纪录':'完成';
+  $('finTxt').innerHTML=`${aciertos} de ${hechas} correctas${nuevo?' · <b>¡NUEVO RÉCORD!</b>':''}`;recs();if(nuevo)chispas(60)}
+function compartir(){const t=`Hice ${pts} puntos en la Trivia musical de En el Ensayo 🎵⚡ ¿Me ganas?`,u='https://enelensayomedia.com/juegos/trivia.html';
+  if(navigator.share)navigator.share({title:'Trivia musical',text:t,url:u}).catch(()=>{});
+  else{navigator.clipboard&&navigator.clipboard.writeText(t+' '+u);alert('Copiado: '+t)}}
+document.addEventListener('keydown',e=>{const k='1234abcd'.indexOf(e.key.toLowerCase());if(k>=0&&$('juego').classList.contains('on')){const b=$('ops').children[k%4];b&&b.click()}});
+cargar();
+</script>
+</body>
+</html>
