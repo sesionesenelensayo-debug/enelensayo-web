@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17 04:35",
+ "actualizado": "2026-12-17 09:00",
  "eventos": [
   {
    "id": "will-of-one|san-luis-potosi||x",
@@ -25579,6 +25579,70 @@
    "fuente": "Sitio de Foro Independencia",
    "tipo": "show",
    "fuente_url": "https://foroindependencia.com.mx/calendario/"
+  },
+  {
+   "id": "deimos-101|hermosillo||x",
+   "banda": "Deimos 101",
+   "ciudad": "Hermosillo",
+   "estado": "Sonora",
+   "lat": 29.0729,
+   "lon": -110.9559,
+   "recinto": "",
+   "fecha": "",
+   "hora": "",
+   "boletos": "",
+   "precio": "",
+   "genero": "",
+   "fuente": "búsqueda de bandas EEM",
+   "tipo": "banda"
+  },
+  {
+   "id": "gis-y-borrador|san-luis-potosi||x",
+   "banda": "Gis y Borrador",
+   "ciudad": "San Luis Potosí",
+   "estado": "San Luis Potosí",
+   "lat": 22.1565,
+   "lon": -100.9855,
+   "recinto": "",
+   "fecha": "",
+   "hora": "",
+   "boletos": "",
+   "precio": "",
+   "genero": "",
+   "fuente": "búsqueda de bandas EEM",
+   "tipo": "banda"
+  },
+  {
+   "id": "element|hermosillo|parque-la-sauceda|x",
+   "banda": "Element",
+   "ciudad": "Hermosillo",
+   "estado": "Sonora",
+   "lat": 29.0729,
+   "lon": -110.9559,
+   "recinto": "Parque La Sauceda",
+   "fecha": "",
+   "hora": "",
+   "boletos": "",
+   "precio": "",
+   "genero": "",
+   "fuente": "búsqueda de bandas EEM",
+   "tipo": "banda"
+  },
+  {
+   "id": "element|hermosillo||x",
+   "banda": "Element",
+   "ciudad": "Hermosillo",
+   "estado": "Sonora",
+   "lat": 29.0729,
+   "lon": -110.9559,
+   "recinto": "",
+   "fecha": "",
+   "hora": "",
+   "boletos": "",
+   "precio": "",
+   "genero": "",
+   "fuente": "búsqueda de bandas EEM",
+   "tipo": "banda"
   }
  ]
 }
