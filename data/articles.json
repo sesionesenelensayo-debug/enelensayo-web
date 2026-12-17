@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "El lista corta 'You Can See Everything' entra en la lista corta de Óscar.",
+    "artista": "You Can See Everything",
+    "intro": "El 15 de diciembre de 2026, la Academia de Artes y Ciencias incluyó a 'You Can See Everything'', documental de Nathan Fielder sobre Elizabeth Holmes…",
+    "telegraph_url": "https://telegra.ph/El-lista-corta-You-Can-See-Everything-entra-en-la-lista-corta-de-Óscar-12-17",
+    "url": "https://enelensayomedia.com/notas/el-lista-corta-you-can-see-everything-entra-en-la-lista-corta-de-oscar-1216.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/el-lista-corta-you-can-see-everything-entra-en-la-lista-corta-de-oscar-1216.jpg",
+    "fecha": "2026-12-16T18:00:44.955038",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Televisión"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Michelle Carvalho renuncia al panel de Gran Hermano horas antes del estreno",
     "artista": "Michelle Carvalho en Gran Hermano Chile 3",
     "intro": "Michelle Carvalho decidió desistir del panel de 'Gran Hermano Chile 3' a pocas horas del estreno programado para el martes 16 de diciembre.",
@@ -5766,19 +5780,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Doblaje"
-  },
-  {
-    "opinion": true,
-    "tipo": "reportaje",
-    "titulo": "Rumor: John Stewart aparece con traje verde en arte de 'Superman: Man of Tomorrow'",
-    "artista": "Superman: Man of Tomorrow",
-    "intro": "Un nuevo arte oficial de 'Superman: Man of Tomorrow' ha puesto bajo la lupa al DCU, mostrando a John Stewart con el clásico traje verde y negro de Green Lantern.",
-    "telegraph_url": "https://telegra.ph/Rumor-John-Stewart-aparece-con-traje-verde-en-arte-de-Superman-Man-of-Tomorrow-12-02",
-    "url": "https://enelensayomedia.com/notas/rumor-john-stewart-aparece-con-traje-verde-en-arte-de-superman-man-of-1202.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/rumor-john-stewart-aparece-con-traje-verde-en-arte-de-superman-man-of-1202.jpg",
-    "fecha": "2026-12-02T12:22:30.484292",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Marvel y DCU"
   }
 ]
