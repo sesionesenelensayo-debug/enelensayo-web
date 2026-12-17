@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "New Era lanza en México una colección de gorras de Pokémon con una línea de doblaje nostálgica",
+    "artista": "Pokémon",
+    "intro": "New Era debutó esta fecha en México con la colección 'Every Trainer Has a Style', una línea de 20 gorras que celebra los 30 años de Pokémon y combina diseños de los juegos de Kanto con elementos…",
+    "telegraph_url": "https://telegra.ph/New-Era-lanza-en-México-una-colección-de-gorras-de-Pokémon-con-una-línea-de-doblaje-nostálgica-12-17",
+    "url": "https://enelensayomedia.com/notas/new-era-lanza-en-mexico-una-coleccion-de-gorras-de-pokemon-con-una-lin-1217.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/new-era-lanza-en-mexico-una-coleccion-de-gorras-de-pokemon-con-una-lin-1217.jpg",
+    "fecha": "2026-12-17T17:35:19.620149",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reportaje"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Evi Alba, videojuego de terror sobre idols, confirma estreno en Steam para mayo de 2027",
     "artista": "Evi Alba",
     "intro": "El videojuego de terror Evi Alba, inspirado en la cultura de los idols japoneses y con elementos de romance y simulación social, confirmó su lanzamiento en Steam para el 13 de mayo de 2027.",
@@ -5769,19 +5783,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Conciertos"
-  },
-  {
-    "opinion": false,
-    "tipo": "entrevista",
-    "titulo": "Karla Sofía Gascón confiesa venganza y amenazas en entrevista",
-    "artista": "Karla Sofía Gascón",
-    "intro": "Karla Sofía Gascón declaró en esRadio que «cagarme en la madre de todos los que hicieron cosas contra mí» y afirmó que «el conde de Montecristo comienza su venganza».",
-    "telegraph_url": "https://telegra.ph/Karla-Sofía-Gascón-confiesa-venganza-y-amenazas-en-entrevista-12-03",
-    "url": "https://enelensayomedia.com/notas/karla-sofia-gascon-confiesa-venganza-y-amenazas-en-entrevista-1203.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/karla-sofia-gascon-confiesa-venganza-y-amenazas-en-entrevista-1203.jpg",
-    "fecha": "2026-12-03T13:26:44.270933",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Chisme"
   }
 ]
