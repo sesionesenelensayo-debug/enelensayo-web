@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Hemsworth y Pugh revelan detalles del rodaje de Avengers: Doomsday",
+    "artista": "Chris Hemsworth",
+    "intro": "Chris Hemsworth y Florence Pugh compartieron anécdotas del rodaje de Avengers: Doomsday en una entrevista conjunta con Entertainment Tonight.",
+    "telegraph_url": "https://telegra.ph/Hemsworth-y-Pugh-revelan-detalles-del-rodaje-de-Avengers-Doomsday-12-17",
+    "url": "https://enelensayomedia.com/notas/hemsworth-y-pugh-revelan-detalles-del-rodaje-de-avengers-doomsday-1217.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/hemsworth-y-pugh-revelan-detalles-del-rodaje-de-avengers-doomsday-1217.jpg",
+    "fecha": "2026-12-17T08:42:56.089249",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Cine"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Dune: Parte Tres llega a la Cineteca Nacional el 18 de diciembre",
     "artista": "Dune: Parte Tres",
     "intro": "La tercera entrega de la saga Dune se proyectará en la Cineteca Nacional a partir del viernes 18 de diciembre de 2026, coincidiendo con su estreno comercial en salas de cine.",
@@ -5771,19 +5785,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Televisión"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Locutora alquila su voz a IA y gana US$4.500 mensuales",
-    "artista": "IA en doblaje",
-    "intro": "Una locutora estadounidense genera ingresos pasivos al permitir que su voz sea usada en modelos de inteligencia artificial.",
-    "telegraph_url": "https://telegra.ph/Locutora-alquila-su-voz-a-IA-y-gana-US4500-mensuales-12-02",
-    "url": "https://enelensayomedia.com/notas/locutora-alquila-su-voz-a-ia-y-gana-us-4-500-mensuales-1202.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/locutora-alquila-su-voz-a-ia-y-gana-us-4-500-mensuales-1202.jpg",
-    "fecha": "2026-12-02T17:30:35.440803",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Doblaje"
   }
 ]
