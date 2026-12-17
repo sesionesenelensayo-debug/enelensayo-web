@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Rumores de ruptura entre Samadhi Zendejas y Gabito Ballesteros",
+    "artista": "Samadhi Zendejas y Gabito Ballesteros",
+    "intro": "Claudia Dassana Zendejas, hermana de Samadhi Zendejas, confirmó en una transmisión en vivo que su hermana está soltera, avivando rumores sobre el fin de la relación con Gabito Ballesteros.",
+    "telegraph_url": "https://telegra.ph/Rumores-de-ruptura-entre-Samadhi-Zendejas-y-Gabito-Ballesteros-12-17",
+    "url": "https://enelensayomedia.com/notas/rumores-de-ruptura-entre-samadhi-zendejas-y-gabito-ballesteros-1217.html",
+    "imagen_url": "https://enelensayomedia.com/img/prensa/cara_5e559725d083.jpg",
+    "fecha": "2026-12-17T15:00:27.865738",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Música"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Doctor Doom y el fenómeno cultural tras el tráiler",
     "artista": "Doctor Doom",
     "intro": "El villano de Marvel se consolida como un fenómeno viral y cultural que traspasa las pantallas de los cines.",
@@ -5770,19 +5784,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Videojuegos"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Laurita Fernández desmiente separación de Matías Busquet por infidelidad",
-    "artista": "Laurita Fernández",
-    "intro": "Laurita Fernández desmintió categóricamente los rumores de separación de Matías Busquet por una supuesta infidelidad.",
-    "telegraph_url": "https://telegra.ph/Laurita-Fernández-desmiente-separación-de-Matías-Busquet-por-infidelidad-12-03",
-    "url": "https://enelensayomedia.com/notas/laurita-fernandez-desmiente-separacion-de-matias-busquet-por-infidelid-1203.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/laurita-fernandez-desmiente-separacion-de-matias-busquet-por-infidelid-1203.jpg",
-    "fecha": "2026-12-03T09:40:28.419882",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Chisme"
   }
 ]
