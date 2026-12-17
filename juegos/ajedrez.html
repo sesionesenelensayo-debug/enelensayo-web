@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ajedrez en línea gratis — Juegos En El Ensayo</title>
+<meta name="description" content="Ajedrez gratis en línea: juega contra un desconocido sin registrarte o contra la computadora en 3 niveles. Con cuenta guardas tus estadísticas y tu nivel.">
+<link rel="canonical" href="https://enelensayomedia.com/juegos/ajedrez.html">
+<meta property="og:title" content="Ajedrez en línea — En El Ensayo">
+<meta property="og:image" content="https://enelensayomedia.com/img/og.jpg?v=20261103">
+<link rel="stylesheet" href="juegos.css?v=2">
+<style>
+/* [claude .leon 2026-12-17] Ajedrez: tablero rojo y dorado, sellos chinos al dar jaque o comer */
+.tablero{display:grid;grid-template-columns:repeat(8,1fr);width:min(560px,94vw);aspect-ratio:1;border:6px solid var(--oro);border-radius:10px;
+  box-shadow:0 0 0 4px #7a0010,0 14px 40px #ff3ea544;user-select:none;overflow:hidden}
+.cas{position:relative;display:grid;place-items:center;font-size:min(9vw,54px);line-height:1;cursor:pointer}
+.cas.cl{background:#ffe6b3}.cas.os{background:#c2412e}
+.cas.sel{box-shadow:inset 0 0 0 5px var(--cian)}
+.cas.ult{box-shadow:inset 0 0 0 5px #ffd23fbb}
+.cas.jaque{background:radial-gradient(circle,#ff3ea5,#c2412e 70%)}
+.cas .punto{position:absolute;width:28%;height:28%;border-radius:50%;background:#0b071666}
+.cas .aro{position:absolute;inset:6%;border-radius:50%;border:5px solid #0b071666}
+.pz{pointer-events:none;filter:drop-shadow(0 2px 0 #0008)}
+.pz.w{color:#fff;-webkit-text-stroke:1.5px #1a0a00}
+.pz.b{color:#1a0a00;-webkit-text-stroke:1px #ffd23f}
+.coord{position:absolute;left:3px;bottom:1px;font:700 10px Poppins;opacity:.55;color:#1a0a00}
+.estallido{position:fixed;left:50%;top:40%;transform:translate(-50%,-50%);font-family:"ZCOOL KuaiLe";font-size:clamp(70px,20vw,150px);
+  pointer-events:none;z-index:50;color:var(--oro);text-shadow:6px 6px 0 #7a0010;-webkit-text-stroke:3px #7a0010}
+.jugadas{max-width:560px;font-size:13px;opacity:.85;text-align:center;line-height:1.6}
+.rank{font-size:13px;width:min(420px,94vw)}
+.rank li{display:flex;justify-content:space-between;padding:3px 0;border-bottom:1px solid #fff2}
+.niveles{display:flex;gap:8px;flex-wrap:wrap;justify-content:center}
+</style>
+</head>
+<body>
+<div class="rayos"></div><div class="vineta"></div>
+<div class="barra"><a class="logo" href="/juegos.html">◀ JUEGOS · EN EL <b>ENSAYO</b></a><span class="zh">国际象棋</span></div>
+<div class="cuenta" id="cuenta"></div>
+
+<section class="panel" id="inicio">
+  <span class="sello">象棋</span>
+  <h1 class="titulo">Ajedrez</h1>
+  <p class="sub">Gratis y sin registrarte. 10 minutos por jugador.</p>
+  <button class="boton" id="bBuscar">⚔️ Jugar contra alguien</button>
+  <div class="niveles">
+    <button class="boton cian" data-nivel="1">🤖 Compu fácil</button>
+    <button class="boton cian" data-nivel="2">🤖 Compu media</button>
+    <button class="boton rosa" data-nivel="3">🤖 Compu difícil</button>
+  </div>
+  <h3 style="color:var(--oro);margin-top:10px">🏆 Ranking</h3>
+  <ol class="rank" id="rank"><li>Cargando…</li></ol>
+</section>
+
+<section class="panel" id="buscando" hidden>
+  <h2 class="titulo" style="font-size:40px">Buscando rival…</h2>
+  <p class="sub" id="tBusca">Te emparejamos con la primera persona que entre.</p>
+  <div class="botones"><button class="boton cian" id="bCompuYa">Mejor contra la compu</button><button class="boton rosa" id="bCancelar">Cancelar</button></div>
+</section>
+
+<section class="panel" id="juego" hidden>
+  <div class="jugadores"><span id="jArriba"></span><span class="reloj" id="rArriba"></span></div>
+  <div class="tablero" id="tablero"></div>
+  <div class="jugadores"><span id="jAbajo"></span><span class="reloj" id="rAbajo"></span></div>
+  <div class="estado" id="estado"></div>
+  <div class="botones" id="botones">
+    <button class="boton rosa" id="bRendir">🏳️ Rendirme</button>
+  </div>
+  <div class="botones" id="botonesFin" hidden>
+    <button class="boton" id="bOtra">Otra partida</button><a class="boton cian" href="/juegos.html">Más juegos</a>
+  </div>
+  <div class="jugadas" id="jugadas"></div>
+</section>
+<p class="pie">Reglas completas (enroque, al paso, coronación, tablas). Motor de reglas: chess.js (BSD-2).</p>
+
+<script type="module">
+// [claude .leon 2026-12-17] Ajedrez en línea / contra la computadora
+import { Chess } from './lib/chess.js';
+import { mejorJugada } from './lib/motor_ajedrez.js';
+import { barraCuenta, resultadoCPU, ranking, miNombre } from './lib/cuenta.js';
+import { buscarRival, conectarSala, fmtReloj } from './lib/en_linea.js';
+
+const $ = (id) => document.getElementById(id);
+const PIEZA = { k: '♚', q: '♛', r: '♜', b: '♝', n: '♞', p: '♟' };
+const pintarCuenta = barraCuenta($('cuenta'), 'ajedrez');
+let ch = new Chess(), modo = null, miColor = 'w', nivel = 2, sel = null, ult = null, sala = null, reloj = null, relojT = 0, fin = null, turnoSrv = 0, nombres = ['', ''];
+
+function pantalla(id) { ['inicio', 'buscando', 'juego'].forEach(s => ($(s).hidden = s !== id)); }
+async function cargarRanking() {
+  const r = await ranking('ajedrez');
+  $('rank').innerHTML = r.length ? r.map((x, i) => `<li><span>${i + 1}. ${x.nombre}</span><span>${x.elo} · ${x.ganadas}G ${x.perdidas}P</span></li>`).join('') : '<li>Aún nadie. ¡Sé el primero!</li>';
+}
+cargarRanking();
+
+const AC = window.AudioContext ? new AudioContext() : null;
+function tono(f, d = .08, t = 'square', v = .04) { if (!AC) return; const o = AC.createOscillator(), g = AC.createGain(); o.type = t; o.frequency.value = f; g.gain.value = v; o.connect(g); g.connect(AC.destination); o.start(); g.gain.exponentialRampToValueAtTime(.0001, AC.currentTime + d); o.stop(AC.currentTime + d); }
+function estallido(t) { const e = document.createElement('div'); e.className = 'estallido pop'; e.textContent = t; document.body.appendChild(e); setTimeout(() => e.remove(), 600); }
+
+function dibujar() {
+  const tb = $('tablero'); tb.innerHTML = '';
+  const filas = miColor === 'w' ? [8, 7, 6, 5, 4, 3, 2, 1] : [1, 2, 3, 4, 5, 6, 7, 8];
+  const cols = miColor === 'w' ? 'abcdefgh' : 'hgfedcba';
+  const destinos = sel ? ch.moves({ square: sel, verbose: true }) : [];
+  const rey = ch.inCheck() ? ch.board().flat().find(p => p && p.type === 'k' && p.color === ch.turn())?.square : null;
+  for (const f of filas) for (const c of cols) {
+    const sq = c + f, p = ch.get(sq), d = document.createElement('div');
+    d.className = 'cas ' + ((('abcdefgh'.indexOf(c) + f) % 2) ? 'cl' : 'os');
+    if (sq === sel) d.classList.add('sel');
+    if (ult && (sq === ult.de || sq === ult.a)) d.classList.add('ult');
+    if (sq === rey) d.classList.add('jaque');
+    if (p) d.innerHTML = `<span class="pz ${p.color}">${PIEZA[p.type]}</span>`;
+    const m = destinos.find(x => x.to === sq);
+    if (m) d.insertAdjacentHTML('beforeend', m.captured ? '<span class="aro"></span>' : '<span class="punto"></span>');
+    if (c === cols[0]) d.insertAdjacentHTML('beforeend', `<span class="coord">${f}</span>`);
+    d.onclick = () => tocar(sq);
+    tb.appendChild(d);
+  }
+  const hist = ch.history();
+  $('jugadas').textContent = hist.map((m, i) => (i % 2 ? '' : (i / 2 + 1) + '. ') + m).join(' ');
+}
+
+function miTurno() { return !fin && ch.turn() === miColor; }
+function tocar(sq) {
+  if (!miTurno()) return;
+  const p = ch.get(sq);
+  if (sel && ch.moves({ square: sel, verbose: true }).some(m => m.to === sq)) return jugar(sel, sq);
+  sel = p && p.color === miColor ? sq : null;
+  if (sel) tono(880, .04);
+  dibujar();
+}
+function efectos(j) {
+  if (ch.isCheckmate()) { estallido('将死!'); [523, 659, 784, 1047].forEach((f, i) => setTimeout(() => tono(f, .15, 'triangle', .06), i * 90)); }
+  else if (ch.inCheck()) { estallido('将!'); tono(220, .2, 'sawtooth', .06); }
+  else if (j && j.captured) { estallido('吃!'); tono(330, .1); tono(660, .1); }
+  else tono(520, .05, 'triangle');
+}
+function jugar(de, a) {
+  sel = null;
+  if (modo === 'linea') { sala.enviar({ tipo: 'mover', de, a, promo: 'q' }); return; }
+  const j = ch.move({ from: de, to: a, promotion: 'q' }); ult = { de, a }; efectos(j); dibujar();
+  if (!revisarFinCPU()) setTimeout(turnoCPU, 250);
+}
+function turnoCPU() {
+  $('estado').textContent = '🤖 Pensando…';
+  setTimeout(() => {
+    const m = mejorJugada(ch, nivel); if (!m) return revisarFinCPU();
+    const j = ch.move(m); ult = { de: m.from, a: m.to }; efectos(j); dibujar();
+    if (!revisarFinCPU()) $('estado').textContent = 'Tu turno';
+  }, 30);
+}
+function revisarFinCPU() {
+  if (!ch.isGameOver()) return false;
+  const gane = ch.isCheckmate() && ch.turn() !== miColor;
+  terminar(ch.isCheckmate() ? (gane ? '¡Ganaste! 🎉' : 'Te ganó la compu.') : 'Tablas.');
+  resultadoCPU('ajedrez', gane); pintarCuenta();
+  return true;
+}
+function terminar(txt) { fin = true; $('estado').innerHTML = '<b>' + txt + '</b>'; $('botones').hidden = true; $('botonesFin').hidden = false; }
+
+function empezarCPU(n) {
+  if (AC && AC.state === 'suspended') AC.resume();
+  modo = 'cpu'; nivel = n; ch = new Chess(); miColor = Math.random() < .5 ? 'w' : 'b'; sel = null; ult = null; fin = null;
+  $('jArriba').textContent = `🤖 Compu (${['', 'fácil', 'media', 'difícil'][n]})`; $('jAbajo').textContent = '👤 ' + miNombre();
+  $('rArriba').textContent = $('rAbajo').textContent = '';
+  $('botones').hidden = false; $('botonesFin').hidden = true; pantalla('juego'); dibujar();
+  $('estado').textContent = miColor === 'w' ? 'Juegas con blancas. Tu turno.' : 'Juegas con negras.';
+  if (miColor === 'b') setTimeout(turnoCPU, 400);
+}
+document.querySelectorAll('[data-nivel]').forEach(b => (b.onclick = () => empezarCPU(+b.dataset.nivel)));
+
+const cancel = {};
+let esperaT = null;
+$('bBuscar').onclick = async () => {
+  if (AC && AC.state === 'suspended') AC.resume();
+  pantalla('buscando'); let seg = 0;
+  esperaT = setInterval(() => ($('tBusca').textContent = `Te emparejamos con la primera persona que entre… (${++seg} s)`), 1000);
+  const r = await buscarRival('ajedrez', cancel);
+  clearInterval(esperaT);
+  if (!r) return pantalla('inicio');
+  modo = 'linea'; fin = null; sel = null; ult = null; ch = new Chess();
+  $('botones').hidden = false; $('botonesFin').hidden = true; pantalla('juego'); estallido('开始!');
+  sala = conectarSala(r, alEstado, (t) => ($('estado').textContent = t));
+};
+$('bCancelar').onclick = () => { cancel.fn && cancel.fn(); };
+$('bCompuYa').onclick = () => { cancel.fn && cancel.fn(); empezarCPU(2); };
+$('bRendir').onclick = () => {
+  if (!confirm('¿Te rindes?')) return;
+  if (modo === 'linea') sala.enviar({ tipo: 'rendirse' });
+  else { terminar('Te rendiste.'); resultadoCPU('ajedrez', false); pintarCuenta(); }
+};
+$('bOtra').onclick = () => { sala && sala.cerrar(); sala = null; clearInterval(reloj); pantalla('inicio'); cargarRanking(); };
+
+function alEstado(d) {
+  if (d.tipo === 'error') { $('estado').textContent = d.t; return; }
+  if (d.tipo !== 'estado') return;
+  if (d.yo !== undefined) { miColor = d.yo === 0 ? 'w' : 'b'; nombres = d.jugadores; }
+  const antes = ch.history().length;
+  ch = new Chess(); (d.pgn || []).forEach(m => ch.move(m));
+  if (d.ultima) ult = d.ultima;
+  if (ch.history().length > antes) { const h = ch.history({ verbose: true }); efectos(h[h.length - 1]); }
+  const yo = miColor === 'w' ? 0 : 1, el = 1 - yo;
+  $('jAbajo').textContent = `${miColor === 'w' ? '⚪' : '⚫'} ${d.jugadores[yo]} (tú)`;
+  $('jArriba').textContent = `${miColor === 'w' ? '⚫' : '⚪'} ${d.jugadores[el]}${d.conCuenta[el] ? '' : ' · invitado'}`;
+  turnoSrv = d.turno; relojT = Date.now(); window._reloj = d.reloj;
+  clearInterval(reloj);
+  const pintaReloj = () => {
+    const r = [...window._reloj]; if (!d.fin && (d.pgn || []).length) r[turnoSrv] -= Date.now() - relojT;
+    $('rAbajo').textContent = fmtReloj(r[yo]); $('rArriba').textContent = fmtReloj(r[el]);
+    $('rAbajo').classList.toggle('activo', turnoSrv === yo); $('rArriba').classList.toggle('activo', turnoSrv === el);
+  };
+  pintaReloj(); if (!d.fin) reloj = setInterval(pintaReloj, 250);
+  if (d.aviso) $('estado').textContent = d.aviso;
+  else if (!d.fin) $('estado').textContent = turnoSrv === yo ? 'Tu turno' : `Turno de ${d.jugadores[el]}`;
+  if (d.chat) $('estado').textContent = `💬 ${d.chat.de}: ${d.chat.t}`;
+  dibujar();
+  if (d.fin && !fin) {
+    const g = d.fin.ganador, txt = g === 'empate' ? `Tablas (${d.fin.motivo}).` : g === yo ? `¡Ganaste por ${d.fin.motivo}! 🎉` : `Perdiste por ${d.fin.motivo}.`;
+    terminar(txt + (d.fin.elo && d.conCuenta[0] && d.conCuenta[1] ? ` Nivel ${g === yo ? '+' : ''}${yo === 0 ? d.fin.elo : -d.fin.elo}` : ''));
+    if (g === yo) estallido('胜!');
+    pintarCuenta();
+  }
+}
+</script>
+</body>
+</html>

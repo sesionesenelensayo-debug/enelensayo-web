@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Damas chinas en línea gratis — Juegos En El Ensayo</title>
+<meta name="description" content="Damas chinas gratis: tablero de estrella, juega en línea contra un desconocido sin registrarte o contra la computadora. Con cuenta guardas tus estadísticas.">
+<link rel="canonical" href="https://enelensayomedia.com/juegos/damas.html">
+<meta property="og:title" content="Damas chinas en línea — En El Ensayo">
+<meta property="og:image" content="https://enelensayomedia.com/img/og.jpg?v=20261103">
+<link rel="stylesheet" href="juegos.css?v=2">
+<style>
+/* [claude .leon 2026-12-17] Damas chinas: estrella de 121 casillas */
+svg.estrella{width:min(560px,96vw);height:auto;touch-action:manipulation}
+.hoyo{fill:#2a1440;stroke:#ffd23f55;stroke-width:1.5;cursor:pointer}
+.hoyo.meta0{fill:#4a1030}.hoyo.meta1{fill:#4a3a10}
+.ficha{cursor:pointer;stroke:#0008;stroke-width:2;transition:cx .25s,cy .25s}
+.f0{fill:url(#gRojo)}.f1{fill:url(#gOro)}
+.ficha.sel{stroke:var(--cian);stroke-width:5}
+.destino{fill:#00e5ff66;stroke:#00e5ff;stroke-width:2;cursor:pointer;animation:late .7s infinite alternate}
+@keyframes late{to{fill:#00e5ffaa}}
+.ultima{fill:none;stroke:#ffd23f;stroke-width:3;stroke-dasharray:4 3}
+.estallido{position:fixed;left:50%;top:40%;transform:translate(-50%,-50%);font-family:"ZCOOL KuaiLe";font-size:clamp(70px,20vw,150px);
+  pointer-events:none;z-index:50;color:var(--oro);text-shadow:6px 6px 0 #7a0010;-webkit-text-stroke:3px #7a0010}
+.rank{font-size:13px;width:min(420px,94vw)}
+.rank li{display:flex;justify-content:space-between;padding:3px 0;border-bottom:1px solid #fff2}
+</style>
+</head>
+<body>
+<div class="rayos"></div><div class="vineta"></div>
+<div class="barra"><a class="logo" href="/juegos.html">◀ JUEGOS · EN EL <b>ENSAYO</b></a><span class="zh">中国跳棋</span></div>
+<div class="cuenta" id="cuenta"></div>
+
+<section class="panel" id="inicio">
+  <span class="sello">跳棋</span>
+  <h1 class="titulo">Damas<br>chinas</h1>
+  <p class="sub">Lleva tus 10 fichas a la punta contraria. Avanza un paso o salta sobre cualquier ficha, ¡y encadena saltos!</p>
+  <button class="boton" id="bBuscar">⚔️ Jugar contra alguien</button>
+  <button class="boton cian" id="bCPU">🤖 Contra la compu</button>
+  <h3 style="color:var(--oro);margin-top:10px">🏆 Ranking</h3>
+  <ol class="rank" id="rank"><li>Cargando…</li></ol>
+</section>
+
+<section class="panel" id="buscando" hidden>
+  <h2 class="titulo" style="font-size:40px">Buscando rival…</h2>
+  <p class="sub" id="tBusca">Te emparejamos con la primera persona que entre.</p>
+  <div class="botones"><button class="boton cian" id="bCompuYa">Mejor contra la compu</button><button class="boton rosa" id="bCancelar">Cancelar</button></div>
+</section>
+
+<section class="panel" id="juego" hidden>
+  <div class="jugadores"><span id="jArriba"></span><span class="reloj" id="rArriba"></span></div>
+  <svg class="estrella" id="tablero" viewBox="-200 -215 400 430"></svg>
+  <div class="jugadores"><span id="jAbajo"></span><span class="reloj" id="rAbajo"></span></div>
+  <div class="estado" id="estado"></div>
+  <div class="botones" id="botones"><button class="boton rosa" id="bRendir">🏳️ Rendirme</button></div>
+  <div class="botones" id="botonesFin" hidden><button class="boton" id="bOtra">Otra partida</button><a class="boton cian" href="/juegos.html">Más juegos</a></div>
+</section>
+<p class="pie">Damas chinas para 2 jugadores. Gana quien llene primero la punta contraria.</p>
+
+<script type="module">
+// [claude .leon 2026-12-17] Damas chinas en línea / contra la computadora
+import * as D from './lib/damas.js';
+import { barraCuenta, resultadoCPU, ranking, miNombre } from './lib/cuenta.js';
+import { buscarRival, conectarSala, fmtReloj } from './lib/en_linea.js';
+
+const $ = (id) => document.getElementById(id);
+const pintarCuenta = barraCuenta($('cuenta'), 'damas');
+let est = D.inicial(), modo = null, yo = 0, sel = null, ult = null, sala = null, fin = null, reloj = null;
+const S = 22, META0 = new Set(D.META[0]), META1 = new Set(D.META[1]);
+// el tablero se gira para que «yo» siempre juegue de abajo hacia arriba
+const xy = (c) => { let [q, r] = D.deK(c); if (yo === 1) { q = -q; r = -r; } return [(q + r / 2) * S, r * S * 0.866]; };
+
+function pantalla(id) { ['inicio', 'buscando', 'juego'].forEach(s => ($(s).hidden = s !== id)); }
+async function cargarRanking() {
+  const r = await ranking('damas');
+  $('rank').innerHTML = r.length ? r.map((x, i) => `<li><span>${i + 1}. ${x.nombre}</span><span>${x.elo} · ${x.ganadas}G ${x.perdidas}P</span></li>`).join('') : '<li>Aún nadie. ¡Sé el primero!</li>';
+}
+cargarRanking();
+const AC = window.AudioContext ? new AudioContext() : null;
+function tono(f, d = .08, t = 'square', v = .04) { if (!AC) return; const o = AC.createOscillator(), g = AC.createGain(); o.type = t; o.frequency.value = f; g.gain.value = v; o.connect(g); g.connect(AC.destination); o.start(); g.gain.exponentialRampToValueAtTime(.0001, AC.currentTime + d); o.stop(AC.currentTime + d); }
+function estallido(t) { const e = document.createElement('div'); e.className = 'estallido pop'; e.textContent = t; document.body.appendChild(e); setTimeout(() => e.remove(), 600); }
+
+function dibujar() {
+  const destinos = sel ? D.destinos(est.tablero, sel) : [];
+  let h = `<defs><radialGradient id="gRojo" cx=".35" cy=".35"><stop offset="0" stop-color="#ff8a8a"/><stop offset="1" stop-color="#c8001f"/></radialGradient>
+    <radialGradient id="gOro" cx=".35" cy=".35"><stop offset="0" stop-color="#fff3b0"/><stop offset="1" stop-color="#e0a400"/></radialGradient></defs>
+    <polygon points="${[0, 1, 2, 3, 4, 5].map(i => { const a = Math.PI / 3 * i - Math.PI / 2; return `${Math.cos(a) * 205},${Math.sin(a) * 205}`; }).join(' ')}" fill="#e4002b22" stroke="#ffd23f44"/>`;
+  for (const c of D.CASILLAS) {
+    const [x, y] = xy(c);
+    const cls = META0.has(c) ? 'meta0' : META1.has(c) ? 'meta1' : '';
+    h += `<circle class="hoyo ${cls}" cx="${x}" cy="${y}" r="7.5" data-c="${c}"/>`;
+  }
+  if (ult) for (const c of [ult.de, ult.a]) { const [x, y] = xy(c); h += `<circle class="ultima" cx="${x}" cy="${y}" r="11"/>`; }
+  for (const [c, j] of Object.entries(est.tablero)) {
+    const [x, y] = xy(c);
+    h += `<circle class="ficha f${j}${c === sel ? ' sel' : ''}" cx="${x}" cy="${y}" r="9.5" data-c="${c}"/>`;
+  }
+  for (const c of destinos) { const [x, y] = xy(c); h += `<circle class="destino" cx="${x}" cy="${y}" r="7" data-c="${c}"/>`; }
+  $('tablero').innerHTML = h;
+}
+$('tablero').addEventListener('click', (e) => { const c = e.target.dataset?.c; if (c) tocar(c); });
+
+const miTurno = () => !fin && est.turno === yo && est.ganador === null;
+function tocar(c) {
+  if (!miTurno()) return;
+  if (sel && D.destinos(est.tablero, sel).includes(c)) return jugar(sel, c);
+  sel = est.tablero[c] === yo ? c : null;
+  if (sel) tono(880, .04);
+  dibujar();
+}
+function efectos(de, a) {
+  const [q0, r0] = D.deK(de), [q1, r1] = D.deK(a), lejos = (Math.abs(q1 - q0) + Math.abs(r1 - r0) + Math.abs(q1 + r1 - q0 - r0)) / 2;
+  if (lejos >= 4) { estallido('跳跳!'); [660, 880, 1100].forEach((f, i) => setTimeout(() => tono(f, .07), i * 60)); }
+  else if (lejos >= 2) { estallido('跳!'); tono(660, .07); tono(990, .07); } else tono(520, .05, 'triangle');
+}
+function jugar(de, a) {
+  sel = null;
+  if (modo === 'linea') { sala.enviar({ tipo: 'mover', de, a }); return; }
+  D.mover(est, yo, de, a); ult = { de, a }; efectos(de, a); dibujar();
+  if (!finCPU()) { $('estado').textContent = '🤖 Pensando…'; setTimeout(turnoCPU, 450); }
+}
+function turnoCPU() {
+  const m = D.jugadaCPU(est, 1 - yo); if (!m) return;
+  D.mover(est, 1 - yo, m[0], m[1]); ult = { de: m[0], a: m[1] }; efectos(m[0], m[1]); dibujar();
+  if (!finCPU()) $('estado').textContent = 'Tu turno';
+}
+function finCPU() {
+  if (est.ganador === null) return false;
+  const gane = est.ganador === yo;
+  terminar(est.ganador === 'empate' ? 'Empate.' : gane ? '¡Ganaste! 🎉' : 'Te ganó la compu.');
+  if (gane) estallido('胜!');
+  resultadoCPU('damas', gane); pintarCuenta(); return true;
+}
+function terminar(txt) { fin = true; $('estado').innerHTML = '<b>' + txt + '</b>'; $('botones').hidden = true; $('botonesFin').hidden = false; }
+
+function empezarCPU() {
+  if (AC && AC.state === 'suspended') AC.resume();
+  modo = 'cpu'; est = D.inicial(); yo = 0; sel = null; ult = null; fin = null;
+  $('jArriba').textContent = '🤖 Compu (dorado)'; $('jAbajo').textContent = '🔴 ' + miNombre() + ' (tú)';
+  $('rArriba').textContent = $('rAbajo').textContent = '';
+  $('botones').hidden = false; $('botonesFin').hidden = true; pantalla('juego'); dibujar(); $('estado').textContent = 'Empiezas tú. Toca una ficha roja.';
+}
+$('bCPU').onclick = empezarCPU;
+
+const cancel = {};
+$('bBuscar').onclick = async () => {
+  if (AC && AC.state === 'suspended') AC.resume();
+  pantalla('buscando'); let seg = 0;
+  const t = setInterval(() => ($('tBusca').textContent = `Te emparejamos con la primera persona que entre… (${++seg} s)`), 1000);
+  const r = await buscarRival('damas', cancel);
+  clearInterval(t);
+  if (!r) return pantalla('inicio');
+  modo = 'linea'; fin = null; sel = null; ult = null; est = D.inicial();
+  $('botones').hidden = false; $('botonesFin').hidden = true; pantalla('juego'); estallido('开始!');
+  sala = conectarSala(r, alEstado, (x) => ($('estado').textContent = x));
+};
+$('bCancelar').onclick = () => cancel.fn && cancel.fn();
+$('bCompuYa').onclick = () => { cancel.fn && cancel.fn(); empezarCPU(); };
+$('bRendir').onclick = () => {
+  if (!confirm('¿Te rindes?')) return;
+  if (modo === 'linea') sala.enviar({ tipo: 'rendirse' });
+  else { terminar('Te rendiste.'); resultadoCPU('damas', false); pintarCuenta(); }
+};
+$('bOtra').onclick = () => { sala && sala.cerrar(); sala = null; clearInterval(reloj); pantalla('inicio'); cargarRanking(); };
+
+function alEstado(d) {
+  if (d.tipo === 'error') { $('estado').textContent = d.t; return; }
+  if (d.tipo !== 'estado') return;
+  if (d.yo !== undefined) yo = d.yo;
+  const antes = est.jugadas;
+  est = d.damas;
+  if (d.ultima) { ult = d.ultima; if (est.jugadas > antes) efectos(ult.de, ult.a); }
+  const el = 1 - yo, col = (j) => (j === 0 ? '🔴' : '🟡');
+  $('jAbajo').textContent = `${col(yo)} ${d.jugadores[yo]} (tú)`;
+  $('jArriba').textContent = `${col(el)} ${d.jugadores[el]}${d.conCuenta[el] ? '' : ' · invitado'}`;
+  const t0 = Date.now();
+  clearInterval(reloj);
+  const pinta = () => {
+    const r = [...d.reloj]; if (!d.fin && est.jugadas) r[d.turno] -= Date.now() - t0;
+    $('rAbajo').textContent = fmtReloj(r[yo]); $('rArriba').textContent = fmtReloj(r[el]);
+    $('rAbajo').classList.toggle('activo', d.turno === yo); $('rArriba').classList.toggle('activo', d.turno === el);
+  };
+  pinta(); if (!d.fin) reloj = setInterval(pinta, 250);
+  if (d.aviso) $('estado').textContent = d.aviso;
+  else if (!d.fin) $('estado').textContent = d.turno === yo ? 'Tu turno' : `Turno de ${d.jugadores[el]}`;
+  if (d.chat) $('estado').textContent = `💬 ${d.chat.de}: ${d.chat.t}`;
+  dibujar();
+  if (d.fin && !fin) {
+    const g = d.fin.ganador, txt = g === 'empate' ? `Empate (${d.fin.motivo}).` : g === yo ? `¡Ganaste! (${d.fin.motivo}) 🎉` : `Perdiste (${d.fin.motivo}).`;
+    terminar(txt); if (g === yo) estallido('胜!'); pintarCuenta();
+  }
+}
+</script>
+</body>
+</html>

@@ -28,3 +28,21 @@ a{color:inherit}
 .pop{animation:pop .35s cubic-bezier(.2,2,.4,1)}
 @keyframes pop{0%{transform:scale(.3) rotate(-10deg);opacity:0}100%{transform:scale(1) rotate(0);opacity:1}}
 .pie{text-align:center;font-size:12px;opacity:.6;padding:24px 12px}
+/* [claude .leon 2026-12-17] fase 2: cuenta, modales, tableros */
+.cuenta{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:center;font-size:13px;background:#0008;padding:8px 12px;border-radius:12px;margin:10px auto;max-width:720px}
+.cuenta small{width:100%;text-align:center;opacity:.7}
+.mini{border:2px solid var(--oro);background:transparent;color:var(--oro);font:800 12px Poppins;padding:4px 10px;border-radius:8px;cursor:pointer}
+.modal{position:fixed;inset:0;background:#000b;display:grid;place-items:center;z-index:100;padding:16px}
+.modal form{position:relative;background:#1d0d33;border:3px solid var(--oro);border-radius:18px;padding:22px;display:grid;gap:10px;width:min(360px,100%)}
+.modal h3{color:var(--oro);font-weight:900}
+.modal input{font:600 16px Poppins;padding:10px;border-radius:10px;border:2px solid #fff3;background:#0b0716;color:#fff}
+.modal .err{color:#ff7a90;font-size:13px;min-height:1em}
+.modal .cerrar{position:absolute;top:8px;right:10px;background:none;border:0;color:#fff;font-size:20px;cursor:pointer}
+.modal .boton{font-size:15px;padding:10px 14px}
+.panel{display:flex;flex-direction:column;align-items:center;gap:12px;padding:14px}
+.jugadores{display:flex;justify-content:space-between;width:min(560px,96vw);font-weight:800;font-size:14px}
+.jugadores .reloj{font-family:monospace;background:#0008;padding:2px 8px;border-radius:6px}
+.jugadores .activo{color:var(--oro)}
+.estado{min-height:1.4em;font-weight:700;text-align:center}
+.botones{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.botones .boton{font-size:15px;padding:10px 16px}
