@@ -1,9 +1,14 @@
 {
- "actualizado": "2026-12-16 16:04",
+ "actualizado": "2026-12-17 00:29",
  "general": [
   {
    "titulo": "Beyoncé celebra 13 años de su álbum homónimo con temática postfeminista y producción experimental",
    "url": "https://enelensayomedia.com/notas/beyonce-celebra-13-anos-de-su-album-homonimo-con-tematica-postfeminist-1213.html",
+   "visitas": 8
+  },
+  {
+   "titulo": "Pink y Carey Hart inician trámite de divorcio tras más de 20 años juntos",
+   "url": "https://enelensayomedia.com/notas/pink-y-carey-hart-inician-tramite-de-divorcio-tras-mas-de-20-anos-junt-1210.html",
    "visitas": 8
   },
   {
@@ -25,11 +30,6 @@
    "titulo": "Regional mexicano domina el top 7 de YouTube 2026 según reportes",
    "url": "https://enelensayomedia.com/notas/regional-mexicano-domina-el-top-7-de-youtube-2026-segun-reportes-1210.html",
    "visitas": 7
-  },
-  {
-   "titulo": "«The Chronic» de Dr. Dre celebra 34 años con legado imborrable",
-   "url": "https://enelensayomedia.com/notas/the-chronic-de-dr-dre-celebra-34-anos-con-legado-imborrable-1215.html",
-   "visitas": 6
   }
  ],
  "categorias": {
@@ -50,6 +50,28 @@
     "visitas": 4
    }
   ],
+  "chisme": [
+   {
+    "titulo": "Pink y Carey Hart inician trámite de divorcio tras más de 20 años juntos",
+    "url": "https://enelensayomedia.com/notas/pink-y-carey-hart-inician-tramite-de-divorcio-tras-mas-de-20-anos-junt-1210.html",
+    "visitas": 8
+   },
+   {
+    "titulo": "Doña Alegría abandona La Mansión VIP 2 tras visita de Poncho de Nigris",
+    "url": "https://enelensayomedia.com/notas/dona-alegria-abandona-la-mansion-vip-2-tras-visita-de-poncho-de-nigris-1209.html",
+    "visitas": 6
+   },
+   {
+    "titulo": "Ed Sheeran asiste a lucha libre del CMLL en la Arena Coliseo, antes de concierto en CDMX",
+    "url": "https://enelensayomedia.com/notas/ed-sheeran-asiste-a-lucha-libre-del-cmll-en-la-arena-coliseo-antes-de-1211.html",
+    "visitas": 4
+   },
+   {
+    "titulo": "Coco Máxima y Wendy Guevara se enfrentarán en Ring Royale 2",
+    "url": "https://enelensayomedia.com/notas/coco-maxima-y-wendy-guevara-se-enfrentaran-en-ring-royale-2-1210.html",
+    "visitas": 4
+   }
+  ],
   "televisión": [
    {
     "titulo": "Estrenan en streaming 'Harry Potter' y otras series en diciembre 2026",
@@ -57,18 +79,8 @@
     "visitas": 7
    },
    {
-    "titulo": "Dragon Ball Super: Beerus lidera streaming en México y 12 países",
-    "url": "https://enelensayomedia.com/notas/dragon-ball-super-beerus-lidera-streaming-en-mexico-y-12-paises-1209.html",
-    "visitas": 4
-   },
-   {
     "titulo": "Keanu Reeves anuncia Cyberpunk: Night City Stories en The Game Awards 2026",
     "url": "https://enelensayomedia.com/notas/keanu-reeves-anuncia-cyberpunk-night-city-stories-en-the-game-awards-2-1212.html",
-    "visitas": 3
-   },
-   {
-    "titulo": "MGM+ renueva 'The Westies' para segunda temporada",
-    "url": "https://enelensayomedia.com/notas/mgm-renueva-the-westies-para-segunda-temporada-1210.html",
     "visitas": 3
    }
   ],
@@ -84,14 +96,14 @@
     "visitas": 5
    },
    {
-    "titulo": "Motel en el Teatro Metropólitan: Todo sobre el concierto",
-    "url": "https://enelensayomedia.com/notas/motel-en-el-teatro-metropolitan-todo-sobre-el-concierto-1212.html",
-    "visitas": 4
-   },
-   {
     "titulo": "San Venus alista el show más grande de su carrera en el Lunario",
     "url": "https://enelensayomedia.com/notas/san-venus-alista-el-show-mas-grande-de-su-carrera-en-el-lunario-1210.html",
     "visitas": 4
+   },
+   {
+    "titulo": "Los Bukis cierran gira 'Tuyos por Siempre' ante 65 mil en CDMX",
+    "url": "https://enelensayomedia.com/notas/los-bukis-cierran-gira-tuyos-por-siempre-ante-65-mil-en-cdmx-1215.html",
+    "visitas": 3
    }
   ],
   "música": [
@@ -114,28 +126,6 @@
     "titulo": "Cartel del Ozzfest 2027: edad media, países y quiénes están en el top 100",
     "url": "https://enelensayomedia.com/notas/cartel-del-ozzfest-2027-edad-media-paises-y-quienes-estan-en-el-top-10-1211.html",
     "visitas": 5
-   }
-  ],
-  "chisme": [
-   {
-    "titulo": "Doña Alegría abandona La Mansión VIP 2 tras visita de Poncho de Nigris",
-    "url": "https://enelensayomedia.com/notas/dona-alegria-abandona-la-mansion-vip-2-tras-visita-de-poncho-de-nigris-1209.html",
-    "visitas": 6
-   },
-   {
-    "titulo": "Ed Sheeran asiste a lucha libre del CMLL en la Arena Coliseo, antes de concierto en CDMX",
-    "url": "https://enelensayomedia.com/notas/ed-sheeran-asiste-a-lucha-libre-del-cmll-en-la-arena-coliseo-antes-de-1211.html",
-    "visitas": 4
-   },
-   {
-    "titulo": "Coco Máxima y Wendy Guevara se enfrentarán en Ring Royale 2",
-    "url": "https://enelensayomedia.com/notas/coco-maxima-y-wendy-guevara-se-enfrentaran-en-ring-royale-2-1210.html",
-    "visitas": 4
-   },
-   {
-    "titulo": "Ingrid Grudke confirma su nuevo romance con el empresario Silvio Pomar",
-    "url": "https://enelensayomedia.com/notas/ingrid-grudke-confirma-su-nuevo-romance-con-el-empresario-silvio-pomar-1210.html",
-    "visitas": 4
    }
   ],
   "marvel y dcu": [
@@ -177,9 +167,9 @@
     "visitas": 4
    },
    {
-    "titulo": "Natalia Alcocer criticó a Adal Ramones por su gestión en La Granja VIP",
-    "url": "https://enelensayomedia.com/notas/natalia-alcocer-critico-a-adal-ramones-por-su-gestion-en-la-granja-vip-1209.html",
-    "visitas": 4
+    "titulo": "El Equipo Rojo conquista la Batalla Colosal de Exatlón México con victoria 8-5 sobre los Azules",
+    "url": "https://enelensayomedia.com/notas/el-equipo-rojo-conquista-la-batalla-colosal-de-exatlon-mexico-con-vict-1216.html",
+    "visitas": 3
    }
   ],
   "streaming": [
@@ -187,6 +177,11 @@
     "titulo": "IShowSpeed llega a China y robots humanoides lo escoltan en vivo",
     "url": "https://enelensayomedia.com/notas/ishowspeed-llega-a-china-y-robots-humanoides-lo-escoltan-en-vivo-1211.html",
     "visitas": 5
+   },
+   {
+    "titulo": "Luisito Comunica lidera la lista de los 9 streamers mexicanos más ricos, según Debate",
+    "url": "https://enelensayomedia.com/notas/luisito-comunica-lidera-la-lista-de-los-9-streamers-mexicanos-mas-rico-1212.html",
+    "visitas": 4
    },
    {
     "titulo": "La Cobra arremeta contra el fútbol chileno en su stream: 'Es la Kings League'",
@@ -218,20 +213,15 @@
     "visitas": 3
    },
    {
-    "titulo": "Prime Video estrena doblaje de 'Los Anillos de Poder' al cherokee",
-    "url": "https://enelensayomedia.com/notas/prime-video-estrena-doblaje-de-los-anillos-de-poder-al-cherokee-1209.html",
-    "visitas": 3
+    "titulo": "Remake de 'Hit & Run' confirma doblaje en español de España y Latinoamérica",
+    "url": "https://enelensayomedia.com/notas/remake-de-hit-run-confirma-doblaje-en-espanol-de-espana-y-latinoameric-1216.html",
+    "visitas": 2
    }
   ],
   "cine": [
    {
     "titulo": "Mario Casas revela su ritual navideño: 'Ver sagas de películas enteras'",
     "url": "https://enelensayomedia.com/notas/mario-casas-revela-su-ritual-navideno-ver-sagas-de-peliculas-enteras-1212.html",
-    "visitas": 4
-   },
-   {
-    "titulo": "Michael Douglas revela que su padre coqueteara con Catherine Zeta-Jones",
-    "url": "https://enelensayomedia.com/notas/michael-douglas-revela-que-su-padre-coqueteara-con-catherine-zeta-jone-1210.html",
     "visitas": 4
    },
    {
@@ -252,11 +242,6 @@
     "visitas": 4
    },
    {
-    "titulo": "MJF: 'Nunca habrá colaboración entre WWE y AEW, y es culpa de ellos'",
-    "url": "https://enelensayomedia.com/notas/mjf-nunca-habra-colaboracion-entre-wwe-y-aew-y-es-culpa-de-ellos-1209.html",
-    "visitas": 4
-   },
-   {
     "titulo": "Julissa Mexa ficha por AEW tras ser presentada por Tony Khan en Monterrey",
     "url": "https://enelensayomedia.com/notas/julissa-mexa-ficha-por-aew-tras-ser-presentada-por-tony-khan-en-monter-1210.html",
     "visitas": 3
@@ -267,11 +252,6 @@
     "titulo": "Paul Klee, Picasso y Juan Gris se reúnen en Alicante",
     "url": "https://enelensayomedia.com/notas/paul-klee-picasso-y-juan-gris-se-reunen-en-alicante-1210.html",
     "visitas": 4
-   },
-   {
-    "titulo": "Justin Timberlake estrena serie documental y revive polémicas",
-    "url": "https://enelensayomedia.com/notas/justin-timberlake-estrena-serie-documental-y-revive-polemicas-1211.html",
-    "visitas": 3
    }
   ],
   "videojuegos": [
@@ -289,6 +269,11 @@
     "titulo": "Tales of the Abyss Reprise",
     "url": "https://enelensayomedia.com/notas/tales-of-the-abyss-reprise-1211.html",
     "visitas": 3
+   },
+   {
+    "titulo": "Mago: Hyperdelicious Edition confirma lanzamiento y ediciones físicas para PS5 y Switch",
+    "url": "https://enelensayomedia.com/notas/mago-hyperdelicious-edition-confirma-lanzamiento-y-ediciones-fisicas-p-1215.html",
+    "visitas": 2
    }
   ],
   "in memoriam": [
