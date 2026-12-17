@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Ben Affleck y Matt Damon financiarán dos películas mexicanas",
+    "artista": "Ben Affleck y Matt Damon",
+    "intro": "El 15 de diciembre de 2026 se anunció que Artists Equity, el estudio independiente fundado por Ben Affleck y Matt Damon…",
+    "telegraph_url": "https://telegra.ph/Ben-Affleck-y-Matt-Damon-financiarán-dos-películas-mexicanas-12-17",
+    "url": "https://enelensayomedia.com/notas/ben-affleck-y-matt-damon-financiaran-dos-peliculas-mexicanas-1217.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/ben-affleck-y-matt-damon-financiaran-dos-peliculas-mexicanas-1217.jpg",
+    "fecha": "2026-12-17T08:14:16.756542",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Cine"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Into the Dead: Our Darkest Days sale 10 de marzo 2027 a PS5, Xbox y Switch 2",
     "artista": "Into the Dead",
     "intro": "PikPok anunció el 16 de diciembre de 2026 que Into the Dead: Our Darkest Days saldrá del acceso anticipado y tendrá su lanzamiento 1.0 el 10 de marzo de 2027.",
@@ -5765,19 +5779,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Doblaje"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Juanes regresa a México en 2027 para concierto en el Palacio de los Deportes",
-    "artista": "Juanes",
-    "intro": "Juanes se presentará el sábado 17 de abril de 2027 en el Palacio de los Deportes de la Ciudad de México, celebrando sus 25 años como solista.",
-    "telegraph_url": "https://telegra.ph/Juanes-regresa-a-México-en-2027-para-concierto-en-el-Palacio-de-los-Deportes-12-02",
-    "url": "https://enelensayomedia.com/notas/juanes-regresa-a-mexico-en-2027-para-concierto-en-el-palacio-de-los-de-1202.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/juanes-regresa-a-mexico-en-2027-para-concierto-en-el-palacio-de-los-de-1202.jpg",
-    "fecha": "2026-12-02T15:04:39.407922",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Conciertos"
   }
 ]
