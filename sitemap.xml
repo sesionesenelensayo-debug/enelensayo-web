@@ -7,6 +7,7 @@
 <url><loc>https://enelensayomedia.com/como-trabajamos.html</loc><changefreq>monthly</changefreq><priority>0.4</priority></url>
 <url><loc>https://enelensayomedia.com/correcciones.html</loc><changefreq>weekly</changefreq><priority>0.3</priority></url>
 <url><loc>https://enelensayomedia.com/privacy.html</loc><changefreq>yearly</changefreq><priority>0.2</priority></url>
+<url><loc>https://enelensayomedia.com/notas/star-citizen-anuncia-lanzamiento-de-squadron-42-el-30-de-junio-de-2027-1217.html</loc><lastmod>2026-12-17</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
 <url><loc>https://enelensayomedia.com/notas/eiza-gonzalez-de-lola-a-estrella-de-hollywood-segun-debate-1217.html</loc><lastmod>2026-12-17</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
 <url><loc>https://enelensayomedia.com/notas/hemsworth-y-pugh-revelan-detalles-del-rodaje-de-avengers-doomsday-1217.html</loc><lastmod>2026-12-17</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
 <url><loc>https://enelensayomedia.com/notas/dune-parte-tres-llega-a-la-cineteca-nacional-el-18-de-diciembre-1216.html</loc><lastmod>2026-12-17</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
@@ -406,7 +407,6 @@
 <url><loc>https://enelensayomedia.com/notas/mbappe-defiende-a-ester-exposito-de-ataques-misoginos-de-influencer-1202.html</loc><lastmod>2026-12-02</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
 <url><loc>https://enelensayomedia.com/notas/nintendo-switch-2-recibe-version-mejorada-de-demon-turf-en-diciembre-1202.html</loc><lastmod>2026-12-02</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
 <url><loc>https://enelensayomedia.com/notas/dwayne-johnson-visita-playa-del-carmen-para-promover-jumanji-en-el-mun-1202.html</loc><lastmod>2026-12-02</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-<url><loc>https://enelensayomedia.com/notas/la-mansion-vip-11-de-16-famosos-alcanzan-el-millon-de-seguidores-1202.html</loc><lastmod>2026-12-02</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
 <url><loc>https://enelensayomedia.com/notas/10-lesionados-al-caer-lona-durante-baile-en-medellin-de-bravo-1130.html</loc><lastmod>2026-11-30</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
 <url><loc>https://enelensayomedia.com/notas/18-000-fanaticos-asisten-a-final-slam-en-paris-1116.html</loc><lastmod>2026-11-16</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
 <url><loc>https://enelensayomedia.com/notas/2pac-shakur-se-pensaba-accidente-era-asesinato-1031.html</loc><lastmod>2026-10-31</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
@@ -1308,6 +1308,7 @@
 <url><loc>https://enelensayomedia.com/notas/la-llorona-el-grito-que-obligo-a-la-ciudad-de-mexico-a-esconderse-1028.html</loc><lastmod>2026-10-28</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
 <url><loc>https://enelensayomedia.com/notas/la-llorona-origen-evolucion-y-presencia-en-el-folclore-hispanoamerican-1112.html</loc><lastmod>2026-11-12</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
 <url><loc>https://enelensayomedia.com/notas/la-maldita-vecindad-ofrecera-concierto-gratuito-en-dia-de-muertos-y-ho-1101.html</loc><lastmod>2026-11-01</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+<url><loc>https://enelensayomedia.com/notas/la-mansion-vip-11-de-16-famosos-alcanzan-el-millon-de-seguidores-1202.html</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
 <url><loc>https://enelensayomedia.com/notas/la-mansion-vip-2-busca-extenderse-una-semana-bajo-condicion-1201.html</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
 <url><loc>https://enelensayomedia.com/notas/la-mansion-vip-2-de-hotspanish-fe-y-detalles-1107.html</loc><lastmod>2026-11-07</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
 <url><loc>https://enelensayomedia.com/notas/la-mansion-vip-2-revela-tabla-de-votos-para-segunda-eliminacion-del-22-1122.html</loc><lastmod>2026-11-22</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
@@ -1844,7 +1845,6 @@
 <url><loc>https://enelensayomedia.com/notas/spotify-wrapped-la-incertidumbre-de-su-lanzamiento-2026-1028.html</loc><lastmod>2026-10-28</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
 <url><loc>https://enelensayomedia.com/notas/square-enix-duplica-ventas-de-catalogo-en-h1-2026-tras-kingdom-hearts-1127.html</loc><lastmod>2026-11-27</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
 <url><loc>https://enelensayomedia.com/notas/stan-califica-the-batman-parte-ii-de-increible-pero-el-dcu-se-ahoga-en-1201.html</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-<url><loc>https://enelensayomedia.com/notas/star-citizen-anuncia-lanzamiento-de-squadron-42-el-30-de-junio-de-2027-1217.html</loc><lastmod>2026-12-17</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
 <url><loc>https://enelensayomedia.com/notas/star-talents-en-el-doblaje-de-yo-soy-rocky-el-debate-1109.html</loc><lastmod>2026-11-09</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
 <url><loc>https://enelensayomedia.com/notas/stephanie-vaquer-es-elegida-mejor-luchadora-del-mundo-en-2026-1112.html</loc><lastmod>2026-11-12</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
 <url><loc>https://enelensayomedia.com/notas/stephen-baldwin-abandona-hollywood-para-dedicarse-al-cristianismo-evan-1128.html</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
