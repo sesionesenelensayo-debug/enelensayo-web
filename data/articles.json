@@ -1,5 +1,19 @@
 [
   {
+    "opinion": false,
+    "tipo": "reportaje",
+    "titulo": "Trofeo de Campeones 2026: Fecha, sede y detalles del duelo River-Belgrano",
+    "artista": "River y Belgrano disputarán el Trofeo de Campeones 2026: fecha, sede y cuándo se juega",
+    "intro": "River Plate y Belgrano definirán el Trofeo de Campeones 2026 en Córdoba, en un partido único que cerrará la temporada y otorgará boletos a dos torneos.",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/trofeo-de-campeones-2026-fecha-sede-y-detalles-del-duelo-river-belgran-1217.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/trofeo-de-campeones-2026-fecha-sede-y-detalles-del-duelo-river-belgran-1217.jpg",
+    "fecha": "2026-12-17T11:02:04.679408",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Esports"
+  },
+  {
     "opinion": true,
     "tipo": "reportaje",
     "titulo": "Scarlett Johansson y The Batman 2: la deriva gris de un cine fallido",
@@ -5770,20 +5784,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Chisme"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Muere Michael Caine a los 93 años, según reporte de En el Ensayo Media",
-    "artista": "Michael Caine",
-    "intro": "El video destaca su trayectoria de nueve décadas en el cine, con más de 130 películas, y su legado en la industria.",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/muere-michael-caine-a-los-93-anos-segun-reporte-de-en-el-ensayo-media-1202.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/muere-michael-caine-a-los-93-anos-segun-reporte-de-en-el-ensayo-media-1202.jpg",
-    "fecha": "2026-12-02T22:19:33.702683",
-    "author": "Oliver Ken",
-    "views": 0,
-    "archivo": true,
-    "categoria": "Cine"
   }
 ]
