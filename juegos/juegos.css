@@ -1,0 +1,30 @@
+/* [claude .leon 2026-12-17] Juegos de En el Ensayo — estilo frenético anime / chino (neón, rayos, sellos rojos y dorados) */
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@500;700;800;900&family=ZCOOL+KuaiLe&display=swap");
+:root{--rojo:#E4002B;--oro:#FFD23F;--rosa:#FF3EA5;--cian:#00E5FF;--morado:#7B2FF7;--negro:#0B0716;--blanco:#fff}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html,body{height:100%}
+body{font-family:Poppins,system-ui,sans-serif;background:var(--negro);color:var(--blanco);overflow-x:hidden}
+a{color:inherit}
+.rayos{position:fixed;inset:-50%;z-index:-2;background:repeating-conic-gradient(from 0deg,#2a0b3d 0 9deg,#12061f 9deg 18deg);animation:gira 40s linear infinite}
+.rayos.rapido{animation-duration:6s}
+@keyframes gira{to{transform:rotate(360deg)}}
+.vineta{position:fixed;inset:0;z-index:-1;background:radial-gradient(circle at 50% 40%,transparent 30%,#0b0716 85%)}
+.barra{display:flex;align-items:center;justify-content:space-between;padding:10px 16px;background:linear-gradient(90deg,var(--rojo),#a1001e);border-bottom:4px solid var(--oro);position:sticky;top:0;z-index:20}
+.barra a.logo{font-weight:900;letter-spacing:.5px;text-decoration:none;font-size:15px}
+.barra a.logo b{color:var(--oro)}
+.barra .zh{font-family:"ZCOOL KuaiLe",sans-serif;color:var(--oro);font-size:20px}
+.sello{display:inline-grid;place-items:center;background:var(--rojo);color:var(--oro);border:3px solid var(--oro);border-radius:10px;
+  font-family:"ZCOOL KuaiLe",sans-serif;font-size:22px;padding:4px 10px;transform:rotate(-8deg);box-shadow:0 4px 0 #7a0010}
+.titulo{font-weight:900;font-size:clamp(34px,8vw,72px);line-height:.95;text-transform:uppercase;text-align:center;
+  color:var(--oro);-webkit-text-stroke:3px #7a0010;text-shadow:5px 5px 0 #7a0010,0 0 30px #ff3ea588}
+.sub{text-align:center;opacity:.9;margin:.5em auto 0;max-width:640px}
+.boton{display:inline-block;border:0;cursor:pointer;font:900 20px Poppins;text-transform:uppercase;color:var(--negro);
+  background:var(--oro);padding:14px 26px;border-radius:14px;box-shadow:0 6px 0 #b8860b;transition:transform .08s;text-decoration:none}
+.boton:active{transform:translateY(4px);box-shadow:0 2px 0 #b8860b}
+.boton.rosa{background:var(--rosa);color:#fff;box-shadow:0 6px 0 #a3005f}
+.boton.cian{background:var(--cian);box-shadow:0 6px 0 #008a99}
+.sacude{animation:sacude .35s}
+@keyframes sacude{0%,100%{transform:translate(0)}20%{transform:translate(-8px,4px)}40%{transform:translate(7px,-5px)}60%{transform:translate(-5px,-3px)}80%{transform:translate(4px,5px)}}
+.pop{animation:pop .35s cubic-bezier(.2,2,.4,1)}
+@keyframes pop{0%{transform:scale(.3) rotate(-10deg);opacity:0}100%{transform:scale(1) rotate(0);opacity:1}}
+.pie{text-align:center;font-size:12px;opacity:.6;padding:24px 12px}

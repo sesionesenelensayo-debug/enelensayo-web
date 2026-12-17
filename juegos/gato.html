@@ -55,6 +55,8 @@ function medir(){const r=devicePixelRatio||1;W=cv.clientWidth;H=cv.clientHeight;
 addEventListener('resize',medir);medir();
 const IMG={};['gato_corre','gato_salta','gato_agacha','gato_espanta','gato_come','gato_choca','pepino','linterna','bocina','pescado','ramen','petardo']
   .forEach(n=>{const i=new Image();i.src='gato/img/'+n+'.png';i.onload=()=>IMG[n]=i});
+// [claude .leon] fondo colorido por nivel; se repite en espejo para que no se note la unión
+[1,2,3,4,5].forEach(k=>{const i=new Image();i.src='gato/img/fondo'+k+'.jpg';i.onload=()=>IMG['fondo'+k]=i});
 const AC=window.AudioContext?new AudioContext():null;
 function tono(f,d=.08,t='square',v=.045){if(!AC)return;const o=AC.createOscillator(),g=AC.createGain();o.type=t;o.frequency.value=f;g.gain.value=v;o.connect(g);g.connect(AC.destination);
   o.start();g.gain.exponentialRampToValueAtTime(.0001,AC.currentTime+d);o.stop(AC.currentTime+d)}
@@ -119,8 +121,12 @@ function paso(){const N=NIVELES[estado.nivel],g=estado.gato;if(!estado.jugando||
 // ── dibujo ──
 let t0=0;
 function fondo(t){const N=estado.nivel;const cols=[['#2a0b3d','#12061f'],['#3d0b1e','#1f0612'],['#3d2a0b','#1f1406'],['#0b2a3d','#06121f'],['#3d0b36','#1f061c']][N%5];
-  cx.save();cx.translate(W/2,H*.42);cx.rotate(t*.0006*(estado.jugando?3:1));for(let i=0;i<24;i++){cx.fillStyle=i%2?cols[0]:cols[1];cx.beginPath();cx.moveTo(0,0);
-  cx.arc(0,0,Math.max(W,H),i*Math.PI/12,(i+1)*Math.PI/12);cx.fill()}cx.restore();
+  const F=IMG['fondo'+(N%5+1)];
+  if(F){const fh=SUELO+20,fw=F.width*fh/F.height,off=(estado.dist*.35)%(fw*2);
+    for(let x=-off,k=0;x<W;x+=fw,k++){cx.save();if(k%2){cx.translate(x+fw,0);cx.scale(-1,1);cx.drawImage(F,0,0,fw,fh)}else cx.drawImage(F,x,0,fw,fh);cx.restore()}
+    cx.fillStyle='#0b071633';cx.fillRect(0,0,W,SUELO)}
+  else{cx.save();cx.translate(W/2,H*.42);cx.rotate(t*.0006*(estado.jugando?3:1));for(let i=0;i<24;i++){cx.fillStyle=i%2?cols[0]:cols[1];cx.beginPath();cx.moveTo(0,0);
+  cx.arc(0,0,Math.max(W,H),i*Math.PI/12,(i+1)*Math.PI/12);cx.fill()}cx.restore()}
   // linternas lejanas (parallax)
   const d=estado.dist*.25;for(let i=0;i<9;i++){const x=((i*260-d)%(W+260)+W+260)%(W+260)-130,y=60+(i%3)*40+Math.sin(t*.002+i)*8;
     cx.fillStyle='#E4002B';cx.beginPath();cx.ellipse(x,y,16,20,0,0,7);cx.fill();cx.fillStyle='#FFD23F';cx.fillRect(x-2,y+20,4,12)}
