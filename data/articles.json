@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "La Quinta del Sordo: el oscuro refugio de Goya",
+    "artista": "la Casa Sorda de Goya",
+    "intro": "Explore la historia de la misteriosa finca donde Goya creó sus aterradoras obras maestras en medio de rumores y aislamiento.",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/la-quinta-del-sordo-el-oscuro-refugio-de-goya-1218.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/la-quinta-del-sordo-el-oscuro-refugio-de-goya-1218.jpg",
+    "fecha": "2026-12-18T08:14:37.511289",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Historias de terror"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Sabrina Sabrok sufre ruptura de prótesis tras caer en bache en Edomex",
     "artista": "Sabrina Sabrok",
     "intro": "Sabrina Sabrok sufrió una ruptura de prótesis de glúteo luego de que su vehículo cayera en un bache en Atizapán, Estado de México, según declaraciones publicadas el 17 de diciembre de 2026.",
@@ -5771,19 +5785,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Esports"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Broken Sword 2 Reforged llega en enero con animaciones y fondos renovados",
-    "artista": "Broken Sword",
-    "intro": "Revolution Software anunció que Broken Sword - The Smoking Mirror: Reforged saldrá el 21 de enero de 2027.",
-    "telegraph_url": "https://telegra.ph/Broken-Sword-2-Reforged-llega-en-enero-con-animaciones-y-fondos-renovados-12-03",
-    "url": "https://enelensayomedia.com/notas/broken-sword-2-reforged-llega-en-enero-con-animaciones-y-fondos-renova-1203.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/broken-sword-2-reforged-llega-en-enero-con-animaciones-y-fondos-renova-1203.jpg",
-    "fecha": "2026-12-03T17:49:27.366265",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Videojuegos"
   }
 ]
