@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Lucero y Yuri revelan precios oficiales del Entre Amigas Tour 2027 en CDMX",
+    "artista": "Lucero y Yuri",
+    "intro": "Lucero y Yuri se presentarán en el Auditorio Nacional de la Ciudad de México el 19 de marzo de 2027, como parte del Entre Amigas Tour 2027, según información reportada por medios.",
+    "telegraph_url": "https://telegra.ph/Lucero-y-Yuri-revelan-precios-oficiales-del-Entre-Amigas-Tour-2027-en-CDMX-12-18",
+    "url": "https://enelensayomedia.com/notas/lucero-y-yuri-revelan-precios-oficiales-del-entre-amigas-tour-2027-en-1218.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/lucero-y-yuri-revelan-precios-oficiales-del-entre-amigas-tour-2027-en-1218.jpg",
+    "fecha": "2026-12-18T13:23:05.232527",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reportaje"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Charli XCX y John Cale en shortlist de Oscar 2027 por 'House'",
     "artista": "Charli XCX",
     "intro": "La canción, lanzada el 10 de noviembre de 2025, forma parte de las 15 preseleccionadas en la categoría.",
@@ -5773,20 +5787,5 @@
     "views": 0,
     "archivo": true,
     "categoria": "Cine"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Conmemoran el cumpleaños 115 de Jorge Negrete en canal de En el Ensayo Media",
-    "artista": "Jorge Negrete",
-    "intro": "El video publicado por el canal En el Ensayo Media en su sección 'Jorge Negrete habría cumplido 115 años' recuerda la vida y legado del actor y músico mexicano…",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/conmemoran-el-cumpleanos-115-de-jorge-negrete-en-canal-de-en-el-ensayo-1203.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/conmemoran-el-cumpleanos-115-de-jorge-negrete-en-canal-de-en-el-ensayo-1203.jpg",
-    "fecha": "2026-12-03T22:53:42.014368",
-    "author": "Oliver Ken",
-    "views": 0,
-    "archivo": true,
-    "categoria": "Biografía"
   }
 ]
