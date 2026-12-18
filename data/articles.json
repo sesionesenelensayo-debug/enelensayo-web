@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Maná cierra su gira en el Estadio GNP Seguros",
+    "artista": "Maná",
+    "intro": "Maná concluyó sus presentaciones de los días 16 y 17 de diciembre de 2026 en el Estadio GNP Seguros de la Ciudad de México, marcando el cierre del Vivir Sin Aire Tour.",
+    "telegraph_url": "https://telegra.ph/Maná-cierra-su-gira-en-el-Estadio-GNP-Seguros-12-18",
+    "url": "https://enelensayomedia.com/notas/mana-cierra-su-gira-en-el-estadio-gnp-seguros-1218.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/mana-cierra-su-gira-en-el-estadio-gnp-seguros-1218.jpg",
+    "fecha": "2026-12-18T08:43:45.822476",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reportaje"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "La Quinta del Sordo: el oscuro refugio de Goya",
     "artista": "la Casa Sorda de Goya",
     "intro": "Explore la historia de la misteriosa finca donde Goya creó sus aterradoras obras maestras en medio de rumores y aislamiento.",
@@ -5771,19 +5785,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Marvel y DCU"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "G2 Esports elimina a Vitality en PGL Major Singapore 2026 con victoria 2-1",
-    "artista": "G2 Esports vence a Vitality 2-1 en PGL Major Singapore",
-    "intro": "G2 Esports avanza a la siguiente ronda del PGL Major Singapore 2026 tras vencer a Vitality en tres mapas.",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/g2-esports-elimina-a-vitality-en-pgl-major-singapore-2026-con-victoria-1203.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/g2-esports-elimina-a-vitality-en-pgl-major-singapore-2026-con-victoria-1203.jpg",
-    "fecha": "2026-12-03T17:55:28.669542",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Esports"
   }
 ]
