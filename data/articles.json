@@ -1,5 +1,19 @@
 [
   {
+    "opinion": false,
+    "tipo": "reportaje",
+    "titulo": "Kaia Gerber termina con Lewis Pullman y saldría con Quinn Hughes",
+    "artista": "Kaia Gerber",
+    "intro": "Kaia Gerber ha terminado su relación con el actor Lewis Pullman y estaría saliendo con el jugador de hockey Quinn Hughes, defensa de los Minnesota Wild de la NHL.",
+    "telegraph_url": "https://telegra.ph/Kaia-Gerber-termina-con-Lewis-Pullman-y-saldría-con-Quinn-Hughes-12-18",
+    "url": "https://enelensayomedia.com/notas/kaia-gerber-termina-con-lewis-pullman-y-saldria-con-quinn-hughes-1217.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/kaia-gerber-termina-con-lewis-pullman-y-saldria-con-quinn-hughes-1217.jpg",
+    "fecha": "2026-12-17T22:10:33.249940",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Chisme"
+  },
+  {
     "opinion": true,
     "tipo": "reportaje",
     "titulo": "Tomlin advirtió: el sufrimiento de Bruce Wayne empeorará en The Batman Parte II",
@@ -5771,19 +5785,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Doblaje"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "David Jason niega acusaciones de abuso sexual y denuncia un 'juicio por internet'",
-    "artista": "David Jason",
-    "intro": "El actor de 86 años, conocido por 'Only Fools and Horses', responde a rumores difundidos en redes sociales.",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/david-jason-niega-acusaciones-de-abuso-sexual-y-denuncia-un-juicio-por-1203.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/david-jason-niega-acusaciones-de-abuso-sexual-y-denuncia-un-juicio-por-1203.jpg",
-    "fecha": "2026-12-03T17:04:58.072790",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Chisme internacional"
   }
 ]
