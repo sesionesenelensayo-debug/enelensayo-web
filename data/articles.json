@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Callum Turner protagoniza la serie Neu de Apple TV, basada en Neuromancer",
+    "artista": "Neu",
+    "intro": "Apple TV presentó el tráiler de 'Neu', la primera gran serie de ciencia ficción de 2027, con Callum Turner como protagonista.",
+    "telegraph_url": "https://telegra.ph/Callum-Turner-protagoniza-la-serie-Neu-de-Apple-TV-basada-en-Neuromancer-12-18",
+    "url": "https://enelensayomedia.com/notas/callum-turner-protagoniza-la-serie-neu-de-apple-tv-basada-en-neuromanc-1217.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/callum-turner-protagoniza-la-serie-neu-de-apple-tv-basada-en-neuromanc-1217.jpg",
+    "fecha": "2026-12-17T18:41:13.440140",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Televisión"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Natanael Cano y Carín León figuran en lista de Billboard 2026",
     "artista": "Natanael Cano",
     "intro": "Los discos de Natanael Cano y Carín León aparecen en la lista '26 Mejores Álbumes de Música Latina 2026' de Billboard, según reportes recientes. El álbum 'MUDA' de Carín León y 'Natanael Cano, Vol.",
@@ -5771,19 +5785,5 @@
     "fecha_original": "2026-12-03T13:15:41.825934",
     "ultima_actualizacion": "2026-12-03T13:39:51.131560",
     "actualizada": true
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Emmanuel presenta 'Emmanuel Sinfónico' en Auditorio Nacional este jueves",
-    "artista": "Emmanuel",
-    "intro": "Este jueves 3 de diciembre de 2026, Emmanuel lleva a cabo su concierto 'Emmanuel Sinfónico' en el Auditorio Nacional de la Ciudad de México…",
-    "telegraph_url": "https://telegra.ph/Emmanuel-presenta-Emmanuel-Sinfónico-en-Auditorio-Nacional-este-jueves-12-03",
-    "url": "https://enelensayomedia.com/notas/emmanuel-presenta-emmanuel-sinfonico-en-auditorio-nacional-este-jueves-1203.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/emmanuel-presenta-emmanuel-sinfonico-en-auditorio-nacional-este-jueves-1203.jpg",
-    "fecha": "2026-12-03T13:32:52.497726",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Conciertos"
   }
 ]
