@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18 09:03",
+ "actualizado": "2026-12-18 14:00",
  "eventos": [
   {
    "id": "will-of-one|san-luis-potosi||x",
@@ -25529,6 +25529,38 @@
    "estado": "Nuevo León",
    "lat": 25.6866,
    "lon": -100.3161,
+   "recinto": "",
+   "fecha": "",
+   "hora": "",
+   "boletos": "",
+   "precio": "",
+   "genero": "",
+   "fuente": "búsqueda de bandas EEM",
+   "tipo": "banda"
+  },
+  {
+   "id": "grupolosdaddys|puebla||x",
+   "banda": "GrupoLosDaddys",
+   "ciudad": "Puebla",
+   "estado": "Puebla",
+   "lat": 19.0414,
+   "lon": -98.2063,
+   "recinto": "",
+   "fecha": "",
+   "hora": "",
+   "boletos": "",
+   "precio": "",
+   "genero": "",
+   "fuente": "búsqueda de bandas EEM",
+   "tipo": "banda"
+  },
+  {
+   "id": "soul-street13|queretaro||x",
+   "banda": "Soul Street13",
+   "ciudad": "Querétaro",
+   "estado": "Querétaro",
+   "lat": 20.5888,
+   "lon": -100.3899,
    "recinto": "",
    "fecha": "",
    "hora": "",
