@@ -1,5 +1,19 @@
 [
   {
+    "opinion": false,
+    "tipo": "reportaje",
+    "titulo": "Roblox RIVALS debuta en la Esports Nations Cup",
+    "artista": "Roblox RIVALS",
+    "intro": "La Esports Foundation y Roblox concretaron una alianza para integrar a RIVALS en un torneo internacional por países.",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/roblox-rivals-debuta-en-la-esports-nations-cup-1218.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/roblox-rivals-debuta-en-la-esports-nations-cup-1218.jpg",
+    "fecha": "2026-12-18T10:23:53.075310",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Esports"
+  },
+  {
     "opinion": true,
     "tipo": "reportaje",
     "titulo": "Supergirl gana protagonismo en 'Man of Tomorrow' mientras el DCU se tambalea",
@@ -5767,19 +5781,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Reality"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Papá Noel llega a WhatsApp con audios generados por IA",
-    "artista": "Papá Noel WhatsApp",
-    "intro": "Voces Críticas publicó el 1 de diciembre de 2026 una guía para enviar audios con la voz de Papá Noel a través de WhatsApp usando FakeYou…",
-    "telegraph_url": "https://telegra.ph/Papá-Noel-llega-a-WhatsApp-con-audios-generados-por-IA-12-04",
-    "url": "https://enelensayomedia.com/notas/papa-noel-llega-a-whatsapp-con-audios-generados-por-ia-1203.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/papa-noel-llega-a-whatsapp-con-audios-generados-por-ia-1203.jpg",
-    "fecha": "2026-12-03T21:49:53.933855",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Doblaje"
   }
 ]
