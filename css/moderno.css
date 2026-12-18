@@ -192,3 +192,6 @@ body:has(#mx-nl.on) #eem-robot{display:none}
 .eem-b .x{position:absolute;top:4px;right:8px;background:none;border:0;color:#fff;font-size:18px;line-height:1;cursor:pointer;opacity:.65;padding:2px 4px}
 @media(prefers-reduced-motion:reduce){.eem-r{animation:none}.eem-r.habla .sp,.eem-r.saluda .sp{animation:none}.eem-b{animation:none}}
 @media(max-width:700px){.eem-r{width:70px;height:84px}.eem-r.habla .sp,.eem-r.saluda .sp{background-size:560px 84px}@keyframes eem-hab{to{background-position:-560px 0}}}
+
+/* [claude .leon 2026-12-17] mejora 9: invitación al newsletter al final de cada nota */
+.nlcta a{display:block;margin-top:14px;padding:14px 16px;border-radius:14px;background:#ffeb3b;color:#111!important;text-decoration:none;font-weight:600;text-align:justify}
