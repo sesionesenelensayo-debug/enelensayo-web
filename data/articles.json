@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Benidorm Fest 2027",
+    "artista": "Benidorm Fest 2027",
+    "intro": "El 15 de diciembre de 2026, RTVE publicó los adelantos de las 18 canciones a concurso de la sexta edición del Benidorm Fest.",
+    "telegraph_url": "https://telegra.ph/Benidorm-Fest-2027-12-18",
+    "url": "https://enelensayomedia.com/notas/benidorm-fest-2027-1218.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/benidorm-fest-2027-1218.jpg",
+    "fecha": "2026-12-18T08:48:25.265706",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Cultura"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Maná cierra su gira en el Estadio GNP Seguros",
     "artista": "Maná",
     "intro": "Maná concluyó sus presentaciones de los días 16 y 17 de diciembre de 2026 en el Estadio GNP Seguros de la Ciudad de México, marcando el cierre del Vivir Sin Aire Tour.",
@@ -5771,19 +5785,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Reportaje"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Los hermanos Russo garantizan final cerrado en 'Vengadores: Doomsday'",
-    "artista": "Vengadores: Doomsday",
-    "intro": "Los hermanos Russo confirmaron que 'Vengadores: Doomsday' no tendrá un final abierto como ocurrió con 'Infinity War'.",
-    "telegraph_url": "https://telegra.ph/Los-hermanos-Russo-garantizan-final-cerrado-en-Vengadores-Doomsday-12-04",
-    "url": "https://enelensayomedia.com/notas/los-hermanos-russo-garantizan-final-cerrado-en-vengadores-doomsday-1203.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/los-hermanos-russo-garantizan-final-cerrado-en-vengadores-doomsday-1203.jpg",
-    "fecha": "2026-12-03T19:03:22.959399",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Marvel y DCU"
   }
 ]
