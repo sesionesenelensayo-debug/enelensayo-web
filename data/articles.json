@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "El Tribunal de Bombay ordena detener la clonación de la voz de Shreya Ghoshal con IA",
+    "artista": "Tribunal IA",
+    "intro": "El Tribunal Superior de Bombay otorgó el 17 de diciembre una orden ad interim contra Starbar Corporation y otras cinco plataformas de IA que ofrecían modelos que replican la voz de Shreya Ghoshal…",
+    "telegraph_url": "https://telegra.ph/El-Tribunal-de-Bombay-ordena-detener-la-clonación-de-la-voz-de-Shreya-Ghoshal-con-IA-12-18",
+    "url": "https://enelensayomedia.com/notas/el-tribunal-de-bombay-ordena-detener-la-clonacion-de-la-voz-de-shreya-1218.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/el-tribunal-de-bombay-ordena-detener-la-clonacion-de-la-voz-de-shreya-1218.jpg",
+    "fecha": "2026-12-18T17:54:47.838259",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reportaje"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Timothée Chalamet comparte vídeo de casting con Zendaya para Dune",
     "artista": "Timothée Chalamet",
     "intro": "El tiempo vuela en Arrakis. Timothée Chalamet sacudió las redes sociales al publicar un registro inédito de su primera lectura de guion junto a Zendaya para la saga cinematográfica de ciencia ficción.",
@@ -5773,22 +5787,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Cultura"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Capcom actualiza el desarrollo del DLC de Resident Evil Requiem",
-    "artista": "Resident Evil Requiem",
-    "intro": "El 4 de diciembre de 2026, Capcom actualizó el estado del desarrollo del esperado DLC de historia de Resident Evil Requiem.",
-    "telegraph_url": "https://telegra.ph/Capcom-actualiza-el-desarrollo-del-DLC-de-Resident-Evil-Requiem-12-04",
-    "url": "https://enelensayomedia.com/notas/capcom-actualiza-el-desarrollo-del-dlc-de-resident-evil-requiem-1204.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/capcom-actualiza-el-desarrollo-del-dlc-de-resident-evil-requiem-1204.jpg",
-    "fecha": "2026-12-04T09:21:25.119602",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Videojuegos",
-    "fecha_original": "2026-12-04T07:09:15.486112",
-    "ultima_actualizacion": "2026-12-04T09:21:25.119602",
-    "actualizada": true
   }
 ]
