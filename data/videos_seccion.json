@@ -1,4 +1,34 @@
 {
+ "Biografía": {
+  "shorts": [
+   {
+    "id": "294LIPAaSrs",
+    "titulo": "El 29° aniversario de la muerte de Chris Farley y su conexión con John Belushi",
+    "fecha": "2026-12-18",
+    "nota": "https://enelensayomedia.com/notas/el-29-aniversario-de-la-muerte-de-chris-farley-y-su-conexion-con-john-1218.html"
+   },
+   {
+    "id": "im0pT03qQuA",
+    "titulo": "Roy Orbison: 38 años de su muerte y el legado del supergrupo",
+    "fecha": "2026-12-06",
+    "nota": "https://enelensayomedia.com/notas/roy-orbison-38-anos-de-su-muerte-y-el-legado-del-supergrupo-1206.html"
+   }
+  ],
+  "longs": [
+   {
+    "id": "CM7LkPcUokQ",
+    "titulo": "Peter O'Toole: la vida y legado de un actor ícono del cine y el teatro",
+    "fecha": "2026-12-16",
+    "nota": "https://enelensayomedia.com/notas/peter-o-toole-la-vida-y-legado-de-un-actor-icono-del-cine-y-el-teatro-1216.html"
+   },
+   {
+    "id": "khplIgTK8BQ",
+    "titulo": "Warren Buffett (1930–2026): la vida completa",
+    "fecha": "2026-12-14",
+    "nota": "https://enelensayomedia.com/notas/warren-buffett-19302026-la-vida-completa-1214.html"
+   }
+  ]
+ },
  "Música": {
   "shorts": [
    {
@@ -39,30 +69,6 @@
   ],
   "longs": []
  },
- "Biografía": {
-  "shorts": [
-   {
-    "id": "im0pT03qQuA",
-    "titulo": "Roy Orbison: 38 años de su muerte y el legado del supergrupo",
-    "fecha": "2026-12-06",
-    "nota": "https://enelensayomedia.com/notas/roy-orbison-38-anos-de-su-muerte-y-el-legado-del-supergrupo-1206.html"
-   }
-  ],
-  "longs": [
-   {
-    "id": "CM7LkPcUokQ",
-    "titulo": "Peter O'Toole: la vida y legado de un actor ícono del cine y el teatro",
-    "fecha": "2026-12-16",
-    "nota": "https://enelensayomedia.com/notas/peter-o-toole-la-vida-y-legado-de-un-actor-icono-del-cine-y-el-teatro-1216.html"
-   },
-   {
-    "id": "khplIgTK8BQ",
-    "titulo": "Warren Buffett (1930–2026): la vida completa",
-    "fecha": "2026-12-14",
-    "nota": "https://enelensayomedia.com/notas/warren-buffett-19302026-la-vida-completa-1214.html"
-   }
-  ]
- },
  "Cine": {
   "shorts": [
    {
@@ -72,14 +78,7 @@
     "nota": "https://enelensayomedia.com/notas/el-mito-de-rodar-en-orden-cronologico-en-hollywood-1215.html"
    }
   ],
-  "longs": [
-   {
-    "id": "M4e9Vl10jZM",
-    "titulo": "La trayectoria y vida de Michael Caine",
-    "fecha": "2026-12-03",
-    "nota": "https://enelensayomedia.com/notas/la-trayectoria-y-vida-de-michael-caine-1203.html"
-   }
-  ]
+  "longs": []
  },
  "Cultura": {
   "shorts": [

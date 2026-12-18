@@ -2,6 +2,21 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "El 29° aniversario de la muerte de Chris Farley y su conexión con John Belushi",
+    "artista": "Chris Farley",
+    "intro": "El video del canal En el Ensayo Media recuerda el 29 aniversario de la muerte de Chris Farley…",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/el-29-aniversario-de-la-muerte-de-chris-farley-y-su-conexion-con-john-1218.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/el-29-aniversario-de-la-muerte-de-chris-farley-y-su-conexion-con-john-1218.jpg",
+    "fecha": "2026-12-18T15:23:16.861520",
+    "author": "Oliver Ken",
+    "views": 0,
+    "archivo": true,
+    "categoria": "Biografía"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Ariana Grande y Feid lanzan discos en días consecutivos",
     "artista": "Discos de la semana",
     "intro": "Esta semana el mapa musical latino y pop recibe nuevos lanzamientos que cubren géneros desde el R&B hasta el hip-hop.",
@@ -5775,20 +5790,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Cultura"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "La trayectoria y vida de Michael Caine",
-    "artista": "Michael Caine",
-    "intro": "En el presente video del canal En el Ensayo Media, con una duración de once minutos, se relata la vida completa y la destacada trayectoria del renombrado actor británico Michael Caine.",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/la-trayectoria-y-vida-de-michael-caine-1203.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/la-trayectoria-y-vida-de-michael-caine-1203.jpg",
-    "fecha": "2026-12-03T23:06:00.862704",
-    "author": "Oliver Ken",
-    "views": 0,
-    "archivo": true,
-    "categoria": "Cine"
   }
 ]
