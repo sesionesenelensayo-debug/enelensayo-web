@@ -11,7 +11,7 @@
     "fecha": "2026-12-17T20:14:07.294405",
     "author": "Oliver Ken",
     "views": 0,
-    "categoria": "Live Streaming"
+    "categoria": "Streaming"
   },
   {
     "opinion": false,
@@ -522,7 +522,10 @@
     "fecha": "2026-12-16T20:00:31.951724",
     "author": "Oliver Ken",
     "views": 0,
-    "categoria": "Luchas"
+    "categoria": "Luchas",
+    "fecha_original": "2026-12-16T20:00:31.951724",
+    "ultima_actualizacion": "2026-12-17T20:18:01.942003",
+    "actualizada": true
   },
   {
     "opinion": false,
