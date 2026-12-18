@@ -1,5 +1,19 @@
 [
   {
+    "opinion": true,
+    "tipo": "reportaje",
+    "titulo": "Tomlin advirtió: el sufrimiento de Bruce Wayne empeorará en The Batman Parte II",
+    "artista": "The Batman Parte II",
+    "intro": "El guionista de The Batman Parte II respondió a un fan en X que el sufrimiento de Bruce Wayne 'empeorará' en la secuela.",
+    "telegraph_url": "https://telegra.ph/Tomlin-advirtió-el-sufrimiento-de-Bruce-Wayne-empeorará-en-The-Batman-Parte-II-12-18",
+    "url": "https://enelensayomedia.com/notas/tomlin-advirtio-el-sufrimiento-de-bruce-wayne-empeorara-en-the-batman-1217.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/tomlin-advirtio-el-sufrimiento-de-bruce-wayne-empeorara-en-the-batman-1217.jpg",
+    "fecha": "2026-12-17T21:39:29.456163",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Marvel y DCU"
+  },
+  {
     "opinion": false,
     "tipo": "reportaje",
     "titulo": "La Cukis suspende actividades y cancela evento por accidente de su mamá en La Mansión VIP 2",
@@ -5771,19 +5785,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Chisme internacional"
-  },
-  {
-    "opinion": true,
-    "tipo": "reportaje",
-    "titulo": "Grant Gustin abandona The Flash para un nuevo reto en 'Diplomatic Immunity'",
-    "artista": "Grant Gustin",
-    "intro": "Grant Gustin, el actor que dio vida a Barry Allen en The Flash (2014-2023), ha aceptado un nuevo desafío: protagonizar la serie médica 'Diplomatic Immunity' de USA Network.",
-    "telegraph_url": "https://telegra.ph/Grant-Gustin-abandona-The-Flash-para-un-nuevo-reto-en-Diplomatic-Immunity-12-03",
-    "url": "https://enelensayomedia.com/notas/grant-gustin-abandona-the-flash-para-un-nuevo-reto-en-diplomatic-immun-1203.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/grant-gustin-abandona-the-flash-para-un-nuevo-reto-en-diplomatic-immun-1203.jpg",
-    "fecha": "2026-12-03T16:57:53.548306",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Marvel y DCU"
   }
 ]
