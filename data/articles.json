@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Luke Wilson y Rebel Wilson competirán en carrera de esquí estilo Hollywood",
+    "artista": "Luke Wilson y Rebel Wilson",
+    "intro": "Actores protagonizarán una carrera de esquí benéfica en Utah con otros famosos y atletas olímpicos.",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/luke-wilson-y-rebel-wilson-competiran-en-carrera-de-esqui-estilo-holly-1218.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/luke-wilson-y-rebel-wilson-competiran-en-carrera-de-esqui-estilo-holly-1218.jpg",
+    "fecha": "2026-12-18T09:24:11.646229",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Chisme internacional"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "John Lithgow, de 81 años, será Dumbledore en la serie de HBO de Harry Potter.",
     "artista": "John Lithgow",
     "intro": "John Lithgow, actor de 81 años, ha sido confirmado como Albus Dumbledore en la nueva serie de HBO basada en Harry Potter..",
@@ -5770,20 +5784,5 @@
     "fecha_original": "2026-12-03T15:34:55.303987",
     "ultima_actualizacion": "2026-12-03T20:23:08.395659",
     "actualizada": true
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Las comadres de las lavanderas: el chisme que dividió a Carla Panini y Carla Luna",
-    "artista": "Las Lavanderas",
-    "intro": "El video 'El chisme de Las Lavanderas: así dicen que pasó todo' del canal En el Ensayo Media explora el origen y el pleito entre Carla Panini y Carla Luna…",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/las-comadres-de-las-lavanderas-el-chisme-que-dividio-a-carla-panini-y-1203.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/las-comadres-de-las-lavanderas-el-chisme-que-dividio-a-carla-panini-y-1203.jpg",
-    "fecha": "2026-12-03T20:16:32.564644",
-    "author": "Oliver Ken",
-    "views": 0,
-    "archivo": true,
-    "categoria": "Chisme"
   }
 ]
