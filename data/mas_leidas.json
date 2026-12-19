@@ -1,10 +1,15 @@
 {
- "actualizado": "2026-12-18 19:34",
+ "actualizado": "2026-12-18 22:46",
  "general": [
   {
    "titulo": "Beyoncé celebra 13 años de su álbum homónimo con temática postfeminista y producción experimental",
    "url": "https://enelensayomedia.com/notas/beyonce-celebra-13-anos-de-su-album-homonimo-con-tematica-postfeminist-1213.html",
    "visitas": 8
+  },
+  {
+   "titulo": "Top 10 semanal: lo más escuchado en México y en el mundo (18 de diciembre)",
+   "url": "https://enelensayomedia.com/notas/top-10-semanal-lo-mas-escuchado-en-mexico-y-en-el-mundo-18-de-diciembr-1218.html",
+   "visitas": 7
   },
   {
    "titulo": "«The Chronic» de Dr. Dre celebra 34 años con legado imborrable",
@@ -17,18 +22,13 @@
    "visitas": 6
   },
   {
-   "titulo": "IShowSpeed llega a China y robots humanoides lo escoltan en vivo",
-   "url": "https://enelensayomedia.com/notas/ishowspeed-llega-a-china-y-robots-humanoides-lo-escoltan-en-vivo-1211.html",
-   "visitas": 6
+   "titulo": "Speechify elimina clonación de voz tras investigación de senadora Hassan",
+   "url": "https://enelensayomedia.com/notas/speechify-elimina-clonacion-de-voz-tras-investigacion-de-senadora-hass-1218.html",
+   "visitas": 5
   },
   {
    "titulo": "Timothée Chalamet comparte vídeo de casting con Zendaya para Dune",
    "url": "https://enelensayomedia.com/notas/timothee-chalamet-comparte-video-de-casting-con-zendaya-para-dune-1218.html",
-   "visitas": 5
-  },
-  {
-   "titulo": "Motel en el Teatro Metropólitan: Todo sobre el concierto",
-   "url": "https://enelensayomedia.com/notas/motel-en-el-teatro-metropolitan-todo-sobre-el-concierto-1212.html",
    "visitas": 5
   }
  ],
@@ -48,6 +48,28 @@
     "titulo": "«Enamorada de ti» de Selena: la fusión freestyle-tejana que marcó décadas",
     "url": "https://enelensayomedia.com/notas/enamorada-de-ti-de-selena-la-fusion-freestyle-tejana-que-marco-decadas-1216.html",
     "visitas": 4
+   }
+  ],
+  "música": [
+   {
+    "titulo": "Top 10 semanal: lo más escuchado en México y en el mundo (18 de diciembre)",
+    "url": "https://enelensayomedia.com/notas/top-10-semanal-lo-mas-escuchado-en-mexico-y-en-el-mundo-18-de-diciembr-1218.html",
+    "visitas": 7
+   },
+   {
+    "titulo": "Tito Double P reparte comida solidaria en Hospital Civil de Guadalajara",
+    "url": "https://enelensayomedia.com/notas/tito-double-p-reparte-comida-solidaria-en-hospital-civil-de-guadalajar-1212.html",
+    "visitas": 5
+   },
+   {
+    "titulo": "Alex Casini sobre su nuevo sencillo: «un millón» de nuevos comienzos",
+    "url": "https://enelensayomedia.com/notas/alex-casini-sobre-su-nuevo-sencillo-un-millon-de-nuevos-comienzos-1218.html",
+    "visitas": 3
+   },
+   {
+    "titulo": "Rumores de romance entre Peso Pluma y Sabrina Carpenter se avivan tras interacciones en Instagram",
+    "url": "https://enelensayomedia.com/notas/rumores-de-romance-entre-peso-pluma-y-sabrina-carpenter-se-avivan-tras-1216.html",
+    "visitas": 3
    }
   ],
   "marvel y dcu": [
@@ -72,25 +94,25 @@
     "visitas": 3
    }
   ],
-  "streaming": [
+  "doblaje": [
    {
-    "titulo": "IShowSpeed llega a China y robots humanoides lo escoltan en vivo",
-    "url": "https://enelensayomedia.com/notas/ishowspeed-llega-a-china-y-robots-humanoides-lo-escoltan-en-vivo-1211.html",
-    "visitas": 6
+    "titulo": "Speechify elimina clonación de voz tras investigación de senadora Hassan",
+    "url": "https://enelensayomedia.com/notas/speechify-elimina-clonacion-de-voz-tras-investigacion-de-senadora-hass-1218.html",
+    "visitas": 5
    },
    {
-    "titulo": "Luisito Comunica lidera la lista de los 9 streamers mexicanos más ricos, según Debate",
-    "url": "https://enelensayomedia.com/notas/luisito-comunica-lidera-la-lista-de-los-9-streamers-mexicanos-mas-rico-1212.html",
+    "titulo": "Crunchyroll confirma redoblaje en el episodio 5 de 'Dragon Ball Super: Beerus'",
+    "url": "https://enelensayomedia.com/notas/crunchyroll-confirma-redoblaje-en-el-episodio-5-de-dragon-ball-super-b-1215.html",
     "visitas": 4
    },
    {
-    "titulo": "Luquitas Rodríguez en vivo: Párense de Manos 2026 se transmite este viernes",
-    "url": "https://enelensayomedia.com/notas/luquitas-rodriguez-en-vivo-parense-de-manos-2026-se-transmite-este-vie-1218.html",
-    "visitas": 3
+    "titulo": "Crunchyroll confirma redoblaje en el episodio 5 de 'Dragon Ball Super: Beerus'",
+    "url": "https://enelensayomedia.com/notas/crunchyroll-confirma-redoblaje-en-el-episodio-5-de-dragon-ball-super-b-1212.html",
+    "visitas": 4
    },
    {
-    "titulo": "El Xokas y Ibai se enfrentan en polémica pelea en redes: 'Eras más gracioso cuando estabas gordo'",
-    "url": "https://enelensayomedia.com/notas/el-xokas-y-ibai-se-enfrentan-en-polemica-pelea-en-redes-eras-mas-graci-1218.html",
+    "titulo": "I Play Rocky: nuevo doblaje latino con Emmanuel Alejandro para digital",
+    "url": "https://enelensayomedia.com/notas/i-play-rocky-nuevo-doblaje-latino-con-emmanuel-alejandro-para-digital-1217.html",
     "visitas": 3
    }
   ],
@@ -145,6 +167,11 @@
     "visitas": 5
    },
    {
+    "titulo": "Marie Claire Harp y Nicola Porcella conducirán Ring Royale 2",
+    "url": "https://enelensayomedia.com/notas/marie-claire-harp-y-nicola-porcella-conduciran-ring-royale-2-1218.html",
+    "visitas": 4
+   },
+   {
     "titulo": "El Equipo Rojo conquista la Batalla Colosal de Exatlón México con victoria 8-5 sobre los Azules",
     "url": "https://enelensayomedia.com/notas/el-equipo-rojo-conquista-la-batalla-colosal-de-exatlon-mexico-con-vict-1216.html",
     "visitas": 4
@@ -153,54 +180,27 @@
     "titulo": "Violenta pelea y reto en la Casa de Cristal de Gran Hermano Chile",
     "url": "https://enelensayomedia.com/notas/violenta-pelea-y-reto-en-la-casa-de-cristal-de-gran-hermano-chile-1212.html",
     "visitas": 4
-   },
-   {
-    "titulo": "Votan en La Granja VIP 2026 para elegir al ganador y revelan planes con el dinero",
-    "url": "https://enelensayomedia.com/notas/votan-en-la-granja-vip-2026-para-elegir-al-ganador-y-revelan-planes-co-1217.html",
-    "visitas": 3
    }
   ],
-  "música": [
+  "streaming": [
    {
-    "titulo": "Tito Double P reparte comida solidaria en Hospital Civil de Guadalajara",
-    "url": "https://enelensayomedia.com/notas/tito-double-p-reparte-comida-solidaria-en-hospital-civil-de-guadalajar-1212.html",
-    "visitas": 5
-   },
-   {
-    "titulo": "Christian Nodal y sus padres ganan batalla legal a Universal",
-    "url": "https://enelensayomedia.com/notas/christian-nodal-y-sus-padres-ganan-batalla-legal-a-universal-1218.html",
+    "titulo": "Luisito Comunica lidera la lista de los 9 streamers mexicanos más ricos, según Debate",
+    "url": "https://enelensayomedia.com/notas/luisito-comunica-lidera-la-lista-de-los-9-streamers-mexicanos-mas-rico-1212.html",
     "visitas": 4
    },
    {
-    "titulo": "Alex Casini sobre su nuevo sencillo: «un millón» de nuevos comienzos",
-    "url": "https://enelensayomedia.com/notas/alex-casini-sobre-su-nuevo-sencillo-un-millon-de-nuevos-comienzos-1218.html",
+    "titulo": "El Xokas y Ibai se enfrentan en polémica pelea en redes: 'Eras más gracioso cuando estabas gordo'",
+    "url": "https://enelensayomedia.com/notas/el-xokas-y-ibai-se-enfrentan-en-polemica-pelea-en-redes-eras-mas-graci-1218.html",
     "visitas": 3
    },
    {
-    "titulo": "Natanael Cano muestra cover de 'A mis enemigos' y asiste a 'Pura Leyenda' en Hermosillo",
-    "url": "https://enelensayomedia.com/notas/natanael-cano-muestra-cover-de-a-mis-enemigos-y-asiste-a-pura-leyenda-1212.html",
-    "visitas": 3
-   }
-  ],
-  "doblaje": [
-   {
-    "titulo": "Crunchyroll confirma redoblaje en el episodio 5 de 'Dragon Ball Super: Beerus'",
-    "url": "https://enelensayomedia.com/notas/crunchyroll-confirma-redoblaje-en-el-episodio-5-de-dragon-ball-super-b-1215.html",
-    "visitas": 4
-   },
-   {
-    "titulo": "Crunchyroll confirma redoblaje en el episodio 5 de 'Dragon Ball Super: Beerus'",
-    "url": "https://enelensayomedia.com/notas/crunchyroll-confirma-redoblaje-en-el-episodio-5-de-dragon-ball-super-b-1212.html",
-    "visitas": 4
-   },
-   {
-    "titulo": "I Play Rocky: nuevo doblaje latino con Emmanuel Alejandro para digital",
-    "url": "https://enelensayomedia.com/notas/i-play-rocky-nuevo-doblaje-latino-con-emmanuel-alejandro-para-digital-1217.html",
+    "titulo": "Luquitas Rodríguez en vivo: Párense de Manos 2026 se transmite este viernes",
+    "url": "https://enelensayomedia.com/notas/luquitas-rodriguez-en-vivo-parense-de-manos-2026-se-transmite-este-vie-1218.html",
     "visitas": 3
    },
    {
-    "titulo": "El Tribunal de Bombay ordena detener la clonación de la voz de Shreya Ghoshal con IA",
-    "url": "https://enelensayomedia.com/notas/el-tribunal-de-bombay-ordena-detener-la-clonacion-de-la-voz-de-shreya-1218.html",
+    "titulo": "La industria del livestreaming celebra 10 años de crecimiento y la IA entra en escena",
+    "url": "https://enelensayomedia.com/notas/la-industria-del-livestreaming-celebra-10-anos-de-crecimiento-y-la-ia-1217.html",
     "visitas": 2
    }
   ],
@@ -211,19 +211,19 @@
     "visitas": 3
    },
    {
+    "titulo": "Mago: Hyperdelicious Edition confirma lanzamiento y ediciones físicas para PS5 y Switch",
+    "url": "https://enelensayomedia.com/notas/mago-hyperdelicious-edition-confirma-lanzamiento-y-ediciones-fisicas-p-1215.html",
+    "visitas": 3
+   },
+   {
+    "titulo": "Milestone anuncia Monster Jam Mania para 2027 con más de 60 camiones oficiales",
+    "url": "https://enelensayomedia.com/notas/milestone-anuncia-monster-jam-mania-para-2027-con-mas-de-60-camiones-o-1215.html",
+    "visitas": 3
+   },
+   {
     "titulo": "GTA VI y el puritanismo: la eliminación de la prostitución",
     "url": "https://enelensayomedia.com/notas/gta-vi-y-el-puritanismo-la-eliminacion-de-la-prostitucion-1212.html",
     "visitas": 3
-   },
-   {
-    "titulo": "The Witcher 4 muestra tráiler doblado al español latino en The Game Awards 2026",
-    "url": "https://enelensayomedia.com/notas/the-witcher-4-muestra-trailer-doblado-al-espanol-latino-en-the-game-aw-1211.html",
-    "visitas": 3
-   },
-   {
-    "titulo": "Into the Dead: Our Darkest Days sale 10 de marzo 2027 a PS5, Xbox y Switch 2",
-    "url": "https://enelensayomedia.com/notas/into-the-dead-our-darkest-days-sale-10-de-marzo-2027-a-ps5-xbox-y-swit-1217.html",
-    "visitas": 2
    }
   ],
   "chisme": [
@@ -238,13 +238,13 @@
     "visitas": 3
    },
    {
-    "titulo": "Dalilah Polanco responde a Martha Figueroa y niega polémica en La Casa",
-    "url": "https://enelensayomedia.com/notas/dalilah-polanco-responde-a-martha-figueroa-y-niega-polemica-en-la-casa-1217.html",
+    "titulo": "Karina Torres publica fotos de su visita al Vaticano",
+    "url": "https://enelensayomedia.com/notas/karina-torres-publica-fotos-de-su-visita-al-vaticano-1218.html",
     "visitas": 2
    },
    {
-    "titulo": "Adamari López y Toni Costa bailan en Teletón USA con su hija Alaïa",
-    "url": "https://enelensayomedia.com/notas/adamari-lopez-y-toni-costa-bailan-en-teleton-usa-con-su-hija-alaia-1215.html",
+    "titulo": "Dalilah Polanco responde a Martha Figueroa y niega polémica en La Casa",
+    "url": "https://enelensayomedia.com/notas/dalilah-polanco-responde-a-martha-figueroa-y-niega-polemica-en-la-casa-1217.html",
     "visitas": 2
    }
   ],
@@ -265,11 +265,6 @@
     "titulo": "GIFT estrena 'The Fly', el tercer adelanto de Frenzy For The Thrill",
     "url": "https://enelensayomedia.com/notas/gift-estrena-the-fly-el-tercer-adelanto-de-frenzy-for-the-thrill-1214.html",
     "visitas": 3
-   },
-   {
-    "titulo": "Paulina Villarreal nominada a Drumeo Awards 2026",
-    "url": "https://enelensayomedia.com/notas/paulina-villarreal-nominada-a-drumeo-awards-2026-1215.html",
-    "visitas": 2
    }
   ],
   "in memoriam": [
@@ -290,13 +285,6 @@
    {
     "titulo": "Doctor Doom y el fenómeno cultural tras el tráiler",
     "url": "https://enelensayomedia.com/notas/doctor-doom-y-el-fenomeno-cultural-tras-el-trailer-1217.html",
-    "visitas": 2
-   }
-  ],
-  "luchas": [
-   {
-    "titulo": "Muere Gran Cochisse, leyenda del CMLL, a los 74 años",
-    "url": "https://enelensayomedia.com/notas/muere-gran-cochisse-leyenda-del-cmll-a-los-74-anos-1215.html",
     "visitas": 2
    }
   ]
