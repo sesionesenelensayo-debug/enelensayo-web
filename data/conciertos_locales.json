@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19 09:01",
+ "actualizado": "2026-12-19 14:00",
  "eventos": [
   {
    "id": "will-of-one|san-luis-potosi||x",
@@ -25196,6 +25196,38 @@
    "estado": "Oaxaca",
    "lat": 17.0732,
    "lon": -96.7266,
+   "recinto": "",
+   "fecha": "",
+   "hora": "",
+   "boletos": "",
+   "precio": "",
+   "genero": "",
+   "fuente": "búsqueda de bandas EEM",
+   "tipo": "banda"
+  },
+  {
+   "id": "marion-raw|ciudad-de-mexico||x",
+   "banda": "Marion Raw",
+   "ciudad": "Ciudad de México",
+   "estado": "CDMX",
+   "lat": 19.4326,
+   "lon": -99.1332,
+   "recinto": "",
+   "fecha": "",
+   "hora": "",
+   "boletos": "",
+   "precio": "",
+   "genero": "",
+   "fuente": "búsqueda de bandas EEM",
+   "tipo": "banda"
+  },
+  {
+   "id": "carino|chihuahua||x",
+   "banda": "cariño",
+   "ciudad": "Chihuahua",
+   "estado": "Chihuahua",
+   "lat": 28.6353,
+   "lon": -106.0889,
    "recinto": "",
    "fecha": "",
    "hora": "",
