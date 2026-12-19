@@ -1,5 +1,19 @@
 [
   {
+    "opinion": false,
+    "tipo": "reportaje",
+    "titulo": "Limpieza del Juicio Final revela técnica de pinceladas de Miguel Ángel",
+    "artista": "Miguel Ángel",
+    "intro": "Los Museos Vaticanos limpiaron El Juicio Final de Miguel Ángel en la Capilla Sixtina a principios de 2026…",
+    "telegraph_url": "https://telegra.ph/Limpieza-del-Juicio-Final-revela-técnica-de-pinceladas-de-Miguel-Ángel-12-19",
+    "url": "https://enelensayomedia.com/notas/limpieza-del-juicio-final-revela-tecnica-de-pinceladas-de-miguel-angel-1219.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/limpieza-del-juicio-final-revela-tecnica-de-pinceladas-de-miguel-angel-1219.jpg",
+    "fecha": "2026-12-19T16:57:55.165345",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Cultura"
+  },
+  {
     "opinion": true,
     "tipo": "reportaje",
     "titulo": "Man of Tomorrow: la nueva decepción plástica del fallido DCU",
@@ -5767,20 +5781,6 @@
     "url": "https://enelensayomedia.com/notas/grave-seasons-revela-nuevo-gameplay-y-anuncia-edicion-fisica-1205.html",
     "imagen_url": "https://enelensayomedia.com/img/notas/grave-seasons-revela-nuevo-gameplay-y-anuncia-edicion-fisica-1205.jpg",
     "fecha": "2026-12-05T07:29:11.509001",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Videojuegos"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Alien Trilogy: Definitive Edition",
-    "artista": "Alien Trilogy",
-    "intro": "Atari y Nightdive anuncian 'Alien Trilogy: Definitive Edition' para 2027. El juego regresará en su versión remasterizada para consolas y PC, 30 años después de su lanzamiento original.",
-    "telegraph_url": "https://telegra.ph/Alien-Trilogy-Definitive-Edition-12-05",
-    "url": "https://enelensayomedia.com/notas/alien-trilogy-definitive-edition-1205.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/alien-trilogy-definitive-edition-1205.jpg",
-    "fecha": "2026-12-05T07:27:23.896140",
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Videojuegos"
