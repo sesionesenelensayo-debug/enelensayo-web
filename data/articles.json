@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Equipo Rojo triunfa en la Batalla por la Supervivencia de Exatlón México",
+    "artista": "Exatlón México",
+    "intro": "El Equipo Rojo se impuso en la Batalla por la Supervivencia de Exatlón México el viernes 18 de diciembre, consolidando su desempeño tras la victoria anunciada el 13 de diciembre contra el Equipo Azul.",
+    "telegraph_url": "https://telegra.ph/Equipo-Rojo-triunfa-en-la-Batalla-por-la-Supervivencia-de-Exatlón-México-12-19",
+    "url": "https://enelensayomedia.com/notas/equipo-rojo-triunfa-en-la-batalla-por-la-supervivencia-de-exatlon-mexi-1219.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/equipo-rojo-triunfa-en-la-batalla-por-la-supervivencia-de-exatlon-mexi-1219.jpg",
+    "fecha": "2026-12-19T09:29:53.267288",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reality"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "La Llorona: Orígenes y Cronología de una Leyenda",
     "artista": "la Llorona (origen en México, versiones y primeros testimonios)",
     "intro": "Crónica sobre el origen, la evolución histórica y la documentación oficial de la leyenda de la Llorona en México y el continente americano.",
@@ -5772,21 +5786,6 @@
     "fecha": "2026-12-04T13:25:21.434572",
     "author": "Oliver Ken",
     "views": 0,
-    "categoria": "Reportaje"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Álex de la Iglesia cumple 61 años",
-    "artista": "Álex de la Iglesia",
-    "intro": "Hoy, viernes 4 de diciembre de 2026, se cumple el 61.º aniversario del nacimiento de Álex de la Iglesia, una de las figuras más influyentes del cine español contemporáneo.",
-    "telegraph_url": "https://telegra.ph/Álex-de-la-Iglesia-cumple-61-años-12-04",
-    "url": "https://enelensayomedia.com/notas/alex-de-la-iglesia-cumple-61-anos-1204.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/alex-de-la-iglesia-cumple-61-anos-1204.jpg",
-    "fecha": "2026-12-04T12:15:17.223565",
-    "author": "Oliver Ken",
-    "views": 0,
-    "nota_dia": true,
     "categoria": "Reportaje"
   }
 ]
