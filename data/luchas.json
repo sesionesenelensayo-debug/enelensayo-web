@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18 18:58",
+ "actualizado": "2026-12-19 01:07",
  "campeones": {
   "WWE": [
    {
@@ -50,10 +50,10 @@
    },
    {
     "titulo": "WWE United States Championship",
-    "campeon": "Trick Williams",
-    "img": "img/luchas/w-trick-williams.jpg",
-    "credito": "Foto: Front Office Sports · CC BY 4.0 · Wikimedia Commons",
-    "credito_url": "https://commons.wikimedia.org/wiki/File:Trick_Williams_FOS_2026_version_3_(cropped).png"
+    "campeon": "Damian Priest",
+    "img": "img/luchas/w-damian-priest.jpg",
+    "credito": "Foto: TaurusEmerald · CC BY-SA 4.0 · Wikimedia Commons",
+    "credito_url": "https://commons.wikimedia.org/wiki/File:Damien_Priest_Las_Vegas_Fall_20925.jpg"
    },
    {
     "titulo": "WWE Women's United States Championship",
@@ -372,58 +372,30 @@
  },
  "eventos": [
   {
-   "nombre": "WWE Now",
-   "promocion": "WWE",
-   "fecha": "2026-12-18",
-   "lugar": "",
-   "ciudad": "",
-   "precio": "",
-   "campeonatos": [
-    "Undisputed WWE Champion"
-   ],
-   "fuente": "https://www.wwe.com/event/mexico-live-tour",
-   "img": "img/luchas/o-wwe-wwe-now.jpg",
-   "credito": "Imagen: WWE · wwe.com (sitio oficial)",
-   "credito_url": "https://www.wwe.com/event/mexico-live-tour"
-  },
-  {
-   "nombre": "Viernes Espectacular",
+   "nombre": "ARENA COLISEO",
    "promocion": "CMLL",
-   "fecha": "2026-12-18",
-   "lugar": "ARENA MÉXICO",
+   "fecha": "2026-12-19",
+   "lugar": "ARENA COLISEO",
    "ciudad": "",
-   "precio": "",
+   "precio": "Boletos →",
    "campeonatos": [],
-   "fuente": "https://cmll.com/cartelera/",
-   "img": "img/luchas/o-cmll-viernes-espectacular.jpg",
+   "fuente": "https://cmll.com/cartelera",
+   "img": "img/luchas/o-cmll-arena-coliseo.jpg",
    "credito": "Imagen: CMLL · cmll.com (sitio oficial)",
    "credito_url": "https://cmll.com/cartelera/"
-  },
-  {
-   "nombre": "All Together For Chiba and Kumamoto",
-   "promocion": "United Japan Pro Wre",
-   "fecha": "2026-12-18",
-   "lugar": "EBARA WAVE Arena",
-   "ciudad": "Ota",
-   "precio": "",
-   "campeonatos": [],
-   "fuente": "https://monthlypuroresu.com/features/njpw-ajpw-noah-ddt-dragongate-more-re-unite-for-all-together-for-chiba-and-kumamoto/",
-   "img": "img/luchas/o-united-japan-pro-wre-all-together-for-chiba-and-ku.jpg",
-   "credito": "Imagen: United Japan Pro Wre · monthlypuroresu.com (sitio oficial)",
-   "credito_url": "https://monthlypuroresu.com/features/njpw-ajpw-noah-ddt-dragongate-more-re-unite-for-all-together-for-chiba-and-kumamoto/"
   },
   {
    "nombre": "Worlds End",
    "promocion": "AEW",
    "fecha": "2026-12-19",
    "lugar": "Target Center",
-   "ciudad": "Minneapolis, Minnesota",
+   "ciudad": "Minneapolis",
    "precio": "",
    "campeonatos": [
     "AEW Continental Championship",
     "AEW World Championship",
-    "AEW World Tag Team Championship",
-    "AEW TBS Championship"
+    "AEW TBS Championship",
+    "AEW National Championship"
    ],
    "fuente": "https://en.wikipedia.org/wiki/Worlds_End_(2026)",
    "img": "img/luchas/o-aew-worlds-end.jpg",
@@ -431,43 +403,138 @@
    "credito_url": "https://www.allelitewrestling.com/aew-event/aew-worlds-end-2026"
   },
   {
-   "nombre": "Sábado",
-   "promocion": "CMLL",
+   "nombre": "Lucha por el Campeonato DEM 2026",
+   "promocion": "Independiente",
    "fecha": "2026-12-19",
-   "lugar": "ARENA COLISEO",
+   "lugar": "Golfo de México 43, Tacuba, Miguel Hidalgo",
+   "ciudad": "CDMX",
+   "precio": "desde $250",
+   "campeonatos": [
+    "Campeonato DEM 2026"
+   ],
+   "fuente": "https://campeonesdelaluchalibre.com/calendario",
+   "precio_fuente": "https://campeonesdelaluchalibre.com/noticias/lucha-por-el-campeonato-dem-2026",
+   "img": "img/luchas/o-independiente-lucha-por-el-campeonato-dem-2026.jpg",
+   "credito": "Imagen: Independiente · campeonesdelaluchalibre.com (sitio oficial)",
+   "credito_url": "https://campeonesdelaluchalibre.com/calendario"
+  },
+  {
+   "nombre": "Venta de entradas para All Together 2027",
+   "promocion": "NJPW",
+   "fecha": "2026-12-19",
+   "lugar": "",
    "ciudad": "",
    "precio": "",
    "campeonatos": [],
-   "fuente": "https://cmll.com/cartelera/",
-   "img": "img/luchas/o-cmll-sabado.jpg",
-   "credito": "Imagen: CMLL · cmll.com (sitio oficial)",
-   "credito_url": "https://cmll.com/cartelera/"
+   "fuente": "https://planetawrestling.net/njpw-ajpw-y-noah-recuperan-all-together-con-un-evento-benefico-en-enero/",
+   "img": "img/luchas/o-njpw-venta-de-entradas-para-all-together-2027.jpg",
+   "credito": "Imagen: NJPW · planetawrestling.net (sitio oficial)",
+   "credito_url": "https://planetawrestling.net/njpw-ajpw-y-noah-recuperan-all-together-con-un-evento-benefico-en-enero/"
   },
   {
-   "nombre": "Domingo Familiar",
+   "nombre": "NERW en Benito Juárez",
+   "promocion": "Independiente",
+   "fecha": "2026-12-19",
+   "lugar": "Maximino Ávila Camacho 113",
+   "ciudad": "Benito Juárez · CDMX",
+   "precio": "",
+   "campeonatos": [],
+   "fuente": "https://campeonesdelaluchalibre.com/calendario",
+   "img": "img/luchas/o-independiente-nerw-en-benito-juarez.jpg",
+   "credito": "Imagen: Independiente · campeonesdelaluchalibre.com (sitio oficial)",
+   "credito_url": "https://campeonesdelaluchalibre.com/calendario"
+  },
+  {
+   "nombre": "Arena Azteca Budokan, función femenil",
+   "promocion": "Independiente",
+   "fecha": "2026-12-19",
+   "lugar": "Arena Azteca Budokan",
+   "ciudad": "Ciudad Nezahualcóyotl · Estado de México",
+   "precio": "",
+   "campeonatos": [],
+   "fuente": "https://campeonesdelaluchalibre.com/calendario",
+   "img": "img/luchas/o-independiente-arena-azteca-budokan-funcion-femenil.jpg",
+   "credito": "Imagen: Independiente · campeonesdelaluchalibre.com (sitio oficial)",
+   "credito_url": "https://campeonesdelaluchalibre.com/calendario"
+  },
+  {
+   "nombre": "Foto Luchas en Iztapalapa",
+   "promocion": "Independiente",
+   "fecha": "2026-12-19",
+   "lugar": "Deportivo La Purísima",
+   "ciudad": "Iztapalapa · CDMX",
+   "precio": "",
+   "campeonatos": [],
+   "fuente": "https://campeonesdelaluchalibre.com/calendario",
+   "img": "img/luchas/o-independiente-foto-luchas-en-iztapalapa.jpg",
+   "credito": "Imagen: Independiente · campeonesdelaluchalibre.com (sitio oficial)",
+   "credito_url": "https://campeonesdelaluchalibre.com/calendario"
+  },
+  {
+   "nombre": "Posada Mila&Nesa en la Arena La Juanona, 19 de diciembre",
+   "promocion": "Independiente",
+   "fecha": "2026-12-19",
+   "lugar": "Arena La Juanona, Coachilco #49",
+   "ciudad": "Azcapotzalco, CDMX",
+   "precio": "",
+   "campeonatos": [],
+   "fuente": "https://campeonesdelaluchalibre.com/calendario",
+   "img": "img/luchas/o-independiente-posada-mila-nesa-en-la-arena-la-juan.jpg",
+   "credito": "Imagen: Independiente · campeonesdelaluchalibre.com (sitio oficial)",
+   "credito_url": "https://campeonesdelaluchalibre.com/calendario"
+  },
+  {
+   "nombre": "ARENA MÉXICO",
    "promocion": "CMLL",
    "fecha": "2026-12-20",
    "lugar": "ARENA MÉXICO",
    "ciudad": "",
-   "precio": "",
+   "precio": "Boletos →",
    "campeonatos": [],
-   "fuente": "https://cmll.com/cartelera/",
-   "img": "img/luchas/o-cmll-domingo-familiar.jpg",
+   "fuente": "https://cmll.com/cartelera",
+   "img": "img/luchas/o-cmll-arena-mexico.jpg",
    "credito": "Imagen: CMLL · cmll.com (sitio oficial)",
    "credito_url": "https://cmll.com/cartelera/"
   },
   {
-   "nombre": "Lunes Clásico",
+   "nombre": "Gym Atlas, Cuauhtémoc",
+   "promocion": "Independiente",
+   "fecha": "2026-12-20",
+   "lugar": "Gym Atlas",
+   "ciudad": "Cuauhtémoc · CDMX",
+   "precio": "",
+   "campeonatos": [],
+   "fuente": "https://campeonesdelaluchalibre.com/calendario",
+   "img": "img/luchas/o-independiente-gym-atlas-cuauhtemoc.jpg",
+   "credito": "Imagen: Independiente · campeonesdelaluchalibre.com (sitio oficial)",
+   "credito_url": "https://campeonesdelaluchalibre.com/calendario"
+  },
+  {
+   "nombre": "ARENA PUEBLA",
    "promocion": "CMLL",
    "fecha": "2026-12-21",
    "lugar": "ARENA PUEBLA",
-   "ciudad": "Puebla",
-   "precio": "",
+   "ciudad": "",
+   "precio": "Boletos →",
    "campeonatos": [],
-   "fuente": "https://cmll.com/cartelera/",
-   "img": "img/luchas/o-cmll-lunes-clasico.jpg",
+   "fuente": "https://cmll.com/cartelera",
+   "img": "img/luchas/o-cmll-arena-puebla.jpg",
    "credito": "Imagen: CMLL · cmll.com (sitio oficial)",
-   "credito_url": "https://cmll.com/cartelera/"
+   "credito_url": "https://cmll.com/cartelera"
+  },
+  {
+   "nombre": "La Última y Nos Vamos en la Arena JAALL, 22 de diciembre",
+   "promocion": "Independiente",
+   "fecha": "2026-12-22",
+   "lugar": "Arena JAALL, Av. Francisco I. Madero 06, Centro Histórico",
+   "ciudad": "Cuauhtémoc, CDMX",
+   "precio": "desde $400",
+   "campeonatos": [],
+   "fuente": "https://campeonesdelaluchalibre.com/calendario",
+   "precio_fuente": "https://campeonesdelaluchalibre.com/noticias/cartelera-la-ultima-y-nos-vamos-arena-jaall-22-diciembre",
+   "img": "img/luchas/o-independiente-la-ultima-y-nos-vamos-en-la-arena-ja.jpg",
+   "credito": "Imagen: Independiente · campeonesdelaluchalibre.com (sitio oficial)",
+   "credito_url": "https://campeonesdelaluchalibre.com/calendario"
   },
   {
    "nombre": "AEW Dynamite/Collision: Holiday Bash",
@@ -481,6 +548,110 @@
    "img": "img/luchas/o-aew-aew-dynamite-collision-holiday-bash.jpg",
    "credito": "Imagen: AEW · allelitewrestling.com (sitio oficial)",
    "credito_url": "https://www.allelitewrestling.com/aew-events?lang=es"
+  },
+  {
+   "nombre": "Guerra de Navidad en la Arena San Juan Pantitlán, 25 de diciembre",
+   "promocion": "Independiente",
+   "fecha": "2026-12-25",
+   "lugar": "Arena San Juan Pantitlán",
+   "ciudad": "Nezahualcóyotl, Estado de México",
+   "precio": "",
+   "campeonatos": [],
+   "fuente": "https://campeonesdelaluchalibre.com/calendario",
+   "img": "img/luchas/o-independiente-guerra-de-navidad-en-la-arena-san-ju.jpg",
+   "credito": "Imagen: Independiente · campeonesdelaluchalibre.com (sitio oficial)",
+   "credito_url": "https://campeonesdelaluchalibre.com/calendario"
+  },
+  {
+   "nombre": "Cruda Mortal en la Arena MC Reyes, Coacalco",
+   "promocion": "Independiente",
+   "fecha": "2026-12-26",
+   "lugar": "Arena MC Reyes, Av. López Portillo # 71, col. Villa de las Flores",
+   "ciudad": "Coacalco, Estado de México",
+   "precio": "",
+   "campeonatos": [],
+   "fuente": "https://campeonesdelaluchalibre.com/calendario",
+   "img": "img/luchas/o-independiente-cruda-mortal-en-la-arena-mc-reyes-co.jpg",
+   "credito": "Imagen: Independiente · campeonesdelaluchalibre.com (sitio oficial)",
+   "credito_url": "https://campeonesdelaluchalibre.com/calendario"
+  },
+  {
+   "nombre": "Plumamanía I, Iztacalco, 27 de diciembre",
+   "promocion": "Independiente",
+   "fecha": "2026-12-27",
+   "lugar": "Estacionamiento de Mi Ranchito, a lado de la clínica Santa Rosa, calle 7 #104",
+   "ciudad": "Iztacalco, CDMX",
+   "precio": "",
+   "campeonatos": [],
+   "fuente": "https://campeonesdelaluchalibre.com/calendario",
+   "img": "img/luchas/o-independiente-plumamania-i-iztacalco-27-de-diciemb.jpg",
+   "credito": "Imagen: Independiente · campeonesdelaluchalibre.com (sitio oficial)",
+   "credito_url": "https://campeonesdelaluchalibre.com/calendario"
+  },
+  {
+   "nombre": "Guerreros Universales en la Arena López Mateos, 27 de diciembre",
+   "promocion": "Independiente",
+   "fecha": "2026-12-27",
+   "lugar": "Arena López Mateos",
+   "ciudad": "Tlalnepantla, Estado de México",
+   "precio": "",
+   "campeonatos": [],
+   "fuente": "https://campeonesdelaluchalibre.com/calendario",
+   "img": "img/luchas/o-independiente-guerreros-universales-en-la-arena-lo.jpg",
+   "credito": "Imagen: Independiente · campeonesdelaluchalibre.com (sitio oficial)",
+   "credito_url": "https://campeonesdelaluchalibre.com/calendario"
+  },
+  {
+   "nombre": "Dynasty",
+   "promocion": "AEW",
+   "fecha": "2027-01-01",
+   "lugar": "",
+   "ciudad": "",
+   "precio": "",
+   "campeonatos": [],
+   "fuente": "https://en.wikipedia.org/wiki/Worlds_End_(2026)",
+   "img": "img/luchas/o-aew-dynasty.jpg",
+   "credito": "Imagen: AEW · en.wikipedia.org (sitio oficial)",
+   "credito_url": "https://en.wikipedia.org/wiki/Worlds_End_(2026)"
+  },
+  {
+   "nombre": "Shotomanía 6 en el Deportivo Peñoles, 1 de enero",
+   "promocion": "Independiente",
+   "fecha": "2027-01-01",
+   "lugar": "Deportivo Peñoles, Calz. Guadalupe, Valle Gómez",
+   "ciudad": "Cuauhtémoc, CDMX",
+   "precio": "",
+   "campeonatos": [],
+   "fuente": "https://campeonesdelaluchalibre.com/calendario",
+   "img": "img/luchas/o-independiente-shotomania-6-en-el-deportivo-penoles.jpg",
+   "credito": "Imagen: Independiente · campeonesdelaluchalibre.com (sitio oficial)",
+   "credito_url": "https://campeonesdelaluchalibre.com/calendario"
+  },
+  {
+   "nombre": "Cartelera AMLL en Arena Qro, Querétaro: Jaula Estelar el 1 de enero",
+   "promocion": "Independiente",
+   "fecha": "2027-01-01",
+   "lugar": "Arena Querétaro (Arena Qro)",
+   "ciudad": "Querétaro, Qro.",
+   "precio": "",
+   "campeonatos": [],
+   "fuente": "https://campeonesdelaluchalibre.com/calendario",
+   "img": "img/luchas/o-independiente-cartelera-amll-en-arena-qro-queretar.jpg",
+   "credito": "Imagen: Independiente · campeonesdelaluchalibre.com (sitio oficial)",
+   "credito_url": "https://campeonesdelaluchalibre.com/calendario"
+  },
+  {
+   "nombre": "Éxodo de Kriminal Lucha Libre en la Arena San Juan Pantitlán, 1 de enero",
+   "promocion": "Independiente",
+   "fecha": "2027-01-01",
+   "lugar": "Arena San Juan Pantitlán",
+   "ciudad": "Nezahualcóyotl, Estado de México",
+   "precio": "",
+   "campeonatos": [],
+   "fuente": "https://campeonesdelaluchalibre.com/calendario",
+   "img": "img/luchas/o-independiente-exodo-de-kriminal-lucha-libre-en-la-.jpg",
+   "credito": "Imagen: Independiente · campeonesdelaluchalibre.com (sitio oficial)",
+   "credito_url": "https://campeonesdelaluchalibre.com/calendario"
   },
   {
    "nombre": "WRESTLE KINGDOM 21 in TOKYO DOME",
@@ -532,10 +703,9 @@
    "fecha": "2027-01-13",
    "lugar": "Payne Arena",
    "ciudad": "Hidalgo, TX",
-   "precio": "desde $131",
+   "precio": "",
    "campeonatos": [],
    "fuente": "https://www.allelitewrestling.com/aew-events",
-   "precio_fuente": "https://www.ticketdata.com/events/219969389",
    "img": "img/luchas/o-aew-aew-dynamite-hidalgo.jpg",
    "credito": "Imagen: AEW · allelitewrestling.com (sitio oficial)",
    "credito_url": "https://www.allelitewrestling.com/aew-events"
@@ -552,6 +722,19 @@
    "img": "img/luchas/o-aew-aew-collision-arlington.jpg",
    "credito": "Imagen: AEW · allelitewrestling.com (sitio oficial)",
    "credito_url": "https://www.allelitewrestling.com/aew-events"
+  },
+  {
+   "nombre": "Coliseo Spartano en el Sparta Gym, 16 de enero",
+   "promocion": "Independiente",
+   "fecha": "2027-01-16",
+   "lugar": "Sparta Gym (Mar Okhotsk No. 3, 3er piso, Tacuba, Miguel Hidalgo)",
+   "ciudad": "Ciudad de México",
+   "precio": "",
+   "campeonatos": [],
+   "fuente": "https://campeonesdelaluchalibre.com/calendario",
+   "img": "img/luchas/o-independiente-coliseo-spartano-en-el-sparta-gym-16.jpg",
+   "credito": "Imagen: Independiente · campeonesdelaluchalibre.com (sitio oficial)",
+   "credito_url": "https://campeonesdelaluchalibre.com/calendario"
   },
   {
    "nombre": "AEW Dynamite: Maximum Carnage",
@@ -580,6 +763,19 @@
    "credito_url": "https://www.allelitewrestling.com/aew-events"
   },
   {
+   "nombre": "ALL TOGETHER: Kumamoto & Chiba Reconstruction Support Charity Event",
+   "promocion": "NJPW",
+   "fecha": "2027-01-27",
+   "lugar": "EBARA WAVE Arena Ota",
+   "ciudad": "Tokio",
+   "precio": "entre los 4.500 y los 15.500 yenes",
+   "campeonatos": [],
+   "fuente": "https://planetawrestling.net/njpw-ajpw-y-noah-recuperan-all-together-con-un-evento-benefico-en-enero/",
+   "img": "img/luchas/o-njpw-all-together-kumamoto-chiba-reconstruction-su.jpg",
+   "credito": "Imagen: NJPW · planetawrestling.net (sitio oficial)",
+   "credito_url": "https://planetawrestling.net/njpw-ajpw-y-noah-recuperan-all-together-con-un-evento-benefico-en-enero/"
+  },
+  {
    "nombre": "AEW Dynamite: Tucson",
    "promocion": "AEW",
    "fecha": "2027-01-27",
@@ -604,19 +800,6 @@
    "img": "img/luchas/o-aew-aew-dynamite-collision-sugar-land.jpg",
    "credito": "Imagen: AEW · allelitewrestling.com (sitio oficial)",
    "credito_url": "https://www.allelitewrestling.com/aew-events"
-  },
-  {
-   "nombre": "Royal Rumble",
-   "promocion": "WWE",
-   "fecha": "2027-02-06",
-   "lugar": "",
-   "ciudad": "",
-   "precio": "",
-   "campeonatos": [],
-   "fuente": "https://www.wwe.com/shows/nxtple",
-   "img": "img/luchas/o-wwe-royal-rumble.jpg",
-   "credito": "Imagen: WWE · sportsbrackets.net (sitio oficial)",
-   "credito_url": "https://sportsbrackets.net/2026/07/29/2026-wwe-ppv-schedule/"
   },
   {
    "nombre": "AEW Revolution",
