@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "El Cascanueces celebra 25 años en el Auditorio Nacional",
+    "artista": "El Cascanueces",
+    "intro": "¿Cómo celebra el Auditorio Nacional un cuarto de siglo de una de sus tradiciones decembrinas más entrañables?",
+    "telegraph_url": "https://telegra.ph/El-Cascanueces-celebra-25-años-en-el-Auditorio-Nacional-12-19",
+    "url": "https://enelensayomedia.com/notas/el-cascanueces-celebra-25-anos-en-el-auditorio-nacional-1219.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/el-cascanueces-celebra-25-anos-en-el-auditorio-nacional-1219.jpg",
+    "fecha": "2026-12-19T10:19:57.967948",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reportaje"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Cuatro gladiadores van por la Gran Alternativa",
     "artista": "Gran Alternativa",
     "intro": "La Arena Puebla se prepara para albergar la gran final de la Gran Alternativa 2026 del Consejo Mundial de Lucha Libre, programada para llevarse a cabo el 25 de diciembre de 2026.",
@@ -5766,23 +5780,6 @@
     "categoria": "Streaming",
     "fecha_original": "2026-12-03T19:55:59.740105",
     "ultima_actualizacion": "2026-12-04T14:34:24.180276",
-    "actualizada": true
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Manelyk cede 'El Más Gallito' a Julio Camejo en la gala de La Granja VIP 2",
-    "artista": "Manelyk y Julio Camejo",
-    "intro": "En la gala del jueves 3 de diciembre, Manelyk González entregó a Julio Camejo el beneficio de “El Más Gallito”, permitiéndole reunirse con sus hijos antes de su próximo viaje.",
-    "telegraph_url": "https://telegra.ph/Manelyk-cede-El-Más-Gallito-a-Julio-Camejo-en-la-gala-de-La-Granja-VIP-2-12-04",
-    "url": "https://enelensayomedia.com/notas/manelyk-cede-el-mas-gallito-a-julio-camejo-en-la-gala-de-la-granja-vip-1204.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/manelyk-cede-el-mas-gallito-a-julio-camejo-en-la-gala-de-la-granja-vip-1204.jpg",
-    "fecha": "2026-12-04T14:24:40.937180",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Reality",
-    "fecha_original": "2026-12-04T10:16:53.300083",
-    "ultima_actualizacion": "2026-12-04T14:24:40.937180",
     "actualizada": true
   }
 ]
