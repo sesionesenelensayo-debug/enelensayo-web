@@ -1,5 +1,19 @@
 [
   {
+    "opinion": true,
+    "tipo": "reportaje",
+    "titulo": "Man of Tomorrow: la nueva decepción plástica del fallido DCU",
+    "artista": "Man of Tomorrow",
+    "intro": "La maquinaria de relaciones públicas intenta sostener un barco que hace agua por todos lados.",
+    "telegraph_url": "https://telegra.ph/Man-of-Tomorrow-la-nueva-decepción-plástica-del-fallido-DCU-12-19",
+    "url": "https://enelensayomedia.com/notas/man-of-tomorrow-la-nueva-decepcion-plastica-del-fallido-dcu-1219.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/man-of-tomorrow-la-nueva-decepcion-plastica-del-fallido-dcu-1219.jpg",
+    "fecha": "2026-12-19T16:32:14.313262",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Marvel y DCU"
+  },
+  {
     "opinion": false,
     "tipo": "reportaje",
     "titulo": "Netflix estrena 'Secreto Millonario' con 12 celebridades mexicanas",
@@ -5770,19 +5784,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Videojuegos"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Ufotable estrena imagen oficial de Sanemi Shinazugawa en cumpleaños",
-    "artista": "Demon Slayer: Kimetsu no Yaiba",
-    "intro": "Ufotable publicó una ilustración oficial inédita de Sanemi Shinazugawa, el Pilar del Viento de Demon Slayer, en celebración de su cumpleaños el 29 de noviembre de 2026.",
-    "telegraph_url": "https://telegra.ph/Ufotable-estrena-imagen-oficial-de-Sanemi-Shinazugawa-en-cumpleaños-12-05",
-    "url": "https://enelensayomedia.com/notas/ufotable-estrena-imagen-oficial-de-sanemi-shinazugawa-en-cumpleanos-1204.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/ufotable-estrena-imagen-oficial-de-sanemi-shinazugawa-en-cumpleanos-1204.jpg",
-    "fecha": "2026-12-04T20:35:53.686192",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Televisión"
   }
 ]
