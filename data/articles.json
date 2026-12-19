@@ -1,5 +1,19 @@
 [
   {
+    "opinion": false,
+    "tipo": "reportaje",
+    "titulo": "One Piece y más anime llegan a Claro video en México",
+    "artista": "One Piece",
+    "intro": "Toei Animation Latinoamérica anunció la llegada de producciones de anime a Claro video en México, incluyendo doblaje al español latino y subtítulos.",
+    "telegraph_url": "https://telegra.ph/One-Piece-y-más-anime-llegan-a-Claro-video-en-México-12-19",
+    "url": "https://enelensayomedia.com/notas/one-piece-y-mas-anime-llegan-a-claro-video-en-mexico-1219.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/one-piece-y-mas-anime-llegan-a-claro-video-en-mexico-1219.jpg",
+    "fecha": "2026-12-19T13:41:53.254144",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reportaje"
+  },
+  {
     "opinion": true,
     "tipo": "reportaje",
     "titulo": "Man of Tomorrow: un logotipo y la desesperación de DC",
@@ -5770,19 +5784,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Marvel y DCU"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Irrupción de sujeto en evento de Chris Hemsworth en Gold Coast",
-    "artista": "Chris Hemsworth",
-    "intro": "Un hombre se abalanzó sobre Chris Hemsworth durante un evento promocional de 'Avengers: Doomsday' en Gold Coast, Australia, el viernes 4 de diciembre de 2026.",
-    "telegraph_url": "https://telegra.ph/Irrupción-de-sujeto-en-evento-de-Chris-Hemsworth-en-Gold-Coast-12-04",
-    "url": "https://enelensayomedia.com/notas/irrupcion-de-sujeto-en-evento-de-chris-hemsworth-en-gold-coast-1204.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/irrupcion-de-sujeto-en-evento-de-chris-hemsworth-en-gold-coast-1204.jpg",
-    "fecha": "2026-12-04T16:54:16.076069",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Cine"
   }
 ]
