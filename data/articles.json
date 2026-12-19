@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "El Lago Chapala: entre historia, misterio y leyendas de México",
+    "artista": "el Lago Chapala y sus aparecidos",
+    "intro": "Un recorrido por el mayor lago del país y sus extraños aparecidos.",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/el-lago-chapala-entre-historia-misterio-y-leyendas-de-mexico-1218.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/el-lago-chapala-entre-historia-misterio-y-leyendas-de-mexico-1218.jpg",
+    "fecha": "2026-12-18T20:09:12.567006",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Historias de terror"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Karina Torres publica fotos de su visita al Vaticano",
     "artista": "Karina Torres",
     "intro": "La creadora de contenido publicó el viernes 17 de diciembre de 2026, acompañada del mensaje: 'Qué bonito es vivir, conocer, disfrutar y cumplir esos sueñitos que un día parecían tan lejanos'.",
@@ -5774,19 +5788,5 @@
     "fecha_original": "2026-12-03T11:58:03.345390",
     "ultima_actualizacion": "2026-12-06T12:00:31.772590",
     "actualizada": true
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Jessica Ángeles advierte que la IA roba la identidad de los actores de doblaje",
-    "artista": "Jessica Ángeles",
-    "intro": "Jessica Ángeles, actriz de doblaje, alertó en una entrevista publicada el 3 de diciembre de 2026 sobre el uso de la inteligencia artificial en el doblaje…",
-    "telegraph_url": "https://telegra.ph/Jessica-Ángeles-advierte-que-la-IA-roba-la-identidad-de-los-actores-de-doblaje-12-04",
-    "url": "https://enelensayomedia.com/notas/jessica-angeles-advierte-que-la-ia-roba-la-identidad-de-los-actores-de-1204.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/jessica-angeles-advierte-que-la-ia-roba-la-identidad-de-los-actores-de-1204.jpg",
-    "fecha": "2026-12-04T10:30:08.835023",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Doblaje"
   }
 ]
