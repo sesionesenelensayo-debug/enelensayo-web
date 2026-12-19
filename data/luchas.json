@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18 12:49",
+ "actualizado": "2026-12-18 18:58",
  "campeones": {
   "WWE": [
    {
@@ -372,12 +372,27 @@
  },
  "eventos": [
   {
+   "nombre": "WWE Now",
+   "promocion": "WWE",
+   "fecha": "2026-12-18",
+   "lugar": "",
+   "ciudad": "",
+   "precio": "",
+   "campeonatos": [
+    "Undisputed WWE Champion"
+   ],
+   "fuente": "https://www.wwe.com/event/mexico-live-tour",
+   "img": "img/luchas/o-wwe-wwe-now.jpg",
+   "credito": "Imagen: WWE · wwe.com (sitio oficial)",
+   "credito_url": "https://www.wwe.com/event/mexico-live-tour"
+  },
+  {
    "nombre": "Viernes Espectacular",
    "promocion": "CMLL",
    "fecha": "2026-12-18",
    "lugar": "ARENA MÉXICO",
-   "ciudad": "Ciudad de México",
-   "precio": "Boletos agotados",
+   "ciudad": "",
+   "precio": "",
    "campeonatos": [],
    "fuente": "https://cmll.com/cartelera/",
    "img": "img/luchas/o-cmll-viernes-espectacular.jpg",
@@ -385,12 +400,43 @@
    "credito_url": "https://cmll.com/cartelera/"
   },
   {
+   "nombre": "All Together For Chiba and Kumamoto",
+   "promocion": "United Japan Pro Wre",
+   "fecha": "2026-12-18",
+   "lugar": "EBARA WAVE Arena",
+   "ciudad": "Ota",
+   "precio": "",
+   "campeonatos": [],
+   "fuente": "https://monthlypuroresu.com/features/njpw-ajpw-noah-ddt-dragongate-more-re-unite-for-all-together-for-chiba-and-kumamoto/",
+   "img": "img/luchas/o-united-japan-pro-wre-all-together-for-chiba-and-ku.jpg",
+   "credito": "Imagen: United Japan Pro Wre · monthlypuroresu.com (sitio oficial)",
+   "credito_url": "https://monthlypuroresu.com/features/njpw-ajpw-noah-ddt-dragongate-more-re-unite-for-all-together-for-chiba-and-kumamoto/"
+  },
+  {
+   "nombre": "Worlds End",
+   "promocion": "AEW",
+   "fecha": "2026-12-19",
+   "lugar": "Target Center",
+   "ciudad": "Minneapolis, Minnesota",
+   "precio": "",
+   "campeonatos": [
+    "AEW Continental Championship",
+    "AEW World Championship",
+    "AEW World Tag Team Championship",
+    "AEW TBS Championship"
+   ],
+   "fuente": "https://en.wikipedia.org/wiki/Worlds_End_(2026)",
+   "img": "img/luchas/o-aew-worlds-end.jpg",
+   "credito": "Imagen: AEW · allelitewrestling.com (sitio oficial)",
+   "credito_url": "https://www.allelitewrestling.com/aew-event/aew-worlds-end-2026"
+  },
+  {
    "nombre": "Sábado",
    "promocion": "CMLL",
    "fecha": "2026-12-19",
    "lugar": "ARENA COLISEO",
-   "ciudad": "Ciudad de México",
-   "precio": "Boletos →",
+   "ciudad": "",
+   "precio": "",
    "campeonatos": [],
    "fuente": "https://cmll.com/cartelera/",
    "img": "img/luchas/o-cmll-sabado.jpg",
@@ -398,38 +444,12 @@
    "credito_url": "https://cmll.com/cartelera/"
   },
   {
-   "nombre": "PFL Lyon: Lapilus vs. McKee, Taylor Lapilus vs Mitch McKee",
-   "promocion": "PFL",
-   "fecha": "2026-12-19",
-   "lugar": "",
-   "ciudad": "Lyon",
-   "precio": "",
-   "campeonatos": [],
-   "fuente": "https://fighthub-app.com/es/events/new-japan-pro-wrestling/",
-   "img": "img/luchas/o-pfl-pfl-lyon-lapilus-vs-mckee-taylor-lapilus-vs-mi.jpg",
-   "credito": "Imagen: PFL · fighthub-app.com (sitio oficial)",
-   "credito_url": "https://fighthub-app.com/es/events/new-japan-pro-wrestling/"
-  },
-  {
-   "nombre": "AEW: Worlds End",
-   "promocion": "AEW",
-   "fecha": "2026-12-19",
-   "lugar": "Target Center",
-   "ciudad": "Minneapolis, MN",
-   "precio": "",
-   "campeonatos": [],
-   "fuente": "https://www.allelitewrestling.com/events/27",
-   "img": "img/luchas/o-aew-aew-worlds-end.jpg",
-   "credito": "Imagen: AEW · allelitewrestling.com (sitio oficial)",
-   "credito_url": "https://www.allelitewrestling.com/aew-event/aew-worlds-end-2026"
-  },
-  {
    "nombre": "Domingo Familiar",
    "promocion": "CMLL",
    "fecha": "2026-12-20",
    "lugar": "ARENA MÉXICO",
-   "ciudad": "Ciudad de México",
-   "precio": "Boletos →",
+   "ciudad": "",
+   "precio": "",
    "campeonatos": [],
    "fuente": "https://cmll.com/cartelera/",
    "img": "img/luchas/o-cmll-domingo-familiar.jpg",
@@ -442,7 +462,7 @@
    "fecha": "2026-12-21",
    "lugar": "ARENA PUEBLA",
    "ciudad": "Puebla",
-   "precio": "Boletos →",
+   "precio": "",
    "campeonatos": [],
    "fuente": "https://cmll.com/cartelera/",
    "img": "img/luchas/o-cmll-lunes-clasico.jpg",
@@ -463,38 +483,12 @@
    "credito_url": "https://www.allelitewrestling.com/aew-events?lang=es"
   },
   {
-   "nombre": "AEW Dynamite: New Year's Smash",
-   "promocion": "AEW",
-   "fecha": "2027-01-01",
-   "lugar": "Gateway Arena",
-   "ciudad": "Atlanta, GA",
-   "precio": "",
-   "campeonatos": [],
-   "fuente": "https://www.allelitewrestling.com/aew-events",
-   "img": "img/luchas/o-aew-aew-dynamite-new-year-s-smash.jpg",
-   "credito": "Imagen: AEW · allelitewrestling.com (sitio oficial)",
-   "credito_url": "https://www.allelitewrestling.com/aew-events?lang=es"
-  },
-  {
-   "nombre": "AEW Collision: New Year's Smash",
-   "promocion": "AEW",
-   "fecha": "2027-01-02",
-   "lugar": "Gateway Arena",
-   "ciudad": "Atlanta, GA",
-   "precio": "",
-   "campeonatos": [],
-   "fuente": "https://www.allelitewrestling.com/aew-events",
-   "img": "img/luchas/o-aew-aew-collision-new-year-s-smash.jpg",
-   "credito": "Imagen: AEW · allelitewrestling.com (sitio oficial)",
-   "credito_url": "https://www.allelitewrestling.com/aew-events?lang=es"
-  },
-  {
    "nombre": "WRESTLE KINGDOM 21 in TOKYO DOME",
    "promocion": "NJPW",
    "fecha": "2027-01-04",
-   "lugar": "Tokyo Dome",
-   "ciudad": "",
-   "precio": "1F Stand ADVANCE ¥13,500 EVENT DAY ¥14,000",
+   "lugar": "TOKYO DOME",
+   "ciudad": "TOKYO",
+   "precio": "",
    "campeonatos": [
     "IWGP Heavyweight Championship",
     "IWGP Global Heavyweight Championship",
@@ -538,9 +532,10 @@
    "fecha": "2027-01-13",
    "lugar": "Payne Arena",
    "ciudad": "Hidalgo, TX",
-   "precio": "",
+   "precio": "desde $131",
    "campeonatos": [],
    "fuente": "https://www.allelitewrestling.com/aew-events",
+   "precio_fuente": "https://www.ticketdata.com/events/219969389",
    "img": "img/luchas/o-aew-aew-dynamite-hidalgo.jpg",
    "credito": "Imagen: AEW · allelitewrestling.com (sitio oficial)",
    "credito_url": "https://www.allelitewrestling.com/aew-events"
@@ -611,15 +606,15 @@
    "credito_url": "https://www.allelitewrestling.com/aew-events"
   },
   {
-   "nombre": "WrestleMania 43",
+   "nombre": "Royal Rumble",
    "promocion": "WWE",
-   "fecha": "2027-04-10",
+   "fecha": "2027-02-06",
    "lugar": "",
-   "ciudad": "Riyadh, Saudi Arabia",
+   "ciudad": "",
    "precio": "",
    "campeonatos": [],
-   "fuente": "https://wrestlingheadliner.com/pro-wrestling/wwe/schedule/",
-   "img": "img/luchas/o-wwe-wrestlemania-43.jpg",
+   "fuente": "https://www.wwe.com/shows/nxtple",
+   "img": "img/luchas/o-wwe-royal-rumble.jpg",
    "credito": "Imagen: WWE · sportsbrackets.net (sitio oficial)",
    "credito_url": "https://sportsbrackets.net/2026/07/29/2026-wwe-ppv-schedule/"
   },
