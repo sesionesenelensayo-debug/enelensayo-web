@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Netflix estrena 'Secreto Millonario' con 12 celebridades mexicanas",
+    "artista": "Secreto Millonario",
+    "intro": "Netflix ha estrenado ayer, 18 de diciembre de 2026, la nueva reality mexicana 'Secreto Millonario', una adaptación del formato internacional 'Million Dollar Secret'.",
+    "telegraph_url": "https://telegra.ph/Netflix-estrena-Secreto-Millonario-con-12-celebridades-mexicanas-12-19",
+    "url": "https://enelensayomedia.com/notas/netflix-estrena-secreto-millonario-con-12-celebridades-mexicanas-1219.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/netflix-estrena-secreto-millonario-con-12-celebridades-mexicanas-1219.jpg",
+    "fecha": "2026-12-19T15:17:51.032853",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Chisme"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "It Takes Another Two confirma voces y textos en español latino",
     "artista": "It Takes Another Two",
     "intro": "Hazelight Studios confirmó de manera oficial que el título It Takes Another Two contará con voces y subtítulos en español latinoamericano, además de la versión para España.",
@@ -5770,19 +5784,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Televisión"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "FaZe Clan conquista el campeonato mundial de Rainbow Six Siege",
-    "artista": "FaZe Clan gana el campeonato de Rainbow Six",
-    "intro": "La escuadra brasileña venció a Team BDS en Boston para coronarse monarca del Six Invitational y asegurar una bolsa de un millón de dólares.",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/faze-clan-conquista-el-campeonato-mundial-de-rainbow-six-siege-1204.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/faze-clan-conquista-el-campeonato-mundial-de-rainbow-six-siege-1204.jpg",
-    "fecha": "2026-12-04T20:13:46.760392",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Esports"
   }
 ]
