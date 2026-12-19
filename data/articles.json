@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Cuatro gladiadores van por la Gran Alternativa",
+    "artista": "Gran Alternativa",
+    "intro": "La Arena Puebla se prepara para albergar la gran final de la Gran Alternativa 2026 del Consejo Mundial de Lucha Libre, programada para llevarse a cabo el 25 de diciembre de 2026.",
+    "telegraph_url": "https://telegra.ph/Cuatro-gladiadores-van-por-la-Gran-Alternativa-12-19",
+    "url": "https://enelensayomedia.com/notas/cuatro-gladiadores-van-por-la-gran-alternativa-1219.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/cuatro-gladiadores-van-por-la-gran-alternativa-1219.jpg",
+    "fecha": "2026-12-19T10:15:21.678858",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reportaje"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Marion Raw presenta su nuevo EP 'Palabras en un Bar'",
     "artista": "Marion Raw",
     "intro": "La cantante mexicana Marion Raw presenta oficialmente su tercer trabajo discográfico titulado 'Palabras en un Bar'.",
@@ -5770,19 +5784,5 @@
     "fecha_original": "2026-12-04T10:16:53.300083",
     "ultima_actualizacion": "2026-12-04T14:24:40.937180",
     "actualizada": true
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Pantone presenta el color del año 2027 en un regreso a los 2000",
-    "artista": "Pantone",
-    "intro": "Pantone anunció el Color del Año 2027. Se trata del PANTONE 14-4812 Aqua Splash, un tono azul verdoso seleccionado en un guiño a la década de 2000.",
-    "telegraph_url": "https://telegra.ph/Pantone-presenta-el-color-del-año-2027-en-un-regreso-a-los-2000-12-04",
-    "url": "https://enelensayomedia.com/notas/pantone-presenta-el-color-del-ano-2027-en-un-regreso-a-los-2000-1204.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/pantone-presenta-el-color-del-ano-2027-en-un-regreso-a-los-2000-1204.jpg",
-    "fecha": "2026-12-04T14:23:13.866488",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Cultura"
   }
 ]
