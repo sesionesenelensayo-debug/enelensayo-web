@@ -1,5 +1,19 @@
 [
   {
+    "opinion": true,
+    "tipo": "reportaje",
+    "titulo": "Man of Tomorrow: un logotipo y la desesperación de DC",
+    "artista": "Man of Tomorrow",
+    "intro": "El universo cinematográfico que heredamos de la desastrosa gestión anterior sigue dando tumbos en su intento por encontrar una identidad que jamás tendrá.",
+    "telegraph_url": "https://telegra.ph/Man-of-Tomorrow-un-logotipo-y-la-desesperación-de-DC-12-19",
+    "url": "https://enelensayomedia.com/notas/man-of-tomorrow-un-logotipo-y-la-desesperacion-de-dc-1219.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/man-of-tomorrow-un-logotipo-y-la-desesperacion-de-dc-1219.jpg",
+    "fecha": "2026-12-19T12:09:52.704433",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Marvel y DCU"
+  },
+  {
     "opinion": false,
     "tipo": "reportaje",
     "titulo": "¿Cuándo y dónde ver el episodio 11 de Dragon Ball Super: Beerus?",
@@ -5770,19 +5784,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Cine"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Fallece Pádua Moreira, voz brasileña de Darth Vader, a los 84 años",
-    "artista": "Darth Vader",
-    "intro": "El actor de doblaje brasileño Pádua Moreira falleció a los 84 años en Río de Janeiro. La noticia fue difundida el domingo 29 de noviembre de 2026.",
-    "telegraph_url": "https://telegra.ph/Fallece-Pádua-Moreira-voz-brasileña-de-Darth-Vader-a-los-84-años-12-04",
-    "url": "https://enelensayomedia.com/notas/fallece-padua-moreira-voz-brasilena-de-darth-vader-a-los-84-anos-1204.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/fallece-padua-moreira-voz-brasilena-de-darth-vader-a-los-84-anos-1204.jpg",
-    "fecha": "2026-12-04T16:42:22.678804",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Doblaje"
   }
 ]
