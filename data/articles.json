@@ -2,16 +2,19 @@
   {
     "opinion": false,
     "tipo": "reportaje",
-    "titulo": "El Cascanueces celebra 25 años en el Auditorio Nacional",
-    "artista": "El Cascanueces",
-    "intro": "¿Cómo celebra el Auditorio Nacional un cuarto de siglo de una de sus tradiciones decembrinas más entrañables?",
-    "telegraph_url": "https://telegra.ph/El-Cascanueces-celebra-25-años-en-el-Auditorio-Nacional-12-19",
-    "url": "https://enelensayomedia.com/notas/el-cascanueces-celebra-25-anos-en-el-auditorio-nacional-1219.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/el-cascanueces-celebra-25-anos-en-el-auditorio-nacional-1219.jpg",
-    "fecha": "2026-12-19T10:19:57.967948",
+    "titulo": "Luquitas Rodríguez en vivo: Párense de Manos 2026 se transmite este viernes",
+    "artista": "Luquitas Rodríguez",
+    "intro": "La cuarta edición de Párense de Manos 2026 llega este viernes 18 de diciembre al Estadio Ciudad de Vicente López, la casa de Platense.",
+    "telegraph_url": "https://telegra.ph/Luquitas-Rodríguez-en-vivo-Párense-de-Manos-2026-se-transmite-este-viernes-12-19",
+    "url": "https://enelensayomedia.com/notas/luquitas-rodriguez-en-vivo-parense-de-manos-2026-se-transmite-este-vie-1218.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/luquitas-rodriguez-en-vivo-parense-de-manos-2026-se-transmite-este-vie-1218.jpg",
+    "fecha": "2026-12-19T10:26:11.112731",
     "author": "Oliver Ken",
     "views": 0,
-    "categoria": "Reportaje"
+    "categoria": "Streaming",
+    "fecha_original": "2026-12-18T19:05:22.249089",
+    "ultima_actualizacion": "2026-12-19T10:26:11.112731",
+    "actualizada": true
   },
   {
     "opinion": false,
@@ -225,20 +228,6 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Música"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Luquitas Rodríguez en vivo: Párense de Manos 2026 se transmite este viernes",
-    "artista": "Luquitas Rodríguez",
-    "intro": "La cuarta edición de Párense de Manos 2026 llega este viernes 18 de diciembre al Estadio Ciudad de Vicente López, la casa de Platense.",
-    "telegraph_url": "https://telegra.ph/Luquitas-Rodríguez-en-vivo-Párense-de-Manos-2026-se-transmite-este-viernes-12-19",
-    "url": "https://enelensayomedia.com/notas/luquitas-rodriguez-en-vivo-parense-de-manos-2026-se-transmite-este-vie-1218.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/luquitas-rodriguez-en-vivo-parense-de-manos-2026-se-transmite-este-vie-1218.jpg",
-    "fecha": "2026-12-18T19:05:22.249089",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Streaming"
   },
   {
     "opinion": false,
