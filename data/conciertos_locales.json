@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19 03:33",
+ "actualizado": "2026-12-19 09:01",
  "eventos": [
   {
    "id": "will-of-one|san-luis-potosi||x",
@@ -25124,6 +25124,86 @@
    "tipo": "show",
    "fuente_url": "https://www.facebook.com/landoforocultural/posts/pfbid02noXxYS8R4jy6m4wb5iNu1Z5FCLz7Mm1W175UNzd9SmBkhNPXModsrLBiPhKzmb9kl",
    "zona": "Unión, Toluca"
+  },
+  {
+   "id": "veloz-de-la-sierra|oaxaca||x",
+   "banda": "VELOZ DE LA SIERRA",
+   "ciudad": "Oaxaca",
+   "estado": "Oaxaca",
+   "lat": 17.0732,
+   "lon": -96.7266,
+   "recinto": "",
+   "fecha": "",
+   "hora": "",
+   "boletos": "",
+   "precio": "",
+   "genero": "",
+   "fuente": "búsqueda de bandas EEM",
+   "tipo": "banda"
+  },
+  {
+   "id": "gera-m-bandas-de-viento|oaxaca||x",
+   "banda": "Gera M Bandas de Viento",
+   "ciudad": "Oaxaca",
+   "estado": "Oaxaca",
+   "lat": 17.0732,
+   "lon": -96.7266,
+   "recinto": "",
+   "fecha": "",
+   "hora": "",
+   "boletos": "",
+   "precio": "",
+   "genero": "",
+   "fuente": "búsqueda de bandas EEM",
+   "tipo": "banda"
+  },
+  {
+   "id": "mixteco-carnavalero|oaxaca||x",
+   "banda": "Mixteco Carnavalero",
+   "ciudad": "Oaxaca",
+   "estado": "Oaxaca",
+   "lat": 17.0732,
+   "lon": -96.7266,
+   "recinto": "",
+   "fecha": "",
+   "hora": "",
+   "boletos": "",
+   "precio": "",
+   "genero": "",
+   "fuente": "búsqueda de bandas EEM",
+   "tipo": "banda"
+  },
+  {
+   "id": "meridabigband2|merida||x",
+   "banda": "MeridaBigBand2",
+   "ciudad": "Mérida",
+   "estado": "Yucatán",
+   "lat": 20.9674,
+   "lon": -89.5926,
+   "recinto": "",
+   "fecha": "",
+   "hora": "",
+   "boletos": "",
+   "precio": "",
+   "genero": "",
+   "fuente": "búsqueda de bandas EEM",
+   "tipo": "banda"
+  },
+  {
+   "id": "connect--oaxaca|oaxaca||x",
+   "banda": "CONNECT- OAXACA",
+   "ciudad": "Oaxaca",
+   "estado": "Oaxaca",
+   "lat": 17.0732,
+   "lon": -96.7266,
+   "recinto": "",
+   "fecha": "",
+   "hora": "",
+   "boletos": "",
+   "precio": "",
+   "genero": "",
+   "fuente": "búsqueda de bandas EEM",
+   "tipo": "banda"
   }
  ]
 }
