@@ -1,11 +1,6 @@
 {
- "actualizado": "2026-12-19 05:10",
+ "actualizado": "2026-12-19 08:25",
  "general": [
-  {
-   "titulo": "Beyoncé celebra 13 años de su álbum homónimo con temática postfeminista y producción experimental",
-   "url": "https://enelensayomedia.com/notas/beyonce-celebra-13-anos-de-su-album-homonimo-con-tematica-postfeminist-1213.html",
-   "visitas": 8
-  },
   {
    "titulo": "Top 10 semanal: lo más escuchado en México y en el mundo (18 de diciembre)",
    "url": "https://enelensayomedia.com/notas/top-10-semanal-lo-mas-escuchado-en-mexico-y-en-el-mundo-18-de-diciembr-1218.html",
@@ -17,11 +12,6 @@
    "visitas": 7
   },
   {
-   "titulo": "The Batman 2 rueda en orden cronológico: una locura creativa en un universo caído",
-   "url": "https://enelensayomedia.com/notas/the-batman-2-rueda-en-orden-cronologico-una-locura-creativa-en-un-univ-1214.html",
-   "visitas": 6
-  },
-  {
    "titulo": "Speechify elimina clonación de voz tras investigación de senadora Hassan",
    "url": "https://enelensayomedia.com/notas/speechify-elimina-clonacion-de-voz-tras-investigacion-de-senadora-hass-1218.html",
    "visitas": 5
@@ -30,36 +20,24 @@
    "titulo": "Timothée Chalamet comparte vídeo de casting con Zendaya para Dune",
    "url": "https://enelensayomedia.com/notas/timothee-chalamet-comparte-video-de-casting-con-zendaya-para-dune-1218.html",
    "visitas": 5
+  },
+  {
+   "titulo": "Marie Claire Harp y Nicola Porcella conducirán Ring Royale 2",
+   "url": "https://enelensayomedia.com/notas/marie-claire-harp-y-nicola-porcella-conduciran-ring-royale-2-1218.html",
+   "visitas": 4
+  },
+  {
+   "titulo": "Christian Nodal y sus padres ganan batalla legal a Universal",
+   "url": "https://enelensayomedia.com/notas/christian-nodal-y-sus-padres-ganan-batalla-legal-a-universal-1218.html",
+   "visitas": 4
   }
  ],
  "categorias": {
-  "reportaje": [
-   {
-    "titulo": "Beyoncé celebra 13 años de su álbum homónimo con temática postfeminista y producción experimental",
-    "url": "https://enelensayomedia.com/notas/beyonce-celebra-13-anos-de-su-album-homonimo-con-tematica-postfeminist-1213.html",
-    "visitas": 8
-   },
-   {
-    "titulo": "«The Chronic» de Dr. Dre celebra 34 años con legado imborrable",
-    "url": "https://enelensayomedia.com/notas/the-chronic-de-dr-dre-celebra-34-anos-con-legado-imborrable-1215.html",
-    "visitas": 7
-   },
-   {
-    "titulo": "«Enamorada de ti» de Selena: la fusión freestyle-tejana que marcó décadas",
-    "url": "https://enelensayomedia.com/notas/enamorada-de-ti-de-selena-la-fusion-freestyle-tejana-que-marco-decadas-1216.html",
-    "visitas": 4
-   }
-  ],
   "música": [
    {
     "titulo": "Top 10 semanal: lo más escuchado en México y en el mundo (18 de diciembre)",
     "url": "https://enelensayomedia.com/notas/top-10-semanal-lo-mas-escuchado-en-mexico-y-en-el-mundo-18-de-diciembr-1218.html",
     "visitas": 7
-   },
-   {
-    "titulo": "Tito Double P reparte comida solidaria en Hospital Civil de Guadalajara",
-    "url": "https://enelensayomedia.com/notas/tito-double-p-reparte-comida-solidaria-en-hospital-civil-de-guadalajar-1212.html",
-    "visitas": 5
    },
    {
     "titulo": "Christian Nodal y sus padres ganan batalla legal a Universal",
@@ -70,28 +48,23 @@
     "titulo": "Alex Casini sobre su nuevo sencillo: «un millón» de nuevos comienzos",
     "url": "https://enelensayomedia.com/notas/alex-casini-sobre-su-nuevo-sencillo-un-millon-de-nuevos-comienzos-1218.html",
     "visitas": 4
+   },
+   {
+    "titulo": "Feid y Álvaro Díaz estrenan su primer EP colaborativo 'Babyxxita Mor'",
+    "url": "https://enelensayomedia.com/notas/feid-y-alvaro-diaz-estrenan-su-primer-ep-colaborativo-babyxxita-mor-1218.html",
+    "visitas": 2
    }
   ],
-  "marvel y dcu": [
+  "reportaje": [
    {
-    "titulo": "The Batman 2 rueda en orden cronológico: una locura creativa en un universo caído",
-    "url": "https://enelensayomedia.com/notas/the-batman-2-rueda-en-orden-cronologico-una-locura-creativa-en-un-univ-1214.html",
-    "visitas": 6
+    "titulo": "«The Chronic» de Dr. Dre celebra 34 años con legado imborrable",
+    "url": "https://enelensayomedia.com/notas/the-chronic-de-dr-dre-celebra-34-anos-con-legado-imborrable-1215.html",
+    "visitas": 7
    },
    {
-    "titulo": "Scarlett Johansson y The Batman 2: la deriva gris de un cine fallido",
-    "url": "https://enelensayomedia.com/notas/scarlett-johansson-y-the-batman-2-la-deriva-gris-de-un-cine-fallido-1217.html",
+    "titulo": "«Enamorada de ti» de Selena: la fusión freestyle-tejana que marcó décadas",
+    "url": "https://enelensayomedia.com/notas/enamorada-de-ti-de-selena-la-fusion-freestyle-tejana-que-marco-decadas-1216.html",
     "visitas": 4
-   },
-   {
-    "titulo": "Corenswet se subordina al capitalismo moribundo del DCU",
-    "url": "https://enelensayomedia.com/notas/corenswet-se-subordina-al-capitalismo-moribundo-del-dcu-1215.html",
-    "visitas": 3
-   },
-   {
-    "titulo": "Rumor: DiCaprio podría ser el Joker del nuevo DCU, pero el proyecto ya está en crisis",
-    "url": "https://enelensayomedia.com/notas/rumor-dicaprio-podria-ser-el-joker-del-nuevo-dcu-pero-el-proyecto-ya-e-1214.html",
-    "visitas": 3
    }
   ],
   "doblaje": [
@@ -106,14 +79,14 @@
     "visitas": 4
    },
    {
-    "titulo": "Crunchyroll confirma redoblaje en el episodio 5 de 'Dragon Ball Super: Beerus'",
-    "url": "https://enelensayomedia.com/notas/crunchyroll-confirma-redoblaje-en-el-episodio-5-de-dragon-ball-super-b-1212.html",
-    "visitas": 4
-   },
-   {
     "titulo": "I Play Rocky: nuevo doblaje latino con Emmanuel Alejandro para digital",
     "url": "https://enelensayomedia.com/notas/i-play-rocky-nuevo-doblaje-latino-con-emmanuel-alejandro-para-digital-1217.html",
     "visitas": 3
+   },
+   {
+    "titulo": "El Tribunal de Bombay ordena detener la clonación de la voz de Shreya Ghoshal con IA",
+    "url": "https://enelensayomedia.com/notas/el-tribunal-de-bombay-ordena-detener-la-clonacion-de-la-voz-de-shreya-1218.html",
+    "visitas": 2
    }
   ],
   "cine": [
@@ -121,51 +94,9 @@
     "titulo": "Timothée Chalamet comparte vídeo de casting con Zendaya para Dune",
     "url": "https://enelensayomedia.com/notas/timothee-chalamet-comparte-video-de-casting-con-zendaya-para-dune-1218.html",
     "visitas": 5
-   },
-   {
-    "titulo": "Mario Casas revela su ritual navideño: 'Ver sagas de películas enteras'",
-    "url": "https://enelensayomedia.com/notas/mario-casas-revela-su-ritual-navideno-ver-sagas-de-peliculas-enteras-1212.html",
-    "visitas": 4
-   },
-   {
-    "titulo": "Blanca Suárez y Mario Casas promueven 'En nombre de otro' en 'El Hormiguero'",
-    "url": "https://enelensayomedia.com/notas/blanca-suarez-y-mario-casas-promueven-en-nombre-de-otro-en-el-hormigue-1212.html",
-    "visitas": 3
-   },
-   {
-    "titulo": "Lady Gaga anuncia participación en The Witcher 4 como vampira",
-    "url": "https://enelensayomedia.com/notas/lady-gaga-anuncia-participacion-en-the-witcher-4-como-vampira-1212.html",
-    "visitas": 3
-   }
-  ],
-  "conciertos": [
-   {
-    "titulo": "Motel en el Teatro Metropólitan: Todo sobre el concierto",
-    "url": "https://enelensayomedia.com/notas/motel-en-el-teatro-metropolitan-todo-sobre-el-concierto-1212.html",
-    "visitas": 5
-   },
-   {
-    "titulo": "Los Bukis cierran gira 'Tuyos por Siempre' ante 65 mil en CDMX",
-    "url": "https://enelensayomedia.com/notas/los-bukis-cierran-gira-tuyos-por-siempre-ante-65-mil-en-cdmx-1215.html",
-    "visitas": 4
-   },
-   {
-    "titulo": "Earth, Wind & Fire Experience se presenta hoy en el Pepsi Center WTC",
-    "url": "https://enelensayomedia.com/notas/earth-wind-fire-experience-se-presenta-hoy-en-el-pepsi-center-wtc-1215.html",
-    "visitas": 3
-   },
-   {
-    "titulo": "Silvana Estrada conquista al Auditorio Nacional con su gira «Vendrán Suaves Lluvias Tour»",
-    "url": "https://enelensayomedia.com/notas/silvana-estrada-conquista-al-auditorio-nacional-con-su-gira-vendran-su-1214.html",
-    "visitas": 3
    }
   ],
   "reality": [
-   {
-    "titulo": "Exatlón México 2026: Rojos y Azules dividen la Supervivencia en edición del 11 de diciembre",
-    "url": "https://enelensayomedia.com/notas/exatlon-mexico-2026-rojos-y-azules-dividen-la-supervivencia-en-edicion-1212.html",
-    "visitas": 5
-   },
    {
     "titulo": "Marie Claire Harp y Nicola Porcella conducirán Ring Royale 2",
     "url": "https://enelensayomedia.com/notas/marie-claire-harp-y-nicola-porcella-conduciran-ring-royale-2-1218.html",
@@ -177,60 +108,38 @@
     "visitas": 4
    },
    {
-    "titulo": "Violenta pelea y reto en la Casa de Cristal de Gran Hermano Chile",
-    "url": "https://enelensayomedia.com/notas/violenta-pelea-y-reto-en-la-casa-de-cristal-de-gran-hermano-chile-1212.html",
-    "visitas": 4
+    "titulo": "Votan en La Granja VIP 2026 para elegir al ganador y revelan planes con el dinero",
+    "url": "https://enelensayomedia.com/notas/votan-en-la-granja-vip-2026-para-elegir-al-ganador-y-revelan-planes-co-1217.html",
+    "visitas": 3
+   },
+   {
+    "titulo": "La gala de 'Gran Hermano VIP' cae al 8,6% y salva a Karmele Marchante",
+    "url": "https://enelensayomedia.com/notas/la-gala-de-gran-hermano-vip-cae-al-8-6-y-salva-a-karmele-marchante-1215.html",
+    "visitas": 3
    }
   ],
-  "streaming": [
+  "marvel y dcu": [
    {
-    "titulo": "Luisito Comunica lidera la lista de los 9 streamers mexicanos más ricos, según Debate",
-    "url": "https://enelensayomedia.com/notas/luisito-comunica-lidera-la-lista-de-los-9-streamers-mexicanos-mas-rico-1212.html",
+    "titulo": "Scarlett Johansson y The Batman 2: la deriva gris de un cine fallido",
+    "url": "https://enelensayomedia.com/notas/scarlett-johansson-y-the-batman-2-la-deriva-gris-de-un-cine-fallido-1217.html",
     "visitas": 4
    },
    {
-    "titulo": "El Xokas y Ibai se enfrentan en polémica pelea en redes: 'Eras más gracioso cuando estabas gordo'",
-    "url": "https://enelensayomedia.com/notas/el-xokas-y-ibai-se-enfrentan-en-polemica-pelea-en-redes-eras-mas-graci-1218.html",
+    "titulo": "Corenswet se subordina al capitalismo moribundo del DCU",
+    "url": "https://enelensayomedia.com/notas/corenswet-se-subordina-al-capitalismo-moribundo-del-dcu-1215.html",
     "visitas": 3
    },
    {
-    "titulo": "Luquitas Rodríguez en vivo: Párense de Manos 2026 se transmite este viernes",
-    "url": "https://enelensayomedia.com/notas/luquitas-rodriguez-en-vivo-parense-de-manos-2026-se-transmite-este-vie-1218.html",
-    "visitas": 3
-   },
-   {
-    "titulo": "La industria del livestreaming celebra 10 años de crecimiento y la IA entra en escena",
-    "url": "https://enelensayomedia.com/notas/la-industria-del-livestreaming-celebra-10-anos-de-crecimiento-y-la-ia-1217.html",
+    "titulo": "Supergirl gana protagonismo en 'Man of Tomorrow' mientras el DCU se tambalea",
+    "url": "https://enelensayomedia.com/notas/supergirl-gana-protagonismo-en-man-of-tomorrow-mientras-el-dcu-se-tamb-1218.html",
     "visitas": 2
-   }
-  ],
-  "videojuegos": [
-   {
-    "titulo": "Star Citizen anuncia lanzamiento de Squadron 42 el 30 de junio de 2027",
-    "url": "https://enelensayomedia.com/notas/star-citizen-anuncia-lanzamiento-de-squadron-42-el-30-de-junio-de-2027-1217.html",
-    "visitas": 3
-   },
-   {
-    "titulo": "Mago: Hyperdelicious Edition confirma lanzamiento y ediciones físicas para PS5 y Switch",
-    "url": "https://enelensayomedia.com/notas/mago-hyperdelicious-edition-confirma-lanzamiento-y-ediciones-fisicas-p-1215.html",
-    "visitas": 3
-   },
-   {
-    "titulo": "Milestone anuncia Monster Jam Mania para 2027 con más de 60 camiones oficiales",
-    "url": "https://enelensayomedia.com/notas/milestone-anuncia-monster-jam-mania-para-2027-con-mas-de-60-camiones-o-1215.html",
-    "visitas": 3
-   },
-   {
-    "titulo": "The Witcher 4 muestra tráiler doblado al español latino en The Game Awards 2026",
-    "url": "https://enelensayomedia.com/notas/the-witcher-4-muestra-trailer-doblado-al-espanol-latino-en-the-game-aw-1211.html",
-    "visitas": 3
    }
   ],
   "chisme": [
    {
     "titulo": "Yurem Rojas revela ser Licua Checo y obtiene el tercer lugar en '¿Quién es la Máscara?' 2026",
     "url": "https://enelensayomedia.com/notas/yurem-rojas-revela-ser-licua-checo-y-obtiene-el-tercer-lugar-en-quien-1215.html",
-    "visitas": 3
+    "visitas": 4
    },
    {
     "titulo": "Tony Aguirre se coronó campeón de La Mansión VIP 2 con 2 mdp",
@@ -248,30 +157,65 @@
     "visitas": 2
    }
   ],
-  "televisión": [
+  "videojuegos": [
    {
-    "titulo": "AMC cancela 'The Walking Dead: Dead City' y prepara spin‑off de Negan",
-    "url": "https://enelensayomedia.com/notas/amc-cancela-the-walking-dead-dead-city-y-prepara-spinoff-de-negan-1215.html",
+    "titulo": "Nintendo anuncia Nintendo Direct sobre The Legend of Zelda, película 2027",
+    "url": "https://enelensayomedia.com/notas/nintendo-anuncia-nintendo-direct-sobre-the-legend-of-zelda-pelicula-20-1219.html",
     "visitas": 3
    },
    {
-    "titulo": "Keanu Reeves anuncia Cyberpunk: Night City Stories en The Game Awards 2026",
-    "url": "https://enelensayomedia.com/notas/keanu-reeves-anuncia-cyberpunk-night-city-stories-en-the-game-awards-2-1212.html",
+    "titulo": "Star Citizen anuncia lanzamiento de Squadron 42 el 30 de junio de 2027",
+    "url": "https://enelensayomedia.com/notas/star-citizen-anuncia-lanzamiento-de-squadron-42-el-30-de-junio-de-2027-1217.html",
+    "visitas": 3
+   },
+   {
+    "titulo": "Mago: Hyperdelicious Edition confirma lanzamiento y ediciones físicas para PS5 y Switch",
+    "url": "https://enelensayomedia.com/notas/mago-hyperdelicious-edition-confirma-lanzamiento-y-ediciones-fisicas-p-1215.html",
+    "visitas": 3
+   },
+   {
+    "titulo": "Milestone anuncia Monster Jam Mania para 2027 con más de 60 camiones oficiales",
+    "url": "https://enelensayomedia.com/notas/milestone-anuncia-monster-jam-mania-para-2027-con-mas-de-60-camiones-o-1215.html",
     "visitas": 3
    }
   ],
-  "escena local": [
+  "streaming": [
    {
-    "titulo": "GIFT estrena 'The Fly', el tercer adelanto de Frenzy For The Thrill",
-    "url": "https://enelensayomedia.com/notas/gift-estrena-the-fly-el-tercer-adelanto-de-frenzy-for-the-thrill-1214.html",
+    "titulo": "El Xokas y Ibai se enfrentan en polémica pelea en redes: 'Eras más gracioso cuando estabas gordo'",
+    "url": "https://enelensayomedia.com/notas/el-xokas-y-ibai-se-enfrentan-en-polemica-pelea-en-redes-eras-mas-graci-1218.html",
     "visitas": 3
+   },
+   {
+    "titulo": "Luquitas Rodríguez en vivo: Párense de Manos 2026 se transmite este viernes",
+    "url": "https://enelensayomedia.com/notas/luquitas-rodriguez-en-vivo-parense-de-manos-2026-se-transmite-este-vie-1218.html",
+    "visitas": 3
+   },
+   {
+    "titulo": "La industria del livestreaming celebra 10 años de crecimiento y la IA entra en escena",
+    "url": "https://enelensayomedia.com/notas/la-industria-del-livestreaming-celebra-10-anos-de-crecimiento-y-la-ia-1217.html",
+    "visitas": 2
    }
   ],
-  "in memoriam": [
+  "conciertos": [
    {
-    "titulo": "Fallece Lee Majors, actor de 'El hombre nuclear', a los 87 años",
-    "url": "https://enelensayomedia.com/notas/fallece-lee-majors-actor-de-el-hombre-nuclear-a-los-87-anos-1213.html",
-    "visitas": 3
+    "titulo": "Lucero y Yuri revelan precios oficiales del Entre Amigas Tour 2027 en CDMX",
+    "url": "https://enelensayomedia.com/notas/lucero-y-yuri-revelan-precios-oficiales-del-entre-amigas-tour-2027-en-1218.html",
+    "visitas": 2
+   },
+   {
+    "titulo": "Maná cierra 'Vivir sin Aire Tour' en Foro Sol este 16 y 17 de diciembre",
+    "url": "https://enelensayomedia.com/notas/manna-cierra-vivir-sin-aire-tour-en-foro-sol-este-16-y-17-de-diciembre-1216.html",
+    "visitas": 2
+   },
+   {
+    "titulo": "Multiforo Cultural Alicia anuncia su cartelera del 17 al 23 de diciembre",
+    "url": "https://enelensayomedia.com/notas/multiforo-cultural-alicia-anuncia-su-cartelera-del-17-al-23-de-diciemb-1216.html",
+    "visitas": 2
+   },
+   {
+    "titulo": "Silvana Estrada estrena 'Bruja' y dedica canción a víctimas de abuso",
+    "url": "https://enelensayomedia.com/notas/silvana-estrada-estrena-bruja-y-dedica-cancion-a-victimas-de-abuso-1215.html",
+    "visitas": 2
    }
   ],
   "internacional": [
@@ -285,6 +229,25 @@
    {
     "titulo": "Doctor Doom y el fenómeno cultural tras el tráiler",
     "url": "https://enelensayomedia.com/notas/doctor-doom-y-el-fenomeno-cultural-tras-el-trailer-1217.html",
+    "visitas": 2
+   },
+   {
+    "titulo": "Eugenio Derbez recibirá homenaje en el FICCI 2027",
+    "url": "https://enelensayomedia.com/notas/eugenio-derbez-recibira-homenaje-en-el-ficci-2027-1215.html",
+    "visitas": 2
+   }
+  ],
+  "escena local": [
+   {
+    "titulo": "Paulina Villarreal nominada a Drumeo Awards 2026",
+    "url": "https://enelensayomedia.com/notas/paulina-villarreal-nominada-a-drumeo-awards-2026-1215.html",
+    "visitas": 2
+   }
+  ],
+  "luchas": [
+   {
+    "titulo": "Muere Gran Cochisse, leyenda del CMLL, a los 74 años",
+    "url": "https://enelensayomedia.com/notas/muere-gran-cochisse-leyenda-del-cmll-a-los-74-anos-1215.html",
     "visitas": 2
    }
   ]
