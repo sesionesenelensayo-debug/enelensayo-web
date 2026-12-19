@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Nintendo anuncia Nintendo Direct sobre The Legend of Zelda, película 2027",
+    "artista": "The Legend of Zelda",
+    "intro": "Nintendo anunció un Nintendo Direct dedicado a The Legend of Zelda, la película live-action de la saga, que se emitirá el martes 22 de diciembre de 2026.",
+    "telegraph_url": "https://telegra.ph/Nintendo-anuncia-Nintendo-Direct-sobre-The-Legend-of-Zelda-película-2027-12-19",
+    "url": "https://enelensayomedia.com/notas/nintendo-anuncia-nintendo-direct-sobre-the-legend-of-zelda-pelicula-20-1219.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/nintendo-anuncia-nintendo-direct-sobre-the-legend-of-zelda-pelicula-20-1219.jpg",
+    "fecha": "2026-12-19T07:55:58.401599",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Videojuegos"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "El Xokas y Ibai se enfrentan en polémica pelea en redes: 'Eras más gracioso cuando estabas gordo'",
     "artista": "ElXokas",
     "intro": "El 17 de diciembre de 2026, tras publicarse las estadísticas anuales de Twitch, Ibai Llanos escribió en X dirigiéndose a El Xokas: 'Te triplico retirado, en serio'.",
@@ -5774,19 +5788,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Chisme internacional"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Zendaya deslumbra en el estreno de 'Dune 3' con diseños de Jean Paul Gaultier",
-    "artista": "Dune 3",
-    "intro": "Zendaya deslumbra en el estreno de 'Dune 3' con dos diseños exclusivos de Jean Paul Gaultier.",
-    "telegraph_url": "https://telegra.ph/Zendaya-deslumbra-en-el-estreno-de-Dune-3-con-diseños-de-Jean-Paul-Gaultier-12-04",
-    "url": "https://enelensayomedia.com/notas/zendaya-deslumbra-en-el-estreno-de-dune-3-con-disenos-de-jean-paul-gau-1204.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/zendaya-deslumbra-en-el-estreno-de-dune-3-con-disenos-de-jean-paul-gau-1204.jpg",
-    "fecha": "2026-12-04T10:52:08.818114",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Cine"
   }
 ]
