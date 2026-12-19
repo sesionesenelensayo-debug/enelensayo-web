@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "La Llorona: Orígenes y Cronología de una Leyenda",
+    "artista": "la Llorona (origen en México, versiones y primeros testimonios)",
+    "intro": "Crónica sobre el origen, la evolución histórica y la documentación oficial de la leyenda de la Llorona en México y el continente americano.",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/la-llorona-origenes-y-cronologia-de-una-leyenda-1219.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/la-llorona-origenes-y-cronologia-de-una-leyenda-1219.jpg",
+    "fecha": "2026-12-19T09:11:53.975149",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Historias de terror"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Lucero desmiente rumores sobre su boda con Mijares en pódcast",
     "artista": "Lucero",
     "intro": "La cantante mexicana Lucero, de 57 años, participó en el pódcast 'Fuera de lugar', conducido por Isabel Fernández, donde desmintió rumores sobre su matrimonio con Manuel Mijares.",
@@ -5774,19 +5788,5 @@
     "views": 0,
     "nota_dia": true,
     "categoria": "Reportaje"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Los juicios de brujería de Salem: crónica de una pesadilla histórica",
-    "artista": "la Casa de las Brujas de Salem y los juicios de 1692",
-    "intro": "Cómo un brote de espasmos en 1692 se convirtió en una caza de brujas que marcó la historia de Estados Unidos.",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/los-juicios-de-brujeria-de-salem-cronica-de-una-pesadilla-historica-1204.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/los-juicios-de-brujeria-de-salem-cronica-de-una-pesadilla-historica-1204.jpg",
-    "fecha": "2026-12-04T11:56:24.756446",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Historias de terror"
   }
 ]
