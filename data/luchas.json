@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20 01:45",
+ "actualizado": "2026-12-20 07:53",
  "campeones": {
   "WWE": [
    {
@@ -375,11 +375,11 @@
    "nombre": "Domingo Familiar",
    "promocion": "CMLL",
    "fecha": "2026-12-20",
-   "lugar": "Arena México",
-   "ciudad": "Ciudad de México",
-   "precio": "De 100 a 500 pesos",
+   "lugar": "ARENA MÉXICO",
+   "ciudad": "México",
+   "precio": "",
    "campeonatos": [],
-   "fuente": "https://publimetro.com.mx/deportes/2026/12/19/cmll-carteleras-y-horarios-para-disfrutar-de-la-lucha-libre-este-fin-de-semana-en-cdmx",
+   "fuente": "https://cmll.com/cartelera/",
    "img": "img/luchas/o-cmll-domingo-familiar.jpg",
    "credito": "Imagen: CMLL · cmll.com (sitio oficial)",
    "credito_url": "https://cmll.com/cartelera/"
@@ -401,7 +401,7 @@
    "nombre": "Lunes Clásico",
    "promocion": "CMLL",
    "fecha": "2026-12-21",
-   "lugar": "Arena Puebla",
+   "lugar": "ARENA PUEBLA",
    "ciudad": "Puebla",
    "precio": "",
    "campeonatos": [],
@@ -425,21 +425,6 @@
    "credito_url": "https://pwtorch.com/site/2026/12/15/new-japan-central-how-to-watch-new-japan-events-complete-list-of-upcoming-matches-and-lineups-english-and-japanese-commentary-availability"
   },
   {
-   "nombre": "AEW Dynamite",
-   "promocion": "AEW",
-   "fecha": "2027-01-01",
-   "lugar": "",
-   "ciudad": "",
-   "precio": "",
-   "campeonatos": [
-    "Campeonato Mundial AEW"
-   ],
-   "fuente": "https://superluchas.com/aew-worlds-end-2026-donde-ver/",
-   "img": "img/luchas/o-aew-aew-dynamite.jpg",
-   "credito": "Imagen: AEW · allelitewrestling.com (sitio oficial)",
-   "credito_url": "https://www.allelitewrestling.com/"
-  },
-  {
    "nombre": "NJPW Wrestle Kingdom 21",
    "promocion": "NJPW",
    "fecha": "2027-01-04",
@@ -456,6 +441,24 @@
    "img": "img/luchas/o-njpw-njpw-wrestle-kingdom-21.jpg",
    "credito": "Imagen: NJPW · pwtorch.com (sitio oficial)",
    "credito_url": "https://pwtorch.com/site/2026/12/15/new-japan-central-how-to-watch-new-japan-events-complete-list-of-upcoming-matches-and-lineups-english-and-japanese-commentary-availability"
+  },
+  {
+   "nombre": "Wrestle Kingdom 21",
+   "promocion": "NJPW",
+   "fecha": "2027-01-04",
+   "lugar": "Tokyo Dome",
+   "ciudad": "Tokyo",
+   "precio": "",
+   "campeonatos": [
+    "IWGP Heavyweight Championship",
+    "IWGP Global Heavyweight Championship",
+    "IWGP Junior Heavyweight Championship",
+    "IWGP Junior Heavyweight Tag Team Championship"
+   ],
+   "fuente": "https://sports.yahoo.com/articles/njpw-wrestle-kingdom-matches-announced-152736575.html",
+   "img": "img/luchas/o-njpw-wrestle-kingdom-21.jpg",
+   "credito": "Imagen: NJPW · wrestlekingdom.njpw.co.jp (sitio oficial)",
+   "credito_url": "https://wrestlekingdom.njpw.co.jp/en/"
   },
   {
    "nombre": "Wrestle Kingdom 21",
@@ -493,7 +496,7 @@
    "promocion": "NJPW",
    "fecha": "2027-01-05",
    "lugar": "Ota City Gymnasium",
-   "ciudad": "Tokio",
+   "ciudad": "Tokio, Japón",
    "precio": "",
    "campeonatos": [
     "Campeonato IWGP por Parejas"
@@ -504,12 +507,12 @@
    "credito_url": "https://solowrestling.com/new/151323-njpw-confirma-el-evento-estelar-de-new-year-dash-2027"
   },
   {
-   "nombre": "Función televisada de AAA",
+   "nombre": "función televisada de AAA",
    "promocion": "AAA",
    "fecha": "2027-01-16",
    "lugar": "Arena Ciudad de México",
-   "ciudad": "Ciudad de México",
-   "precio": "entre los 565 y los 9,504 pesos",
+   "ciudad": "",
+   "precio": "565 y los 9,504 pesos",
    "campeonatos": [],
    "fuente": "https://superluchas.com/aaa-llega-a-la-arena-ciudad-de-mexico-sin-evento-magno/",
    "img": "img/luchas/o-aaa-funcion-televisada-de-aaa.jpg",
@@ -531,16 +534,42 @@
   },
   {
    "nombre": "DXCN × DRAGONGATE «MANILA GATE»",
-   "promocion": "DXCN Pro-Wrestling y",
+   "promocion": "Dragon Gate, DXCN",
    "fecha": "2027-01-24",
    "lugar": "Bigger Pictures",
-   "ciudad": "Mandaluyong",
+   "ciudad": "Mandaluyong, Filipinas",
    "precio": "",
    "campeonatos": [],
    "fuente": "https://superluchas.com/dragon-gate-anuncia-alianza-con-empresa-filipina/",
-   "img": "img/luchas/o-dxcn-pro-wrestling-y-dxcn-dragongate-manila-gate.jpg",
-   "credito": "Imagen: DXCN Pro-Wrestling y · superluchas.com (sitio oficial)",
+   "img": "img/luchas/o-dragon-gate-dxcn-dxcn-dragongate-manila-gate.jpg",
+   "credito": "Imagen: Dragon Gate, DXCN · superluchas.com (sitio oficial)",
    "credito_url": "https://superluchas.com/dragon-gate-anuncia-alianza-con-empresa-filipina/"
+  },
+  {
+   "nombre": "NXT Heatwave",
+   "promocion": "WWE",
+   "fecha": "2027-08-30",
+   "lugar": "Bert Ogden Arena",
+   "ciudad": "Edinburg",
+   "precio": "",
+   "campeonatos": [],
+   "fuente": "https://www.record.com.mx/historia/uno-mas-wwe-anuncia-nxt-heatwave-en-colaboracion-con-aaa-2026062902403634683",
+   "img": "img/luchas/o-wwe-nxt-heatwave.jpg",
+   "credito": "Imagen: WWE · record.com.mx (sitio oficial)",
+   "credito_url": "https://www.record.com.mx/historia/uno-mas-wwe-anuncia-nxt-heatwave-en-colaboracion-con-aaa-2026062902403634683"
+  },
+  {
+   "nombre": "All In",
+   "promocion": "AEW",
+   "fecha": "2027-08-30",
+   "lugar": "Wembley",
+   "ciudad": "Londres",
+   "precio": "",
+   "campeonatos": [],
+   "fuente": "https://www.record.com.mx/historia/uno-mas-wwe-anuncia-nxt-heatwave-en-colaboracion-con-aaa-2026062902403634683",
+   "img": "img/luchas/o-aew-all-in.jpg",
+   "credito": "Imagen: AEW · record.com.mx (sitio oficial)",
+   "credito_url": "https://www.record.com.mx/historia/uno-mas-wwe-anuncia-nxt-heatwave-en-colaboracion-con-aaa-2026062902403634683"
   }
  ],
  "fuentes": "Campeones: Wikipedia. Funciones: páginas oficiales y de boletos citadas en cada tarjeta. Fotos: Wikimedia Commons (licencias libres) y sitios oficiales, con crédito en cada imagen."
