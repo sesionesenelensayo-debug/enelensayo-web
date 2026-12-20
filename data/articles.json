@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Dwayne Johnson asiste a premiere de 'Jumanji: Mundo Abierto' en Los Ángeles",
+    "artista": "Dwayne Johnson",
+    "intro": "El actor 'La Roca' destacó con un atuendo negro en el evento de estreno de la última película de la saga.",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/dwayne-johnson-asiste-a-premiere-de-jumanji-mundo-abierto-en-los-angel-1220.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/dwayne-johnson-asiste-a-premiere-de-jumanji-mundo-abierto-en-los-angel-1220.jpg",
+    "fecha": "2026-12-20T16:08:06.184327",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Chisme internacional"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Exatlón México: filtrado posible eliminado del 20 de diciembre",
     "artista": "Exatlón México",
     "intro": "Hoy, domingo 20 de diciembre de 2026, Exatlón México se prepara para la eliminación de la Semana número 17.",
@@ -5767,19 +5781,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Chisme internacional"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "La Dama Blanca de la Condesa: crónica de un misterio sin resolver en CDMX",
-    "artista": "el Fantasma de la Dama Blanca de la Condesa en CDMX",
-    "intro": "Una leyenda urbana que mezcla historia colonial con testimonios modernos en un barrio emblemático.",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/la-dama-blanca-de-la-condesa-cronica-de-un-misterio-sin-resolver-en-cd-1207.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/la-dama-blanca-de-la-condesa-cronica-de-un-misterio-sin-resolver-en-cd-1207.jpg",
-    "fecha": "2026-12-07T08:23:10.907398",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Historias de terror"
   }
 ]
