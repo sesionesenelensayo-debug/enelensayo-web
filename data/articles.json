@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "El Cascanueces cumple 25 años en el Auditorio Nacional con 240 artistas",
+    "artista": "El Cascanueces",
+    "intro": "El Auditorio Nacional inició la nueva temporada con “El Cascanueces”, el ballet navideño que cumple 25 años de presentaciones en ese recinto.",
+    "telegraph_url": "https://telegra.ph/El-Cascanueces-cumple-25-años-en-el-Auditorio-Nacional-con-240-artistas-12-20",
+    "url": "https://enelensayomedia.com/notas/el-cascanueces-cumple-25-anos-en-el-auditorio-nacional-con-240-artista-1220.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/el-cascanueces-cumple-25-anos-en-el-auditorio-nacional-con-240-artista-1220.jpg",
+    "fecha": "2026-12-20T11:55:50.861759",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reportaje"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Shelao, noqueado en segundos por Andoni en Buenos Aires",
     "artista": "Shelao",
     "intro": "El streamer chileno Shelao fue noqueado en apenas 10 a 25 segundos por el influencer y fisicoculturista español Andoni durante el evento 'Párense de Manos IV', en Buenos Aires…",
@@ -5769,19 +5783,5 @@
     "views": 0,
     "archivo": true,
     "categoria": "Chisme"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Lucía Suárez y Jessica Ángeles alertan sobre IA en el doblaje de Avatar",
-    "artista": "Lucía Suárez",
-    "intro": "La actriz chilena Lucía Suárez ha prestado su voz a la nueva generación de la saga Avatar, cerrando un ciclo personal con la serie.",
-    "telegraph_url": "https://telegra.ph/Lucía-Suárez-y-Jessica-Ángeles-alertan-sobre-IA-en-el-doblaje-de-Avatar-12-06",
-    "url": "https://enelensayomedia.com/notas/lucia-suarez-y-jessica-angeles-alertan-sobre-ia-en-el-doblaje-de-avata-1205.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/lucia-suarez-y-jessica-angeles-alertan-sobre-ia-en-el-doblaje-de-avata-1205.jpg",
-    "fecha": "2026-12-05T22:07:19.661462",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Doblaje"
   }
 ]
