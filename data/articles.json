@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Jack Black sugiere su retiro de la actuación tras Minecraft 2",
+    "artista": "Jack Black",
+    "intro": "Jack Black sugirió que podría retirarse de la actuación y dejar Hollywood tras su participación en la secuela 'A Minecraft Movie Squared'.",
+    "telegraph_url": "https://telegra.ph/Jack-Black-sugiere-su-retiro-de-la-actuación-tras-Minecraft-2-12-20",
+    "url": "https://enelensayomedia.com/notas/jack-black-sugiere-su-retiro-de-la-actuacion-tras-minecraft-2-1220.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/jack-black-sugiere-su-retiro-de-la-actuacion-tras-minecraft-2-1220.jpg",
+    "fecha": "2026-12-20T14:14:53.909174",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Cine"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "La Granja VIP 2026: final hoy a las 20:00 y premio de 2 millones",
     "artista": "La Granja VIP 2026",
     "intro": "La Granja VIP 2026 llega hoy a su cierre: la Gran Final se llevará a cabo el domingo 20 de diciembre de 2026 a las 20:00 horas, tiempo del centro de México…",
@@ -5774,19 +5788,5 @@
     "views": 0,
     "archivo": true,
     "categoria": "Biografía"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "La muerte de Roy Orbison: un corazón roto y un legado inmortal",
-    "artista": "Roy Orbison",
-    "intro": "Roy Orbison falleció el 6 de diciembre de 1988 a los 52 años debido a un infarto. Su voz distintiva y sus baladas melancólicas dejaron huella en la música popular.",
-    "telegraph_url": "https://telegra.ph/La-muerte-de-Roy-Orbison-un-corazón-roto-y-un-legado-inmortal-12-06",
-    "url": "https://enelensayomedia.com/notas/la-muerte-de-roy-orbison-un-corazon-roto-y-un-legado-inmortal-1206.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/la-muerte-de-roy-orbison-un-corazon-roto-y-un-legado-inmortal-1206.jpg",
-    "fecha": "2026-12-06T11:02:31.684633",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Reportaje"
   }
 ]
