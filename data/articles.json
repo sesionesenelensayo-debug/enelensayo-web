@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Omerta llega a Canal+ Action con doblaje al español",
+    "artista": "Omerta",
+    "intro": "Antes, las producciones europeas de alto nivel tardaban meses o años en cruzar fronteras con opciones de audio localizadas…",
+    "telegraph_url": "https://telegra.ph/Omerta-llega-a-Canal-Action-con-doblaje-al-español-12-20",
+    "url": "https://enelensayomedia.com/notas/omerta-llega-a-canal-action-con-doblaje-al-espanol-1219.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/omerta-llega-a-canal-action-con-doblaje-al-espanol-1219.jpg",
+    "fecha": "2026-12-19T18:18:53.676741",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reportaje"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Limpieza del Juicio Final revela técnica de pinceladas de Miguel Ángel",
     "artista": "Miguel Ángel",
     "intro": "Los Museos Vaticanos limpiaron El Juicio Final de Miguel Ángel en la Capilla Sixtina a principios de 2026…",
@@ -5770,19 +5784,5 @@
     "fecha_original": "2026-12-05T07:55:37.493877",
     "ultima_actualizacion": "2026-12-08T08:56:58.966890",
     "actualizada": true
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Grave Seasons revela nuevo gameplay y anuncia edición física",
-    "artista": "Grave Seasons",
-    "intro": "Grave Seasons, el juego de terror y simulación de granjas de Blumhouse Games, presentó un nuevo tráiler de gameplay y anunció su edición física, junto con productos coleccionables.",
-    "telegraph_url": "https://telegra.ph/Grave-Seasons-revela-nuevo-gameplay-y-anuncia-edición-física-12-05",
-    "url": "https://enelensayomedia.com/notas/grave-seasons-revela-nuevo-gameplay-y-anuncia-edicion-fisica-1205.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/grave-seasons-revela-nuevo-gameplay-y-anuncia-edicion-fisica-1205.jpg",
-    "fecha": "2026-12-05T07:29:11.509001",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Videojuegos"
   }
 ]
