@@ -1,6 +1,20 @@
 [
   {
     "opinion": false,
+    "tipo": "reportaje",
+    "titulo": "Mysterio deja AAA tras perder el Megacampeonato ante El Grande Americano",
+    "artista": "Dominik Mysterio",
+    "intro": "Dominik Mysterio se despide de Lucha Libre AAA Worldwide tras perder su oportunidad de recuperar el Megacampeonato AAA en Guerra de Titanes 2026, en la Arena Guadalajara.",
+    "telegraph_url": "https://telegra.ph/Mysterio-deja-AAA-tras-perder-el-Megacampeonato-ante-El-Grande-Americano-12-20",
+    "url": "https://enelensayomedia.com/notas/mysterio-deja-aaa-tras-perder-el-megacampeonato-ante-el-grande-america-1220.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/mysterio-deja-aaa-tras-perder-el-megacampeonato-ante-el-grande-america-1220.jpg",
+    "fecha": "2026-12-20T13:32:15.882005",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reportaje"
+  },
+  {
+    "opinion": false,
     "tipo": "noticia",
     "titulo": "Epic Games retira Palworld de su tienda y cancela la colaboración con Fortnite",
     "artista": "Palworld",
@@ -5774,19 +5788,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Luchas"
-  },
-  {
-    "opinion": true,
-    "tipo": "reportaje",
-    "titulo": "Rumor: Lanterns en peligro",
-    "artista": "Lanterns",
-    "intro": "La serie Lanterns, que se estrenó en HBO en 2026, ha generado un gran interés en la audiencia con su combinación de ciencia ficción y thriller policial.",
-    "telegraph_url": "https://telegra.ph/Rumor-Lanterns-en-peligro-12-06",
-    "url": "https://enelensayomedia.com/notas/rumor-lanterns-en-peligro-1206.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/rumor-lanterns-en-peligro-1206.jpg",
-    "fecha": "2026-12-06T10:12:23.847581",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Marvel y DCU"
   }
 ]
