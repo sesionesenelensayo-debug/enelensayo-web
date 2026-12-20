@@ -1,6 +1,20 @@
 [
   {
     "opinion": false,
+    "tipo": "reportaje",
+    "titulo": "Masashi Kishimoto anuncia novedades de Naruto y nuevo videojuego",
+    "artista": "Masashi Kishimoto",
+    "intro": "Durante el evento Jump Festa 2027 celebrado en Japón, el creador Masashi Kishimoto anunció una serie de grandes novedades para la saga…",
+    "telegraph_url": "https://telegra.ph/Masashi-Kishimoto-anuncia-novedades-de-Naruto-y-nuevo-videojuego-12-20",
+    "url": "https://enelensayomedia.com/notas/masashi-kishimoto-anuncia-novedades-de-naruto-y-nuevo-videojuego-1220.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/masashi-kishimoto-anuncia-novedades-de-naruto-y-nuevo-videojuego-1220.jpg",
+    "fecha": "2026-12-20T10:11:16.497593",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Videojuegos"
+  },
+  {
+    "opinion": false,
     "tipo": "noticia",
     "titulo": "Avengers: Doomsday rompe récord de taquilla con $180 millones en su primer día",
     "artista": "Avengers: Doomsday",
@@ -5764,22 +5778,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Marvel y DCU"
-  },
-  {
-    "opinion": false,
-    "tipo": "noticia",
-    "titulo": "Joji anuncia concierto en el Palacio de los Deportes para 2027",
-    "artista": "Joji",
-    "intro": "El artista nipo-australiano Joji regresará a México como parte de su gira mundial Solaris Tour con un concierto en la Ciudad de México.",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/joji-anuncia-concierto-en-el-palacio-de-los-deportes-para-2027-1205.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/joji-anuncia-concierto-en-el-palacio-de-los-deportes-para-2027-1205.jpg",
-    "fecha": "2026-12-05T11:54:33.005395",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Conciertos",
-    "fecha_original": "2026-12-05T11:04:29.282602",
-    "ultima_actualizacion": "2026-12-07T12:09:23.481048",
-    "actualizada": true
   }
 ]
