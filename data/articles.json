@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Niños de Ojos Negros",
+    "artista": "los Niños de Ojos Negros",
+    "intro": "Leyenda urbana sobre niños con ojos negros que piden entrar",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/ninos-de-ojos-negros-1220.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/ninos-de-ojos-negros-1220.jpg",
+    "fecha": "2026-12-20T08:21:57.266648",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Historias de terror"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Luck Ra estrena Bombón junto a los productores de Despacito",
     "artista": "Luck Ra",
     "intro": "El artista cordobés Luck Ra presenta «Bombón», su nueva canción disponible en todas las plataformas digitales.",
@@ -5767,19 +5781,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Doblaje"
-  },
-  {
-    "opinion": false,
-    "tipo": "entrevista",
-    "titulo": "Jorge Drexler habla sobre polarización y empatía en entrevista publicada",
-    "artista": "Jorge Drexler",
-    "intro": "La Jornada publicó el 4 de diciembre de 2026 una entrevista con Jorge Drexler, en la que el cantautor uruguayo afirmó que 'es muy difícil odiar a alguien con quien has cantado'…",
-    "telegraph_url": "https://telegra.ph/Jorge-Drexler-habla-sobre-polarización-y-empatía-en-entrevista-publicada-12-05",
-    "url": "https://enelensayomedia.com/notas/jorge-drexler-habla-sobre-polarizacion-y-empatia-en-entrevista-publica-1205.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/jorge-drexler-habla-sobre-polarizacion-y-empatia-en-entrevista-publica-1205.jpg",
-    "fecha": "2026-12-05T09:49:08.405045",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Cultura"
   }
 ]
