@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20 10:26",
+ "actualizado": "2026-12-20 12:39",
  "eventos": [],
  "api": false,
  "ticketmaster": {
@@ -139,12 +139,6 @@
    "fecha": "2026-12-16 02:11"
   },
   {
-   "titulo": "Wu-Tang Clan vuelve a México y esta vez el concierto tendrá un significado especial",
-   "fuente": "LifeBoxset",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBMRU8xTGRQNkpSMlRXa2pqdlZJTXkza0dXV255dllobllzd0duSG5PRnVQUlNEbGdFbHBOaWZmQ3J2VkozZnZ4VVFWajBjcnIwNzBRNHY3YnF3dHpmb3VETDRFUndtVE5aMHJMWWtDOHlVbENtY2c?oc=5",
-   "fecha": "2026-12-15 01:17"
-  },
-  {
    "titulo": "Santos Bravos en México 2027: cuánto cuestan los boletos por ciudad y cuándo es la preventa Banamex",
    "fuente": "Bloomberg Línea",
    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOdzg0UXVPVUtlVGtxYjNLN0lDTDdGU0N3VkVueTlYQlV0RWtRTEVUUGlNT1VKeHVHTGpJVGdJMy1wdjRweVdCS1Fsd0EycW9BZUhQMWNFMmRTNEFUdE5GYk83akVpaXpCOUxKanFFS1gxQ0JuUmZjWE5aYnpwVWdCZktyT2VGd0NUOVNLdGlzMFJZZUIwTkVwcDZPUkh2c1AxMm9WTFE4U0k4aXl3TktuYU1CTkJxemRBdVNBY1A1VlZReWo0TUxlNUphY3ByTjJaZ0JBZ3h2UWthZkRwcEHSAfIBQVVfeXFMUEpkV2gwNnNlWUZUT0xkT1RvdGtCV21JMWEtRkQ1cVdVLTZUSE9lRjNKWXNfazRaR2R0SVh2REZOUFJ0cnpzamFLUG9WWXdzYlQzeGlMWExrd0pjcXFNLU92d1k5dUozVjVsam54ZUJQY1BhbGQtNTgxUFRreFVPTTVjZXZ4NmtrZ1Q4U3VEQ2NUTmJyamJYRk1nMnFEZjZIcGdIMnRSd1VlUmMzXzJKUk5uNmF5cy03aTBCWjNmVXZlbVNaRUQ2YThYMkdaeHA1V1R1a1pMZDNmMGlnQk9UamZOYk1vZ1dxX3hLajA5UXpkaFE?oc=5",
@@ -191,6 +185,12 @@
    "fuente": "El Informador",
    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOTGl4MHlYQXF2cWFKNWZVWnREOFluRWVWcnpjc0tpdjRBbW1rNVN5RzFUYjQ2SG0zZ3ZzYXpvd09QTDlSNl9xdFN4aWFIeVNNdXFLQi1Nam13bng4dzBneGpla1BRR0xLY3o1bVZDTmhyUU9RUTRoT3dnb3FsNXhvUnhpTTZETHNJRldwckpPVGdYS19EYkw1WnFSVVNxUTVEWExLVmVNYmJZb3o2V3M3X2xpTllqdjdneFpvSXZuUnUxSGFiZFZHVDZOVHI0M1VnaUJwTnRSNlbSAd4BQVVfeXFMUFoxR292UGdjYVpjY1FaRTJtR3VYRUwtLXZZbkRXRm5UV1RSQXFFTTJUeVhQQU1sQnBsbExvSS1xWE5zbUpDYlpGR2pPWjBmeWw4dXl2WHlaNU83Q0dLaWNITGhpVHlmNXBaSWNOZldXQ2NhVFNoSDczbF9CNWVmby0xbjNWN2RLb1dyRjhiU09EQzdxVl9EWVdvdGs3YkY5UUNvcmtTTjEtcDJCQXhpV2Nfdy1zRWJ4M3FDZ3lXalVYR0plcmpLQ2RfSDFNam1Fd3ltNmJINUZMb2E0NWx3?oc=5",
    "fecha": "2026-12-09 08:00"
+  },
+  {
+   "titulo": "El boleto más barato para Backstreet Boys en el Estadio GNP Seguros de la CDMX",
+   "fuente": "Infobae",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNU1RKTDJrajVnUTZMaU91UEQ0T3hEbVY0UWYtejF1RkE3eWFycHZLNmxiOE92bDk0MGtEeUxUTVBCc0lvQl8wSWotMFhnWG9XMzVjcVl0ZEVJZHRxZTlwbTZzNDZheHZtenFyUWhob2YzRDNGZmxmSnJjUDBnendXM01WUkc0ekJqbGZaMjhEemVUZkNSZEtYbWlVeXo4V3FNeHpTbFNYLUxCMnB5Wkw1Z0FuZXlWcDRHYl80dUJn0gHYAUFVX3lxTE5ueUFudVRRbXhVWXFFclVwaUxGbFJjQnhxYjMzYjFuVUhnSV9hZ1hOQlFWQUNzVkFmQTBmdjBIMDRWV1FqUHZpN2xDUEo4bnNQbWNMRjlLRTVkTk1FQWVkbzdMS3NZbnRaSV9EZnI5NkIyV0VFdE5OOGFCN0FIblRub1IxczkyVWo4b0Z0QjhQNmJ4TUNoRkVpX0pGYzlGbENWVFpnQUFVM0V5UU9oUWhIazY0V3JXNWI0ZzByS2RWYmc5SUhwNXR3WFR5NG5uanFNdE16dF8tZw?oc=5",
+   "fecha": "2026-12-08 08:00"
   }
  ]
 }
