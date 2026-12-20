@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Sueños de libertad supera a La Voz; Jhon Azuero en Murcia",
+    "artista": "La semana en la voz",
+    "intro": "El viernes 18 de diciembre de 2026, La Voz (Antena 3) lidera las audiencias con un 14,2%, su mejor dato de la decimotercera edición, aunque el cierre fue agridulce…",
+    "telegraph_url": "https://telegra.ph/Sueños-de-libertad-supera-a-La-Voz-Jhon-Azuero-en-Murcia-12-20",
+    "url": "https://enelensayomedia.com/notas/suenos-de-libertad-supera-a-la-voz-jhon-azuero-en-murcia-1220.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/suenos-de-libertad-supera-a-la-voz-jhon-azuero-en-murcia-1220.jpg",
+    "fecha": "2026-12-20T14:39:03.572361",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reportaje"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "María Félix: la boda cancelada y el hijo perdido",
     "artista": "María Félix",
     "intro": "María Félix sigue siendo hoy una referencia del cine mexicano por su trayectoria, su imagen de diva y sus episodios personales que marcaron su historia.",
@@ -5769,19 +5783,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Chisme internacional"
-  },
-  {
-    "opinion": true,
-    "tipo": "reportaje",
-    "titulo": "Clayface y 'You Can See Everything' fracasan en Halloween 2026",
-    "artista": "Clayface",
-    "intro": "Un fin de semana de Halloween 2026 que debería haber sido triunfal para DC se convirtió en un ejército de desastres.",
-    "telegraph_url": "https://telegra.ph/Clayface-y-You-Can-See-Everything-fracasan-en-Halloween-2026-12-06",
-    "url": "https://enelensayomedia.com/notas/clayface-y-you-can-see-everything-fracasan-en-halloween-2026-1206.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/clayface-y-you-can-see-everything-fracasan-en-halloween-2026-1206.jpg",
-    "fecha": "2026-12-06T14:23:01.429895",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Marvel y DCU"
   }
 ]
