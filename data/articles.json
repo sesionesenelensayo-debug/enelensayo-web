@@ -1,6 +1,20 @@
 [
   {
     "opinion": false,
+    "tipo": "reportaje",
+    "titulo": "Dandadan: temporada 3 en julio de 2027 y película en 2028",
+    "artista": "Dandadan",
+    "intro": "¿Cuándo estrena la temporada 3 de Dandadan y qué hay de la película que está en camino?",
+    "telegraph_url": "https://telegra.ph/Dandadan-temporada-3-en-julio-de-2027-y-película-en-2028-12-20",
+    "url": "https://enelensayomedia.com/notas/dandadan-temporada-3-en-julio-de-2027-y-pelicula-en-2028-1220.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/dandadan-temporada-3-en-julio-de-2027-y-pelicula-en-2028-1220.jpg",
+    "fecha": "2026-12-20T11:09:27.424602",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Televisión"
+  },
+  {
+    "opinion": false,
     "tipo": "noticia",
     "titulo": "Epic Games retira Palworld de su tienda y cancela la colaboración con Fortnite",
     "artista": "Palworld",
@@ -5769,19 +5783,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Streaming"
-  },
-  {
-    "opinion": true,
-    "tipo": "reportaje",
-    "titulo": "Robert Pattinson casi abandona actuación para diseñar sofás",
-    "artista": "Robert Pattinson",
-    "intro": "Robert Pattinson llegó a un punto crítico en su carrera: casi dejó la actuación para dedicarse al diseño de muebles.",
-    "telegraph_url": "https://telegra.ph/Robert-Pattinson-casi-abandona-actuación-para-diseñar-sofás-12-06",
-    "url": "https://enelensayomedia.com/notas/robert-pattinson-casi-abandona-actuacion-para-disenar-sofas-1205.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/robert-pattinson-casi-abandona-actuacion-para-disenar-sofas-1205.jpg",
-    "fecha": "2026-12-05T20:33:57.684096",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Marvel y DCU"
   }
 ]
