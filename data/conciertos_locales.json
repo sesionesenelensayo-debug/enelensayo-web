@@ -24673,6 +24673,22 @@
    "genero": "",
    "fuente": "búsqueda de bandas EEM",
    "tipo": "banda"
+  },
+  {
+   "id": "pequena-ciudad|ciudad-de-mexico||x",
+   "banda": "Pequeña Ciudad",
+   "ciudad": "Ciudad de México",
+   "estado": "CDMX",
+   "lat": 19.4326,
+   "lon": -99.1332,
+   "recinto": "",
+   "fecha": "",
+   "hora": "",
+   "boletos": "",
+   "precio": "",
+   "genero": "",
+   "fuente": "búsqueda de bandas EEM",
+   "tipo": "banda"
   }
  ]
 }
