@@ -2,6 +2,23 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Fallece Raúl Padovani a los 76 años",
+    "artista": "Raúl Padovani",
+    "intro": "El actor, cantante y productor ejecutivo argentino Raúl Padovani falleció este 20 de diciembre de 2026 a la edad de 76 años.",
+    "telegraph_url": "https://telegra.ph/Fallece-Raúl-Padovani-a-los-76-años-12-20",
+    "url": "https://enelensayomedia.com/notas/fallece-raul-padovani-a-los-76-anos-1220.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/fallece-raul-padovani-a-los-76-anos-1220.jpg",
+    "fecha": "2026-12-20T14:59:52.164961",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "In memoriam",
+    "fecha_original": "2026-12-20T13:49:50.233130",
+    "ultima_actualizacion": "2026-12-20T14:59:52.164961",
+    "actualizada": true
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Sueños de libertad supera a La Voz; Jhon Azuero en Murcia",
     "artista": "La semana en la voz",
     "intro": "El viernes 18 de diciembre de 2026, La Voz (Antena 3) lidera las audiencias con un 14,2%, su mejor dato de la decimotercera edición, aunque el cierre fue agridulce…",
@@ -82,20 +99,6 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Reality"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Fallece Raúl Padovani a los 76 años",
-    "artista": "Raúl Padovani",
-    "intro": "El actor, cantante y productor ejecutivo argentino Raúl Padovani falleció este 20 de diciembre de 2026 a la edad de 76 años.",
-    "telegraph_url": "https://telegra.ph/Fallece-Raúl-Padovani-a-los-76-años-12-20",
-    "url": "https://enelensayomedia.com/notas/fallece-raul-padovani-a-los-76-anos-1220.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/fallece-raul-padovani-a-los-76-anos-1220.jpg",
-    "fecha": "2026-12-20T13:49:50.233130",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "In memoriam"
   },
   {
     "opinion": false,
