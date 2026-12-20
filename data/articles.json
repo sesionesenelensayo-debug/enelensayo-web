@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Pastorela de Amalia Hernández en Chapultepec",
+    "artista": "Amalia Hernández",
+    "intro": "¿Cómo celebra el Ballet Folklórico de Amalia Hernández las fiestas decembrinas en la Ciudad de México?",
+    "telegraph_url": "https://telegra.ph/Pastorela-de-Amalia-Hernández-en-Chapultepec-12-20",
+    "url": "https://enelensayomedia.com/notas/pastorela-de-amalia-hernandez-en-chapultepec-1220.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/pastorela-de-amalia-hernandez-en-chapultepec-1220.jpg",
+    "fecha": "2026-12-20T10:12:24.352065",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Cultura"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Masashi Kishimoto anuncia novedades de Naruto y nuevo videojuego",
     "artista": "Masashi Kishimoto",
     "intro": "Durante el evento Jump Festa 2027 celebrado en Japón, el creador Masashi Kishimoto anunció una serie de grandes novedades para la saga…",
@@ -5764,19 +5778,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Conciertos"
-  },
-  {
-    "opinion": true,
-    "tipo": "reportaje",
-    "titulo": "Rumor: Zack Snyder regresa a Netflix con una precuela de 300",
-    "artista": "Zack Snyder",
-    "intro": "El cine contemporáneo respira al fin un poco de dignidad gracias a los reportes no confirmados que sitúan a Zack Snyder de regreso en Netflix.",
-    "telegraph_url": "https://telegra.ph/Rumor-Zack-Snyder-regresa-a-Netflix-con-una-precuela-de-300-12-05",
-    "url": "https://enelensayomedia.com/notas/rumor-zack-snyder-regresa-a-netflix-con-una-precuela-de-300-1205.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/rumor-zack-snyder-regresa-a-netflix-con-una-precuela-de-300-1205.jpg",
-    "fecha": "2026-12-05T14:24:41.940545",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Marvel y DCU"
   }
 ]
