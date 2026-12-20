@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Fallece Raúl Padovani a los 76 años",
+    "artista": "Raúl Padovani",
+    "intro": "El actor, cantante y productor ejecutivo argentino Raúl Padovani falleció este 20 de diciembre de 2026 a la edad de 76 años.",
+    "telegraph_url": "https://telegra.ph/Fallece-Raúl-Padovani-a-los-76-años-12-20",
+    "url": "https://enelensayomedia.com/notas/fallece-raul-padovani-a-los-76-anos-1220.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/fallece-raul-padovani-a-los-76-anos-1220.jpg",
+    "fecha": "2026-12-20T13:49:50.233130",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "In memoriam"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Mysterio deja AAA tras perder el Megacampeonato ante El Grande Americano",
     "artista": "Dominik Mysterio",
     "intro": "Dominik Mysterio se despide de Lucha Libre AAA Worldwide tras perder su oportunidad de recuperar el Megacampeonato AAA en Guerra de Titanes 2026, en la Arena Guadalajara.",
@@ -5774,19 +5788,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Chisme internacional"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Cody Rhodes regresa",
-    "artista": "Cody Rhodes",
-    "intro": "Cody Rhodes regresa a Lucha Libre AAA en Worlds Collide Doomsday. El evento se llevará a cabo el próximo 15 de diciembre en Florida, donde estrellas de Lucha Libre AAA…",
-    "telegraph_url": "https://telegra.ph/Cody-Rhodes-regresa-12-06",
-    "url": "https://enelensayomedia.com/notas/cody-rhodes-regresa-1206.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/cody-rhodes-regresa-1206.jpg",
-    "fecha": "2026-12-06T10:12:36.906824",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Luchas"
   }
 ]
