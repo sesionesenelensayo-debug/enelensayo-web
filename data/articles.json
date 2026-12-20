@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Detienen a Ari Telch en Cuernavaca; queda en libertad tras certificación médica",
+    "artista": "Ari Telch",
+    "intro": "El actor Ari Telch Benforado, de 64 años, fue detenido este sábado por elementos de la Secretaría de Protección y Auxilio Ciudadano (Seprac) de Cuernavaca, Morelos…",
+    "telegraph_url": "https://telegra.ph/Detienen-a-Ari-Telch-en-Cuernavaca-queda-en-libertad-tras-certificación-médica-12-20",
+    "url": "https://enelensayomedia.com/notas/detienen-a-ari-telch-en-cuernavaca-queda-en-libertad-tras-certificacio-1220.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/detienen-a-ari-telch-en-cuernavaca-queda-en-libertad-tras-certificacio-1220.jpg",
+    "fecha": "2026-12-20T07:56:51.125097",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Chisme"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Vicente García Plana en Cuenca",
     "artista": "Vicente García Plana",
     "intro": "Vicente García Plana presenta 'La Biblioteca Interior' en el Museo Casa Zavala de Cuenca. La exposición reúne más de nueve toneladas de libros y objetos hasta el 28 de marzo de 2027.",
@@ -5767,19 +5781,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Chisme internacional"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Papi Sánchez: 'La música ahora es de alquiler'",
-    "artista": "Papi Sánchez",
-    "intro": "El cantante dominicano Papi Sánchez declaró en una entrevista que 'la música ahora es de alquiler', refiriéndose a la dependencia de los servicios digitales.",
-    "telegraph_url": "https://telegra.ph/Papi-Sánchez-La-música-ahora-es-de-alquiler-12-05",
-    "url": "https://enelensayomedia.com/notas/papi-sanchez-la-musica-ahora-es-de-alquiler-1205.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/papi-sanchez-la-musica-ahora-es-de-alquiler-1205.jpg",
-    "fecha": "2026-12-05T09:08:39.944369",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Chisme"
   }
 ]
