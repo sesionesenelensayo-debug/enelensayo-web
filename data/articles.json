@@ -2,6 +2,21 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "María Félix: la boda que canceló y el hijo que perdió",
+    "artista": "María Félix",
+    "intro": "El video del canal En el Ensayo Media explora varios aspectos de la vida de la icónica actriz mexicana María Félix, incluyendo su boda cancelada…",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/maria-felix-la-boda-que-cancelo-y-el-hijo-que-perdio-1220.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/maria-felix-la-boda-que-cancelo-y-el-hijo-que-perdio-1220.jpg",
+    "fecha": "2026-12-20T15:31:29.297467",
+    "author": "Oliver Ken",
+    "views": 0,
+    "archivo": true,
+    "categoria": "Biografía"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Tini Stoessel y Rodrigo De Paul se casan en El Dok Haras con ceremonia íntima y privacidad total",
     "artista": "Tini Stoessel",
     "intro": "Tini Stoessel y Rodrigo De Paul se casaron el sábado 19 de diciembre de 2026 en El Dok Haras, un exclusivo espacio para eventos en Exaltación de la Cruz, provincia de Buenos Aires…",
@@ -5769,19 +5784,5 @@
     "fecha_original": "2026-12-07T02:22:43.820652",
     "ultima_actualizacion": "2026-12-08T21:04:20.971690",
     "actualizada": true
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Russell Crowe y Renée Zellweger: los rumores de tensión en 'Cinderella Man'",
-    "artista": "Russell Crowe y Renée Zellweger",
-    "intro": "Se investigan acusaciones sobre higiene y uso de dobles en la película de 2005.",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/russell-crowe-y-renee-zellweger-los-rumores-de-tension-en-cinderella-m-1206.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/russell-crowe-y-renee-zellweger-los-rumores-de-tension-en-cinderella-m-1206.jpg",
-    "fecha": "2026-12-06T16:21:59.442729",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Chisme internacional"
   }
 ]
