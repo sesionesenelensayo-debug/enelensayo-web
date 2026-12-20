@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Tenoch Huerta visita el Inter Miami y recibe playera",
+    "artista": "Tenoch Huerta",
+    "intro": "El actor mexicano Tenoch Huerta visitó las instalaciones del Inter Miami para un recorrido por el club.",
+    "telegraph_url": "https://telegra.ph/Tenoch-Huerta-visita-el-Inter-Miami-y-recibe-playera-12-20",
+    "url": "https://enelensayomedia.com/notas/tenoch-huerta-visita-el-inter-miami-y-recibe-playera-1220.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/tenoch-huerta-visita-el-inter-miami-y-recibe-playera-1220.jpg",
+    "fecha": "2026-12-20T08:30:58.208985",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Chisme"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Bowie 80 México: homenaje gratuito en Azcapotzalco, enero–febrero 2027",
     "artista": "David Bowie",
     "intro": "David Bowie cumpliría 80 años el 8 de enero de 2027, pero ya falleció; la ciudad lo recuerda con un ciclo gratuito en la alcaldía Azcapotzalco.",
@@ -5767,19 +5781,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Streaming"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "T1 sorprende y ficha a TenZ para la temporada 2027 de VALORANT",
-    "artista": "T1 recupera a TenZ para VALORANT 2027",
-    "intro": "El bicampeón internacional Tyson Ngo regresa oficialmente a la competencia profesional tras su retiro para unirse al roster estelar de T1 en VCT Pacific.",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/t1-sorprende-y-ficha-a-tenz-para-la-temporada-2027-de-valorant-1205.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/t1-sorprende-y-ficha-a-tenz-para-la-temporada-2027-de-valorant-1205.jpg",
-    "fecha": "2026-12-05T10:21:17.889163",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Esports"
   }
 ]
