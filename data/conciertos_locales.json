@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20 03:30",
+ "actualizado": "2026-12-20 09:01",
  "eventos": [
   {
    "id": "will-of-one|san-luis-potosi||x",
@@ -24513,6 +24513,86 @@
    "fuente": "Multiforo Digital",
    "tipo": "show",
    "fuente_url": "https://www.facebook.com/permalink.php?story_fbid=pfbid01Pbcq1Y7HkJPrYLoJcpggi1vb1fDQcu7KiiomUrsmXd5V1XUbQWu5BFxDKSUezTAl&id=100045250977206"
+  },
+  {
+   "id": "reyna-obdulia|morelia||x",
+   "banda": "REYNA OBDULIA",
+   "ciudad": "Morelia",
+   "estado": "Michoacán",
+   "lat": 19.706,
+   "lon": -101.195,
+   "recinto": "",
+   "fecha": "",
+   "hora": "",
+   "boletos": "",
+   "precio": "",
+   "genero": "",
+   "fuente": "búsqueda de bandas EEM",
+   "tipo": "banda"
+  },
+  {
+   "id": "porter|cuernavaca|campo-union-patriotas|x",
+   "banda": "Porter",
+   "ciudad": "Cuernavaca",
+   "estado": "Morelos",
+   "lat": 18.9242,
+   "lon": -99.2216,
+   "recinto": "Campo Unión Patriotas",
+   "fecha": "",
+   "hora": "",
+   "boletos": "",
+   "precio": "VIP: $1,200.00 MXN; Oro: $800.00 MXN (más cargos por servicio)",
+   "genero": "",
+   "fuente": "búsqueda de bandas EEM",
+   "tipo": "banda"
+  },
+  {
+   "id": "porter|cuernavaca||x",
+   "banda": "Porter",
+   "ciudad": "Cuernavaca",
+   "estado": "Morelos",
+   "lat": 18.9242,
+   "lon": -99.2216,
+   "recinto": "",
+   "fecha": "",
+   "hora": "",
+   "boletos": "",
+   "precio": "",
+   "genero": "",
+   "fuente": "búsqueda de bandas EEM",
+   "tipo": "banda"
+  },
+  {
+   "id": "malverdecrema|morelia||x",
+   "banda": "Malverdecrema",
+   "ciudad": "Morelia",
+   "estado": "Michoacán",
+   "lat": 19.706,
+   "lon": -101.195,
+   "recinto": "",
+   "fecha": "",
+   "hora": "",
+   "boletos": "",
+   "precio": "",
+   "genero": "",
+   "fuente": "búsqueda de bandas EEM",
+   "tipo": "banda"
+  },
+  {
+   "id": "muraya|morelia||x",
+   "banda": "MURAYA_",
+   "ciudad": "Morelia",
+   "estado": "Michoacán",
+   "lat": 19.706,
+   "lon": -101.195,
+   "recinto": "",
+   "fecha": "",
+   "hora": "",
+   "boletos": "",
+   "precio": "",
+   "genero": "",
+   "fuente": "búsqueda de bandas EEM",
+   "tipo": "banda"
   }
  ]
 }
