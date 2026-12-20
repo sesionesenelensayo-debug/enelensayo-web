@@ -1,5 +1,19 @@
 [
   {
+    "opinion": false,
+    "tipo": "reportaje",
+    "titulo": "Dplus KIA conquista el PMGC 2026 en Istanbul con 172 puntos",
+    "artista": "Dplus KIA conquista el PMGC 2026",
+    "intro": "El equipo surcoreano se coronó campeón al superar a Gaming Stars en la última partida del torneo.",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/dplus-kia-conquista-el-pmgc-2026-en-istanbul-con-172-puntos-1219.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/dplus-kia-conquista-el-pmgc-2026-en-istanbul-con-172-puntos-1219.jpg",
+    "fecha": "2026-12-19T18:59:25.318286",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Esports"
+  },
+  {
     "opinion": true,
     "tipo": "reportaje",
     "titulo": "Pattinson y Reeves rescatan 'The Hidden', el fracaso del DCU se multiplica",
@@ -5764,19 +5778,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Historias de terror"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "GTA 6 lidera nominaciones",
-    "artista": "GTA 6",
-    "intro": "GTA 6 encabeza las nominaciones para The Game Awards 2026 con 8 categorías. Se presentará en la gala del 10 de diciembre en el Peacock Theater de Los Ángeles.",
-    "telegraph_url": "https://telegra.ph/GTA-6-lidera-nominaciones-12-05",
-    "url": "https://enelensayomedia.com/notas/gta-6-lidera-nominaciones-1205.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/gta-6-lidera-nominaciones-1205.jpg",
-    "fecha": "2026-12-05T07:58:45.200729",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Videojuegos"
   }
 ]
