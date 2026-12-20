@@ -1,5 +1,19 @@
 [
   {
+    "opinion": true,
+    "tipo": "reportaje",
+    "titulo": "Scarlett Johansson se suma a 'The Batman Part II' por amor a Robert Pattinson.",
+    "artista": "The Batman Part II",
+    "intro": "Scarlett Johansson confirmó su participación en 'The Batman Part II', una película que ya está retrasada y sin su director original Matt Reeves, quien dejó el set por asuntos familiares.",
+    "telegraph_url": "https://telegra.ph/Scarlett-Johansson-se-suma-a-The-Batman-Part-II-por-amor-a-Robert-Pattinson-12-20",
+    "url": "https://enelensayomedia.com/notas/scarlett-johansson-se-suma-a-the-batman-part-ii-por-amor-a-robert-patt-1220.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/scarlett-johansson-se-suma-a-the-batman-part-ii-por-amor-a-robert-patt-1220.jpg",
+    "fecha": "2026-12-20T16:39:40.969491",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Marvel y DCU"
+  },
+  {
     "opinion": false,
     "tipo": "reportaje",
     "titulo": "Dwayne Johnson asiste a premiere de 'Jumanji: Mundo Abierto' en Los Ángeles",
@@ -5767,19 +5781,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Marvel y DCU"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Jesse Eisenberg desata misterio en Hollywood con duras críticas",
-    "artista": "Jesse Eisenberg",
-    "intro": "El actor de 43 años generó especulaciones tras calificar en una entrevista a un colega anónimo como fanfarrón y colocarse en un pedestal moral.",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/jesse-eisenberg-desata-misterio-en-hollywood-con-duras-criticas-1207.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/jesse-eisenberg-desata-misterio-en-hollywood-con-duras-criticas-1207.jpg",
-    "fecha": "2026-12-07T09:25:45.348722",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Chisme internacional"
   }
 ]
