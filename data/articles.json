@@ -1,5 +1,19 @@
 [
   {
+    "opinion": true,
+    "tipo": "reportaje",
+    "titulo": "Pattinson y Reeves rescatan 'The Hidden', el fracaso del DCU se multiplica",
+    "artista": "Robert Pattinson y Matt Reeves",
+    "intro": "Robert Pattinson y Matt Reeves anuncian el 17 de diciembre de 2026 un remake de 'The Hidden' (1987)…",
+    "telegraph_url": "https://telegra.ph/Pattinson-y-Reeves-rescatan-The-Hidden-el-fracaso-del-DCU-se-multiplica-12-20",
+    "url": "https://enelensayomedia.com/notas/pattinson-y-reeves-rescatan-the-hidden-el-fracaso-del-dcu-se-multiplic-1219.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/pattinson-y-reeves-rescatan-the-hidden-el-fracaso-del-dcu-se-multiplic-1219.jpg",
+    "fecha": "2026-12-19T18:39:31.814262",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Marvel y DCU"
+  },
+  {
     "opinion": false,
     "tipo": "reportaje",
     "titulo": "Lucas KG estrena 'NAVE', corrido tumbado con referencias a GTA",
@@ -5764,22 +5778,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Videojuegos"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Camila Cabello sube al ring de la Arena México para celebrar la lucha libre",
-    "artista": "Camila Cabello",
-    "intro": "La cantante Camila Cabello apareció el viernes 4 de diciembre de 2026 en la Arena México durante un evento del CMLL identificado como #ViernesEspectacularCMLL.",
-    "telegraph_url": "https://telegra.ph/Camila-Cabello-sube-al-ring-de-la-Arena-México-para-celebrar-la-lucha-libre-12-05",
-    "url": "https://enelensayomedia.com/notas/camila-cabello-sube-al-ring-de-la-arena-mexico-para-celebrar-la-lucha-1205.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/camila-cabello-sube-al-ring-de-la-arena-mexico-para-celebrar-la-lucha-1205.jpg",
-    "fecha": "2026-12-05T07:55:37.493877",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Chisme",
-    "fecha_original": "2026-12-05T07:55:37.493877",
-    "ultima_actualizacion": "2026-12-08T08:56:58.966890",
-    "actualizada": true
   }
 ]
