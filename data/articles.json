@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "DFernandes se proclama campeón de la SuperCup de LALIGA FC Pro",
+    "artista": "DFernandes y la SuperCup de LALIGA FC Pro",
+    "intro": "DFernandes se proclama campeón de la SuperCup de LALIGA FC Pro en GAMERGY Madrid, competición que reunirá a cuatro clubes y abrirá la temporada 2025/26.",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/dfernandes-se-proclama-campeon-de-la-supercup-de-laliga-fc-pro-1220.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/dfernandes-se-proclama-campeon-de-la-supercup-de-laliga-fc-pro-1220.jpg",
+    "fecha": "2026-12-20T10:32:21.607441",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Esports"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Molinette Cinema alista nueva música y disco inédito para 2027",
     "artista": "Molinette Cinema",
     "intro": "Molinette Cinema atraviesa su mejor momento dentro de la escena musical independiente en México.",
@@ -841,7 +855,10 @@
     "fecha": "2026-12-18T19:15:14.510965",
     "author": "Oliver Ken",
     "views": 0,
-    "categoria": "Música"
+    "categoria": "Música",
+    "fecha_original": "2026-12-18T19:15:14.510965",
+    "ultima_actualizacion": "2026-12-20T10:35:52.824065",
+    "actualizada": true
   },
   {
     "opinion": false,
@@ -5763,19 +5780,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Historias de terror"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Las 10 películas que más dinero perdieron según reportes recientes",
-    "artista": "las 10 películas que más dinero perdieron (mayores fracasos de taquilla recientes)",
-    "intro": "Un ranking basado en pérdidas estimadas, presupuestos y recaudaciones desastrosas.",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/las-10-peliculas-que-mas-dinero-perdieron-segun-reportes-recientes-1205.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/las-10-peliculas-que-mas-dinero-perdieron-segun-reportes-recientes-1205.jpg",
-    "fecha": "2026-12-05T19:18:24.541702",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Cine"
   }
 ]
