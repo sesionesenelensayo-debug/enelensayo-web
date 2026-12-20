@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Remake de Star Wars: Knights of the Old Republic deja de ser exclusivo de PS5",
+    "artista": "Star Wars: Knights of the Old Republic",
+    "intro": "El remake de Star Wars: Knights of the Old Republic dejó de ser exclusivo de PS5 y se lanzará en Xbox Series X|S, Nintendo Switch 2, PC (Steam) y PlayStation 5.",
+    "telegraph_url": "https://telegra.ph/Remake-de-Star-Wars-Knights-of-the-Old-Republic-deja-de-ser-exclusivo-de-PS5-12-20",
+    "url": "https://enelensayomedia.com/notas/remake-de-star-wars-knights-of-the-old-republic-deja-de-ser-exclusivo-1220.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/remake-de-star-wars-knights-of-the-old-republic-deja-de-ser-exclusivo-1220.jpg",
+    "fecha": "2026-12-20T17:53:20.854296",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Videojuegos"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Naruto: Shadow Rising anuncia estreno 2027 y nuevo manga en Jump Festa",
     "artista": "Naruto",
     "intro": "En la Jump Festa 2027, Masashi Kishimoto reveló que la saga de Naruto vuelve con \"Naruto: Shadow Rising\", una miniserie semanal que debutará en la Weekly Shōnen Jump.",
@@ -5770,19 +5784,5 @@
     "views": 0,
     "archivo": true,
     "categoria": "Misterio"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "El declive financiero de los clubes de esports fundados por futbolistas",
-    "artista": "Inversiones de futbolistas en esports",
-    "intro": "Diversos futbolistas apostaron por la creación de clubes de esports e inversiones en el sector, enfrentando severas pérdidas económicas y liquidaciones de sociedades.",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/el-declive-financiero-de-los-clubes-de-esports-fundados-por-futbolista-1207.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/el-declive-financiero-de-los-clubes-de-esports-fundados-por-futbolista-1207.jpg",
-    "fecha": "2026-12-07T10:46:31.574307",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Esports"
   }
 ]
