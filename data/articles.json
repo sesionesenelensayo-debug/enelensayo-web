@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Ibai propone a Sammis Reyes como rival de Andoni en La Velada del Año VII",
+    "artista": "Sammis Reyes",
+    "intro": "El 20 de diciembre de 2026, Ibai Llanos publicó un video en el que propone a Sammis Reyes, exjugador chileno de la NFL, como posible rival de Andoni para La Velada del Año VII.",
+    "telegraph_url": "https://telegra.ph/Ibai-propone-a-Sammis-Reyes-como-rival-de-Andoni-en-La-Velada-del-Año-VII-12-20",
+    "url": "https://enelensayomedia.com/notas/ibai-propone-a-sammis-reyes-como-rival-de-andoni-en-la-velada-del-ano-1220.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/ibai-propone-a-sammis-reyes-como-rival-de-andoni-en-la-velada-del-ano-1220.jpg",
+    "fecha": "2026-12-20T14:26:08.559743",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Live Streaming"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Jack Black sugiere su retiro de la actuación tras Minecraft 2",
     "artista": "Jack Black",
     "intro": "Jack Black sugirió que podría retirarse de la actuación y dejar Hollywood tras su participación en la secuela 'A Minecraft Movie Squared'.",
@@ -5773,20 +5787,5 @@
     "views": 0,
     "nota_dia": true,
     "categoria": "In memoriam"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Roy Orbison: 38 años de su muerte y el legado del supergrupo",
-    "artista": "Roy Orbison",
-    "intro": "En el video de En el Ensayo Media se conmemora el 38.º aniversario de la muerte de Roy Orbison, recordando la fecha de su fallecimiento…",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/roy-orbison-38-anos-de-su-muerte-y-el-legado-del-supergrupo-1206.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/roy-orbison-38-anos-de-su-muerte-y-el-legado-del-supergrupo-1206.jpg",
-    "fecha": "2026-12-06T11:19:09.994281",
-    "author": "Oliver Ken",
-    "views": 0,
-    "archivo": true,
-    "categoria": "Biografía"
   }
 ]
