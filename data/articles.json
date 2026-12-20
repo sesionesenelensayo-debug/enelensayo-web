@@ -1,6 +1,23 @@
 [
   {
     "opinion": false,
+    "tipo": "noticia",
+    "titulo": "Epic Games retira Palworld de su tienda y cancela la colaboración con Fortnite",
+    "artista": "Palworld",
+    "intro": "Epic Games quitó Palworld de la Epic Games Store y anuló la colaboración prevista con Fortnite a mediados de diciembre de 2026.",
+    "telegraph_url": "https://telegra.ph/Epic-Games-retira-Palworld-de-su-tienda-y-cancela-la-colaboración-con-Fortnite-12-20",
+    "url": "https://enelensayomedia.com/notas/epic-games-retira-palworld-de-su-tienda-y-cancela-la-colaboracion-con-1220.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/epic-games-retira-palworld-de-su-tienda-y-cancela-la-colaboracion-con-1220.jpg",
+    "fecha": "2026-12-20T13:13:19.090350",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Videojuegos",
+    "fecha_original": "2026-12-20T11:00:41.007027",
+    "ultima_actualizacion": "2026-12-20T13:13:19.090350",
+    "actualizada": true
+  },
+  {
+    "opinion": false,
     "tipo": "reportaje",
     "titulo": "Festival Luces de Invierno 2026: gratuito en el Zócalo de CDMX",
     "artista": "Festival Luces de Invierno",
@@ -54,20 +71,6 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Televisión"
-  },
-  {
-    "opinion": false,
-    "tipo": "noticia",
-    "titulo": "Epic Games retira Palworld de su tienda y cancela la colaboración con Fortnite",
-    "artista": "Palworld",
-    "intro": "Epic Games quitó Palworld de la Epic Games Store y anuló la colaboración prevista con Fortnite a mediados de diciembre de 2026.",
-    "telegraph_url": "https://telegra.ph/Epic-Games-retira-Palworld-de-su-tienda-y-cancela-la-colaboración-con-Fortnite-12-20",
-    "url": "https://enelensayomedia.com/notas/epic-games-retira-palworld-de-su-tienda-y-cancela-la-colaboracion-con-1220.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/epic-games-retira-palworld-de-su-tienda-y-cancela-la-colaboracion-con-1220.jpg",
-    "fecha": "2026-12-20T11:00:41.007027",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Videojuegos"
   },
   {
     "opinion": false,
