@@ -2,6 +2,23 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Avengers: Doomsday rompe récord de preestrenos en EE.UU. y Canadá con $75 M",
+    "artista": "Avengers: Doomsday",
+    "intro": "La nueva entrega del Universo Cinematográfico de Marvel, \"Avengers: Doomsday\", batió este jueves el récord histórico de ingresos en funciones de preestreno en Estados Unidos y Canadá…",
+    "telegraph_url": "https://telegra.ph/Avengers-Doomsday-rompe-récord-de-preestrenos-en-EEUU-y-Canadá-con-75-M-12-19",
+    "url": "https://enelensayomedia.com/notas/avengers-doomsday-rompe-record-de-preestrenos-en-ee-uu-y-canada-con-75-1219.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/avengers-doomsday-rompe-record-de-preestrenos-en-ee-uu-y-canada-con-75-1219.jpg",
+    "fecha": "2026-12-19T19:26:05.017954",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Marvel y DCU",
+    "fecha_original": "2026-12-19T10:06:30.252577",
+    "ultima_actualizacion": "2026-12-19T19:26:05.017954",
+    "actualizada": true
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Dplus KIA conquista el PMGC 2026 en Istanbul con 172 puntos",
     "artista": "Dplus KIA conquista el PMGC 2026",
     "intro": "El equipo surcoreano se coronó campeón al superar a Gaming Stars en la última partida del torneo.",
@@ -301,20 +318,6 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Escena local"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Avengers: Doomsday rompe récord de preestrenos en EE.UU. y Canadá con $75 M",
-    "artista": "Avengers: Doomsday",
-    "intro": "La nueva entrega del Universo Cinematográfico de Marvel, \"Avengers: Doomsday\", batió este jueves el récord histórico de ingresos en funciones de preestreno en Estados Unidos y Canadá…",
-    "telegraph_url": "https://telegra.ph/Avengers-Doomsday-rompe-récord-de-preestrenos-en-EEUU-y-Canadá-con-75-M-12-19",
-    "url": "https://enelensayomedia.com/notas/avengers-doomsday-rompe-record-de-preestrenos-en-ee-uu-y-canada-con-75-1219.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/avengers-doomsday-rompe-record-de-preestrenos-en-ee-uu-y-canada-con-75-1219.jpg",
-    "fecha": "2026-12-19T10:06:30.252577",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Marvel y DCU"
   },
   {
     "opinion": false,
