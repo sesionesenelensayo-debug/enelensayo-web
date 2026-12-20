@@ -1,6 +1,20 @@
 [
   {
     "opinion": false,
+    "tipo": "noticia",
+    "titulo": "Epic Games retira Palworld de su tienda y cancela la colaboración con Fortnite",
+    "artista": "Palworld",
+    "intro": "Epic Games quitó Palworld de la Epic Games Store y anuló la colaboración prevista con Fortnite a mediados de diciembre de 2026.",
+    "telegraph_url": "https://telegra.ph/Epic-Games-retira-Palworld-de-su-tienda-y-cancela-la-colaboración-con-Fortnite-12-20",
+    "url": "https://enelensayomedia.com/notas/epic-games-retira-palworld-de-su-tienda-y-cancela-la-colaboracion-con-1220.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/epic-games-retira-palworld-de-su-tienda-y-cancela-la-colaboracion-con-1220.jpg",
+    "fecha": "2026-12-20T11:00:41.007027",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Videojuegos"
+  },
+  {
+    "opinion": false,
     "tipo": "reportaje",
     "titulo": "DFernandes se proclama campeón de la SuperCup de LALIGA FC Pro",
     "artista": "DFernandes y la SuperCup de LALIGA FC Pro",
@@ -5769,19 +5783,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Marvel y DCU"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "El Hotel Cecil: crónica de un misterio oscuro en el corazón de Los Ángeles",
-    "artista": "el Hotel Cecil de Los Ángeles",
-    "intro": "Un hotel con más de un siglo de historia, crímenes y leyendas que lo convierten en un ícono del terror en la ciudad.",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/el-hotel-cecil-cronica-de-un-misterio-oscuro-en-el-corazon-de-los-ange-1205.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/el-hotel-cecil-cronica-de-un-misterio-oscuro-en-el-corazon-de-los-ange-1205.jpg",
-    "fecha": "2026-12-05T20:14:06.378812",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Historias de terror"
   }
 ]
