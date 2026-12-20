@@ -1,5 +1,19 @@
 [
   {
+    "opinion": false,
+    "tipo": "reportaje",
+    "titulo": "Lazy Boy se pelea a sillazos y lanza micrófono en conferencia previa a su combate en Santiago",
+    "artista": "Lazy Boy",
+    "intro": "El mexicano Ronaldo 'Lazy Boy' Rodríguez protagonizó un altercado durante una conferencia de prensa en Santiago de Chile…",
+    "telegraph_url": "https://telegra.ph/Lazy-Boy-se-pelea-a-sillazos-y-lanza-micrófono-en-conferencia-previa-a-su-combate-en-Santiago-12-20",
+    "url": "https://enelensayomedia.com/notas/lazy-boy-se-pelea-a-sillazos-y-lanza-microfono-en-conferencia-previa-a-1220.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/lazy-boy-se-pelea-a-sillazos-y-lanza-microfono-en-conferencia-previa-a-1220.jpg",
+    "fecha": "2026-12-20T17:14:22.713978",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Live Streaming"
+  },
+  {
     "opinion": true,
     "tipo": "reportaje",
     "titulo": "Scarlett Johansson se suma a 'The Batman Part II' por amor a Robert Pattinson.",
@@ -5767,19 +5781,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Esports"
-  },
-  {
-    "opinion": true,
-    "tipo": "reportaje",
-    "titulo": "David Corenswet asegura que seguirá como Superman pese al vacío de DC",
-    "artista": "David Corenswet",
-    "intro": "El actor que lleva la capa roja y azul, David Corenswet, rompió el silencio sobre su futuro en el universo de DC justo cuando la compañía atraviesa una de sus mayores crisis creativas.",
-    "telegraph_url": "https://telegra.ph/David-Corenswet-asegura-que-seguirá-como-Superman-pese-al-vacío-de-DC-12-07",
-    "url": "https://enelensayomedia.com/notas/david-corenswet-asegura-que-seguira-como-superman-pese-al-vacio-de-dc-1207.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/david-corenswet-asegura-que-seguira-como-superman-pese-al-vacio-de-dc-1207.jpg",
-    "fecha": "2026-12-07T10:05:24.370818",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Marvel y DCU"
   }
 ]
