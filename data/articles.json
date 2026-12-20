@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "María Félix: la boda cancelada y el hijo perdido",
+    "artista": "María Félix",
+    "intro": "María Félix sigue siendo hoy una referencia del cine mexicano por su trayectoria, su imagen de diva y sus episodios personales que marcaron su historia.",
+    "telegraph_url": "https://telegra.ph/María-Félix-la-boda-cancelada-y-el-hijo-perdido-12-20",
+    "url": "https://enelensayomedia.com/notas/maria-felix-la-boda-cancelada-y-el-hijo-perdido-1220.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/maria-felix-la-boda-cancelada-y-el-hijo-perdido-1220.jpg",
+    "fecha": "2026-12-20T14:34:06.839080",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reportaje"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Avengers: Doomsday, la peor calificada del UCM en Rotten Tomatoes",
     "artista": "Avengers: Doomsday",
     "intro": "¿Por qué una entrega de los Vengadores puede caer al fondo de la tabla de su propio universo?",
@@ -5769,22 +5783,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Marvel y DCU"
-  },
-  {
-    "opinion": true,
-    "tipo": "reportaje",
-    "titulo": "GTA VI incorpora primer personaje no binario, pero su presencia es cuestionada",
-    "artista": "GTA VI",
-    "intro": "Rockstar Games incluye a Cygnus, interpretado por Jesse James Rose, como curador de museo en el mundo abierto de la franquicia.",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/gta-vi-incorpora-primer-personaje-no-binario-pero-su-presencia-es-cues-1206.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/gta-vi-incorpora-primer-personaje-no-binario-pero-su-presencia-es-cues-1206.jpg",
-    "fecha": "2026-12-06T12:50:38.234082",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Agenda woke",
-    "fecha_original": "2026-12-06T12:50:38.234082",
-    "ultima_actualizacion": "2026-12-08T12:48:08.650526",
-    "actualizada": true
   }
 ]
