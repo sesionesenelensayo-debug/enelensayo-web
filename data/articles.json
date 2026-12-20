@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Daniel Betancourth fallece a los 46 años en Guayaquil",
+    "artista": "Daniel Betancourth",
+    "intro": "El cantante ecuatoriano Daniel Betancourth falleció el sábado 19 de diciembre de 2026 a los 46 años en Guayaquil, dejando un vacío en la música ecuatoriana.",
+    "telegraph_url": "https://telegra.ph/Daniel-Betancourth-fallece-a-los-46-años-en-Guayaquil-12-20",
+    "url": "https://enelensayomedia.com/notas/daniel-betancourth-fallece-a-los-46-anos-en-guayaquil-1219.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/daniel-betancourth-fallece-a-los-46-anos-en-guayaquil-1219.jpg",
+    "fecha": "2026-12-19T21:37:23.059267",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Chisme"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Bad Bunny lidera la consagración global de la música en español",
     "artista": "Bad Bunny",
     "intro": "¿Cómo encabeza Bad Bunny la consagración de la música en español en 2026? El artista encabeza la consagración global de la música en este idioma durante el año.",
@@ -5770,19 +5784,5 @@
     "fecha_original": "2026-12-04T14:13:29.463499",
     "ultima_actualizacion": "2026-12-08T12:56:54.520619",
     "actualizada": true
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Prime Video suma a su catálogo películas de Los juegos del hambre",
-    "artista": "Prime Video",
-    "intro": "Las películas 'Sinsajo Parte 1' y 'Sinsajo Parte 2' se añadieron recientemente al catálogo de Prime Video sin costo adicional.",
-    "telegraph_url": "https://telegra.ph/Prime-Video-suma-a-su-catálogo-películas-de-Los-juegos-del-hambre-12-05",
-    "url": "https://enelensayomedia.com/notas/prime-video-suma-a-su-catalogo-peliculas-de-los-juegos-del-hambre-1205.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/prime-video-suma-a-su-catalogo-peliculas-de-los-juegos-del-hambre-1205.jpg",
-    "fecha": "2026-12-05T08:57:52.907886",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Cine"
   }
 ]
