@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Avengers: Doomsday, la peor calificada del UCM en Rotten Tomatoes",
+    "artista": "Avengers: Doomsday",
+    "intro": "¿Por qué una entrega de los Vengadores puede caer al fondo de la tabla de su propio universo?",
+    "telegraph_url": "https://telegra.ph/Avengers-Doomsday-la-peor-calificada-del-UCM-en-Rotten-Tomatoes-12-20",
+    "url": "https://enelensayomedia.com/notas/avengers-doomsday-la-peor-calificada-del-ucm-en-rotten-tomatoes-1220.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/avengers-doomsday-la-peor-calificada-del-ucm-en-rotten-tomatoes-1220.jpg",
+    "fecha": "2026-12-20T14:26:23.059548",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Marvel y DCU"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Ibai propone a Sammis Reyes como rival de Andoni en La Velada del Año VII",
     "artista": "Sammis Reyes",
     "intro": "El 20 de diciembre de 2026, Ibai Llanos publicó un video en el que propone a Sammis Reyes, exjugador chileno de la NFL, como posible rival de Andoni para La Velada del Año VII.",
@@ -11,7 +25,7 @@
     "fecha": "2026-12-20T14:26:08.559743",
     "author": "Oliver Ken",
     "views": 0,
-    "categoria": "Live Streaming"
+    "categoria": "Streaming"
   },
   {
     "opinion": false,
@@ -5772,20 +5786,5 @@
     "fecha_original": "2026-12-06T12:50:38.234082",
     "ultima_actualizacion": "2026-12-08T12:48:08.650526",
     "actualizada": true
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Jaime Fernández, actor mexicano, fallece a los 78 años",
-    "artista": "Jaime Fernández",
-    "intro": "El actor mexicano Jaime Fernández falleció el sábado 5 de diciembre de 2026 a los 78 años de edad, según se reportó en redes sociales. Su muerte ha sido confirmada por familiares cercanos.",
-    "telegraph_url": "https://telegra.ph/Jaime-Fernández-actor-mexicano-fallece-a-los-78-años-12-06",
-    "url": "https://enelensayomedia.com/notas/jaime-fernandez-actor-mexicano-fallece-a-los-78-anos-1206.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/jaime-fernandez-actor-mexicano-fallece-a-los-78-anos-1206.jpg",
-    "fecha": "2026-12-06T12:02:49.814266",
-    "author": "Oliver Ken",
-    "views": 0,
-    "nota_dia": true,
-    "categoria": "In memoriam"
   }
 ]
