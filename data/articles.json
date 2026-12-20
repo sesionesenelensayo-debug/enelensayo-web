@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Festival Luces de Invierno 2026: gratuito en el Zócalo de CDMX",
+    "artista": "Festival Luces de Invierno",
+    "intro": "El Festival Luces de Invierno 2026 se presenta hoy, 20 de diciembre, en el Zócalo de la Ciudad de México con presentaciones y actividades culturales totalmente gratuitas.",
+    "telegraph_url": "https://telegra.ph/Festival-Luces-de-Invierno-2026-gratuito-en-el-Zócalo-de-CDMX-12-20",
+    "url": "https://enelensayomedia.com/notas/festival-luces-de-invierno-2026-gratuito-en-el-zocalo-de-cdmx-1220.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/festival-luces-de-invierno-2026-gratuito-en-el-zocalo-de-cdmx-1220.jpg",
+    "fecha": "2026-12-20T13:10:26.782484",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Cultura"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Marvel Studios confirma a Almería para rodar 'Avengers: Secret Wars'",
     "artista": "Avengers: Secret Wars",
     "intro": "Está confirmado oficialmente que Marvel Studios eligió la provincia española de Almería como escenario para rodar parte de las escenas de 'Vengadores: Secret Wars'.",
@@ -5771,20 +5785,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Marvel y DCU"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Chisme de pasillo: Christian Nodal y Ángela Aguilar eliminan cuenta conjunta",
-    "artista": "Chisme de pasillo",
-    "intro": "En el video publicado por el canal En el Ensayo Media se comenta la creación y posterior eliminación de la cuenta conjunta de Instagram 'Lo de nosotros'…",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/chisme-de-pasillo-christian-nodal-y-angela-aguilar-eliminan-cuenta-con-1205.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/chisme-de-pasillo-christian-nodal-y-angela-aguilar-eliminan-cuenta-con-1205.jpg",
-    "fecha": "2026-12-05T23:06:10.760278",
-    "author": "Oliver Ken",
-    "views": 0,
-    "archivo": true,
-    "categoria": "Chisme"
   }
 ]
