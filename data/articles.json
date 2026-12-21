@@ -1,5 +1,19 @@
 [
   {
+    "opinion": false,
+    "tipo": "reportaje",
+    "titulo": "Maná despide el año con dos conciertos en la Ciudad de México",
+    "artista": "Maná",
+    "intro": "Los días 16 y 17 de diciembre de 2026, la banda mexicana Maná ofreció dos presentaciones en el Estadio GNP Seguros de la Ciudad de México para cerrar el año como parte del Vivir Sin Aire Tour.",
+    "telegraph_url": "https://telegra.ph/Maná-despide-el-año-con-dos-conciertos-en-la-Ciudad-de-México-12-21",
+    "url": "https://enelensayomedia.com/notas/mana-despide-el-ano-con-dos-conciertos-en-la-ciudad-de-mexico-1221.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/mana-despide-el-ano-con-dos-conciertos-en-la-ciudad-de-mexico-1221.jpg",
+    "fecha": "2026-12-21T11:44:29.901169",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reportaje"
+  },
+  {
     "opinion": true,
     "tipo": "reportaje",
     "titulo": "Mito vs realidad: Solo usamos el 10% de nuestro cerebro",
@@ -5782,20 +5796,6 @@
     "url": "https://enelensayomedia.com/notas/rels-b-anuncia-cuatro-conciertos-en-mexico-para-2027-1208.html",
     "imagen_url": "https://enelensayomedia.com/img/notas/rels-b-anuncia-cuatro-conciertos-en-mexico-para-2027-1208.jpg",
     "fecha": "2026-12-08T12:05:22.131854",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Conciertos"
-  },
-  {
-    "opinion": false,
-    "tipo": "noticia",
-    "titulo": "Zurdok anuncia shows en Guadalajara y Monterrey en junio de 2027",
-    "artista": "Zurdok",
-    "intro": "La banda regresa a dos ciudades clave con giras y preventa de boletos disponible el 4 de diciembre.",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/zurdok-anuncia-shows-en-guadalajara-y-monterrey-en-junio-de-2027-1208.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/zurdok-anuncia-shows-en-guadalajara-y-monterrey-en-junio-de-2027-1208.jpg",
-    "fecha": "2026-12-08T12:02:34.774227",
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Conciertos"
