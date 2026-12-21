@@ -1,6 +1,20 @@
 [
   {
     "opinion": false,
+    "tipo": "reportaje",
+    "titulo": "Team Liquid remonta un reverse sweep 3-2 y arrebata el título de DreamLeague Season 30",
+    "artista": "Dota 2: DreamLeague Season 30",
+    "intro": "Tras caer 0-2 ante la racha invicta de Team Yandex, Liquid ganó tres partidas consecutivas para coronarse campeón y sumar 3,000 puntos EPT.",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/team-liquid-remonta-un-reverse-sweep-3-2-y-arrebata-el-titulo-de-dream-1221.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/team-liquid-remonta-un-reverse-sweep-3-2-y-arrebata-el-titulo-de-dream-1221.jpg",
+    "fecha": "2026-12-21T17:18:00.844402",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Esports"
+  },
+  {
+    "opinion": false,
     "tipo": "noticia",
     "titulo": "Sky Team Original triunfa en Arena México",
     "artista": "Sky Team",
@@ -5810,19 +5824,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Chisme internacional"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Avengers: Secret Wars comienza su rodaje y mantiene fecha de estreno 17/12/2027",
-    "artista": "Avengers: Secret Wars",
-    "intro": "El presidente de Marvel Studios, Kevin Feige, confirmó en una rueda de prensa en Seúl que el rodaje de \"Avengers: Secret Wars\" ya está en marcha.",
-    "telegraph_url": "https://telegra.ph/Avengers-Secret-Wars-comienza-su-rodaje-y-mantiene-fecha-de-estreno-17122027-12-08",
-    "url": "https://enelensayomedia.com/notas/avengers-secret-wars-comienza-su-rodaje-y-mantiene-fecha-de-estreno-17-1208.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/avengers-secret-wars-comienza-su-rodaje-y-mantiene-fecha-de-estreno-17-1208.jpg",
-    "fecha": "2026-12-08T14:36:34.030675",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Marvel y DCU"
   }
 ]
