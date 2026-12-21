@@ -1,6 +1,20 @@
 [
   {
     "opinion": false,
+    "tipo": "reportaje",
+    "titulo": "Call of Duty: Modern Warfare 4 ofrece prueba gratuita hasta el 21 de diciembre",
+    "artista": "Call of Duty: Modern Warfare 4",
+    "intro": "Call of Duty: Modern Warfare 4 se puso a disposición de los jugadores el 18 de diciembre de 2026 con una prueba gratuita que incluye las dos primeras misiones de la campaña…",
+    "telegraph_url": "https://telegra.ph/Call-of-Duty-Modern-Warfare-4-ofrece-prueba-gratuita-hasta-el-21-de-diciembre-12-21",
+    "url": "https://enelensayomedia.com/notas/call-of-duty-modern-warfare-4-ofrece-prueba-gratuita-hasta-el-21-de-di-1220.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/call-of-duty-modern-warfare-4-ofrece-prueba-gratuita-hasta-el-21-de-di-1220.jpg",
+    "fecha": "2026-12-20T21:55:46.340421",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Videojuegos"
+  },
+  {
+    "opinion": false,
     "tipo": "noticia",
     "titulo": "Avengers: Doomsday rompe récord de taquilla con $180 millones en su primer día",
     "artista": "Avengers: Doomsday",
@@ -5778,22 +5792,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Historias de terror"
-  },
-  {
-    "opinion": false,
-    "tipo": "noticia",
-    "titulo": "Alejandra Gaxiola sale",
-    "artista": "La Mansión VIP 2",
-    "intro": "El domingo 6 de diciembre, Alejandra Gaxiola se convirtió en la cuarta eliminada de La Mansión VIP 2. Este hecho ocurrió en el reality show de HotSpanish, generando interés en la audiencia.",
-    "telegraph_url": "https://telegra.ph/Alejandra-Gaxiola-sale-12-07",
-    "url": "https://enelensayomedia.com/notas/alejandra-gaxiola-sale-1207.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/alejandra-gaxiola-sale-1207.jpg",
-    "fecha": "2026-12-07T21:05:01.941399",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Reality",
-    "fecha_original": "2026-12-07T09:07:29.300720",
-    "ultima_actualizacion": "2026-12-08T12:16:20.494631",
-    "actualizada": true
   }
 ]
