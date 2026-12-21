@@ -1,4 +1,21 @@
 {
+ "Terror y misterio": {
+  "shorts": [],
+  "longs": [
+   {
+    "id": "4lR3oQ_zadk",
+    "titulo": "Descubrió una cueva con cristales de 13 metros… y nadie salió vivo 10 minutos después",
+    "fecha": "2026-12-21",
+    "nota": "https://enelensayomedia.com/notas/descubrio-una-cueva-con-cristales-de-13-metros-y-nadie-salio-vivo-10-m-1221.html"
+   },
+   {
+    "id": "OEpGPUpahoM",
+    "titulo": "30 años después: el misil radiactivo que destruyó la comunicación en Zona del Silencio",
+    "fecha": "2026-12-08",
+    "nota": "https://enelensayomedia.com/notas/30-anos-despues-el-misil-radiactivo-que-destruyo-la-comunicacion-en-zo-1208.html"
+   }
+  ]
+ },
  "Biografía": {
   "shorts": [
    {
@@ -123,16 +140,5 @@
    }
   ],
   "longs": []
- },
- "Terror y misterio": {
-  "shorts": [],
-  "longs": [
-   {
-    "id": "OEpGPUpahoM",
-    "titulo": "30 años después: el misil radiactivo que destruyó la comunicación en Zona del Silencio",
-    "fecha": "2026-12-08",
-    "nota": "https://enelensayomedia.com/notas/30-anos-despues-el-misil-radiactivo-que-destruyo-la-comunicacion-en-zo-1208.html"
-   }
-  ]
  }
 }
