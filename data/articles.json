@@ -1,6 +1,20 @@
 [
   {
     "opinion": false,
+    "tipo": "reportaje",
+    "titulo": "Luisito Comunica se comprometió en Japón con Ary Tenorio",
+    "artista": "Luisito Comunica",
+    "intro": "Luisito Comunica y Ary Tenorio anunciaron oficialmente su compromiso matrimonial el lunes 21 de diciembre de 2026 mediante una publicación conjunta en Instagram, a unos días de Navidad, desde Japón.",
+    "telegraph_url": "https://telegra.ph/Luisito-Comunica-se-comprometió-en-Japón-con-Ary-Tenorio-12-21",
+    "url": "https://enelensayomedia.com/notas/luisito-comunica-se-comprometio-en-japon-con-ary-tenorio-1221.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/luisito-comunica-se-comprometio-en-japon-con-ary-tenorio-1221.jpg",
+    "fecha": "2026-12-21T17:56:05.987389",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Chisme"
+  },
+  {
+    "opinion": false,
     "tipo": "noticia",
     "titulo": "Sul Kyung-gu se impone a Tom Cruise en Florida",
     "artista": "Tom Cruise",
@@ -5811,19 +5825,5 @@
     "fecha_original": "2026-12-08T20:01:36.788527",
     "ultima_actualizacion": "2026-12-10T16:33:09.620854",
     "actualizada": true
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Las 10 películas más esperadas de 2026 que no cumplieron las expectativas",
-    "artista": "las 10 grandes decepciones de 2026 según la crítica (peor calificadas con más expectativa)",
-    "intro": "Un ranking basado en datos de taquilla, presupuestos y críticas revela decepciones de alto presupuesto y gran expectativa.",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/las-10-peliculas-mas-esperadas-de-2026-que-no-cumplieron-las-expectati-1208.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/las-10-peliculas-mas-esperadas-de-2026-que-no-cumplieron-las-expectati-1208.jpg",
-    "fecha": "2026-12-08T19:15:18.369028",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Cine"
   }
 ]
