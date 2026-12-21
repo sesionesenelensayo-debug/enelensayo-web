@@ -1,6 +1,20 @@
 [
   {
     "opinion": false,
+    "tipo": "noticia",
+    "titulo": "One Piece: God Valley confirma estreno en cines para 2027",
+    "artista": "One Piece",
+    "intro": "La película One Piece: God Valley confirma su fecha de estreno para el 6 de agosto de 2027 en los cines japoneses, junto con la presentación de su primer avance.",
+    "telegraph_url": "https://telegra.ph/One-Piece-God-Valley-confirma-estreno-en-cines-para-2027-12-21",
+    "url": "https://enelensayomedia.com/notas/one-piece-god-valley-confirma-estreno-en-cines-para-2027-1220.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/one-piece-god-valley-confirma-estreno-en-cines-para-2027-1220.jpg",
+    "fecha": "2026-12-20T20:03:34.543783",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Videojuegos"
+  },
+  {
+    "opinion": false,
     "tipo": "reportaje",
     "titulo": "La Granja VIP 2026: final hoy a las 20:00 y premio de 2 millones",
     "artista": "La Granja VIP 2026",
@@ -5775,19 +5789,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Doblaje"
-  },
-  {
-    "opinion": true,
-    "tipo": "reportaje",
-    "titulo": "Stan: 'The Batman 2' es mi trabajo más difícil, pero el DCU sigue en el fracaso",
-    "artista": "The Batman 2",
-    "intro": "Sebastian Stan, conocido por su labor en nueve películas de Marvel, declara que 'The Batman: Parte II' representa el trabajo más exigente de su carrera.",
-    "telegraph_url": "https://telegra.ph/Stan-The-Batman-2-es-mi-trabajo-más-difícil-pero-el-DCU-sigue-en-el-fracaso-12-08",
-    "url": "https://enelensayomedia.com/notas/stan-the-batman-2-es-mi-trabajo-mas-dificil-pero-el-dcu-sigue-en-el-fr-1207.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/stan-the-batman-2-es-mi-trabajo-mas-dificil-pero-el-dcu-sigue-en-el-fr-1207.jpg",
-    "fecha": "2026-12-07T18:49:19.285418",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Marvel y DCU"
   }
 ]
