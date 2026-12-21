@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Princesa Alba anuncia concierto gratis en el Zócalo de CDMX",
+    "artista": "Princesa Alba",
+    "intro": "Princesa Alba se presentará el 30 de diciembre en el Zócalo de la Ciudad de México como parte del festival Luces de Invierno 2026.",
+    "telegraph_url": "https://telegra.ph/Princesa-Alba-anuncia-concierto-gratis-en-el-Zócalo-de-CDMX-12-21",
+    "url": "https://enelensayomedia.com/notas/princesa-alba-anuncia-concierto-gratis-en-el-zocalo-de-cdmx-1221.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/princesa-alba-anuncia-concierto-gratis-en-el-zocalo-de-cdmx-1221.jpg",
+    "fecha": "2026-12-21T15:32:48.999616",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Música"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "The Pitt temporada 3: tráiler y estreno el 7 de enero de 2027",
     "artista": "The Pitt",
     "intro": "HBO Max presenta el nuevo tráiler de la temporada 3 de The Pitt el 21 de diciembre de 2026.",
@@ -5792,19 +5806,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Cine"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Voces en español de Gokú y Vegeta llegan a Lima para evento Guerreros Z 3.0",
-    "artista": "Voces en español de Gokú y Vegeta",
-    "intro": "Los actores de doblaje mexicanos Mario Castañeda y René García, voz de Gokú y Vegeta en el doblaje latino de Dragon Ball, llegan a Lima para la tercera edición del evento Guerreros Z 3.0…",
-    "telegraph_url": "https://telegra.ph/Voces-en-español-de-Gokú-y-Vegeta-llegan-a-Lima-para-evento-Guerreros-Z-30-12-08",
-    "url": "https://enelensayomedia.com/notas/voces-en-espanol-de-goku-y-vegeta-llegan-a-lima-para-evento-guerreros-1208.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/voces-en-espanol-de-goku-y-vegeta-llegan-a-lima-para-evento-guerreros-1208.jpg",
-    "fecha": "2026-12-08T14:02:11.424506",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Doblaje"
   }
 ]
