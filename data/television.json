@@ -1,5 +1,5 @@
 {
- "actualizado": "21/12/2026 05:31",
+ "actualizado": "21/12/2026 11:40",
  "recomendadas": [
   {
    "slug": "spartacus",
@@ -32,14 +32,52 @@
    "titulo": "Outlander",
    "tipo": "Serie",
    "alias": "outlander(?!:? blood)(?!.{0,12}blood of my blood)",
-   "noticias": []
+   "noticias": [
+    {
+     "titulo": "Buenas noticias para los fans de 'Outlander': el futuro de la saga fantástica ya está decidido",
+     "medio": "SensaCine México",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBqb3E1SGdqMlR1Z18yek1rODFQX1F3ZDV2Snp2YTlyeXVrWmJVdUItZjdCZnBlRWRLUS1VWXRnUGcyNUpKZks1WExaSG5VblhwTEw5eDJ2QkttNW55TkRoUGlFNGQxQ2dp0gFuQVVfeXFMT29qUjZ0LVozUXlYNHQxNW9NTWlaT3BZcG53WXd4dmdJcUJ0UEdQN29Nbm5uNUJkd2pxbmZYUk53WkNzODlMckc5MG9NV19FdGpuTHNOTFZLT3A1ekZpQjFtVkx3U242RjlzY002OFE?oc=5",
+     "fecha": "2026-12-19"
+    },
+    {
+     "titulo": "El terremoto Outlander sacude Escocia y sus réplicas agitan el turismo en busca de escenarios",
+     "medio": "El Constitucional",
+     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNY0JfZTR0a09CbndMTHlpTVBfRVc2dkxYYzROa2x3dGc5SmhZU05ucDl0Y1RMOF9pbWsweTdTZ3Nib0t2V0lkcWlzUlg3WDhLM05HMjIzR04wSW5xOTgyTE9pbWtfNmZSazFyRmMyMjRDUy16ZnA5TndoNzZCd1RQaTY3R0xiWEdFVmp3M3RWYmxWdFhrQ2xSb1RfWmNUbFcxUXJ1blNTV19rSkdZVUJaMTh4UFVsUUNUcTJaMlhPYnlhTjdnVXJTRG9Hb3RPckZNZGpSNEY4VWpEMU1tMkgwZlJ3?oc=5",
+     "fecha": "2026-12-15"
+    },
+    {
+     "titulo": "Imágenes y fotos de la serie Outlander",
+     "medio": "kinoafisha.info",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1UbW95OGZtX2xWOEJrY2lpSGl0elN1M0U4QUttMHl4UHQ0a1ZXUTl6d0YwTFNWcmczWUtvQ2I1WHlkT0hNMHZjd3VYb2p4N0o5Z2NZWnA3UlBRZVhTMzdKcDFIR0Y?oc=5",
+     "fecha": "2026-12-12"
+    }
+   ]
   },
   {
    "slug": "los-soprano",
    "titulo": "Los Soprano",
    "tipo": "Serie",
    "alias": "sopranos?\\b",
-   "noticias": []
+   "noticias": [
+    {
+     "titulo": "Los Soprano vuelve a HBO Max restaurada en 4K: qué cambia y cuándo sale la edición limitada",
+     "medio": "Infomiba",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPLUY3WkQtbTJlNzBFNE9EcnB6OXRfSWE0Q1o1d1BUTzNmTTYzNVhHQ1J6TnZsdlRXUTE3enlDZXNhQTBaa1NzREowTmN4UmZMNFEzdkhEc3FtNWxDUnVqdTNZZjVlWVZEYWlVcHh2OE9oQW8wNVpQR3lHRXRSajlWX0lZUEJEbDdUQ3V3RC1yaWhhUVhoT1VVcENtMzhsYm4yMm5GR3V1UXA4RE9XYV9DZk1JVG0wOTlaSFlZY2psVXA0R3RY?oc=5",
+     "fecha": "2026-12-17"
+    },
+    {
+     "titulo": "Imágenes y fotos de la serie The Sopranos",
+     "medio": "kinoafisha.info",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE43UU1heFFyQUVDalVvcGJFeUs2alZPQWtTM2Z4dVJxNzlReVc4ZDZDcmpHcEhhQVR6OUJFSEUyRHFmN2lfS08teGJHS2VpY05PVzd1dTk4d1BFTEVyUUl6cGg4Q3g4Sk9j?oc=5",
+     "fecha": "2026-12-14"
+    },
+    {
+     "titulo": "¿Qué significa el final de ‘The Sopranos’? Las pistas que dejó David Chase",
+     "medio": "LifeBoxset",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOMDR6cjliUnFvMkVJbnRadGpEb0VUVHYxX1d2MnF4b0cwZll1VjVHUUhNZnpfdlJiUEFlZjd0Nmd0RWtjd0JnTWliZWh6eGVJYVlhdXFrY0RMaHNaUlplX1Q3VUNVd0hXM0R5ZFpmd3pIZzQxRjA5dndrMTlQZTgwMEVB?oc=5",
+     "fecha": "2026-12-11"
+    }
+   ]
   },
   {
    "slug": "breaking-bad",
@@ -100,6 +138,12 @@
    "alias": "\\bscrubs\\b",
    "noticias": [
     {
+     "titulo": "Declaran culpable a exproductor de Scrubs por delitos sexuales",
+     "medio": "tribunanoticias.mx",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQS3hiZFdBbEswMjBnMjZiMjlXdW1FSG5STndKN1NPTjVaVE15bXVlMHViQUdielpUS3E1QmNoYlpaV0loNzJycWMyN0x2TG4xRkw0dHRYLWNoOF82OTFhQ2pzLXRZX0czNkdHbV9abFU2VDk5YkxwdGZzVDI0VW9yTW9tWmFkQWlTaXF6QktZbEN1ZmdK?oc=5",
+     "fecha": "2026-12-21"
+    },
+    {
      "titulo": "Escritor de \"Scrubs\", culpable por 11 delitos de índole sexual; llevaba 4 años, encarcelado, a la espera de ser juzgado",
      "medio": "El Universal",
      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQUmY4QzMyQmxnMkJlQzJITHVqX1QxVHVuV1FlV2tpNFFlUDN1UDJMZXhBd0Z0dnRjTmEtLS1BejBISmxpZi15LU9KMVlkUTllV2NrdnBvaGlvc01WQ3luZ2F5M2NBM2ptZmt3NWc4a3RxemZTQ0RORmJMODY4UlpZaks1Y3d4eU9zSVplQzBRRnM2WkVGM21wWXZOY1VHc3JXUFdjWDFNajRkamRLdjA0ZGZtcGVoUUJNb0d6WUIybHVwZUt4NG1iZGZyQ3ZyYlZpVllrU1VFMFplcTItWnpfUHBDZFpkdUdZczZIZGdYdw?oc=5",
@@ -109,12 +153,6 @@
      "titulo": "Declaran culpable a exguionista de ‘Scrubs’ por abuso sexual",
      "medio": "INFO7",
      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcE5rUV9xR1lkT1RTWUhVeU1tZkUwdFI4MlV1UF93MENBOXlQQ3gzNlNyOG1fMUpVbFNWUW42bmlRd2xQZWd0RE9zeUJsdkxpbTduNjhJWVd2Y2tWUHhpSEJwejdXOUhjLXRBbFV0TWE3SlFVSzNZQnd1YUthZkUySk92eG42WmFhSzdFSVM0YnJOaUVYbHE4bjc4aF8zSk1a?oc=5",
-     "fecha": "2026-12-19"
-    },
-    {
-     "titulo": "Declararon culpable a Eric Weinberg, productor de la serie ‘Scrubs’, por agresiones sexuales contra siete mujeres",
-     "medio": "Infobae",
-     "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNeU5GNjhjTU5ncjB1cEpqd3V3cE84ME1HM2cxRmI2a3ZhWUIxMm1IQ2tOMWxXbDZicVU3Z1p1a3ZialdSS0lObmRMUy1vZ2JEeWhBamNfRVRmdFJ6dThhWFN4SHpyUzZSeTFwQW1nS3ZIVzBpcmJ2bWRqa1ppaXBzd056dmNvTFlZWTZBTklFRm5US25aM251Szd2QTc5b3FyT2VEOEFFYm9DTi1LU1VaT1hnUS02ZFNfdkpNbTMzdXBrWXlNX3llY01nS3MzN01mN0FYUmp2bVBOeEJnN2ZUZXppQUlmUdIBgAJBVV95cUxOVEoyVW5wcEhqQTB5SlNzZHBudE1JZU1TTDJvdDZhOG5LMlF6Q2V2WjVKdGhaY0NRZ3d0OFNodEJLd0h3YU5MR3lSRVFaRVFmM2dxRWlfV0dCR0pRTkVBcFVvR2pMMUpiOXpGQmlFUHVhYnkzRTg2ZzlYSkJGSmlLZHVFdXc2X1BYb042RnI0TmFCTmdNTDU2YjdLdXZjRXdPVTBUU0VDaXlEd2xWUlBra0ZNU3ZtUWZ5YWRWS19JMnJLTkRoM0NwN29DNTBuTEc5Qk83ZEFHVEMyUW1KTXdMaGZBQUJYUHlrUjhqREJuOXlMRVgzU3RuZnFrcjRacTlZ?oc=5",
      "fecha": "2026-12-19"
     }
    ]
@@ -126,22 +164,22 @@
    "alias": "game of thrones|juego de tronos",
    "noticias": [
     {
+     "titulo": "Kit Harington se alegra de que la gente siga viendo Game Of Thrones",
+     "medio": "Yahoo en Español Vida y Estilo",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWTRQZmtSOFRmQnRwc2VqeF94SjN1Rllmd04wZGxWOURkbndMSkRUX1JRejR5Xzk5Vk5HYlhDQ1pLQTk5OGtQVzhIMTdTb0hCR3JNSG41Rk0yTC1tSDZ3SzZQckE1bUwyYXVMUWRDZTQ4U2Jjczh6MTF2R0hpcGVNbTAtRFBkdG5FRHc?oc=5",
+     "fecha": "2026-12-21"
+    },
+    {
+     "titulo": "\"Game of Thrones\": Season 3 Character Posters",
+     "medio": "IMDb",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNa0twb3Q4ZUVMYTVNeWpLdHdNMUk0TWNKVktSV1hRVTh6LXZJRUdhdkF4c0QxTEs4SWlDSkRTU2N1SFJIZUR1WG81a0o1OGtXSDJZTlNKMDhhQ3M2Y18wSGs4bGdRM3Rpbjl6Z2xVbjRUVkFRYzZEQVRTYnVLd2MyRHRB?oc=5",
+     "fecha": "2026-12-20"
+    },
+    {
      "titulo": "Kit Harington abrió la puerta al regreso de Jon Snow en “Game of Thrones”: “No está muerto”",
      "medio": "Infobae",
      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQYXFuMERDVmh3UTBGdko3Q0RrSFJvejZmakdtbHFwSWREYk9VYXdyZVRDbzlDQTFDMDR2bi1WSF9XTldfYUUzaVZJNlBhZ1ZVNjc2aDdGcGhWQlFpLWVyb0xJVGExcS0yYlBUYk8xODFlbDNaVFpOaE0zM0FCb1ZoNWNWdmNhZXlXdVhhRHV4N2U1a3hVWGRPR2I5cG1CT3lpc2tsLWIzSWVJTlo2WUhxZFZkWGc4SjFjWi1hSDZmUy1qNTBVd2xqMEFQdnNMWWJTN1lSa9IB7wFBVV95cUxPektlVXg1MGY4TzVIWXg4WmNCc0tNdEpydVNYNlpPTTRHem1neWZiNlZzNkRjb3NIdFZ0dEM4aXNfUTY1Y1dMdEF1cTdkOHgtdDBRTXhXWWtrTGhFT1R0Ti11OWZ5MW9DNVBpTDU3RUpSZi1tUHROeVJXQ2xrQ1VEdmRKalQ5QmxEeEJ5NzVpS29sakhxbDZMVWN1YmJxTTE4cGtzV1ktbU00d25SeTRaWkhZT1FpMXRFdnBWNFpKY1pCaWZuWGNaa1c2UTFlU19HcU15ZDJTdmZqOENvR0FPbmtwSlFlYUdsT2N3eEtTZw?oc=5",
      "fecha": "2026-12-19"
-    },
-    {
-     "titulo": "Best Game of Thrones Characters",
-     "medio": "IMDb",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9KSFZIMlVmUXZvZk4zb1lqNnB6ZGlZdmdrWnI3R2tCZWVrdWdoa2ZMZ0dadW90QjFVd2lVRm96N3BQbVV0REZYMzIwb1dlX0tnMDNWNkxKSTc4NFBBOXlhazVCdUdNLU8tMXZ2QUQ4dElTd1Jq?oc=5",
-     "fecha": "2026-12-18"
-    },
-    {
-     "titulo": "‘Winds of Winter’: ¿cuándo terminará George R. R. Martin el próximo libro de la saga de ‘Game of Thrones’?",
-     "medio": "Independent en Español",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQTQ0WG5aTGVmSzFfeDBjVnlwQXVwOFJQWG5fOUpmdWgtTTJMMzJzdEhMOURwaUhqQ0M3RTUweE5zdEU2UHY4NlBMUlVUX3Vvdy1yWUhldmdPbWJpcWt0TF9SUlFfTUhST09rc2V2WnpxNGhFSFRxWmRSZ2ZMbkxOY0FnY0hQdTRuTVk2VkVsWHlUbmhlb1pnQWR3S3U0SXlQdTNwclYyYmVTOEpaQ0hDQXJFNURaYmR3SzAxNQ?oc=5",
-     "fecha": "2026-12-16"
     }
    ]
   },
@@ -197,9 +235,9 @@
      "fecha": "2026-12-19"
     },
     {
-     "titulo": "Jump Festa 2027 revela sus horarios oficiales, ¿a qué hora ver los anuncios de One Piece, Jujutsu Kaisen, Naruto, Demon Slayer, My Hero Academia y más",
-     "medio": "Yahoo",
-     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSFM5WHVoQnlsTjZPaWoteDdYS1ZLalZCRS1Nb1RjU0IyZzliajN3ck51dkFqTUd2VWhXaDY5XzZVUGdXM21lWnpHNlMwYlNfS1FMQTZSRWhNdG9CbzdCZmNlYTlLZHJsWXlPbE5jdVdXMV9qRkZnazJ0WDJWTFNUaHJYdkZLdw?oc=5",
+     "titulo": "Con novedades sobre Demon Slayer y otros animes: calendario completo del evento Jump Festa 2027",
+     "medio": "El Comercio Perú",
+     "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQNERNSWZqSHNsUlpWYlJHa2pMd3l6ejFvRGZrcTdEN3FfZW1mTm9pOUQ0amwweWFVQTR5U3hzZnZETFBtTFVWR3p2NUlJcWpPMW13RHUydkhyd0JWTm9VUER4M0ltYzExNFEyNllJM004QkRNR3JFaE1lNEk5VEwtck9rLVdORmJsZGtNNWxIMmpVNTBTbWhWdnp6V0oyTHJxRy1Ya0dLcGhQOGs2a3lFTEpwTDluX0tTcXZzeXg0RTNlUVBTX1FtNkhhUU50LXJ5M2FwY29YZW9sQ0xiSnZkWUJBZUxZTlk?oc=5",
      "fecha": "2026-12-18"
     }
    ]
@@ -209,7 +247,26 @@
    "titulo": "Ranma ½",
    "tipo": "Anime",
    "alias": "ranma",
-   "noticias": []
+   "noticias": [
+    {
+     "titulo": "El remake de Ranma 1/2 emite su duodécimo episodio y cierra la temporada 3",
+     "medio": "Foro3D",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQOGp5RzRLekVCUTI1bjBYYVUwd0VIcnpZcVc2SVlCNzZsTWdjX3hXazh4REFRbjRjb3JHRk1LMlZmOTFRQTI4c2JNdjA5Q2RvcmppS0wtNEtUd2I1NmxCNHVuY0llWEdoTzFBM0R1cEpuNTFyZ2xnWEFLbUsxelRrZ3dhVktqSTAwUmJ3dW5rWVdRZ1pwa2lHM0tuenpZNjRUd0dOSXpkT0FNZzZPWVE?oc=5",
+     "fecha": "2026-12-21"
+    },
+    {
+     "titulo": "Kuno y Ranma se enfrentan en un duelo y Shampoo aparece con un bao de carne en la mano… Se revelan la sinopsis y las imágenes de avance del episodio 3",
+     "medio": "ABEMA TIMES",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1qN0FjaUxsVUNZcXBvYVVTX1RHN2ZCdnJfSUx0VFhOQ0M2VXJtNUF5aHM2QU9vbnZ2d0d4R05fMEFCaWdQUUJabmp6Szk2SWhaVkJZVW9HazI?oc=5",
+     "fecha": "2026-12-19"
+    },
+    {
+     "titulo": "[Fotos e Imágenes] Kuno y Ranma se enfrentan en un duelo y Shampoo aparece con un bao de carne en la mano… Se revelan la sinopsis y las imágenes de av",
+     "medio": "ABEMA TIMES",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBnUlcwSDN3NU1xeGFNelNYT3Y5Qk9ZN1lhOXU4Qmc4N1d1NmtlNmRYZU5ZWWgwUFJScWltZGhaZldzNDlDQVU1N2dyTXQ4VjFyUkdaTEs1c25HWjhLUkFXWTI1dnU?oc=5",
+     "fecha": "2026-12-19"
+    }
+   ]
   },
   {
    "slug": "dragon-ball-super",
@@ -463,12 +520,6 @@
      "medio": "Foro3D",
      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUjJGakFhTndfX0tyZXNKSTVaRUlETW5Jd0hRYXFSQW95Y1ZHWFAyeGdYbzc5dF9CTUNicEd1QkZvcUU0R3NtVm82OFdwWklKNnN6VG1wQ3dCMEVlRnhrYmxQMzFkMldrTXoxTUdXX0hndm9IMmVsSEJRT1FZbUxDVElqUHVmR01zM2RfSnpLWmV5NTF5VkFkY3ZfUkNTcWF4QkF5bA?oc=5",
      "fecha": "2026-12-20"
-    },
-    {
-     "titulo": "Scarlet Witch Takes Center Stage on a Striking New ‘VisionQuest’ Poster",
-     "medio": "IMDb",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBjUmdIUlZWNTl6WmhzYjVLWGtHbEhybVRRbV9pT3dkMDBIeXJPRGRuWnlzMWpaWnBMSzNwbXEtcjNYSUJ6VjZLTFh4Tkx4eWRaYXNYQ09n?oc=5",
-     "fecha": "2026-12-16"
     },
     {
      "titulo": "Final de VisionQuest explicado: quién es el Cliente, qué pasa con Ultrón y las escenas poscréditos",
