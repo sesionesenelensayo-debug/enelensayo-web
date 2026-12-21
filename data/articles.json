@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "¿Influencers en el doblaje? El debate sobre Wildwood y los star talents",
+    "artista": "Influencers doblaje",
+    "intro": "El debate sobre la participación de influencers y celebridades en el doblaje latinoamericano vuelve a encenderse tras las críticas a producciones como 'Wildwood'.",
+    "telegraph_url": "https://telegra.ph/Influencers-en-el-doblaje-El-debate-sobre-Wildwood-y-los-star-talents-12-21",
+    "url": "https://enelensayomedia.com/notas/influencers-en-el-doblaje-el-debate-sobre-wildwood-y-los-star-talents-1220.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/influencers-en-el-doblaje-el-debate-sobre-wildwood-y-los-star-talents-1220.jpg",
+    "fecha": "2026-12-20T22:45:19.184360",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reportaje"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Vicente García Plana en Cuenca",
     "artista": "Vicente García Plana",
     "intro": "Vicente García Plana presenta 'La Biblioteca Interior' en el Museo Casa Zavala de Cuenca. La exposición reúne más de nueve toneladas de libros y objetos hasta el 28 de marzo de 2027.",
@@ -5781,19 +5795,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Conciertos"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Los Niños de Ojos Negros: una leyenda urbana con raíces en múltiples culturas",
-    "artista": "los Niños de Ojos Negros",
-    "intro": "Un fenómeno de miedo colectivo que combina testimonios no verificados y tradiciones ancestrales.",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/los-ninos-de-ojos-negros-una-leyenda-urbana-con-raices-en-multiples-cu-1208.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/los-ninos-de-ojos-negros-una-leyenda-urbana-con-raices-en-multiples-cu-1208.jpg",
-    "fecha": "2026-12-08T08:23:50.770845",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Historias de terror"
   }
 ]
