@@ -1,6 +1,21 @@
 [
   {
     "opinion": false,
+    "tipo": "reportaje",
+    "titulo": "Mito del 10% del cerebro: la evidencia muestra actividad casi total",
+    "artista": "MITO vs REALIDAD",
+    "intro": "El video de En el Ensayo Media desmonta el mito de que solo usamos el 10% del cerebro.",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/mito-del-10-del-cerebro-la-evidencia-muestra-actividad-casi-total-1221.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/mito-del-10-del-cerebro-la-evidencia-muestra-actividad-casi-total-1221.jpg",
+    "fecha": "2026-12-21T12:18:25.149726",
+    "author": "Oliver Ken",
+    "views": 0,
+    "archivo": true,
+    "categoria": "Datos curiosos"
+  },
+  {
+    "opinion": false,
     "tipo": "noticia",
     "titulo": "Avengers: Doomsday recauda 975 mdd en su estreno",
     "artista": "Avengers: Doomsday",
@@ -5788,19 +5803,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Streaming"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Fallece Frank Miller a los 69 años",
-    "artista": "Frank Miller",
-    "intro": "El 8 de diciembre de 2026 se reporta el fallecimiento de Frank Miller a los 69 años.",
-    "telegraph_url": "https://telegra.ph/Fallece-Frank-Miller-a-los-69-años-12-08",
-    "url": "https://enelensayomedia.com/notas/fallece-frank-miller-a-los-69-anos-1208.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/fallece-frank-miller-a-los-69-anos-1208.jpg",
-    "fecha": "2026-12-08T12:12:30.474926",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "In memoriam"
   }
 ]
