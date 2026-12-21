@@ -1,5 +1,19 @@
 [
   {
+    "opinion": true,
+    "tipo": "reportaje",
+    "titulo": "Mito vs realidad: Solo usamos el 10% de nuestro cerebro",
+    "artista": "Neuroscience",
+    "intro": "El mito: Solo usamos el 10% de nuestro cerebro. La realidad: Se activa casi todo el cerebro incluso en reposo. Esta nota reúne los datos con sus fuentes.",
+    "telegraph_url": "https://telegra.ph/Mito-vs-realidad-Solo-usamos-el-10-de-nuestro-cerebro-12-21",
+    "url": "https://enelensayomedia.com/notas/mito-vs-realidad-solo-usamos-el-10-de-nuestro-cerebro-1221.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/mito-vs-realidad-solo-usamos-el-10-de-nuestro-cerebro-1221.jpg",
+    "fecha": "2026-12-21T11:31:02.474728",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Cultura"
+  },
+  {
     "opinion": false,
     "tipo": "reportaje",
     "titulo": "Magical Buffs revela nuevas voces y un especial previo",
@@ -5785,22 +5799,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Conciertos"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Mariah Carey cantará el himno nacional en el Super Bowl LXI",
-    "artista": "Mariah Carey",
-    "intro": "La NFL y Roc Nation anunciaron la participación de la cantante junto a otros artistas confirmados para la edición que se celebrará en California.",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/mariah-carey-cantara-el-himno-nacional-en-el-super-bowl-lxi-1208.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/mariah-carey-cantara-el-himno-nacional-en-el-super-bowl-lxi-1208.jpg",
-    "fecha": "2026-12-08T12:01:52.967260",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Chisme internacional",
-    "fecha_original": "2026-12-08T09:26:46.469034",
-    "ultima_actualizacion": "2026-12-08T12:01:52.967260",
-    "actualizada": true
   }
 ]
