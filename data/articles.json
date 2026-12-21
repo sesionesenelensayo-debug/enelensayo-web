@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "El Cascanueces inicia temporada en el Auditorio Nacional; cumple 25 años",
+    "artista": "El Cascanueces",
+    "intro": "El 19 de diciembre de 2026, la Compañía Nacional de Danza dio inicio a su temporada en el Auditorio Nacional (Ciudad de México) con El Cascanueces…",
+    "telegraph_url": "https://telegra.ph/El-Cascanueces-inicia-temporada-en-el-Auditorio-Nacional-cumple-25-años-12-21",
+    "url": "https://enelensayomedia.com/notas/el-cascanueces-inicia-temporada-en-el-auditorio-nacional-cumple-25-ano-1221.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/el-cascanueces-inicia-temporada-en-el-auditorio-nacional-cumple-25-ano-1221.jpg",
+    "fecha": "2026-12-21T10:09:25.584586",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reportaje"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Tanya Rabbit Núñez es la eliminada del Equipo Azul en Exatlón México 10ª temporada",
     "artista": "Tanya Rabbit Núñez",
     "intro": "El domingo 20 de diciembre el reality deportivo Exatlón México despidió a Tanya Rabbit Núñez, integrante del Equipo Azul, tras una polémica decisión en el duelo de eliminación.",
@@ -5787,19 +5801,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Marvel y DCU"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Caifanes abre sus conciertos 360 con 22 mil fans en el Palacio de los Deportes",
-    "artista": "Caifanes",
-    "intro": "Caifanes dio el primer concierto de su gira 360 en el Palacio de los Deportes de la Ciudad de México el viernes 4 de diciembre, asistiendo cerca de 22 mil personas.",
-    "telegraph_url": "https://telegra.ph/Caifanes-abre-sus-conciertos-360-con-22-mil-fans-en-el-Palacio-de-los-Deportes-12-08",
-    "url": "https://enelensayomedia.com/notas/caifanes-abre-sus-conciertos-360-con-22-mil-fans-en-el-palacio-de-los-1208.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/caifanes-abre-sus-conciertos-360-con-22-mil-fans-en-el-palacio-de-los-1208.jpg",
-    "fecha": "2026-12-08T10:16:59.748992",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Conciertos"
   }
 ]
