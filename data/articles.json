@@ -1,6 +1,20 @@
 [
   {
     "opinion": false,
+    "tipo": "noticia",
+    "titulo": "Sul Kyung-gu se impone a Tom Cruise en Florida",
+    "artista": "Tom Cruise",
+    "intro": "La noticia reporta que Sul Kyung-gu ganó el premio al Mejor Actor de la Asociación de Críticos de Cine de Florida por 'Possible Love'…",
+    "telegraph_url": "https://telegra.ph/Sul-Kyung-gu-se-impone-a-Tom-Cruise-en-Florida-12-21",
+    "url": "https://enelensayomedia.com/notas/sul-kyung-gu-se-impone-a-tom-cruise-en-florida-1221.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/sul-kyung-gu-se-impone-a-tom-cruise-en-florida-1221.jpg",
+    "fecha": "2026-12-21T17:51:49.776115",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Cine"
+  },
+  {
+    "opinion": false,
     "tipo": "reportaje",
     "titulo": "Manuel Medrano estrena 'El Malo', sencillo de salsa brava con video en diciembre",
     "artista": "Manuel Medrano",
@@ -5811,19 +5825,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Cine"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Romina Marcos acusa a Ivonne Montero de no saber pedir perdón en La Granja VIP",
-    "artista": "Niurka e Ivonne Montero",
-    "intro": "Romina Marcos, hija de Niurka, lanzó una acusación contra Ivonne Montero durante La Granja VIP 2026, señalando que esta no sabe pedir perdón.",
-    "telegraph_url": "https://telegra.ph/Romina-Marcos-acusa-a-Ivonne-Montero-de-no-saber-pedir-perdón-en-La-Granja-VIP-12-08",
-    "url": "https://enelensayomedia.com/notas/romina-marcos-acusa-a-ivonne-montero-de-no-saber-pedir-perdon-en-la-gr-1208.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/romina-marcos-acusa-a-ivonne-montero-de-no-saber-pedir-perdon-en-la-gr-1208.jpg",
-    "fecha": "2026-12-08T17:32:11.525005",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Reality"
   }
 ]
