@@ -1,55 +1,194 @@
 {
- "actualizado": "2026-12-20 06:16",
+ "actualizado": "2026-12-21 11:45",
  "general": [
+  {
+   "titulo": "María Félix: la boda cancelada y el hijo perdido",
+   "url": "https://enelensayomedia.com/notas/maria-felix-la-boda-cancelada-y-el-hijo-perdido-1220.html",
+   "visitas": 8
+  },
+  {
+   "titulo": "Top 10 semanal: lo más escuchado en México y en el mundo (18 de diciembre)",
+   "url": "https://enelensayomedia.com/notas/top-10-semanal-lo-mas-escuchado-en-mexico-y-en-el-mundo-18-de-diciembr-1218.html",
+   "visitas": 8
+  },
+  {
+   "titulo": "Frankie Valli, voz de The Four Seasons, muere a los 92 años",
+   "url": "https://enelensayomedia.com/notas/frankie-valli-voz-de-the-four-seasons-muere-a-los-92-anos-1221.html",
+   "visitas": 7
+  },
+  {
+   "titulo": "«The Chronic» de Dr. Dre celebra 34 años con legado imborrable",
+   "url": "https://enelensayomedia.com/notas/the-chronic-de-dr-dre-celebra-34-anos-con-legado-imborrable-1215.html",
+   "visitas": 7
+  },
+  {
+   "titulo": "Masashi Kishimoto anuncia novedades de Naruto y nuevo videojuego",
+   "url": "https://enelensayomedia.com/notas/masashi-kishimoto-anuncia-novedades-de-naruto-y-nuevo-videojuego-1220.html",
+   "visitas": 6
+  },
   {
    "titulo": "Avengers: Doomsday rompe récord de preestrenos en EE.UU. y Canadá con $75 M",
    "url": "https://enelensayomedia.com/notas/avengers-doomsday-rompe-record-de-preestrenos-en-ee-uu-y-canada-con-75-1219.html",
    "visitas": 6
-  },
-  {
-   "titulo": "Pattinson y Reeves rescatan 'The Hidden', el fracaso del DCU se multiplica",
-   "url": "https://enelensayomedia.com/notas/pattinson-y-reeves-rescatan-the-hidden-el-fracaso-del-dcu-se-multiplic-1219.html",
-   "visitas": 5
-  },
-  {
-   "titulo": "It Takes Another Two confirma voces y textos en español latino",
-   "url": "https://enelensayomedia.com/notas/it-takes-another-two-confirma-voces-y-textos-en-espanol-latino-1219.html",
-   "visitas": 5
-  },
-  {
-   "titulo": "¿Cuándo y dónde ver el episodio 11 de Dragon Ball Super: Beerus?",
-   "url": "https://enelensayomedia.com/notas/cuando-y-donde-ver-el-episodio-11-de-dragon-ball-super-beerus-1219.html",
-   "visitas": 5
-  },
-  {
-   "titulo": "El Senado impulsa regulación de clonación de voz con IA para proteger derechos de autor",
-   "url": "https://enelensayomedia.com/notas/el-senado-impulsa-regulacion-de-clonacion-de-voz-con-ia-para-proteger-1219.html",
-   "visitas": 4
-  },
-  {
-   "titulo": "Limpieza del Juicio Final revela técnica de pinceladas de Miguel Ángel",
-   "url": "https://enelensayomedia.com/notas/limpieza-del-juicio-final-revela-tecnica-de-pinceladas-de-miguel-angel-1219.html",
-   "visitas": 3
   }
  ],
  "categorias": {
+  "reportaje": [
+   {
+    "titulo": "María Félix: la boda cancelada y el hijo perdido",
+    "url": "https://enelensayomedia.com/notas/maria-felix-la-boda-cancelada-y-el-hijo-perdido-1220.html",
+    "visitas": 8
+   },
+   {
+    "titulo": "«The Chronic» de Dr. Dre celebra 34 años con legado imborrable",
+    "url": "https://enelensayomedia.com/notas/the-chronic-de-dr-dre-celebra-34-anos-con-legado-imborrable-1215.html",
+    "visitas": 7
+   },
+   {
+    "titulo": "«Enamorada de ti» de Selena: la fusión freestyle-tejana que marcó décadas",
+    "url": "https://enelensayomedia.com/notas/enamorada-de-ti-de-selena-la-fusion-freestyle-tejana-que-marco-decadas-1216.html",
+    "visitas": 5
+   }
+  ],
+  "música": [
+   {
+    "titulo": "Top 10 semanal: lo más escuchado en México y en el mundo (18 de diciembre)",
+    "url": "https://enelensayomedia.com/notas/top-10-semanal-lo-mas-escuchado-en-mexico-y-en-el-mundo-18-de-diciembr-1218.html",
+    "visitas": 8
+   },
+   {
+    "titulo": "Alex Casini sobre su nuevo sencillo: «un millón» de nuevos comienzos",
+    "url": "https://enelensayomedia.com/notas/alex-casini-sobre-su-nuevo-sencillo-un-millon-de-nuevos-comienzos-1218.html",
+    "visitas": 6
+   },
+   {
+    "titulo": "Christian Nodal y sus padres ganan batalla legal a Universal",
+    "url": "https://enelensayomedia.com/notas/christian-nodal-y-sus-padres-ganan-batalla-legal-a-universal-1218.html",
+    "visitas": 4
+   },
+   {
+    "titulo": "Fallece Raúl Padovani a los 76 años",
+    "url": "https://enelensayomedia.com/notas/fallece-raul-padovani-a-los-76-anos-1220.html",
+    "visitas": 3
+   }
+  ],
+  "in memoriam": [
+   {
+    "titulo": "Frankie Valli, voz de The Four Seasons, muere a los 92 años",
+    "url": "https://enelensayomedia.com/notas/frankie-valli-voz-de-the-four-seasons-muere-a-los-92-anos-1221.html",
+    "visitas": 7
+   }
+  ],
+  "videojuegos": [
+   {
+    "titulo": "Masashi Kishimoto anuncia novedades de Naruto y nuevo videojuego",
+    "url": "https://enelensayomedia.com/notas/masashi-kishimoto-anuncia-novedades-de-naruto-y-nuevo-videojuego-1220.html",
+    "visitas": 6
+   },
+   {
+    "titulo": "Star Citizen anuncia lanzamiento de Squadron 42 el 30 de junio de 2027",
+    "url": "https://enelensayomedia.com/notas/star-citizen-anuncia-lanzamiento-de-squadron-42-el-30-de-junio-de-2027-1217.html",
+    "visitas": 4
+   },
+   {
+    "titulo": "Naruto: Shadow Rising anuncia estreno 2027 y nuevo manga en Jump Festa",
+    "url": "https://enelensayomedia.com/notas/naruto-shadow-rising-anuncia-estreno-2027-y-nuevo-manga-en-jump-festa-1220.html",
+    "visitas": 3
+   },
+   {
+    "titulo": "IO Interactive y Amazon confirman secuela de 007 First Light",
+    "url": "https://enelensayomedia.com/notas/io-interactive-y-amazon-confirman-secuela-de-007-first-light-1220.html",
+    "visitas": 3
+   }
+  ],
   "cine": [
    {
     "titulo": "Avengers: Doomsday rompe récord de preestrenos en EE.UU. y Canadá con $75 M",
     "url": "https://enelensayomedia.com/notas/avengers-doomsday-rompe-record-de-preestrenos-en-ee-uu-y-canada-con-75-1219.html",
     "visitas": 6
+   },
+   {
+    "titulo": "Timothée Chalamet comparte vídeo de casting con Zendaya para Dune",
+    "url": "https://enelensayomedia.com/notas/timothee-chalamet-comparte-video-de-casting-con-zendaya-para-dune-1218.html",
+    "visitas": 6
+   }
+  ],
+  "reality": [
+   {
+    "titulo": "Manelyk González en LIVO: ¿Logrará conservar el millón de pesos?",
+    "url": "https://enelensayomedia.com/notas/manelyk-gonzalez-en-livo-lograra-conservar-el-millon-de-pesos-1215.html",
+    "visitas": 6
+   },
+   {
+    "titulo": "Marie Claire Harp y Nicola Porcella conducirán Ring Royale 2",
+    "url": "https://enelensayomedia.com/notas/marie-claire-harp-y-nicola-porcella-conduciran-ring-royale-2-1218.html",
+    "visitas": 5
+   },
+   {
+    "titulo": "Polémicas y romances sacuden La Granja VIP",
+    "url": "https://enelensayomedia.com/notas/polemicas-y-romances-sacuden-la-granja-vip-1220.html",
+    "visitas": 4
+   },
+   {
+    "titulo": "Votan en La Granja VIP 2026 para elegir al ganador y revelan planes con el dinero",
+    "url": "https://enelensayomedia.com/notas/votan-en-la-granja-vip-2026-para-elegir-al-ganador-y-revelan-planes-co-1217.html",
+    "visitas": 4
    }
   ],
   "marvel y dcu": [
+   {
+    "titulo": "The Batman 2 rueda en orden cronológico: una locura creativa en un universo caído",
+    "url": "https://enelensayomedia.com/notas/the-batman-2-rueda-en-orden-cronologico-una-locura-creativa-en-un-univ-1214.html",
+    "visitas": 6
+   },
    {
     "titulo": "Pattinson y Reeves rescatan 'The Hidden', el fracaso del DCU se multiplica",
     "url": "https://enelensayomedia.com/notas/pattinson-y-reeves-rescatan-the-hidden-el-fracaso-del-dcu-se-multiplic-1219.html",
     "visitas": 5
    },
    {
-    "titulo": "Man of Tomorrow: un logotipo y la desesperación de DC",
-    "url": "https://enelensayomedia.com/notas/man-of-tomorrow-un-logotipo-y-la-desesperacion-de-dc-1219.html",
-    "visitas": 2
+    "titulo": "Scarlett Johansson y The Batman 2: la deriva gris de un cine fallido",
+    "url": "https://enelensayomedia.com/notas/scarlett-johansson-y-the-batman-2-la-deriva-gris-de-un-cine-fallido-1217.html",
+    "visitas": 5
+   },
+   {
+    "titulo": "Marvel Studios confirma a Almería para rodar 'Avengers: Secret Wars'",
+    "url": "https://enelensayomedia.com/notas/marvel-studios-confirma-a-almeria-para-rodar-avengers-secret-wars-1220.html",
+    "visitas": 4
+   }
+  ],
+  "cultura": [
+   {
+    "titulo": "Mito vs realidad: Solo usamos el 10% de nuestro cerebro",
+    "url": "https://enelensayomedia.com/notas/mito-vs-realidad-solo-usamos-el-10-de-nuestro-cerebro-1221.html",
+    "visitas": 5
+   },
+   {
+    "titulo": "Doctor Doom y el fenómeno cultural tras el tráiler",
+    "url": "https://enelensayomedia.com/notas/doctor-doom-y-el-fenomeno-cultural-tras-el-trailer-1217.html",
+    "visitas": 4
+   },
+   {
+    "titulo": "Limpieza del Juicio Final revela técnica de pinceladas de Miguel Ángel",
+    "url": "https://enelensayomedia.com/notas/limpieza-del-juicio-final-revela-tecnica-de-pinceladas-de-miguel-angel-1219.html",
+    "visitas": 3
+   },
+   {
+    "titulo": "John Lithgow, de 81 años, será Dumbledore en la serie de HBO de Harry Potter.",
+    "url": "https://enelensayomedia.com/notas/john-lithgow-de-81-anos-sera-dumbledore-en-la-serie-de-hbo-de-harry-po-1218.html",
+    "visitas": 3
+   }
+  ],
+  "escena local": [
+   {
+    "titulo": "NOR.BE presenta su álbum debut A Dream Come True",
+    "url": "https://enelensayomedia.com/notas/nor-be-presenta-su-album-debut-a-dream-come-true-1221.html",
+    "visitas": 5
+   },
+   {
+    "titulo": "Marion Raw presenta su nuevo EP 'Palabras en un Bar'",
+    "url": "https://enelensayomedia.com/notas/marion-raw-presenta-su-nuevo-ep-palabras-en-un-bar-1219.html",
+    "visitas": 3
    }
   ],
   "doblaje": [
@@ -59,14 +198,19 @@
     "visitas": 5
    },
    {
-    "titulo": "El Senado impulsa regulación de clonación de voz con IA para proteger derechos de autor",
-    "url": "https://enelensayomedia.com/notas/el-senado-impulsa-regulacion-de-clonacion-de-voz-con-ia-para-proteger-1219.html",
+    "titulo": "Speechify elimina clonación de voz tras investigación de senadora Hassan",
+    "url": "https://enelensayomedia.com/notas/speechify-elimina-clonacion-de-voz-tras-investigacion-de-senadora-hass-1218.html",
+    "visitas": 5
+   },
+   {
+    "titulo": "I Play Rocky: nuevo doblaje latino con Emmanuel Alejandro para digital",
+    "url": "https://enelensayomedia.com/notas/i-play-rocky-nuevo-doblaje-latino-con-emmanuel-alejandro-para-digital-1217.html",
     "visitas": 4
    },
    {
-    "titulo": "One Piece y más anime llegan a Claro video en México",
-    "url": "https://enelensayomedia.com/notas/one-piece-y-mas-anime-llegan-a-claro-video-en-mexico-1219.html",
-    "visitas": 2
+    "titulo": "Crunchyroll confirma redoblaje en el episodio 5 de 'Dragon Ball Super: Beerus'",
+    "url": "https://enelensayomedia.com/notas/crunchyroll-confirma-redoblaje-en-el-episodio-5-de-dragon-ball-super-b-1215.html",
+    "visitas": 4
    }
   ],
   "televisión": [
@@ -74,34 +218,69 @@
     "titulo": "¿Cuándo y dónde ver el episodio 11 de Dragon Ball Super: Beerus?",
     "url": "https://enelensayomedia.com/notas/cuando-y-donde-ver-el-episodio-11-de-dragon-ball-super-beerus-1219.html",
     "visitas": 5
+   },
+   {
+    "titulo": "AMC cancela 'The Walking Dead: Dead City' y prepara spin‑off de Negan",
+    "url": "https://enelensayomedia.com/notas/amc-cancela-the-walking-dead-dead-city-y-prepara-spinoff-de-negan-1215.html",
+    "visitas": 4
    }
   ],
-  "cultura": [
+  "chisme": [
    {
-    "titulo": "Limpieza del Juicio Final revela técnica de pinceladas de Miguel Ángel",
-    "url": "https://enelensayomedia.com/notas/limpieza-del-juicio-final-revela-tecnica-de-pinceladas-de-miguel-angel-1219.html",
+    "titulo": "Yurem Rojas revela ser Licua Checo y obtiene el tercer lugar en '¿Quién es la Máscara?' 2026",
+    "url": "https://enelensayomedia.com/notas/yurem-rojas-revela-ser-licua-checo-y-obtiene-el-tercer-lugar-en-quien-1215.html",
+    "visitas": 5
+   },
+   {
+    "titulo": "Dalilah Polanco responde a Martha Figueroa y niega polémica en La Casa",
+    "url": "https://enelensayomedia.com/notas/dalilah-polanco-responde-a-martha-figueroa-y-niega-polemica-en-la-casa-1217.html",
     "visitas": 3
    }
   ],
   "conciertos": [
+   {
+    "titulo": "Los Bukis cierran gira 'Tuyos por Siempre' ante 65 mil en CDMX",
+    "url": "https://enelensayomedia.com/notas/los-bukis-cierran-gira-tuyos-por-siempre-ante-65-mil-en-cdmx-1215.html",
+    "visitas": 4
+   },
    {
     "titulo": "Lucero y Yuri revelan precios oficiales del Entre Amigas Tour 2027 en CDMX",
     "url": "https://enelensayomedia.com/notas/lucero-y-yuri-revelan-precios-oficiales-del-entre-amigas-tour-2027-en-1218.html",
     "visitas": 3
    }
   ],
+  "luchas": [
+   {
+    "titulo": "Mysterio deja AAA tras perder el Megacampeonato ante El Grande Americano",
+    "url": "https://enelensayomedia.com/notas/mysterio-deja-aaa-tras-perder-el-megacampeonato-ante-el-grande-america-1220.html",
+    "visitas": 3
+   },
+   {
+    "titulo": "MJF recupera el Campeonato Mundial de AEW en Worlds End 2026",
+    "url": "https://enelensayomedia.com/notas/mjf-recupera-el-campeonato-mundial-de-aew-en-worlds-end-2026-1220.html",
+    "visitas": 3
+   }
+  ],
   "streaming": [
+   {
+    "titulo": "Shelao, noqueado en segundos por Andoni en Buenos Aires",
+    "url": "https://enelensayomedia.com/notas/shelao-noqueado-en-segundos-por-andoni-en-buenos-aires-1220.html",
+    "visitas": 3
+   },
    {
     "titulo": "Luquitas Rodríguez en vivo: Párense de Manos 2026 se transmite este viernes",
     "url": "https://enelensayomedia.com/notas/luquitas-rodriguez-en-vivo-parense-de-manos-2026-se-transmite-este-vie-1218.html",
     "visitas": 3
-   }
-  ],
-  "música": [
+   },
    {
-    "titulo": "Lucas KG estrena 'NAVE', corrido tumbado con referencias a GTA",
-    "url": "https://enelensayomedia.com/notas/lucas-kg-estrena-nave-corrido-tumbado-con-referencias-a-gta-1219.html",
-    "visitas": 2
+    "titulo": "La industria del livestreaming celebra 10 años de crecimiento y la IA entra en escena",
+    "url": "https://enelensayomedia.com/notas/la-industria-del-livestreaming-celebra-10-anos-de-crecimiento-y-la-ia-1217.html",
+    "visitas": 3
+   },
+   {
+    "titulo": "Ibai se ofrece a pelear con Broncano y Motos cada mes en El Hormiguero",
+    "url": "https://enelensayomedia.com/notas/ibai-se-ofrece-a-pelear-con-broncano-y-motos-cada-mes-en-el-hormiguero-1216.html",
+    "visitas": 3
    }
   ]
  }
