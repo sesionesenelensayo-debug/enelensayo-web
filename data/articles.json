@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "La Castañeda se presenta en el Zócalo entre rock y prehispánico",
+    "artista": "La Castañeda",
+    "intro": "La banda La Castañeda se presentó en el Zócalo de la Ciudad de México dentro del festival Luces de Invierno.",
+    "telegraph_url": "https://telegra.ph/La-Castañeda-se-presenta-en-el-Zócalo-entre-rock-y-prehispánico-12-21",
+    "url": "https://enelensayomedia.com/notas/la-castaneda-se-presenta-en-el-zocalo-entre-rock-y-prehispanico-1221.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/la-castaneda-se-presenta-en-el-zocalo-entre-rock-y-prehispanico-1221.jpg",
+    "fecha": "2026-12-21T07:23:05.582331",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Cultura"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Remake de Star Wars: Knights of the Old Republic deja de ser exclusivo de PS5",
     "artista": "Star Wars: Knights of the Old Republic",
     "intro": "El remake de Star Wars: Knights of the Old Republic dejó de ser exclusivo de PS5 y se lanzará en Xbox Series X|S, Nintendo Switch 2, PC (Steam) y PlayStation 5.",
@@ -5787,19 +5801,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Reality"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Los Juegos del Hambre: Amanecer en la Cosecha lidera taquillas de México y Norteamérica por tercera semana",
-    "artista": "Los Juegos del Hambre",
-    "intro": "La precuela de la saga distópica se mantiene invicta en la cima de la taquilla mexicana y norteamericana durante el fin de semana del 4 al 6 de diciembre.",
-    "telegraph_url": "https://telegra.ph/Los-Juegos-del-Hambre-Amanecer-en-la-Cosecha-lidera-taquillas-de-México-y-Norteamérica-por-tercera-semana-12-08",
-    "url": "https://enelensayomedia.com/notas/los-juegos-del-hambre-amanecer-en-la-cosecha-lidera-taquillas-de-mexic-1208.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/los-juegos-del-hambre-amanecer-en-la-cosecha-lidera-taquillas-de-mexic-1208.jpg",
-    "fecha": "2026-12-08T09:00:50.728924",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Cine"
   }
 ]
