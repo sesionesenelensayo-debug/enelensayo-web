@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Magical Buffs revela nuevas voces y un especial previo",
+    "artista": "Magical Buffs",
+    "intro": "Magical Buffs anuncia la incorporación de nuevas voces a su reparto y detalla los pormenores de un especial previo al estreno de la serie.",
+    "telegraph_url": "https://telegra.ph/Magical-Buffs-revela-nuevas-voces-y-un-especial-previo-12-21",
+    "url": "https://enelensayomedia.com/notas/magical-buffs-revela-nuevas-voces-y-un-especial-previo-1221.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/magical-buffs-revela-nuevas-voces-y-un-especial-previo-1221.jpg",
+    "fecha": "2026-12-21T11:24:48.820827",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reportaje"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Paolita Suárez niega acoso a Jorjais y habla de polémicas en La Mansión VIP 2",
     "artista": "La Mansión VIP",
     "intro": "Paolita Suárez volvió a la palestra tras su paso por La Mansión VIP 2, donde se ubicó en el séptimo lugar.",
@@ -5788,19 +5802,5 @@
     "fecha_original": "2026-12-08T09:26:46.469034",
     "ultima_actualizacion": "2026-12-08T12:01:52.967260",
     "actualizada": true
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Wolves corona a campeón mundial de Call of Duty: Mobile 2026 en México",
-    "artista": "Mundial de Call of Duty: Mobile 2026",
-    "intro": "El evento en la Ciudad de México definió a los 16 equipos con mayor puntuación en el sistema WCPS.",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/wolves-corona-a-campeon-mundial-de-call-of-duty-mobile-2026-en-mexico-1208.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/wolves-corona-a-campeon-mundial-de-call-of-duty-mobile-2026-en-mexico-1208.jpg",
-    "fecha": "2026-12-08T11:10:57.413631",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Esports"
   }
 ]
