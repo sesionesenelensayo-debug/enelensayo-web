@@ -1,6 +1,23 @@
 [
   {
     "opinion": false,
+    "tipo": "noticia",
+    "titulo": "Avengers: Doomsday rompe récord de taquilla con $180 millones en su primer día",
+    "artista": "Avengers: Doomsday",
+    "intro": "¿Qué hizo que Avengers: Doomsday superara el récord de apertura de Spider‑Man: Brand New Day?",
+    "telegraph_url": "https://telegra.ph/Avengers-Doomsday-rompe-récord-de-taquilla-con-180-millones-en-su-primer-día-12-20",
+    "url": "https://enelensayomedia.com/notas/avengers-doomsday-rompe-record-de-taquilla-con-180-millones-en-su-prim-1220.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/avengers-doomsday-rompe-record-de-taquilla-con-180-millones-en-su-prim-1220.jpg",
+    "fecha": "2026-12-20T21:53:07.091421",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Marvel y DCU",
+    "fecha_original": "2026-12-20T10:10:30.523908",
+    "ultima_actualizacion": "2026-12-20T21:53:07.091421",
+    "actualizada": true
+  },
+  {
+    "opinion": false,
     "tipo": "reportaje",
     "titulo": "Detienen a Ari Telch en Cuernavaca; queda en libertad tras certificación médica",
     "artista": "Ari Telch",
@@ -507,20 +524,6 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Videojuegos"
-  },
-  {
-    "opinion": false,
-    "tipo": "noticia",
-    "titulo": "Avengers: Doomsday rompe récord de taquilla con $180 millones en su primer día",
-    "artista": "Avengers: Doomsday",
-    "intro": "¿Qué hizo que Avengers: Doomsday superara el récord de apertura de Spider‑Man: Brand New Day?",
-    "telegraph_url": "https://telegra.ph/Avengers-Doomsday-rompe-récord-de-taquilla-con-180-millones-en-su-primer-día-12-20",
-    "url": "https://enelensayomedia.com/notas/avengers-doomsday-rompe-record-de-taquilla-con-180-millones-en-su-prim-1220.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/avengers-doomsday-rompe-record-de-taquilla-con-180-millones-en-su-prim-1220.jpg",
-    "fecha": "2026-12-20T10:10:30.523908",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Marvel y DCU"
   },
   {
     "opinion": false,
