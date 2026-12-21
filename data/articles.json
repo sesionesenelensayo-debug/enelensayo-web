@@ -1,6 +1,20 @@
 [
   {
     "opinion": false,
+    "tipo": "noticia",
+    "titulo": "Avengers: Doomsday recauda 975 mdd en su estreno",
+    "artista": "Avengers: Doomsday",
+    "intro": "Con una recaudación mundial de 975 millones de dólares durante su primer fin de semana en cines, la película de Marvel se convierte en el segundo mayor estreno de la historia.",
+    "telegraph_url": "https://telegra.ph/Avengers-Doomsday-recauda-975-mdd-en-su-estreno-12-21",
+    "url": "https://enelensayomedia.com/notas/avengers-doomsday-recauda-975-mdd-en-su-estreno-1221.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/avengers-doomsday-recauda-975-mdd-en-su-estreno-1221.jpg",
+    "fecha": "2026-12-21T12:07:48.652708",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Marvel y DCU"
+  },
+  {
+    "opinion": false,
     "tipo": "reportaje",
     "titulo": "Maná despide el año con dos conciertos en la Ciudad de México",
     "artista": "Maná",
@@ -5788,19 +5802,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "In memoriam"
-  },
-  {
-    "opinion": false,
-    "tipo": "noticia",
-    "titulo": "Rels B anuncia cuatro conciertos en México para 2027",
-    "artista": "Rels B",
-    "intro": "El cantante español Rels B confirmó cuatro presentaciones adicionales en México para 2027 como parte de su gira Flakk Tour.",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/rels-b-anuncia-cuatro-conciertos-en-mexico-para-2027-1208.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/rels-b-anuncia-cuatro-conciertos-en-mexico-para-2027-1208.jpg",
-    "fecha": "2026-12-08T12:05:22.131854",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Conciertos"
   }
 ]
