@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21 02:18",
+ "actualizado": "2026-12-21 08:29",
  "campeones": {
   "WWE": [
    {
@@ -372,15 +372,15 @@
  },
  "eventos": [
   {
-   "nombre": "Clásico lunes",
+   "nombre": "Lunes Clásico",
    "promocion": "CMLL",
    "fecha": "2026-12-21",
    "lugar": "Arena Puebla",
-   "ciudad": "Puebla",
-   "precio": "Boletos →",
+   "ciudad": "",
+   "precio": "",
    "campeonatos": [],
    "fuente": "https://cmll.com/cartelera/",
-   "img": "img/luchas/o-cmll-clasico-lunes.jpg",
+   "img": "img/luchas/o-cmll-lunes-clasico.jpg",
    "credito": "Imagen: CMLL · cmll.com (sitio oficial)",
    "credito_url": "https://cmll.com/cartelera/"
   },
@@ -391,67 +391,76 @@
    "lugar": "Korakeun Hall",
    "ciudad": "",
    "precio": "",
-   "campeonatos": [
-    "NJPW World TV Champion"
-   ],
+   "campeonatos": [],
    "fuente": "https://pwtorch.com/site/2026/12/15/new-japan-central-how-to-watch-new-japan-events-complete-list-of-upcoming-matches-and-lineups-english-and-japanese-commentary-availability",
    "img": "img/luchas/o-njpw-njpw-road-tokyo-dome.jpg",
    "credito": "Imagen: NJPW · pwtorch.com (sitio oficial)",
    "credito_url": "https://pwtorch.com/site/2026/12/15/new-japan-central-how-to-watch-new-japan-events-complete-list-of-upcoming-matches-and-lineups-english-and-japanese-commentary-availability"
   },
   {
-   "nombre": "Martes",
-   "promocion": "CMLL",
-   "fecha": "2026-12-22",
-   "lugar": "Arena Coliseo de Occidente",
-   "ciudad": "Occidente",
-   "precio": "Boletos →",
-   "campeonatos": [],
-   "fuente": "https://cmll.com/cartelera/",
-   "img": "img/luchas/o-cmll-martes.jpg",
-   "credito": "Imagen: CMLL · cmll.com (sitio oficial)",
-   "credito_url": "https://cmll.com/cartelera/"
-  },
-  {
-   "nombre": "Martes",
+   "nombre": "Martes Populares de Lucha Libre",
    "promocion": "CMLL",
    "fecha": "2026-12-22",
    "lugar": "Arena México",
-   "ciudad": "Ciudad de México",
-   "precio": "Boletos →",
-   "campeonatos": [],
-   "fuente": "https://cmll.com/cartelera/",
-   "img": "img/luchas/o-cmll-martes.jpg",
-   "credito": "Imagen: CMLL · cmll.com (sitio oficial)",
-   "credito_url": "https://cmll.com/cartelera/"
-  },
-  {
-   "nombre": "Dynamite",
-   "promocion": "AEW",
-   "fecha": "2027-01-01",
-   "lugar": "",
-   "ciudad": "",
-   "precio": "",
-   "campeonatos": [
-    "campeón mundial"
-   ],
-   "fuente": "https://www.365scores.com/es/news/aew-worlds-end-cartelera-y-horarios/",
-   "img": "img/luchas/o-aew-dynamite.jpg",
-   "credito": "Imagen: AEW · 365scores.com (sitio oficial)",
-   "credito_url": "https://www.365scores.com/es/news/aew-worlds-end-cartelera-y-horarios/"
-  },
-  {
-   "nombre": "Wrestle Kingdom 21",
-   "promocion": "NJPW",
-   "fecha": "2027-01-01",
-   "lugar": "",
-   "ciudad": "Tokio",
+   "ciudad": "CDMX",
    "precio": "",
    "campeonatos": [],
-   "fuente": "https://www.pwtorch.com/site/2026/10/12/new-japan-looks-to-aew-to-help-sell-tickets-for-wrestle-kingdom-21-a-list-of-six-key-aew-vs-njpw-matches-that-could-take-place/",
-   "img": "img/luchas/o-njpw-wrestle-kingdom-21.jpg",
-   "credito": "Imagen: NJPW · wrestlekingdom.njpw.co.jp (sitio oficial)",
-   "credito_url": "https://wrestlekingdom.njpw.co.jp/en/"
+   "fuente": "https://sportingnews.com/es/tsn/news/boletos-cmll-lucha-libre-cdmx-como-comprar-precios/e1b1638bad0cfc205a214b4f",
+   "img": "img/luchas/o-cmll-martes-populares-de-lucha-libre.jpg",
+   "credito": "Imagen: CMLL · sportingnews.com (sitio oficial)",
+   "credito_url": "https://www.sportingnews.com/mx/tsn/news/boletos-cmll-lucha-libre-cdmx-como-comprar-precios/e1b1638bad0cfc205a214b4f"
+  },
+  {
+   "nombre": "Viernes Espectaculares de Lucha Libre",
+   "promocion": "CMLL",
+   "fecha": "2026-12-25",
+   "lugar": "Arena México",
+   "ciudad": "CDMX",
+   "precio": "",
+   "campeonatos": [],
+   "fuente": "https://sportingnews.com/es/tsn/news/boletos-cmll-lucha-libre-cdmx-como-comprar-precios/e1b1638bad0cfc205a214b4f",
+   "img": "img/luchas/o-cmll-viernes-espectaculares-de-lucha-libre.jpg",
+   "credito": "Imagen: CMLL · sportingnews.com (sitio oficial)",
+   "credito_url": "https://www.sportingnews.com/mx/tsn/news/boletos-cmll-lucha-libre-cdmx-como-comprar-precios/e1b1638bad0cfc205a214b4f"
+  },
+  {
+   "nombre": "Sábados de Lucha Libre",
+   "promocion": "CMLL",
+   "fecha": "2026-12-26",
+   "lugar": "Arena Coliseo",
+   "ciudad": "CDMX",
+   "precio": "",
+   "campeonatos": [],
+   "fuente": "https://sportingnews.com/es/tsn/news/boletos-cmll-lucha-libre-cdmx-como-comprar-precios/e1b1638bad0cfc205a214b4f",
+   "img": "img/luchas/o-cmll-sabados-de-lucha-libre.jpg",
+   "credito": "Imagen: CMLL · sportingnews.com (sitio oficial)",
+   "credito_url": "https://www.sportingnews.com/mx/tsn/news/boletos-cmll-lucha-libre-cdmx-como-comprar-precios/e1b1638bad0cfc205a214b4f"
+  },
+  {
+   "nombre": "Domingos Familiares de Lucha Libre",
+   "promocion": "CMLL",
+   "fecha": "2026-12-27",
+   "lugar": "Arena México",
+   "ciudad": "CDMX",
+   "precio": "",
+   "campeonatos": [],
+   "fuente": "https://sportingnews.com/es/tsn/news/boletos-cmll-lucha-libre-cdmx-como-comprar-precios/e1b1638bad0cfc205a214b4f",
+   "img": "img/luchas/o-cmll-domingos-familiares-de-lucha-libre.jpg",
+   "credito": "Imagen: CMLL · sportingnews.com (sitio oficial)",
+   "credito_url": "https://www.sportingnews.com/mx/tsn/news/boletos-cmll-lucha-libre-cdmx-como-comprar-precios/e1b1638bad0cfc205a214b4f"
+  },
+  {
+   "nombre": "Martes Populares de Lucha Libre",
+   "promocion": "CMLL",
+   "fecha": "2026-12-29",
+   "lugar": "Arena México",
+   "ciudad": "CDMX",
+   "precio": "",
+   "campeonatos": [],
+   "fuente": "https://sportingnews.com/es/tsn/news/boletos-cmll-lucha-libre-cdmx-como-comprar-precios/e1b1638bad0cfc205a214b4f",
+   "img": "img/luchas/o-cmll-martes-populares-de-lucha-libre.jpg",
+   "credito": "Imagen: CMLL · sportingnews.com (sitio oficial)",
+   "credito_url": "https://www.sportingnews.com/mx/tsn/news/boletos-cmll-lucha-libre-cdmx-como-comprar-precios/e1b1638bad0cfc205a214b4f"
   },
   {
    "nombre": "NJPW Wrestle Kingdom 21",
@@ -459,14 +468,15 @@
    "fecha": "2027-01-04",
    "lugar": "The Tokyo Dome",
    "ciudad": "",
-   "precio": "",
+   "precio": "desde $119",
    "campeonatos": [
-    "IWGP Global Hvt. Champion",
-    "IWGP Hvt. Champion",
-    "IWGP Jr. Hvt. Champion",
-    "IWGP Junior Heavyweight Tag Team Championship"
+    "IWGP Global Hvt. Championship",
+    "IWGP Hvt. Championship",
+    "IWGP Jr. Hvt. Championship",
+    "vacant IWGP Junior Heavyweight Tag Team Championship"
    ],
    "fuente": "https://pwtorch.com/site/2026/12/15/new-japan-central-how-to-watch-new-japan-events-complete-list-of-upcoming-matches-and-lineups-english-and-japanese-commentary-availability",
+   "precio_fuente": "https://f4wonline.com/news/new-japan/mistico-reveals-his-njpw-wrestle-kingdom-21-mystery-partner",
    "img": "img/luchas/o-njpw-njpw-wrestle-kingdom-21.jpg",
    "credito": "Imagen: NJPW · pwtorch.com (sitio oficial)",
    "credito_url": "https://pwtorch.com/site/2026/12/15/new-japan-central-how-to-watch-new-japan-events-complete-list-of-upcoming-matches-and-lineups-english-and-japanese-commentary-availability"
@@ -475,14 +485,17 @@
    "nombre": "Wrestle Kingdom 21",
    "promocion": "NJPW",
    "fecha": "2027-01-04",
-   "lugar": "",
-   "ciudad": "",
-   "precio": "",
+   "lugar": "Tokyo Dome",
+   "ciudad": "Tokyo",
+   "precio": "desde $119",
    "campeonatos": [
-    "Campeonato NEVER Openweight",
-    "Campeonato NJPW Strong Openweight"
+    "IWGP Heavyweight Championship",
+    "IWGP Global Heavyweight Championship",
+    "AEW World Championship",
+    "IWGP Junior Heavyweight Championship"
    ],
-   "fuente": "https://solowrestling.com/new/151323-njpw-confirma-el-evento-estelar-de-new-year-dash-2027",
+   "fuente": "https://f4wonline.com/news/new-japan/mistico-reveals-his-njpw-wrestle-kingdom-21-mystery-partner",
+   "precio_fuente": "https://www.f4wonline.com/news/new-japan/mistico-reveals-his-njpw-wrestle-kingdom-21-mystery-partner/",
    "img": "img/luchas/o-njpw-wrestle-kingdom-21.jpg",
    "credito": "Imagen: NJPW · wrestlekingdom.njpw.co.jp (sitio oficial)",
    "credito_url": "https://wrestlekingdom.njpw.co.jp/en/"
@@ -495,7 +508,7 @@
    "ciudad": "",
    "precio": "",
    "campeonatos": [
-    "IWGP Hvt. Tag Team Champions"
+    "IWGP Hvt. Tag Team Championship"
    ],
    "fuente": "https://pwtorch.com/site/2026/12/15/new-japan-central-how-to-watch-new-japan-events-complete-list-of-upcoming-matches-and-lineups-english-and-japanese-commentary-availability",
    "img": "img/luchas/o-njpw-njpw-new-year-dash.jpg",
@@ -518,24 +531,11 @@
    "credito_url": "https://solowrestling.com/new/151323-njpw-confirma-el-evento-estelar-de-new-year-dash-2027"
   },
   {
-   "nombre": "función televisada de AAA",
-   "promocion": "AAA",
-   "fecha": "2027-01-16",
-   "lugar": "Arena Ciudad de México",
-   "ciudad": "Ciudad de México",
-   "precio": "entre los 565 y los 9,504 pesos",
-   "campeonatos": [],
-   "fuente": "https://superluchas.com/aaa-llega-a-la-arena-ciudad-de-mexico-sin-evento-magno/",
-   "img": "img/luchas/o-aaa-funcion-televisada-de-aaa.jpg",
-   "credito": "Imagen: AAA · superluchas.com (sitio oficial)",
-   "credito_url": "https://superluchas.com/aaa-llega-a-la-arena-ciudad-de-mexico-sin-evento-magno/"
-  },
-  {
    "nombre": "Yuji Nagata Presents Blue Justice XX",
    "promocion": "NJPW",
    "fecha": "2027-01-17",
    "lugar": "Yachiyo City Gymnasium",
-   "ciudad": "Yachiyo",
+   "ciudad": "",
    "precio": "",
    "campeonatos": [],
    "fuente": "https://pwtorch.com/site/2026/12/15/new-japan-central-how-to-watch-new-japan-events-complete-list-of-upcoming-matches-and-lineups-english-and-japanese-commentary-availability",
@@ -544,8 +544,8 @@
    "credito_url": "https://pwtorch.com/site/2026/12/15/new-japan-central-how-to-watch-new-japan-events-complete-list-of-upcoming-matches-and-lineups-english-and-japanese-commentary-availability"
   },
   {
-   "nombre": "MANILA GATE",
-   "promocion": "DXCN × Dragon Gate",
+   "nombre": "DXCN × DRAGONGATE «MANILA GATE»",
+   "promocion": "Dragon Gate",
    "fecha": "2027-01-24",
    "lugar": "Bigger Pictures",
    "ciudad": "Mandaluyong",
@@ -554,8 +554,8 @@
     "Open the Brave Gate"
    ],
    "fuente": "https://superluchas.com/dragon-gate-anuncia-alianza-con-empresa-filipina/",
-   "img": "img/luchas/o-dxcn-dragon-gate-manila-gate.jpg",
-   "credito": "Imagen: DXCN × Dragon Gate · superluchas.com (sitio oficial)",
+   "img": "img/luchas/o-dragon-gate-dxcn-dragongate-manila-gate.jpg",
+   "credito": "Imagen: Dragon Gate · superluchas.com (sitio oficial)",
    "credito_url": "https://superluchas.com/dragon-gate-anuncia-alianza-con-empresa-filipina/"
   }
  ],
