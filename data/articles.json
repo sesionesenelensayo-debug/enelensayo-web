@@ -1,6 +1,20 @@
 [
   {
     "opinion": false,
+    "tipo": "reportaje",
+    "titulo": "Aokigahara: el bosque del silencio y la desorientación",
+    "artista": "el bosque Aokigahara y sus leyendas",
+    "intro": "Una crónica sobre el lugar donde la historia, la leyenda y la tragedia se entrelazan en la base del Monte Fuji.",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/aokigahara-el-bosque-del-silencio-y-la-desorientacion-1220.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/aokigahara-el-bosque-del-silencio-y-la-desorientacion-1220.jpg",
+    "fecha": "2026-12-20T20:20:09.440294",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Historias de terror"
+  },
+  {
+    "opinion": false,
     "tipo": "noticia",
     "titulo": "One Piece: God Valley confirma estreno en cines para 2027",
     "artista": "One Piece",
@@ -5775,19 +5789,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Historias de terror"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Rafael Orellana denuncia clonación de voces de compañeros en doblaje",
-    "artista": "elsalvador.com",
-    "intro": "El actor y doblador salvadoreño Rafael Orellana reveló que se han clonado las voces de sus compañeros en la industria del doblaje…",
-    "telegraph_url": "https://telegra.ph/Rafael-Orellana-denuncia-clonación-de-voces-de-compañeros-en-doblaje-12-08",
-    "url": "https://enelensayomedia.com/notas/rafael-orellana-denuncia-clonacion-de-voces-de-companeros-en-doblaje-1207.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/rafael-orellana-denuncia-clonacion-de-voces-de-companeros-en-doblaje-1207.jpg",
-    "fecha": "2026-12-07T19:27:33.219021",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Doblaje"
   }
 ]
