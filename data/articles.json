@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Estrena el 24 de diciembre la temporada final de 'Emily en París'",
+    "artista": "Emily en París",
+    "intro": "El 24 de diciembre llega la sexta y última temporada de 'Emily en París', que cerrará con 10 episodios.",
+    "telegraph_url": "https://telegra.ph/Estrena-el-24-de-diciembre-la-temporada-final-de-Emily-en-París-12-21",
+    "url": "https://enelensayomedia.com/notas/estrena-el-24-de-diciembre-la-temporada-final-de-emily-en-paris-1221.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/estrena-el-24-de-diciembre-la-temporada-final-de-emily-en-paris-1221.jpg",
+    "fecha": "2026-12-21T15:56:43.467932",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Cine"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Niurka Marcos gana La Granja VIP 2 y se corona campeona",
     "artista": "Niurka Marcos",
     "intro": "Niurka Marcos se coronó como ganadora de la segunda temporada de La Granja VIP, tras casi 15 semanas de convivencia, enfrentamientos y estrategias.",
@@ -5798,19 +5812,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Televisión"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Las 10 películas más esperadas de 2026 según reportes del cine",
-    "artista": "las 10 películas más esperadas de 2026",
-    "intro": "Un ranking basado en expectativas, estrenos confirmados y datos clave de las próximas producciones cinematográficas.",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/las-10-peliculas-mas-esperadas-de-2026-segun-reportes-del-cine-1208.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/las-10-peliculas-mas-esperadas-de-2026-segun-reportes-del-cine-1208.jpg",
-    "fecha": "2026-12-08T14:11:54.366684",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Cine"
   }
 ]
