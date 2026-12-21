@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Lance Henriksen está vivo, actor de Alien y Millennium, cumple 86 años",
+    "artista": "Lance Henriksen",
+    "intro": "El actor Lance Henriksen falleció cumple 86 años de edad el 20 de diciembre de 2026, según reportes.",
+    "telegraph_url": "https://telegra.ph/Lance-Henriksen-está-vivo-actor-de-Alien-y-Millennium-cumple-86-años-12-21",
+    "url": "https://enelensayomedia.com/notas/lance-henriksen-esta-vivo-actor-de-alien-y-millennium-cumple-86-anos-1220.html",
+    "imagen_url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Comiccon_Brussels_2023_-_Lance_Henriksen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "fecha": "2026-12-20T20:41:24.946616",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reportaje"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Aokigahara: el bosque del silencio y la desorientación",
     "artista": "el bosque Aokigahara y sus leyendas",
     "intro": "Una crónica sobre el lugar donde la historia, la leyenda y la tragedia se entrelazan en la base del Monte Fuji.",
@@ -5775,19 +5789,5 @@
     "fecha_original": "2026-12-07T09:07:29.300720",
     "ultima_actualizacion": "2026-12-08T12:16:20.494631",
     "actualizada": true
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "La Biblioteca de Alejandría: entre la leyenda del incendio y la verdad histórica",
-    "artista": "la Biblioteca de Alexandria Quemada y fantasmas de bibliotecas",
-    "intro": "Una crónica que desmonta mitos y reconstruye el declive lento de un símbolo del conocimiento.",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/la-biblioteca-de-alejandria-entre-la-leyenda-del-incendio-y-la-verdad-1207.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/la-biblioteca-de-alejandria-entre-la-leyenda-del-incendio-y-la-verdad-1207.jpg",
-    "fecha": "2026-12-07T20:19:35.029212",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Historias de terror"
   }
 ]
