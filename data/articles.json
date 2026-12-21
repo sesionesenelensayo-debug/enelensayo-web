@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "¡Ibai arrasa! Supera a Rubius en Twitch este 2026",
+    "artista": "Ibai Llanos",
+    "intro": "¡Puro fuego en el streaming! Ibai Llanos acaba de romperla toda y se corona en la cima de Twitch este 2026.",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/ibai-arrasa-supera-a-rubius-en-twitch-este-2026-1221.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/ibai-arrasa-supera-a-rubius-en-twitch-este-2026-1221.jpg",
+    "fecha": "2026-12-21T10:49:37.931770",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Live Streaming"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Ubisoft recorta premios y formato de Rainbow Six Siege para 2027",
     "artista": "Ubisoft y Rainbow Six Siege",
     "intro": "La compañía reduce los fondos de premios y cambia el formato de los Majors para la temporada 2027, con impactos en equipos, jugadores y regiones.",
@@ -5787,19 +5801,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Reality"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Penta Zero Miedo declara que sin Rey Mysterio no existiría la lucha libre mexicana",
-    "artista": "Penta Zero Miedo",
-    "intro": "En una función de Lucha Libre AAA en Puebla, Penta Zero Miedo afirmó que la lucha libre en México no existiría sin Rey Mysterio.",
-    "telegraph_url": "https://telegra.ph/Penta-Zero-Miedo-declara-que-sin-Rey-Mysterio-no-existiría-la-lucha-libre-mexicana-12-08",
-    "url": "https://enelensayomedia.com/notas/penta-zero-miedo-declara-que-sin-rey-mysterio-no-existiria-la-lucha-li-1208.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/penta-zero-miedo-declara-que-sin-rey-mysterio-no-existiria-la-lucha-li-1208.jpg",
-    "fecha": "2026-12-08T10:29:20.212039",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Luchas"
   }
 ]
