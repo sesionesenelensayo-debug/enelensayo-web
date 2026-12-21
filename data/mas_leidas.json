@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21 11:45",
+ "actualizado": "2026-12-21 14:56",
  "general": [
   {
    "titulo": "María Félix: la boda cancelada y el hijo perdido",
@@ -22,13 +22,13 @@
    "visitas": 7
   },
   {
-   "titulo": "Masashi Kishimoto anuncia novedades de Naruto y nuevo videojuego",
-   "url": "https://enelensayomedia.com/notas/masashi-kishimoto-anuncia-novedades-de-naruto-y-nuevo-videojuego-1220.html",
+   "titulo": "Mito vs realidad: Solo usamos el 10% de nuestro cerebro",
+   "url": "https://enelensayomedia.com/notas/mito-vs-realidad-solo-usamos-el-10-de-nuestro-cerebro-1221.html",
    "visitas": 6
   },
   {
-   "titulo": "Avengers: Doomsday rompe récord de preestrenos en EE.UU. y Canadá con $75 M",
-   "url": "https://enelensayomedia.com/notas/avengers-doomsday-rompe-record-de-preestrenos-en-ee-uu-y-canada-con-75-1219.html",
+   "titulo": "Masashi Kishimoto anuncia novedades de Naruto y nuevo videojuego",
+   "url": "https://enelensayomedia.com/notas/masashi-kishimoto-anuncia-novedades-de-naruto-y-nuevo-videojuego-1220.html",
    "visitas": 6
   }
  ],
@@ -64,11 +64,11 @@
    {
     "titulo": "Christian Nodal y sus padres ganan batalla legal a Universal",
     "url": "https://enelensayomedia.com/notas/christian-nodal-y-sus-padres-ganan-batalla-legal-a-universal-1218.html",
-    "visitas": 4
+    "visitas": 5
    },
    {
-    "titulo": "Fallece Raúl Padovani a los 76 años",
-    "url": "https://enelensayomedia.com/notas/fallece-raul-padovani-a-los-76-anos-1220.html",
+    "titulo": "Los Vikingos del Norte cierran gira y destacan alcance de corridos tumbados",
+    "url": "https://enelensayomedia.com/notas/los-vikingos-del-norte-cierran-gira-y-destacan-alcance-de-corridos-tum-1221.html",
     "visitas": 3
    }
   ],
@@ -77,6 +77,28 @@
     "titulo": "Frankie Valli, voz de The Four Seasons, muere a los 92 años",
     "url": "https://enelensayomedia.com/notas/frankie-valli-voz-de-the-four-seasons-muere-a-los-92-anos-1221.html",
     "visitas": 7
+   }
+  ],
+  "cultura": [
+   {
+    "titulo": "Mito vs realidad: Solo usamos el 10% de nuestro cerebro",
+    "url": "https://enelensayomedia.com/notas/mito-vs-realidad-solo-usamos-el-10-de-nuestro-cerebro-1221.html",
+    "visitas": 6
+   },
+   {
+    "titulo": "Doctor Doom y el fenómeno cultural tras el tráiler",
+    "url": "https://enelensayomedia.com/notas/doctor-doom-y-el-fenomeno-cultural-tras-el-trailer-1217.html",
+    "visitas": 4
+   },
+   {
+    "titulo": "Limpieza del Juicio Final revela técnica de pinceladas de Miguel Ángel",
+    "url": "https://enelensayomedia.com/notas/limpieza-del-juicio-final-revela-tecnica-de-pinceladas-de-miguel-angel-1219.html",
+    "visitas": 3
+   },
+   {
+    "titulo": "John Lithgow, de 81 años, será Dumbledore en la serie de HBO de Harry Potter.",
+    "url": "https://enelensayomedia.com/notas/john-lithgow-de-81-anos-sera-dumbledore-en-la-serie-de-hbo-de-harry-po-1218.html",
+    "visitas": 3
    }
   ],
   "videojuegos": [
@@ -111,6 +133,55 @@
     "titulo": "Timothée Chalamet comparte vídeo de casting con Zendaya para Dune",
     "url": "https://enelensayomedia.com/notas/timothee-chalamet-comparte-video-de-casting-con-zendaya-para-dune-1218.html",
     "visitas": 6
+   },
+   {
+    "titulo": "Dune: Parte Tres llega a la Cineteca Nacional el 18 de diciembre",
+    "url": "https://enelensayomedia.com/notas/dune-parte-tres-llega-a-la-cineteca-nacional-el-18-de-diciembre-1216.html",
+    "visitas": 3
+   }
+  ],
+  "doblaje": [
+   {
+    "titulo": "Speechify elimina clonación de voz tras investigación de senadora Hassan",
+    "url": "https://enelensayomedia.com/notas/speechify-elimina-clonacion-de-voz-tras-investigacion-de-senadora-hass-1218.html",
+    "visitas": 6
+   },
+   {
+    "titulo": "It Takes Another Two confirma voces y textos en español latino",
+    "url": "https://enelensayomedia.com/notas/it-takes-another-two-confirma-voces-y-textos-en-espanol-latino-1219.html",
+    "visitas": 5
+   },
+   {
+    "titulo": "El Senado impulsa regulación de clonación de voz con IA para proteger derechos de autor",
+    "url": "https://enelensayomedia.com/notas/el-senado-impulsa-regulacion-de-clonacion-de-voz-con-ia-para-proteger-1219.html",
+    "visitas": 4
+   },
+   {
+    "titulo": "I Play Rocky: nuevo doblaje latino con Emmanuel Alejandro para digital",
+    "url": "https://enelensayomedia.com/notas/i-play-rocky-nuevo-doblaje-latino-con-emmanuel-alejandro-para-digital-1217.html",
+    "visitas": 4
+   }
+  ],
+  "marvel y dcu": [
+   {
+    "titulo": "Scarlett Johansson y The Batman 2: la deriva gris de un cine fallido",
+    "url": "https://enelensayomedia.com/notas/scarlett-johansson-y-the-batman-2-la-deriva-gris-de-un-cine-fallido-1217.html",
+    "visitas": 6
+   },
+   {
+    "titulo": "The Batman 2 rueda en orden cronológico: una locura creativa en un universo caído",
+    "url": "https://enelensayomedia.com/notas/the-batman-2-rueda-en-orden-cronologico-una-locura-creativa-en-un-univ-1214.html",
+    "visitas": 6
+   },
+   {
+    "titulo": "Pattinson y Reeves rescatan 'The Hidden', el fracaso del DCU se multiplica",
+    "url": "https://enelensayomedia.com/notas/pattinson-y-reeves-rescatan-the-hidden-el-fracaso-del-dcu-se-multiplic-1219.html",
+    "visitas": 5
+   },
+   {
+    "titulo": "Scarlett Johansson se suma a 'The Batman Part II' por amor a Robert Pattinson.",
+    "url": "https://enelensayomedia.com/notas/scarlett-johansson-se-suma-a-the-batman-part-ii-por-amor-a-robert-patt-1220.html",
+    "visitas": 4
    }
   ],
   "reality": [
@@ -135,50 +206,6 @@
     "visitas": 4
    }
   ],
-  "marvel y dcu": [
-   {
-    "titulo": "The Batman 2 rueda en orden cronológico: una locura creativa en un universo caído",
-    "url": "https://enelensayomedia.com/notas/the-batman-2-rueda-en-orden-cronologico-una-locura-creativa-en-un-univ-1214.html",
-    "visitas": 6
-   },
-   {
-    "titulo": "Pattinson y Reeves rescatan 'The Hidden', el fracaso del DCU se multiplica",
-    "url": "https://enelensayomedia.com/notas/pattinson-y-reeves-rescatan-the-hidden-el-fracaso-del-dcu-se-multiplic-1219.html",
-    "visitas": 5
-   },
-   {
-    "titulo": "Scarlett Johansson y The Batman 2: la deriva gris de un cine fallido",
-    "url": "https://enelensayomedia.com/notas/scarlett-johansson-y-the-batman-2-la-deriva-gris-de-un-cine-fallido-1217.html",
-    "visitas": 5
-   },
-   {
-    "titulo": "Marvel Studios confirma a Almería para rodar 'Avengers: Secret Wars'",
-    "url": "https://enelensayomedia.com/notas/marvel-studios-confirma-a-almeria-para-rodar-avengers-secret-wars-1220.html",
-    "visitas": 4
-   }
-  ],
-  "cultura": [
-   {
-    "titulo": "Mito vs realidad: Solo usamos el 10% de nuestro cerebro",
-    "url": "https://enelensayomedia.com/notas/mito-vs-realidad-solo-usamos-el-10-de-nuestro-cerebro-1221.html",
-    "visitas": 5
-   },
-   {
-    "titulo": "Doctor Doom y el fenómeno cultural tras el tráiler",
-    "url": "https://enelensayomedia.com/notas/doctor-doom-y-el-fenomeno-cultural-tras-el-trailer-1217.html",
-    "visitas": 4
-   },
-   {
-    "titulo": "Limpieza del Juicio Final revela técnica de pinceladas de Miguel Ángel",
-    "url": "https://enelensayomedia.com/notas/limpieza-del-juicio-final-revela-tecnica-de-pinceladas-de-miguel-angel-1219.html",
-    "visitas": 3
-   },
-   {
-    "titulo": "John Lithgow, de 81 años, será Dumbledore en la serie de HBO de Harry Potter.",
-    "url": "https://enelensayomedia.com/notas/john-lithgow-de-81-anos-sera-dumbledore-en-la-serie-de-hbo-de-harry-po-1218.html",
-    "visitas": 3
-   }
-  ],
   "escena local": [
    {
     "titulo": "NOR.BE presenta su álbum debut A Dream Come True",
@@ -191,28 +218,6 @@
     "visitas": 3
    }
   ],
-  "doblaje": [
-   {
-    "titulo": "It Takes Another Two confirma voces y textos en español latino",
-    "url": "https://enelensayomedia.com/notas/it-takes-another-two-confirma-voces-y-textos-en-espanol-latino-1219.html",
-    "visitas": 5
-   },
-   {
-    "titulo": "Speechify elimina clonación de voz tras investigación de senadora Hassan",
-    "url": "https://enelensayomedia.com/notas/speechify-elimina-clonacion-de-voz-tras-investigacion-de-senadora-hass-1218.html",
-    "visitas": 5
-   },
-   {
-    "titulo": "I Play Rocky: nuevo doblaje latino con Emmanuel Alejandro para digital",
-    "url": "https://enelensayomedia.com/notas/i-play-rocky-nuevo-doblaje-latino-con-emmanuel-alejandro-para-digital-1217.html",
-    "visitas": 4
-   },
-   {
-    "titulo": "Crunchyroll confirma redoblaje en el episodio 5 de 'Dragon Ball Super: Beerus'",
-    "url": "https://enelensayomedia.com/notas/crunchyroll-confirma-redoblaje-en-el-episodio-5-de-dragon-ball-super-b-1215.html",
-    "visitas": 4
-   }
-  ],
   "televisión": [
    {
     "titulo": "¿Cuándo y dónde ver el episodio 11 de Dragon Ball Super: Beerus?",
@@ -223,6 +228,28 @@
     "titulo": "AMC cancela 'The Walking Dead: Dead City' y prepara spin‑off de Negan",
     "url": "https://enelensayomedia.com/notas/amc-cancela-the-walking-dead-dead-city-y-prepara-spinoff-de-negan-1215.html",
     "visitas": 4
+   }
+  ],
+  "streaming": [
+   {
+    "titulo": "El Xokas y Ibai se enfrentan en polémica pelea en redes: 'Eras más gracioso cuando estabas gordo'",
+    "url": "https://enelensayomedia.com/notas/el-xokas-y-ibai-se-enfrentan-en-polemica-pelea-en-redes-eras-mas-graci-1218.html",
+    "visitas": 5
+   },
+   {
+    "titulo": "Shelao, noqueado en segundos por Andoni en Buenos Aires",
+    "url": "https://enelensayomedia.com/notas/shelao-noqueado-en-segundos-por-andoni-en-buenos-aires-1220.html",
+    "visitas": 3
+   },
+   {
+    "titulo": "Luquitas Rodríguez en vivo: Párense de Manos 2026 se transmite este viernes",
+    "url": "https://enelensayomedia.com/notas/luquitas-rodriguez-en-vivo-parense-de-manos-2026-se-transmite-este-vie-1218.html",
+    "visitas": 3
+   },
+   {
+    "titulo": "La industria del livestreaming celebra 10 años de crecimiento y la IA entra en escena",
+    "url": "https://enelensayomedia.com/notas/la-industria-del-livestreaming-celebra-10-anos-de-crecimiento-y-la-ia-1217.html",
+    "visitas": 3
    }
   ],
   "chisme": [
@@ -244,6 +271,11 @@
     "visitas": 4
    },
    {
+    "titulo": "Maná despide el año con dos conciertos en la Ciudad de México",
+    "url": "https://enelensayomedia.com/notas/mana-despide-el-ano-con-dos-conciertos-en-la-ciudad-de-mexico-1221.html",
+    "visitas": 3
+   },
+   {
     "titulo": "Lucero y Yuri revelan precios oficiales del Entre Amigas Tour 2027 en CDMX",
     "url": "https://enelensayomedia.com/notas/lucero-y-yuri-revelan-precios-oficiales-del-entre-amigas-tour-2027-en-1218.html",
     "visitas": 3
@@ -258,28 +290,6 @@
    {
     "titulo": "MJF recupera el Campeonato Mundial de AEW en Worlds End 2026",
     "url": "https://enelensayomedia.com/notas/mjf-recupera-el-campeonato-mundial-de-aew-en-worlds-end-2026-1220.html",
-    "visitas": 3
-   }
-  ],
-  "streaming": [
-   {
-    "titulo": "Shelao, noqueado en segundos por Andoni en Buenos Aires",
-    "url": "https://enelensayomedia.com/notas/shelao-noqueado-en-segundos-por-andoni-en-buenos-aires-1220.html",
-    "visitas": 3
-   },
-   {
-    "titulo": "Luquitas Rodríguez en vivo: Párense de Manos 2026 se transmite este viernes",
-    "url": "https://enelensayomedia.com/notas/luquitas-rodriguez-en-vivo-parense-de-manos-2026-se-transmite-este-vie-1218.html",
-    "visitas": 3
-   },
-   {
-    "titulo": "La industria del livestreaming celebra 10 años de crecimiento y la IA entra en escena",
-    "url": "https://enelensayomedia.com/notas/la-industria-del-livestreaming-celebra-10-anos-de-crecimiento-y-la-ia-1217.html",
-    "visitas": 3
-   },
-   {
-    "titulo": "Ibai se ofrece a pelear con Broncano y Motos cada mes en El Hormiguero",
-    "url": "https://enelensayomedia.com/notas/ibai-se-ofrece-a-pelear-con-broncano-y-motos-cada-mes-en-el-hormiguero-1216.html",
     "visitas": 3
    }
   ]
