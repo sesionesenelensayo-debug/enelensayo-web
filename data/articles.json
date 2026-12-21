@@ -1,6 +1,20 @@
 [
   {
     "opinion": false,
+    "tipo": "noticia",
+    "titulo": "Sky Team Original triunfa en Arena México",
+    "artista": "Sky Team",
+    "intro": "El Sky Team Original se volvió a reunir la noche del 18 de diciembre de 2026 en la Arena México durante una lucha en la que participaron Místico, Andrade \"El Ídolo\" y Volador Jr.",
+    "telegraph_url": "https://telegra.ph/Sky-Team-Original-triunfa-en-Arena-México-12-21",
+    "url": "https://enelensayomedia.com/notas/sky-team-original-triunfa-en-arena-mexico-1221.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/sky-team-original-triunfa-en-arena-mexico-1221.jpg",
+    "fecha": "2026-12-21T13:48:36.205113",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Música"
+  },
+  {
+    "opinion": false,
     "tipo": "reportaje",
     "titulo": "División Minúscula anuncia pausa indefinida el 18 de diciembre de 2026 en CDMX",
     "artista": "División Minúscula",
@@ -4828,20 +4842,6 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Doblaje"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Regional mexicano domina el top 7 de YouTube 2026 según reportes",
-    "artista": "Top canciones de YouTube 2026",
-    "intro": "Excélsior publicó el 10 de diciembre de 2026 un top 7 de las canciones que dominaron YouTube en México este 2026, con todos los temas presentados como regional mexicano.",
-    "telegraph_url": "https://telegra.ph/Regional-mexicano-domina-el-top-7-de-YouTube-2026-según-reportes-12-11",
-    "url": "https://enelensayomedia.com/notas/regional-mexicano-domina-el-top-7-de-youtube-2026-segun-reportes-1210.html",
-    "imagen_url": "https://enelensayomedia.com/img/prensa/cara_ac88e1a1f8ab.jpg",
-    "fecha": "2026-12-10T18:20:18.380348",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Música"
   },
   {
     "opinion": false,
