@@ -1,6 +1,23 @@
 [
   {
     "opinion": false,
+    "tipo": "noticia",
+    "titulo": "Sky Team Original triunfa en Arena México",
+    "artista": "Sky Team",
+    "intro": "El Sky Team Original se volvió a reunir la noche del 18 de diciembre de 2026 en la Arena México durante una lucha en la que participaron Místico, Andrade \"El Ídolo\" y Volador Jr.",
+    "telegraph_url": "https://telegra.ph/Sky-Team-Original-triunfa-en-Arena-México-12-21",
+    "url": "https://enelensayomedia.com/notas/sky-team-original-triunfa-en-arena-mexico-1221.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/sky-team-original-triunfa-en-arena-mexico-1221.jpg",
+    "fecha": "2026-12-21T17:02:04.813857",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Luchas",
+    "fecha_original": "2026-12-21T13:48:36.205113",
+    "ultima_actualizacion": "2026-12-21T17:02:04.813857",
+    "actualizada": true
+  },
+  {
+    "opinion": false,
     "tipo": "reportaje",
     "titulo": "Faisy, Cristina Hernández y Claus Maluf revelan voces en Angry Birds 3",
     "artista": "Angry Birds 3",
@@ -11,7 +28,7 @@
     "fecha": "2026-12-21T16:50:09.470706",
     "author": "Oliver Ken",
     "views": 0,
-    "categoria": "Reportaje"
+    "categoria": "Doblaje"
   },
   {
     "opinion": false,
@@ -116,20 +133,6 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Televisión"
-  },
-  {
-    "opinion": false,
-    "tipo": "noticia",
-    "titulo": "Sky Team Original triunfa en Arena México",
-    "artista": "Sky Team",
-    "intro": "El Sky Team Original se volvió a reunir la noche del 18 de diciembre de 2026 en la Arena México durante una lucha en la que participaron Místico, Andrade \"El Ídolo\" y Volador Jr.",
-    "telegraph_url": "https://telegra.ph/Sky-Team-Original-triunfa-en-Arena-México-12-21",
-    "url": "https://enelensayomedia.com/notas/sky-team-original-triunfa-en-arena-mexico-1221.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/sky-team-original-triunfa-en-arena-mexico-1221.jpg",
-    "fecha": "2026-12-21T13:48:36.205113",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Luchas"
   },
   {
     "opinion": false,
