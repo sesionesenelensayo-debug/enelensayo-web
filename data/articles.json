@@ -1,5 +1,19 @@
 [
   {
+    "opinion": false,
+    "tipo": "reportaje",
+    "titulo": "División Minúscula anuncia pausa indefinida el 18 de diciembre de 2026 en CDMX",
+    "artista": "División Minúscula",
+    "intro": "Tras casi tres décadas de trayectoria ininterrumpida en la escena del rock alternativo mexicano, División Minúscula anuncia una pausa indefinida.",
+    "telegraph_url": "https://telegra.ph/División-Minúscula-anuncia-pausa-indefinida-el-18-de-diciembre-de-2026-en-CDMX-12-21",
+    "url": "https://enelensayomedia.com/notas/division-minuscula-anuncia-pausa-indefinida-el-18-de-diciembre-de-2026-1221.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/division-minuscula-anuncia-pausa-indefinida-el-18-de-diciembre-de-2026-1221.jpg",
+    "fecha": "2026-12-21T13:18:11.661973",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reportaje"
+  },
+  {
     "opinion": true,
     "tipo": "reportaje",
     "titulo": "Target pierde 12 mil 700 millones en bolsa tras el boicot a su línea Pride",
@@ -5792,19 +5806,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Conciertos"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Dua Lipa recorre la CDMX y es captada en la Biblioteca Vasconcelos",
-    "artista": "Dua Lipa",
-    "intro": "Dua Lipa fue vista en la Ciudad de México el sábado 5 de diciembre de 2026, recorriendo los alrededores de la Biblioteca Vasconcelos y el Tianguis Cultural del Chopo…",
-    "telegraph_url": "https://telegra.ph/Dua-Lipa-recorre-la-CDMX-y-es-captada-en-la-Biblioteca-Vasconcelos-12-08",
-    "url": "https://enelensayomedia.com/notas/dua-lipa-recorre-la-cdmx-y-es-captada-en-la-biblioteca-vasconcelos-1208.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/dua-lipa-recorre-la-cdmx-y-es-captada-en-la-biblioteca-vasconcelos-1208.jpg",
-    "fecha": "2026-12-08T12:55:25.964009",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Chisme"
   }
 ]
