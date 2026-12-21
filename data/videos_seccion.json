@@ -1,34 +1,12 @@
 {
- "Terror y misterio": {
-  "shorts": [],
-  "longs": [
-   {
-    "id": "4lR3oQ_zadk",
-    "titulo": "Descubrió una cueva con cristales de 13 metros… y nadie salió vivo 10 minutos después",
-    "fecha": "2026-12-21",
-    "nota": "https://enelensayomedia.com/notas/descubrio-una-cueva-con-cristales-de-13-metros-y-nadie-salio-vivo-10-m-1221.html"
-   },
-   {
-    "id": "OEpGPUpahoM",
-    "titulo": "30 años después: el misil radiactivo que destruyó la comunicación en Zona del Silencio",
-    "fecha": "2026-12-08",
-    "nota": "https://enelensayomedia.com/notas/30-anos-despues-el-misil-radiactivo-que-destruyo-la-comunicacion-en-zo-1208.html"
-   }
-  ]
- },
- "In memoriam": {
+ "Biografía": {
   "shorts": [
    {
     "id": "EC6jQGSbXl8",
-    "titulo": "Frankie Valli, voz de The Four Seasons, muere a los 92 años",
+    "titulo": "Muere Frankie Valli, cantante del Salón de la Fama y actor, a los 92 años",
     "fecha": "2026-12-21",
-    "nota": "https://enelensayomedia.com/notas/frankie-valli-voz-de-the-four-seasons-muere-a-los-92-anos-1221.html"
-   }
-  ],
-  "longs": []
- },
- "Biografía": {
-  "shorts": [
+    "nota": "https://enelensayomedia.com/notas/muere-frankie-valli-cantante-del-salon-de-la-fama-y-actor-a-los-92-ano-1221.html"
+   },
    {
     "id": "dkj7jYaKGLY",
     "titulo": "María Félix: la boda que canceló y el hijo que perdió",
@@ -54,6 +32,23 @@
     "titulo": "Warren Buffett (1930–2026): la vida completa",
     "fecha": "2026-12-14",
     "nota": "https://enelensayomedia.com/notas/warren-buffett-19302026-la-vida-completa-1214.html"
+   }
+  ]
+ },
+ "Terror y misterio": {
+  "shorts": [],
+  "longs": [
+   {
+    "id": "4lR3oQ_zadk",
+    "titulo": "Descubrió una cueva con cristales de 13 metros… y nadie salió vivo 10 minutos después",
+    "fecha": "2026-12-21",
+    "nota": "https://enelensayomedia.com/notas/descubrio-una-cueva-con-cristales-de-13-metros-y-nadie-salio-vivo-10-m-1221.html"
+   },
+   {
+    "id": "OEpGPUpahoM",
+    "titulo": "30 años después: el misil radiactivo que destruyó la comunicación en Zona del Silencio",
+    "fecha": "2026-12-08",
+    "nota": "https://enelensayomedia.com/notas/30-anos-despues-el-misil-radiactivo-que-destruyo-la-comunicacion-en-zo-1208.html"
    }
   ]
  },
