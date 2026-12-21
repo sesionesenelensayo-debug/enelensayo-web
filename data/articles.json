@@ -2,6 +2,23 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Vicente García Plana en Cuenca",
+    "artista": "Vicente García Plana",
+    "intro": "Vicente García Plana presenta 'La Biblioteca Interior' en el Museo Casa Zavala de Cuenca. La exposición reúne más de nueve toneladas de libros y objetos hasta el 28 de marzo de 2027.",
+    "telegraph_url": "https://telegra.ph/Vicente-García-Plana-en-Cuenca-12-20",
+    "url": "https://enelensayomedia.com/notas/vicente-garcia-plana-en-cuenca-1220.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/vicente-garcia-plana-en-cuenca-1220.jpg",
+    "fecha": "2026-12-20T22:19:14.514066",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Cultura",
+    "fecha_original": "2026-12-20T07:52:18.483434",
+    "ultima_actualizacion": "2026-12-20T22:19:14.514066",
+    "actualizada": true
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Call of Duty: Modern Warfare 4 ofrece prueba gratuita hasta el 21 de diciembre",
     "artista": "Call of Duty: Modern Warfare 4",
     "intro": "Call of Duty: Modern Warfare 4 se puso a disposición de los jugadores el 18 de diciembre de 2026 con una prueba gratuita que incluye las dos primeras misiones de la campaña…",
@@ -681,20 +698,6 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Chisme"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Vicente García Plana en Cuenca",
-    "artista": "Vicente García Plana",
-    "intro": "Vicente García Plana presenta 'La Biblioteca Interior' en el Museo Casa Zavala de Cuenca. La exposición reúne más de nueve toneladas de libros y objetos hasta el 28 de marzo de 2027.",
-    "telegraph_url": "https://telegra.ph/Vicente-García-Plana-en-Cuenca-12-20",
-    "url": "https://enelensayomedia.com/notas/vicente-garcia-plana-en-cuenca-1220.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/vicente-garcia-plana-en-cuenca-1220.jpg",
-    "fecha": "2026-12-20T07:52:18.483434",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Cultura"
   },
   {
     "opinion": false,
