@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Chelsea Green sufre lesión en el tobillo y se espera 6 meses de baja",
+    "artista": "Chelsea Green",
+    "intro": "Chelsea Green sufre una lesión en el tobillo que requiere intervención quirúrgica y se espera que esté fuera de acción por aproximadamente seis meses, según reportes.",
+    "telegraph_url": "https://telegra.ph/Chelsea-Green-sufre-lesión-en-el-tobillo-y-se-espera-6-meses-de-baja-12-22",
+    "url": "https://enelensayomedia.com/notas/chelsea-green-sufre-lesion-en-el-tobillo-y-se-espera-6-meses-de-baja-1222.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/chelsea-green-sufre-lesion-en-el-tobillo-y-se-espera-6-meses-de-baja-1222.jpg",
+    "fecha": "2026-12-22T10:19:14.663944",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reportaje"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Los próximos estrenos de Marvel tras Avengers: Doomsday",
     "artista": "Avengers: Doomsday",
     "intro": "El MCU prepara sus próximos grandes estrenos tras los eventos de Avengers: Doomsday, producción que marca el inicio de un nuevo capítulo y presenta el colapso del multiverso junto con la destrucción…",
@@ -5814,22 +5828,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Escena local"
-  },
-  {
-    "opinion": false,
-    "tipo": "noticia",
-    "titulo": "Paola Suárez agrede a Aldo Arturo en el jacuzzi de La Mansión VIP 2",
-    "artista": "Paola Suárez y Aldo Arturo",
-    "intro": "El 9 de diciembre de 2026, durante la recta final de La Mansión VIP 2, Paola Suárez confrontó a Aldo Arturo en el jacuzzi de la casa.",
-    "telegraph_url": "https://telegra.ph/Paola-Suárez-agrede-a-Aldo-Arturo-en-el-jacuzzi-de-La-Mansión-VIP-2-12-09",
-    "url": "https://enelensayomedia.com/notas/paola-suarez-agrede-a-aldo-arturo-en-el-jacuzzi-de-la-mansion-vip-2-1209.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/paola-suarez-agrede-a-aldo-arturo-en-el-jacuzzi-de-la-mansion-vip-2-1209.jpg",
-    "fecha": "2026-12-09T10:44:45.433368",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Reality",
-    "fecha_original": "2026-12-09T10:44:45.433368",
-    "ultima_actualizacion": "2026-12-11T20:59:18.503346",
-    "actualizada": true
   }
 ]
