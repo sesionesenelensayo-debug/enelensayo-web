@@ -1,6 +1,20 @@
 [
   {
     "opinion": false,
+    "tipo": "noticia",
+    "titulo": "Peralex estrena el sencillo de banda 'Caso Cerrado'",
+    "artista": "Peralex",
+    "intro": "El cantautor Peralex ha estrenado su nuevo sencillo titulado 'Caso Cerrado', un tema dentro del género de banda que enfoca su propuesta en transformar el desamor en un ejercicio de amor propio…",
+    "telegraph_url": "https://telegra.ph/Peralex-estrena-el-sencillo-de-banda-Caso-Cerrado-12-22",
+    "url": "https://enelensayomedia.com/notas/peralex-estrena-el-sencillo-de-banda-caso-cerrado-1222.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/peralex-estrena-el-sencillo-de-banda-caso-cerrado-1222.jpg",
+    "fecha": "2026-12-22T10:07:33.490181",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Escena local"
+  },
+  {
+    "opinion": false,
     "tipo": "reportaje",
     "titulo": "Brad Pitt reflexiona sobre la vida, el viaje y el duelo",
     "artista": "Brad Pitt",
@@ -5817,19 +5831,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Doblaje"
-  },
-  {
-    "opinion": true,
-    "tipo": "reportaje",
-    "titulo": "El estéril y sobrevalorado universo de Matt Reeves en DC",
-    "artista": "The Batman",
-    "intro": "El fallido y sobrevalorado universo de Matt Reeves vuelve a quedar en evidencia tras los reportes de fricciones creativas y retrasos interminables que hunden cualquier esperanza cinematográfica.",
-    "telegraph_url": "https://telegra.ph/El-estéril-y-sobrevalorado-universo-de-Matt-Reeves-en-DC-12-09",
-    "url": "https://enelensayomedia.com/notas/el-esteril-y-sobrevalorado-universo-de-matt-reeves-en-dc-1209.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/el-esteril-y-sobrevalorado-universo-de-matt-reeves-en-dc-1209.jpg",
-    "fecha": "2026-12-09T10:12:29.883762",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Marvel y DCU"
   }
 ]
