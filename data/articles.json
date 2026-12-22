@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Nueva serie de Harry Potter en HBO Max: estreno y horarios",
+    "artista": "Harry Potter",
+    "intro": "La esperada adaptación televisiva de la saga mágica está a punto de llegar a las pantallas con un estreno programado para el 25 de diciembre de 2026.",
+    "telegraph_url": "https://telegra.ph/Nueva-serie-de-Harry-Potter-en-HBO-Max-estreno-y-horarios-12-22",
+    "url": "https://enelensayomedia.com/notas/nueva-serie-de-harry-potter-en-hbo-max-estreno-y-horarios-1222.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/nueva-serie-de-harry-potter-en-hbo-max-estreno-y-horarios-1222.jpg",
+    "fecha": "2026-12-22T17:18:16.359741",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Televisión"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Luis Miguel regresa con 'Mi gran amor' y anuncia siete conciertos en CDMX para 2027",
     "artista": "Luis Miguel",
     "intro": "El 3 de diciembre se difundió un comunicado sobre el lanzamiento del nuevo sencillo 'Mi gran amor'…",
@@ -5826,20 +5840,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Conciertos"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "5 curiosidades de David Bowie",
-    "artista": "David Bowie",
-    "intro": "El canal En el Ensayo Media presenta un video de apenas un minuto en el que se comparten cinco curiosidades sobre la vida y carrera de David Bowie…",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/5-curiosidades-de-david-bowie-1209.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/5-curiosidades-de-david-bowie-1209.jpg",
-    "fecha": "2026-12-09T15:01:57.707830",
-    "author": "Oliver Ken",
-    "views": 0,
-    "archivo": true,
-    "categoria": "Datos curiosos"
   }
 ]
