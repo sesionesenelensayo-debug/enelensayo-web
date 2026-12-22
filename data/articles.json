@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "PS5 sube precio",
+    "artista": "PS5",
+    "intro": "Se confirmó que Sony subió el precio de la PS5 en Estados Unidos dos veces, primero en agosto de 2025 y luego en abril de 2026.",
+    "telegraph_url": "https://telegra.ph/PS5-sube-precio-12-22",
+    "url": "https://enelensayomedia.com/notas/ps5-sube-precio-1222.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/ps5-sube-precio-1222.jpg",
+    "fecha": "2026-12-22T07:50:29.773400",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Videojuegos"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Estrena el 24 de diciembre la temporada final de 'Emily en París'",
     "artista": "Emily en París",
     "intro": "El 24 de diciembre llega la sexta y última temporada de 'Emily en París', que cerrará con 10 episodios.",
@@ -5811,19 +5825,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Conciertos"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Anahí regresa al estudio tras 10 años y sorprende con mensaje misterioso",
-    "artista": "Anahí",
-    "intro": "El lunes 7 de diciembre de 2026, Anahí publicó en Instagram una foto en una cabina de grabación con el mensaje 'Hoy, sin aviso, regresé a buscarte...",
-    "telegraph_url": "https://telegra.ph/Anahí-regresa-al-estudio-tras-10-años-y-sorprende-con-mensaje-misterioso-12-09",
-    "url": "https://enelensayomedia.com/notas/anahi-regresa-al-estudio-tras-10-anos-y-sorprende-con-mensaje-misterio-1209.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/anahi-regresa-al-estudio-tras-10-anos-y-sorprende-con-mensaje-misterio-1209.jpg",
-    "fecha": "2026-12-09T07:16:42.819394",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Chisme"
   }
 ]
