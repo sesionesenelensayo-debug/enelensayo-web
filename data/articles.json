@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Rey Mysterio registra 'The Last 619' rumbo al retiro",
+    "artista": "Rey Mysterio",
+    "intro": "¿Qué hay detrás del nuevo paso que ha dado Rey Mysterio rumbo al final de su carrera en los encordados?",
+    "telegraph_url": "https://telegra.ph/Rey-Mysterio-registra-The-Last-619-rumbo-al-retiro-12-22",
+    "url": "https://enelensayomedia.com/notas/rey-mysterio-registra-the-last-619-rumbo-al-retiro-1222.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/rey-mysterio-registra-the-last-619-rumbo-al-retiro-1222.jpg",
+    "fecha": "2026-12-22T13:20:30.536430",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reportaje"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "El Fantasma de la Ópera anuncia últimas funciones en CDMX antes de gira nacional",
     "artista": "El Fantasma de la Ópera",
     "intro": "El musical 'El Fantasma de la Ópera' anunció esta semana sus últimas funciones en el Centro Cultural Anáhuac, en Estado de México, antes de iniciar una gira nacional por seis ciudades.",
@@ -5812,19 +5826,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Reportaje"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "GTA VI: la política de género que divide a jugadores y a Rockstar",
-    "artista": "GTA VI",
-    "intro": "Rockstar Games lanzó Grand Theft Auto VI el 19 de noviembre de 2026, rompiendo récords de preventas con 32.5 millones de copias vendidas y 3.790 millones de dólares en su primer día.",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/gta-vi-la-politica-de-genero-que-divide-a-jugadores-y-a-rockstar-1209.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/gta-vi-la-politica-de-genero-que-divide-a-jugadores-y-a-rockstar-1209.jpg",
-    "fecha": "2026-12-09T12:57:38.366603",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Videojuegos"
   }
 ]
