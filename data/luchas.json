@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21 14:27",
+ "actualizado": "2026-12-21 20:38",
  "campeones": {
   "WWE": [
    {
@@ -25,10 +25,7 @@
    },
    {
     "titulo": "WWE Women's Intercontinental Championship",
-    "campeon": "Iyo Sky",
-    "img": "img/luchas/w-iyo-sky.jpg",
-    "credito": "Foto: Carter Sterling · CC BY-SA 2.0 · Wikimedia Commons",
-    "credito_url": "https://commons.wikimedia.org/wiki/File:Iyo_Sky_2024_(cropped).jpg"
+    "campeon": "—"
    },
    {
     "titulo": "World Tag Team Championship",
@@ -372,25 +369,64 @@
  },
  "eventos": [
   {
-   "nombre": "Lunes Clásico",
+   "nombre": "Clásico lunes",
    "promocion": "CMLL",
    "fecha": "2026-12-21",
-   "lugar": "ARENA PUEBLA",
+   "lugar": "Arena Puebla",
+   "ciudad": "Puebla",
+   "precio": "Boletos →",
+   "campeonatos": [],
+   "fuente": "https://cmll.com/cartelera/",
+   "img": "img/luchas/o-cmll-clasico-lunes.jpg",
+   "credito": "Imagen: CMLL · cmll.com (sitio oficial)",
+   "credito_url": "https://cmll.com/cartelera/"
+  },
+  {
+   "nombre": "Wrestlepalozza 2026",
+   "promocion": "WWE",
+   "fecha": "2026-12-21",
+   "lugar": "",
    "ciudad": "",
    "precio": "",
    "campeonatos": [],
-   "fuente": "https://cmll.com/cartelera/",
-   "img": "img/luchas/o-cmll-lunes-clasico.jpg",
-   "credito": "Imagen: CMLL · cmll.com (sitio oficial)",
-   "credito_url": "https://cmll.com/cartelera/"
+   "fuente": "https://superluchas.com/njpw-resultados-road-to-tokyo-dome-ultimo-evento-de-2026/",
+   "img": "img/luchas/o-wwe-wrestlepalozza-2026.jpg",
+   "credito": "Imagen: WWE · superluchas.com (sitio oficial)",
+   "credito_url": "https://superluchas.com/njpw-resultados-road-to-tokyo-dome-ultimo-evento-de-2026/"
+  },
+  {
+   "nombre": "Worlds End 2026",
+   "promocion": "AEW",
+   "fecha": "2026-12-21",
+   "lugar": "",
+   "ciudad": "",
+   "precio": "",
+   "campeonatos": [],
+   "fuente": "https://superluchas.com/njpw-resultados-road-to-tokyo-dome-ultimo-evento-de-2026/",
+   "img": "img/luchas/o-promo-aew.jpg",
+   "credito": "Imagen: AEW · allelitewrestling.com (sitio oficial)",
+   "credito_url": "https://www.allelitewrestling.com/"
+  },
+  {
+   "nombre": "Road to Tokyo Dome",
+   "promocion": "NJPW",
+   "fecha": "2026-12-21",
+   "lugar": "Korakuen Hall",
+   "ciudad": "Tokio",
+   "precio": "",
+   "campeonatos": [],
+   "fuente": "https://superluchas.com/njpw-mjf-aparece-sorpresivamente-y-ataca-a-ryohei-oiwa/",
+   "img": "img/luchas/o-njpw-road-to-tokyo-dome.jpg",
+   "credito": "Imagen: NJPW · superluchas.com (sitio oficial)",
+   "credito_url": "https://superluchas.com/njpw-mjf-aparece-sorpresivamente-y-ataca-a-ryohei-oiwa/"
   },
   {
    "nombre": "Martes",
    "promocion": "CMLL",
    "fecha": "2026-12-22",
-   "lugar": "ARENA COLISEO DE OCCIDENTE",
-   "ciudad": "",
-   "precio": "",
+   "lugar": "Arena Coliseo de Occidente",
+   "ciudad": "Occidente",
+   "precio": "Boletos →",
    "campeonatos": [],
    "fuente": "https://cmll.com/cartelera/",
    "img": "img/luchas/o-cmll-martes.jpg",
@@ -401,9 +437,9 @@
    "nombre": "Martes",
    "promocion": "CMLL",
    "fecha": "2026-12-22",
-   "lugar": "ARENA MÉXICO",
-   "ciudad": "",
-   "precio": "",
+   "lugar": "Arena México",
+   "ciudad": "Ciudad de México",
+   "precio": "Boletos →",
    "campeonatos": [],
    "fuente": "https://cmll.com/cartelera/",
    "img": "img/luchas/o-cmll-martes.jpg",
@@ -413,30 +449,94 @@
   {
    "nombre": "Dynamite",
    "promocion": "AEW",
-   "fecha": "2027-01-01",
+   "fecha": "2026-12-30",
    "lugar": "",
    "ciudad": "",
-   "precio": "",
-   "campeonatos": [],
-   "fuente": "https://www.365scores.com/es/news/aew-worlds-end-cartelera-y-horarios/",
+   "precio": "desde $502",
+   "campeonatos": [
+    "Campeonato Mundial AEW"
+   ],
+   "fuente": "https://superluchas.com/njpw-mjf-aparece-sorpresivamente-y-ataca-a-ryohei-oiwa/",
+   "precio_fuente": "https://www.posta.com.mx/nuevo-leon/aew-dynamite--collision-llega-manana-a-monterrey-boletos-desde-502-pesos/vl2288338",
    "img": "img/luchas/o-aew-dynamite.jpg",
    "credito": "Imagen: AEW · 365scores.com (sitio oficial)",
    "credito_url": "https://www.365scores.com/es/news/aew-worlds-end-cartelera-y-horarios/"
   },
   {
-   "nombre": "MANILA GATE",
-   "promocion": "DXCN × DRAGONGATE",
+   "nombre": "Royal Rumble 2027",
+   "promocion": "WWE",
+   "fecha": "2027-01-01",
+   "lugar": "",
+   "ciudad": "",
+   "precio": "",
+   "campeonatos": [],
+   "fuente": "https://superluchas.com/njpw-resultados-road-to-tokyo-dome-ultimo-evento-de-2026/",
+   "img": "img/luchas/o-wwe-royal-rumble-2027.jpg",
+   "credito": "Imagen: WWE · wrestleseek.com (sitio oficial)",
+   "credito_url": "https://wrestleseek.com/upcoming-ples/"
+  },
+  {
+   "nombre": "Dynasty 2027",
+   "promocion": "AEW",
+   "fecha": "2027-01-01",
+   "lugar": "",
+   "ciudad": "",
+   "precio": "",
+   "campeonatos": [],
+   "fuente": "https://superluchas.com/njpw-resultados-road-to-tokyo-dome-ultimo-evento-de-2026/",
+   "img": "img/luchas/o-aew-dynasty-2027.jpg",
+   "credito": "Imagen: AEW · superluchas.com (sitio oficial)",
+   "credito_url": "https://superluchas.com/njpw-resultados-road-to-tokyo-dome-ultimo-evento-de-2026/"
+  },
+  {
+   "nombre": "Wrestle Kingdom 21",
+   "promocion": "NJPW",
+   "fecha": "2027-01-04",
+   "lugar": "Tokyo Dome",
+   "ciudad": "Tokio",
+   "precio": "",
+   "campeonatos": [],
+   "fuente": "https://superluchas.com/njpw-mjf-aparece-sorpresivamente-y-ataca-a-ryohei-oiwa/",
+   "img": "img/luchas/o-njpw-wrestle-kingdom-21.jpg",
+   "credito": "Imagen: NJPW · wrestlekingdom.njpw.co.jp (sitio oficial)",
+   "credito_url": "https://wrestlekingdom.njpw.co.jp/en/"
+  },
+  {
+   "nombre": "DXCN × DRAGONGATE «MANILA GATE»",
+   "promocion": "Dragon Gate",
    "fecha": "2027-01-24",
    "lugar": "Bigger Pictures",
    "ciudad": "Mandaluyong",
    "precio": "",
-   "campeonatos": [
-    "Open the Brave Gate"
-   ],
+   "campeonatos": [],
    "fuente": "https://superluchas.com/dragon-gate-anuncia-alianza-con-empresa-filipina/",
-   "img": "img/luchas/o-dxcn-dragongate-manila-gate.jpg",
-   "credito": "Imagen: DXCN × DRAGONGATE · superluchas.com (sitio oficial)",
+   "img": "img/luchas/o-dragon-gate-dxcn-dragongate-manila-gate.jpg",
+   "credito": "Imagen: Dragon Gate · superluchas.com (sitio oficial)",
    "credito_url": "https://superluchas.com/dragon-gate-anuncia-alianza-con-empresa-filipina/"
+  },
+  {
+   "nombre": "Royal Rumble",
+   "promocion": "WWE",
+   "fecha": "2027-02-06",
+   "lugar": "",
+   "ciudad": "",
+   "precio": "desde $119",
+   "campeonatos": [],
+   "fuente": "https://www.wwe.com/shows",
+   "precio_fuente": "https://www.f4wonline.com/news/wwe/wwe-royal-rumble-2027-ticket-update-as-first-count-revealed/",
+   "img": "img/luchas/o-wwe-royal-rumble.jpg",
+   "credito": "Imagen: WWE · sportsbrackets.net (sitio oficial)",
+   "credito_url": "https://sportsbrackets.net/2026/07/29/2026-wwe-ppv-schedule/"
+  },
+  {
+   "nombre": "The John Cena Classic",
+   "promocion": "WWE",
+   "fecha": "2027-12-14",
+   "lugar": "",
+   "ciudad": "",
+   "precio": "",
+   "campeonatos": [],
+   "fuente": "https://www.wwe.com/shows"
   }
  ],
  "fuentes": "Campeones: Wikipedia. Funciones: páginas oficiales y de boletos citadas en cada tarjeta. Fotos: Wikimedia Commons (licencias libres) y sitios oficiales, con crédito en cada imagen."
