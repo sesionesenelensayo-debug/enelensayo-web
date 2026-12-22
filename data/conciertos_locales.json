@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22 02:36",
+ "actualizado": "2026-12-22 09:00",
  "eventos": [
   {
    "id": "will-of-one|san-luis-potosi||x",
@@ -24939,6 +24939,38 @@
    "tipo": "show",
    "fuente_url": "https://www.instagram.com/p/DfsmLMfmEP_",
    "zona": "San Francisco Coaxusco, Metepec"
+  },
+  {
+   "id": "riffian-rock|veracruz||x",
+   "banda": "RIFFIAN Rock",
+   "ciudad": "Veracruz",
+   "estado": "Veracruz",
+   "lat": 19.1738,
+   "lon": -96.1342,
+   "recinto": "",
+   "fecha": "",
+   "hora": "",
+   "boletos": "",
+   "precio": "",
+   "genero": "",
+   "fuente": "búsqueda de bandas EEM",
+   "tipo": "banda"
+  },
+  {
+   "id": "silver-rockets---topic|veracruz||x",
+   "banda": "Silver Rockets - Topic",
+   "ciudad": "Veracruz",
+   "estado": "Veracruz",
+   "lat": 19.1738,
+   "lon": -96.1342,
+   "recinto": "",
+   "fecha": "",
+   "hora": "",
+   "boletos": "",
+   "precio": "",
+   "genero": "",
+   "fuente": "búsqueda de bandas EEM",
+   "tipo": "banda"
   }
  ]
 }
