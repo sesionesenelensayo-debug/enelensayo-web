@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "El Equipo Azul gana la Villa 360 de Exatlón México 2026",
+    "artista": "Exatlón México",
+    "intro": "El Equipo Azul se coronó campeón de la Villa 360 en Exatlón México 2026 al vencer al Equipo Rojo por 8-6 en la batalla del lunes 21 de diciembre.",
+    "telegraph_url": "https://telegra.ph/El-Equipo-Azul-gana-la-Villa-360-de-Exatlón-México-2026-12-22",
+    "url": "https://enelensayomedia.com/notas/el-equipo-azul-gana-la-villa-360-de-exatlon-mexico-2026-1222.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/el-equipo-azul-gana-la-villa-360-de-exatlon-mexico-2026-1222.jpg",
+    "fecha": "2026-12-22T10:46:07.383585",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reality"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Olivia Rodrigo lidera Billboard 200, superando a Taylor Swift",
     "artista": "Taylor Swift",
     "intro": "Olivia Rodrigo asciende a la cima del Billboard 200 esta semana, desplazando a Taylor Swift, quien hasta ahora dominaba la cima de la lista con su álbum 'you seem pretty sad for a girl so in love'.",
@@ -5814,19 +5828,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Esports"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Fallece Allan Pérez, bajista fundador de CODA, a los 57 años",
-    "artista": "CODA",
-    "intro": "Allan Pérez, apodado 'El Oso', bajista fundador de la banda mexicana de rock CODA, murió el martes 8 de diciembre de 2026 a los 57 años en la Ciudad de México.",
-    "telegraph_url": "https://telegra.ph/Fallece-Allan-Pérez-bajista-fundador-de-CODA-a-los-57-años-12-09",
-    "url": "https://enelensayomedia.com/notas/fallece-allan-perez-bajista-fundador-de-coda-a-los-57-anos-1209.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/fallece-allan-perez-bajista-fundador-de-coda-a-los-57-anos-1209.jpg",
-    "fecha": "2026-12-09T10:57:19.586524",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Escena local"
   }
 ]
