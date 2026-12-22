@@ -1,5 +1,19 @@
 [
   {
+    "opinion": true,
+    "tipo": "reportaje",
+    "titulo": "Melissa Benoist ofrece salvar a Supergirl tras los 126 millones de Alcock",
+    "artista": "Supergirl",
+    "intro": "En medio de las ruinas que dejaron James Gunn y Peter Safran al frente de DC Studios, Melissa Benoist ha levantado la mano para recordarle al mundo lo que significa el compromiso con un personaje.",
+    "telegraph_url": "https://telegra.ph/Melissa-Benoist-ofrece-salvar-a-Supergirl-tras-los-126-millones-de-Alcock-12-22",
+    "url": "https://enelensayomedia.com/notas/melissa-benoist-ofrece-salvar-a-supergirl-tras-los-126-millones-de-alc-1222.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/melissa-benoist-ofrece-salvar-a-supergirl-tras-los-126-millones-de-alc-1222.jpg",
+    "fecha": "2026-12-22T14:28:35.204553",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Marvel y DCU"
+  },
+  {
     "opinion": false,
     "tipo": "reportaje",
     "titulo": "The Pitt revela tráiler y nuevas imágenes de su tercera temporada",
@@ -5815,19 +5829,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Doblaje"
-  },
-  {
-    "opinion": true,
-    "tipo": "reportaje",
-    "titulo": "James Gunn se va, el DCU se desmorona y Matt Reeves se queda con un Batman traspaleiro",
-    "artista": "James Gunn",
-    "intro": "James Gunn y Peter Safran dimitieron el 9 de noviembre de 2026, dejando un legado caótico y una película de Batman que ya no encaja en ningún universo.",
-    "telegraph_url": "https://telegra.ph/James-Gunn-se-va-el-DCU-se-desmorona-y-Matt-Reeves-se-queda-con-un-Batman-traspaleiro-12-09",
-    "url": "https://enelensayomedia.com/notas/james-gunn-se-va-el-dcu-se-desmorona-y-matt-reeves-se-queda-con-un-bat-1209.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/james-gunn-se-va-el-dcu-se-desmorona-y-matt-reeves-se-queda-con-un-bat-1209.jpg",
-    "fecha": "2026-12-09T14:28:08.867568",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Marvel y DCU"
   }
 ]
