@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Brad Pitt reflexiona sobre la vida, el viaje y el duelo",
+    "artista": "Brad Pitt",
+    "intro": "El actor estadounidense Brad Pitt reflexiona en declaraciones recientes sobre la experiencia de viajar por el mundo, la naturaleza del duelo y sus vivencias personales a los 62 años.",
+    "telegraph_url": "https://telegra.ph/Brad-Pitt-reflexiona-sobre-la-vida-el-viaje-y-el-duelo-12-22",
+    "url": "https://enelensayomedia.com/notas/brad-pitt-reflexiona-sobre-la-vida-el-viaje-y-el-duelo-1222.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/brad-pitt-reflexiona-sobre-la-vida-el-viaje-y-el-duelo-1222.jpg",
+    "fecha": "2026-12-22T10:04:47.810271",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Chisme"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Britney Spears reacciona al documental de Justin Timberlake sobre su ruptura y aborto",
     "artista": "Britney Spears",
     "intro": "La cantante pide fin al odio hacia Timberlake tras revelaciones polémicas en la docuserie de Apple TV.",
@@ -5817,19 +5831,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Marvel y DCU"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Abby acusa a Zeling de ser marioneta de Xokas en directo",
-    "artista": "Abby",
-    "intro": "El 8 de diciembre de 2026, Abby y Zeling se discutieron en directo, donde la exfutbolista estadounidense acusó a su rival de ser 'la marioneta' de El Xokas.",
-    "telegraph_url": "https://telegra.ph/Abby-acusa-a-Zeling-de-ser-marioneta-de-Xokas-en-directo-12-09",
-    "url": "https://enelensayomedia.com/notas/abby-acusa-a-zeling-de-ser-marioneta-de-xokas-en-directo-1209.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/abby-acusa-a-zeling-de-ser-marioneta-de-xokas-en-directo-1209.jpg",
-    "fecha": "2026-12-09T10:11:13.435286",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Streaming"
   }
 ]
