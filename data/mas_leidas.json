@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22 00:34",
+ "actualizado": "2026-12-22 03:46",
  "general": [
   {
    "titulo": "María Félix: la boda cancelada y el hijo perdido",
@@ -101,6 +101,11 @@
     "visitas": 6
    },
    {
+    "titulo": "Nintendo anuncia Nintendo Direct sobre The Legend of Zelda, película 2027",
+    "url": "https://enelensayomedia.com/notas/nintendo-anuncia-nintendo-direct-sobre-the-legend-of-zelda-pelicula-20-1219.html",
+    "visitas": 4
+   },
+   {
     "titulo": "Star Citizen anuncia lanzamiento de Squadron 42 el 30 de junio de 2027",
     "url": "https://enelensayomedia.com/notas/star-citizen-anuncia-lanzamiento-de-squadron-42-el-30-de-junio-de-2027-1217.html",
     "visitas": 4
@@ -108,11 +113,6 @@
    {
     "titulo": "Toxic Crusaders se lanzará el 1 de abril de 2027",
     "url": "https://enelensayomedia.com/notas/toxic-crusaders-se-lanzara-el-1-de-abril-de-2027-1221.html",
-    "visitas": 3
-   },
-   {
-    "titulo": "Naruto: Shadow Rising anuncia estreno 2027 y nuevo manga en Jump Festa",
-    "url": "https://enelensayomedia.com/notas/naruto-shadow-rising-anuncia-estreno-2027-y-nuevo-manga-en-jump-festa-1220.html",
     "visitas": 3
    }
   ],
@@ -131,28 +131,6 @@
     "titulo": "Sul Kyung-gu se impone a Tom Cruise en Florida",
     "url": "https://enelensayomedia.com/notas/sul-kyung-gu-se-impone-a-tom-cruise-en-florida-1221.html",
     "visitas": 3
-   }
-  ],
-  "doblaje": [
-   {
-    "titulo": "Speechify elimina clonación de voz tras investigación de senadora Hassan",
-    "url": "https://enelensayomedia.com/notas/speechify-elimina-clonacion-de-voz-tras-investigacion-de-senadora-hass-1218.html",
-    "visitas": 6
-   },
-   {
-    "titulo": "It Takes Another Two confirma voces y textos en español latino",
-    "url": "https://enelensayomedia.com/notas/it-takes-another-two-confirma-voces-y-textos-en-espanol-latino-1219.html",
-    "visitas": 5
-   },
-   {
-    "titulo": "El Senado impulsa regulación de clonación de voz con IA para proteger derechos de autor",
-    "url": "https://enelensayomedia.com/notas/el-senado-impulsa-regulacion-de-clonacion-de-voz-con-ia-para-proteger-1219.html",
-    "visitas": 4
-   },
-   {
-    "titulo": "I Play Rocky: nuevo doblaje latino con Emmanuel Alejandro para digital",
-    "url": "https://enelensayomedia.com/notas/i-play-rocky-nuevo-doblaje-latino-con-emmanuel-alejandro-para-digital-1217.html",
-    "visitas": 4
    }
   ],
   "marvel y dcu": [
@@ -211,29 +189,34 @@
     "visitas": 3
    }
   ],
-  "streaming": [
+  "doblaje": [
    {
-    "titulo": "El Xokas y Ibai se enfrentan en polémica pelea en redes: 'Eras más gracioso cuando estabas gordo'",
-    "url": "https://enelensayomedia.com/notas/el-xokas-y-ibai-se-enfrentan-en-polemica-pelea-en-redes-eras-mas-graci-1218.html",
+    "titulo": "It Takes Another Two confirma voces y textos en español latino",
+    "url": "https://enelensayomedia.com/notas/it-takes-another-two-confirma-voces-y-textos-en-espanol-latino-1219.html",
     "visitas": 5
    },
    {
-    "titulo": "Shelao, noqueado en segundos por Andoni en Buenos Aires",
-    "url": "https://enelensayomedia.com/notas/shelao-noqueado-en-segundos-por-andoni-en-buenos-aires-1220.html",
-    "visitas": 3
+    "titulo": "El Senado impulsa regulación de clonación de voz con IA para proteger derechos de autor",
+    "url": "https://enelensayomedia.com/notas/el-senado-impulsa-regulacion-de-clonacion-de-voz-con-ia-para-proteger-1219.html",
+    "visitas": 4
    },
    {
-    "titulo": "Luquitas Rodríguez en vivo: Párense de Manos 2026 se transmite este viernes",
-    "url": "https://enelensayomedia.com/notas/luquitas-rodriguez-en-vivo-parense-de-manos-2026-se-transmite-este-vie-1218.html",
-    "visitas": 3
+    "titulo": "I Play Rocky: nuevo doblaje latino con Emmanuel Alejandro para digital",
+    "url": "https://enelensayomedia.com/notas/i-play-rocky-nuevo-doblaje-latino-con-emmanuel-alejandro-para-digital-1217.html",
+    "visitas": 4
    },
    {
-    "titulo": "La industria del livestreaming celebra 10 años de crecimiento y la IA entra en escena",
-    "url": "https://enelensayomedia.com/notas/la-industria-del-livestreaming-celebra-10-anos-de-crecimiento-y-la-ia-1217.html",
-    "visitas": 3
+    "titulo": "Crunchyroll confirma redoblaje en el episodio 5 de 'Dragon Ball Super: Beerus'",
+    "url": "https://enelensayomedia.com/notas/crunchyroll-confirma-redoblaje-en-el-episodio-5-de-dragon-ball-super-b-1215.html",
+    "visitas": 4
    }
   ],
   "televisión": [
+   {
+    "titulo": "¿Cuándo y dónde ver el episodio 11 de Dragon Ball Super: Beerus?",
+    "url": "https://enelensayomedia.com/notas/cuando-y-donde-ver-el-episodio-11-de-dragon-ball-super-beerus-1219.html",
+    "visitas": 5
+   },
    {
     "titulo": "AMC cancela 'The Walking Dead: Dead City' y prepara spin‑off de Negan",
     "url": "https://enelensayomedia.com/notas/amc-cancela-the-walking-dead-dead-city-y-prepara-spinoff-de-negan-1215.html",
@@ -242,6 +225,35 @@
    {
     "titulo": "Dragon Ball Super: Beerus: Fecha del episodio 12 y dónde verlo en México",
     "url": "https://enelensayomedia.com/notas/dragon-ball-super-beerus-fecha-del-episodio-12-y-donde-verlo-en-mexico-1220.html",
+    "visitas": 3
+   }
+  ],
+  "streaming": [
+   {
+    "titulo": "El Xokas y Ibai se enfrentan en polémica pelea en redes: 'Eras más gracioso cuando estabas gordo'",
+    "url": "https://enelensayomedia.com/notas/el-xokas-y-ibai-se-enfrentan-en-polemica-pelea-en-redes-eras-mas-graci-1218.html",
+    "visitas": 5
+   },
+   {
+    "titulo": "Luquitas Rodríguez en vivo: Párense de Manos 2026 se transmite este viernes",
+    "url": "https://enelensayomedia.com/notas/luquitas-rodriguez-en-vivo-parense-de-manos-2026-se-transmite-este-vie-1218.html",
+    "visitas": 4
+   },
+   {
+    "titulo": "Shelao, noqueado en segundos por Andoni en Buenos Aires",
+    "url": "https://enelensayomedia.com/notas/shelao-noqueado-en-segundos-por-andoni-en-buenos-aires-1220.html",
+    "visitas": 3
+   }
+  ],
+  "chisme": [
+   {
+    "titulo": "Yurem Rojas revela ser Licua Checo y obtiene el tercer lugar en '¿Quién es la Máscara?' 2026",
+    "url": "https://enelensayomedia.com/notas/yurem-rojas-revela-ser-licua-checo-y-obtiene-el-tercer-lugar-en-quien-1215.html",
+    "visitas": 5
+   },
+   {
+    "titulo": "Karina Torres publica fotos de su visita al Vaticano",
+    "url": "https://enelensayomedia.com/notas/karina-torres-publica-fotos-de-su-visita-al-vaticano-1218.html",
     "visitas": 3
    }
   ],
@@ -260,6 +272,11 @@
     "titulo": "Lucero y Yuri revelan precios oficiales del Entre Amigas Tour 2027 en CDMX",
     "url": "https://enelensayomedia.com/notas/lucero-y-yuri-revelan-precios-oficiales-del-entre-amigas-tour-2027-en-1218.html",
     "visitas": 3
+   },
+   {
+    "titulo": "División Minúscula celebra 30 años con concierto en el Palacio de los Deportes",
+    "url": "https://enelensayomedia.com/notas/division-minuscula-celebra-30-anos-con-concierto-en-el-palacio-de-los-1219.html",
+    "visitas": 3
    }
   ],
   "luchas": [
@@ -271,13 +288,6 @@
    {
     "titulo": "MJF recupera el Campeonato Mundial de AEW en Worlds End 2026",
     "url": "https://enelensayomedia.com/notas/mjf-recupera-el-campeonato-mundial-de-aew-en-worlds-end-2026-1220.html",
-    "visitas": 3
-   }
-  ],
-  "internacional": [
-   {
-    "titulo": "Charli XCX y John Cale en shortlist de Oscar 2027 por 'House'",
-    "url": "https://enelensayomedia.com/notas/charli-xcx-y-john-cale-en-shortlist-de-oscar-2027-por-house-1218.html",
     "visitas": 3
    }
   ]
