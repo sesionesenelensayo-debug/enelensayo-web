@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "El Fantasma de la Ópera anuncia últimas funciones en CDMX antes de gira nacional",
+    "artista": "El Fantasma de la Ópera",
+    "intro": "El musical 'El Fantasma de la Ópera' anunció esta semana sus últimas funciones en el Centro Cultural Anáhuac, en Estado de México, antes de iniciar una gira nacional por seis ciudades.",
+    "telegraph_url": "https://telegra.ph/El-Fantasma-de-la-Ópera-anuncia-últimas-funciones-en-CDMX-antes-de-gira-nacional-12-22",
+    "url": "https://enelensayomedia.com/notas/el-fantasma-de-la-opera-anuncia-ultimas-funciones-en-cdmx-antes-de-gir-1222.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/el-fantasma-de-la-opera-anuncia-ultimas-funciones-en-cdmx-antes-de-gir-1222.jpg",
+    "fecha": "2026-12-22T12:59:57.405051",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Cultura"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Sony pierde demanda colectiva por subida de precios de PS5 en EE. UU.",
     "artista": "Sony",
     "intro": "El juez Charles R. Breyer, del distrito norte de California, desestimó la demanda colectiva contra Sony por el aumento de precios de la PS5 en Estados Unidos.",
@@ -5812,19 +5826,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Videojuegos"
-  },
-  {
-    "opinion": true,
-    "tipo": "reportaje",
-    "titulo": "Latinx: El término que la élite impone y los latinos rechazan",
-    "artista": "Latinx: el término que casi ningún latino usa",
-    "intro": "La imposición del lenguaje inclusivo artificial en Estados Unidos choca frontalmente con la realidad demográfica y el rechazo masivo de la propia comunidad latina.",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/latinx-el-termino-que-la-elite-impone-y-los-latinos-rechazan-1209.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/latinx-el-termino-que-la-elite-impone-y-los-latinos-rechazan-1209.jpg",
-    "fecha": "2026-12-09T12:48:58.950327",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Agenda woke"
   }
 ]
