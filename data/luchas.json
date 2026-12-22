@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22 02:48",
+ "actualizado": "2026-12-22 09:15",
  "campeones": {
   "WWE": [
    {
@@ -369,41 +369,13 @@
  },
  "eventos": [
   {
-   "nombre": "ARENA COLISEO DE OCCIDENTE",
-   "promocion": "CMLL",
-   "fecha": "2026-12-22",
-   "lugar": "ARENA COLISEO DE OCCIDENTE",
-   "ciudad": "",
-   "precio": "",
-   "campeonatos": [],
-   "fuente": "https://cmll.com/cartelera/",
-   "img": "img/luchas/o-cmll-arena-coliseo-de-occidente.jpg",
-   "credito": "Imagen: CMLL · cmll.com (sitio oficial)",
-   "credito_url": "https://cmll.com/cartelera/"
-  },
-  {
-   "nombre": "ARENA MÉXICO",
-   "promocion": "CMLL",
-   "fecha": "2026-12-22",
-   "lugar": "ARENA MÉXICO",
-   "ciudad": "",
-   "precio": "",
-   "campeonatos": [],
-   "fuente": "https://cmll.com/cartelera/",
-   "img": "img/luchas/o-cmll-arena-mexico.jpg",
-   "credito": "Imagen: CMLL · cmll.com (sitio oficial)",
-   "credito_url": "https://cmll.com/cartelera/"
-  },
-  {
    "nombre": "Dynamite",
    "promocion": "AEW",
    "fecha": "2027-01-01",
    "lugar": "",
    "ciudad": "",
    "precio": "",
-   "campeonatos": [
-    "Campeonato Mundial de AEW"
-   ],
+   "campeonatos": [],
    "fuente": "https://www.365scores.com/es/news/aew-worlds-end-cartelera-y-horarios/",
    "img": "img/luchas/o-aew-dynamite.jpg",
    "credito": "Imagen: AEW · 365scores.com (sitio oficial)",
@@ -414,38 +386,36 @@
    "promocion": "NJPW",
    "fecha": "2027-01-04",
    "lugar": "The Tokyo Dome",
-   "ciudad": "",
-   "precio": "desde $119",
+   "ciudad": "Tokyo",
+   "precio": "",
    "campeonatos": [
-    "IWGP Global Hvt. Champion",
-    "IWGP Hvt. Champion",
-    "IWGP Jr. Hvt. Champion",
-    "IWGP Junior Heavyweight Tag Team Championship"
+    "IWGP Global Hvt. Championship",
+    "IWGP Hvt. Championship",
+    "IWGP Jr. Hvt. Championship",
+    "IWGP World Hvt. Championship"
    ],
    "fuente": "https://pwtorch.com/site/2026/12/15/new-japan-central-how-to-watch-new-japan-events-complete-list-of-upcoming-matches-and-lineups-english-and-japanese-commentary-availability",
-   "precio_fuente": "https://www.f4wonline.com/news/new-japan/mjf-makes-surprise-njpw-appearance-ahead-of-wrestle-kingdom-21/",
    "img": "img/luchas/o-njpw-njpw-wrestle-kingdom-21.jpg",
    "credito": "Imagen: NJPW · pwtorch.com (sitio oficial)",
    "credito_url": "https://pwtorch.com/site/2026/12/15/new-japan-central-how-to-watch-new-japan-events-complete-list-of-upcoming-matches-and-lineups-english-and-japanese-commentary-availability"
   },
   {
-   "nombre": "NJPW Wrestle Kingdom 21",
+   "nombre": "Wrestle Kingdom 21",
    "promocion": "NJPW",
    "fecha": "2027-01-04",
    "lugar": "Tokyo Dome",
    "ciudad": "Tokyo",
-   "precio": "desde $119",
+   "precio": "",
    "campeonatos": [
     "IWGP Heavyweight Championship",
     "IWGP Global Heavyweight Championship",
     "IWGP Junior Heavyweight Championship",
-    "IWGP Junior Heavyweight Tag Team Championships"
+    "IWGP Junior Heavyweight Tag Team Championship"
    ],
    "fuente": "https://sports.yahoo.com/articles/njpw-wrestle-kingdom-matches-announced-152736575.html",
-   "precio_fuente": "https://www.f4wonline.com/news/new-japan/mistico-reveals-his-njpw-wrestle-kingdom-21-mystery-partner/",
-   "img": "img/luchas/o-njpw-njpw-wrestle-kingdom-21.jpg",
-   "credito": "Imagen: NJPW · pwtorch.com (sitio oficial)",
-   "credito_url": "https://pwtorch.com/site/2026/12/15/new-japan-central-how-to-watch-new-japan-events-complete-list-of-upcoming-matches-and-lineups-english-and-japanese-commentary-availability"
+   "img": "img/luchas/o-njpw-wrestle-kingdom-21.jpg",
+   "credito": "Imagen: NJPW · wrestlekingdom.njpw.co.jp (sitio oficial)",
+   "credito_url": "https://wrestlekingdom.njpw.co.jp/en/"
   },
   {
    "nombre": "WK21",
@@ -465,10 +435,10 @@
    "promocion": "NJPW",
    "fecha": "2027-01-05",
    "lugar": "Ebara Wave Arena",
-   "ciudad": "",
+   "ciudad": "Tokyo",
    "precio": "",
    "campeonatos": [
-    "IWGP Hvt. Tag Team Champions"
+    "IWGP Hvt. Tag Team Championship"
    ],
    "fuente": "https://pwtorch.com/site/2026/12/15/new-japan-central-how-to-watch-new-japan-events-complete-list-of-upcoming-matches-and-lineups-english-and-japanese-commentary-availability",
    "img": "img/luchas/o-njpw-njpw-new-year-dash.jpg",
@@ -489,33 +459,30 @@
    "credito_url": "https://pwtorch.com/site/2026/12/15/new-japan-central-how-to-watch-new-japan-events-complete-list-of-upcoming-matches-and-lineups-english-and-japanese-commentary-availability"
   },
   {
-   "nombre": "MANILA GATE",
-   "promocion": "DXCN × Dragon Gate",
+   "nombre": "DXCN × DRAGONGATE «MANILA GATE»",
+   "promocion": "Dragon Gate",
    "fecha": "2027-01-24",
    "lugar": "Bigger Pictures",
    "ciudad": "Mandaluyong",
    "precio": "",
-   "campeonatos": [
-    "Open the Brave Gate"
-   ],
+   "campeonatos": [],
    "fuente": "https://superluchas.com/dragon-gate-anuncia-alianza-con-empresa-filipina/",
-   "img": "img/luchas/o-dxcn-dragon-gate-manila-gate.jpg",
-   "credito": "Imagen: DXCN × Dragon Gate · superluchas.com (sitio oficial)",
+   "img": "img/luchas/o-dragon-gate-dxcn-dragongate-manila-gate.jpg",
+   "credito": "Imagen: Dragon Gate · superluchas.com (sitio oficial)",
    "credito_url": "https://superluchas.com/dragon-gate-anuncia-alianza-con-empresa-filipina/"
   },
   {
-   "nombre": "Royal Rumble",
-   "promocion": "WWE",
-   "fecha": "2027-02-06",
-   "lugar": "",
-   "ciudad": "",
-   "precio": "desde $119",
+   "nombre": "Rey Mysterio Retiro Lucha",
+   "promocion": "AAA",
+   "fecha": "2027-06-12",
+   "lugar": "Estadio Banorte",
+   "ciudad": "Ciudad de México",
+   "precio": "",
    "campeonatos": [],
-   "fuente": "https://www.wwe.com/shows",
-   "precio_fuente": "https://www.f4wonline.com/news/wwe/wwe-royal-rumble-2027-ticket-update-as-first-count-revealed/",
-   "img": "img/luchas/o-wwe-royal-rumble.jpg",
-   "credito": "Imagen: WWE · sportsbrackets.net (sitio oficial)",
-   "credito_url": "https://sportsbrackets.net/2026/07/29/2026-wwe-ppv-schedule/"
+   "fuente": "https://grupoanimal.mx/deportes/lucha-libre-aaa-puebla-hoy-horario-donde-ver",
+   "img": "img/luchas/o-aaa-rey-mysterio-retiro-lucha.jpg",
+   "credito": "Imagen: AAA · grupoanimal.mx (sitio oficial)",
+   "credito_url": "https://grupoanimal.mx/deportes/lucha-libre-aaa-puebla-hoy-horario-donde-ver"
   }
  ],
  "fuentes": "Campeones: Wikipedia. Funciones: páginas oficiales y de boletos citadas en cada tarjeta. Fotos: Wikimedia Commons (licencias libres) y sitios oficiales, con crédito en cada imagen."
