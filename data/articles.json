@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Miranda! y Lali tocarán el Auditorio Nacional el 10 de febrero de 2027",
+    "artista": "Miranda! y Lali",
+    "intro": "Miranda! y Lali llegarán juntas al Auditorio Nacional en una de sus próximas fechas en México.",
+    "telegraph_url": "https://telegra.ph/Miranda-y-Lali-tocarán-el-Auditorio-Nacional-el-10-de-febrero-de-2027-12-22",
+    "url": "https://enelensayomedia.com/notas/miranda-y-lali-tocaran-el-auditorio-nacional-el-10-de-febrero-de-2027-1222.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/miranda-y-lali-tocaran-el-auditorio-nacional-el-10-de-febrero-de-2027-1222.jpg",
+    "fecha": "2026-12-22T14:54:29.361136",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reportaje"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Faisy, Cristina Hernández y Claus Maluf revelan voces en Angry Birds 3",
     "artista": "Angry Birds 3",
     "intro": "Los actores de doblaje Faisy, Cristina Hernández y Claus Maluf compartieron detalles sobre su participación en el reparto de la película Angry Birds 3…",
@@ -5818,19 +5832,5 @@
     "views": 0,
     "archivo": true,
     "categoria": "Datos curiosos"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Sonic 4 confirma el reparto con doblaje latino y a Luisito Comunica",
-    "artista": "Sonic 4",
-    "intro": "Paramount publicó el 9 de diciembre de 2026 el primer tráiler oficial de 'Sonic 4: La película'…",
-    "telegraph_url": "https://telegra.ph/Sonic-4-confirma-el-reparto-con-doblaje-latino-y-a-Luisito-Comunica-12-09",
-    "url": "https://enelensayomedia.com/notas/sonic-4-confirma-el-reparto-con-doblaje-latino-y-a-luisito-comunica-1209.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/sonic-4-confirma-el-reparto-con-doblaje-latino-y-a-luisito-comunica-1209.jpg",
-    "fecha": "2026-12-09T14:48:52.785044",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Doblaje"
   }
 ]
