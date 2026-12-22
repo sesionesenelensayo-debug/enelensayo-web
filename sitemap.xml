@@ -37,6 +37,7 @@
 <url><loc>https://enelensayomedia.com/television.html</loc><lastmod>2026-12-17</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
 <url><loc>https://enelensayomedia.com/top10.html</loc><lastmod>2026-12-17</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
 <url><loc>https://enelensayomedia.com/videojuegos.html</loc><lastmod>2026-12-17</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
+<url><loc>https://enelensayomedia.com/notas/los-proximos-estrenos-de-marvel-tras-avengers-doomsday-1222.html</loc><lastmod>2026-12-22</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
 <url><loc>https://enelensayomedia.com/notas/peralex-estrena-el-sencillo-de-banda-caso-cerrado-1222.html</loc><lastmod>2026-12-22</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
 <url><loc>https://enelensayomedia.com/notas/brad-pitt-reflexiona-sobre-la-vida-el-viaje-y-el-duelo-1222.html</loc><lastmod>2026-12-22</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
 <url><loc>https://enelensayomedia.com/notas/britney-spears-reacciona-al-documental-de-justin-timberlake-sobre-su-r-1222.html</loc><lastmod>2026-12-22</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
@@ -436,7 +437,6 @@
 <url><loc>https://enelensayomedia.com/notas/inversiones-de-futbolistas-en-esports-perdidas-millonarias-y-liquidaci-1209.html</loc><lastmod>2026-12-09</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
 <url><loc>https://enelensayomedia.com/notas/fallece-allan-perez-bajista-fundador-de-coda-a-los-57-anos-1209.html</loc><lastmod>2026-12-09</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
 <url><loc>https://enelensayomedia.com/notas/paola-suarez-agrede-a-aldo-arturo-en-el-jacuzzi-de-la-mansion-vip-2-1209.html</loc><lastmod>2026-12-09</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-<url><loc>https://enelensayomedia.com/notas/james-monroe-iglehart-compite-contra-si-mismo-en-los-emmy-1209.html</loc><lastmod>2026-12-09</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
 <url><loc>https://enelensayomedia.com/notas/10-lesionados-al-caer-lona-durante-baile-en-medellin-de-bravo-1130.html</loc><lastmod>2026-11-30</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
 <url><loc>https://enelensayomedia.com/notas/18-000-fanaticos-asisten-a-final-slam-en-paris-1116.html</loc><lastmod>2026-11-16</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
 <url><loc>https://enelensayomedia.com/notas/2pac-shakur-se-pensaba-accidente-era-asesinato-1031.html</loc><lastmod>2026-10-31</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
@@ -1268,6 +1268,7 @@
 <url><loc>https://enelensayomedia.com/notas/jaime-fernandez-actor-mexicano-fallece-a-los-78-anos-1206.html</loc><lastmod>2026-12-06</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
 <url><loc>https://enelensayomedia.com/notas/jaime-lorente-debuta-como-director-con-el-mal-hijo-1109.html</loc><lastmod>2026-11-09</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
 <url><loc>https://enelensayomedia.com/notas/james-acaster-desmiente-reporte-sobre-peleas-en-the-celebrity-traitors-1103.html</loc><lastmod>2026-11-03</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+<url><loc>https://enelensayomedia.com/notas/james-monroe-iglehart-compite-contra-si-mismo-en-los-emmy-1209.html</loc><lastmod>2026-12-09</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
 <url><loc>https://enelensayomedia.com/notas/jamie-lee-curtis-y-mel-gibson-la-confesion-que-desperto-rumores-en-199-1126.html</loc><lastmod>2026-11-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
 <url><loc>https://enelensayomedia.com/notas/janis-joplin-muere-en-el-landmark-motor-hotel-el-4-de-octubre-de-1970-1104.html</loc><lastmod>2026-11-04</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
 <url><loc>https://enelensayomedia.com/notas/jardin-escenico-ofrece-concierto-mexicano-gratuito-el-15-de-septiembre-1101.html</loc><lastmod>2026-11-01</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
@@ -1543,7 +1544,6 @@
 <url><loc>https://enelensayomedia.com/notas/los-oscuros-secretos-y-la-leyenda-de-la-quinta-del-sordo-de-goya-1108.html</loc><lastmod>2026-11-08</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
 <url><loc>https://enelensayomedia.com/notas/los-perros-del-mal-retoman-el-campeonato-mundial-de-trios-en-aaa-1122.html</loc><lastmod>2026-11-22</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
 <url><loc>https://enelensayomedia.com/notas/los-provos-llevaran-el-punk-mexicano-a-ruido-iberico-2026-1124.html</loc><lastmod>2026-11-24</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-<url><loc>https://enelensayomedia.com/notas/los-proximos-estrenos-de-marvel-tras-avengers-doomsday-1222.html</loc><lastmod>2026-12-22</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
 <url><loc>https://enelensayomedia.com/notas/los-proximos-estrenos-de-videojuegos-que-no-te-puedes-perder-1031.html</loc><lastmod>2026-10-31</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
 <url><loc>https://enelensayomedia.com/notas/los-ultimos-momentos-de-amy-winehouse-1104.html</loc><lastmod>2026-11-04</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
 <url><loc>https://enelensayomedia.com/notas/los-videojuegos-peor-calificados-segun-reportes-en-noviembre-2026-1121.html</loc><lastmod>2026-11-21</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>

@@ -1,6 +1,20 @@
 [
   {
     "opinion": false,
+    "tipo": "reportaje",
+    "titulo": "Los próximos estrenos de Marvel tras Avengers: Doomsday",
+    "artista": "Avengers: Doomsday",
+    "intro": "El MCU prepara sus próximos grandes estrenos tras los eventos de Avengers: Doomsday, producción que marca el inicio de un nuevo capítulo y presenta el colapso del multiverso junto con la destrucción…",
+    "telegraph_url": "https://telegra.ph/Los-próximos-estrenos-de-Marvel-tras-Avengers-Doomsday-12-22",
+    "url": "https://enelensayomedia.com/notas/los-proximos-estrenos-de-marvel-tras-avengers-doomsday-1222.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/los-proximos-estrenos-de-marvel-tras-avengers-doomsday-1222.jpg",
+    "fecha": "2026-12-22T10:13:17.818712",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Marvel y DCU"
+  },
+  {
+    "opinion": false,
     "tipo": "noticia",
     "titulo": "Peralex estrena el sencillo de banda 'Caso Cerrado'",
     "artista": "Peralex",
@@ -5817,19 +5831,5 @@
     "fecha_original": "2026-12-09T10:44:45.433368",
     "ultima_actualizacion": "2026-12-11T20:59:18.503346",
     "actualizada": true
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "James Monroe Iglehart compite contra sí mismo en los Emmy",
-    "artista": "James Monroe Iglehart",
-    "intro": "James Monroe Iglehart compite contra sí mismo en una misma categoría en los Children's & Family Emmy Awards.",
-    "telegraph_url": "https://telegra.ph/James-Monroe-Iglehart-compite-contra-sí-mismo-en-los-Emmy-12-09",
-    "url": "https://enelensayomedia.com/notas/james-monroe-iglehart-compite-contra-si-mismo-en-los-emmy-1209.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/james-monroe-iglehart-compite-contra-si-mismo-en-los-emmy-1209.jpg",
-    "fecha": "2026-12-09T10:36:11.163235",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Doblaje"
   }
 ]
