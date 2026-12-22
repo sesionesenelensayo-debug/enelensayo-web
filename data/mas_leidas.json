@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21 21:23",
+ "actualizado": "2026-12-22 00:34",
  "general": [
   {
    "titulo": "María Félix: la boda cancelada y el hijo perdido",
@@ -84,13 +84,13 @@
     "visitas": 4
    },
    {
-    "titulo": "Limpieza del Juicio Final revela técnica de pinceladas de Miguel Ángel",
-    "url": "https://enelensayomedia.com/notas/limpieza-del-juicio-final-revela-tecnica-de-pinceladas-de-miguel-angel-1219.html",
+    "titulo": "Festival Luces de Invierno 2026: gratuito en el Zócalo de CDMX",
+    "url": "https://enelensayomedia.com/notas/festival-luces-de-invierno-2026-gratuito-en-el-zocalo-de-cdmx-1220.html",
     "visitas": 3
    },
    {
-    "titulo": "John Lithgow, de 81 años, será Dumbledore en la serie de HBO de Harry Potter.",
-    "url": "https://enelensayomedia.com/notas/john-lithgow-de-81-anos-sera-dumbledore-en-la-serie-de-hbo-de-harry-po-1218.html",
+    "titulo": "Limpieza del Juicio Final revela técnica de pinceladas de Miguel Ángel",
+    "url": "https://enelensayomedia.com/notas/limpieza-del-juicio-final-revela-tecnica-de-pinceladas-de-miguel-angel-1219.html",
     "visitas": 3
    }
   ],
@@ -211,23 +211,6 @@
     "visitas": 3
    }
   ],
-  "televisión": [
-   {
-    "titulo": "¿Cuándo y dónde ver el episodio 11 de Dragon Ball Super: Beerus?",
-    "url": "https://enelensayomedia.com/notas/cuando-y-donde-ver-el-episodio-11-de-dragon-ball-super-beerus-1219.html",
-    "visitas": 5
-   },
-   {
-    "titulo": "AMC cancela 'The Walking Dead: Dead City' y prepara spin‑off de Negan",
-    "url": "https://enelensayomedia.com/notas/amc-cancela-the-walking-dead-dead-city-y-prepara-spinoff-de-negan-1215.html",
-    "visitas": 4
-   },
-   {
-    "titulo": "Dragon Ball Super: Beerus: Fecha del episodio 12 y dónde verlo en México",
-    "url": "https://enelensayomedia.com/notas/dragon-ball-super-beerus-fecha-del-episodio-12-y-donde-verlo-en-mexico-1220.html",
-    "visitas": 3
-   }
-  ],
   "streaming": [
    {
     "titulo": "El Xokas y Ibai se enfrentan en polémica pelea en redes: 'Eras más gracioso cuando estabas gordo'",
@@ -250,11 +233,16 @@
     "visitas": 3
    }
   ],
-  "chisme": [
+  "televisión": [
    {
-    "titulo": "Yurem Rojas revela ser Licua Checo y obtiene el tercer lugar en '¿Quién es la Máscara?' 2026",
-    "url": "https://enelensayomedia.com/notas/yurem-rojas-revela-ser-licua-checo-y-obtiene-el-tercer-lugar-en-quien-1215.html",
-    "visitas": 5
+    "titulo": "AMC cancela 'The Walking Dead: Dead City' y prepara spin‑off de Negan",
+    "url": "https://enelensayomedia.com/notas/amc-cancela-the-walking-dead-dead-city-y-prepara-spinoff-de-negan-1215.html",
+    "visitas": 4
+   },
+   {
+    "titulo": "Dragon Ball Super: Beerus: Fecha del episodio 12 y dónde verlo en México",
+    "url": "https://enelensayomedia.com/notas/dragon-ball-super-beerus-fecha-del-episodio-12-y-donde-verlo-en-mexico-1220.html",
+    "visitas": 3
    }
   ],
   "conciertos": [
@@ -283,6 +271,13 @@
    {
     "titulo": "MJF recupera el Campeonato Mundial de AEW en Worlds End 2026",
     "url": "https://enelensayomedia.com/notas/mjf-recupera-el-campeonato-mundial-de-aew-en-worlds-end-2026-1220.html",
+    "visitas": 3
+   }
+  ],
+  "internacional": [
+   {
+    "titulo": "Charli XCX y John Cale en shortlist de Oscar 2027 por 'House'",
+    "url": "https://enelensayomedia.com/notas/charli-xcx-y-john-cale-en-shortlist-de-oscar-2027-por-house-1218.html",
     "visitas": 3
    }
   ]
