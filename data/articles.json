@@ -2,6 +2,21 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Mariah Carey suma 25 semanas en el No. 1 con su clásico navideño",
+    "artista": "Mariah Carey",
+    "intro": "Mariah Carey extendió la presencia de su clásico navideño «All I Want for Christmas Is You» a 25 semanas en el No. 1 del Billboard Hot 100.",
+    "telegraph_url": "https://telegra.ph/Mariah-Carey-suma-25-semanas-en-el-No-1-con-su-clásico-navideño-12-22",
+    "url": "https://enelensayomedia.com/notas/mariah-carey-suma-25-semanas-en-el-no-1-con-su-clasico-navideno-1222.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/mariah-carey-suma-25-semanas-en-el-no-1-con-su-clasico-navideno-1222.jpg",
+    "fecha": "2026-12-22T12:05:10.297495",
+    "author": "Oliver Ken",
+    "views": 0,
+    "nota_dia": true,
+    "categoria": "Internacional"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Luis Miguel regresa con 'Mi gran amor' y anuncia siete conciertos en CDMX para 2027",
     "artista": "Luis Miguel",
     "intro": "El 3 de diciembre se difundió un comunicado sobre el lanzamiento del nuevo sencillo 'Mi gran amor'…",
@@ -5814,19 +5829,5 @@
     "fecha_original": "2026-12-08T12:00:04.095033",
     "ultima_actualizacion": "2026-12-11T10:06:21.287667",
     "actualizada": true
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Inversiones de futbolistas en eSports: pérdidas millonarias y liquidaciones",
-    "artista": "Inversiones de futbolistas en esports",
-    "intro": "Casemiro, Piqué y otros exfutbolistas enfrentan pérdidas millonarias en sus proyectos de eSports, con varios clubes liquidados o en concurso de acreedores.",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/inversiones-de-futbolistas-en-esports-perdidas-millonarias-y-liquidaci-1209.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/inversiones-de-futbolistas-en-esports-perdidas-millonarias-y-liquidaci-1209.jpg",
-    "fecha": "2026-12-09T11:10:29.860881",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Esports"
   }
 ]
