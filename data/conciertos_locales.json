@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23 01:48",
+ "actualizado": "2026-12-23 09:01",
  "eventos": [
   {
    "id": "will-of-one|san-luis-potosi||x",
@@ -25203,6 +25203,22 @@
    "tipo": "show",
    "fuente_url": "https://www.instagram.com/p/Df7-L5LnqBA",
    "zona": "San Francisco Coaxusco, Metepec"
+  },
+  {
+   "id": "adreckrudeboy|ciudad-de-mexico||x",
+   "banda": "adreckrudeboy",
+   "ciudad": "Ciudad de México",
+   "estado": "CDMX",
+   "lat": 19.4326,
+   "lon": -99.1332,
+   "recinto": "",
+   "fecha": "",
+   "hora": "",
+   "boletos": "",
+   "precio": "",
+   "genero": "",
+   "fuente": "búsqueda de bandas EEM",
+   "tipo": "banda"
   }
  ]
 }
