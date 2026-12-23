@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "María Antonieta de las Nieves celebra sus 80 años con trayectoria en El Chavo del 8",
+    "artista": "María Antonieta",
+    "intro": "María Antonieta de las Nieves marcó este 22 de diciembre sus 80 años de vida, consolidada como La Chilindrina en El Chavo del 8 y figura icónica del doblaje en México.",
+    "telegraph_url": "https://telegra.ph/María-Antonieta-de-las-Nieves-celebra-sus-80-años-con-trayectoria-en-El-Chavo-del-8-12-23",
+    "url": "https://enelensayomedia.com/notas/maria-antonieta-de-las-nieves-celebra-sus-80-anos-con-trayectoria-en-e-1223.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/maria-antonieta-de-las-nieves-celebra-sus-80-anos-con-trayectoria-en-e-1223.jpg",
+    "fecha": "2026-12-23T14:25:54.272208",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reportaje"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Nueva serie de Harry Potter en HBO Max: estreno y horarios",
     "artista": "Harry Potter",
     "intro": "La esperada adaptación televisiva de la saga mágica está a punto de llegar a las pantallas con un estreno programado para el 25 de diciembre de 2026.",
@@ -5837,20 +5851,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Reality"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Edith González, actriz mexicana y reina del grito, fallece a los 54 años",
-    "artista": "Edith González",
-    "intro": "La actriz Edith González falleció el 13 de junio de 2019 a los 54 años debido a complicaciones derivadas de un cáncer de ovarios en etapa IV.",
-    "telegraph_url": "https://telegra.ph/Edith-González-actriz-mexicana-y-reina-del-grito-fallece-a-los-54-años-12-10",
-    "url": "https://enelensayomedia.com/notas/edith-gonzalez-actriz-mexicana-y-reina-del-grito-fallece-a-los-54-anos-1210.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/edith-gonzalez-actriz-mexicana-y-reina-del-grito-fallece-a-los-54-anos-1210.jpg",
-    "fecha": "2026-12-10T12:04:22.358707",
-    "author": "Oliver Ken",
-    "views": 0,
-    "nota_dia": true,
-    "categoria": "In memoriam"
   }
 ]
