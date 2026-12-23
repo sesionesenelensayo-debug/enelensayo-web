@@ -1,6 +1,20 @@
 [
   {
     "opinion": false,
+    "tipo": "noticia",
+    "titulo": "Luis Miguel anuncia conciertos en El Salvador para 27 y 29 de octubre de 2027",
+    "artista": "Luis Miguel",
+    "intro": "Luis Miguel realizará conciertos en El Salvador el 27 y 29 de octubre de 2027 en el Nuevo Estadio Nacional.",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/luis-miguel-anuncia-conciertos-en-el-salvador-para-27-y-29-de-octubre-1223.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/luis-miguel-anuncia-conciertos-en-el-salvador-para-27-y-29-de-octubre-1223.jpg",
+    "fecha": "2026-12-23T11:56:27.179714",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Conciertos"
+  },
+  {
+    "opinion": false,
     "tipo": "reportaje",
     "titulo": "Polémica por voz masculina al doblar a Paolita Suárez en 'Secreto Millonario'",
     "artista": "Secreto Millonario",
@@ -11,7 +25,7 @@
     "fecha": "2026-12-23T11:53:36.109872",
     "author": "Oliver Ken",
     "views": 0,
-    "categoria": "Reportaje"
+    "categoria": "Doblaje"
   },
   {
     "opinion": false,
@@ -5835,19 +5849,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Historias de terror"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Pink y Carey Hart inician trámite de divorcio tras más de 20 años juntos",
-    "artista": "Pink",
-    "intro": "Pink ha iniciado formalmente el proceso de divorcio para poner fin a su matrimonio con el expiloto Carey Hart.",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/pink-y-carey-hart-inician-tramite-de-divorcio-tras-mas-de-20-anos-junt-1210.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/pink-y-carey-hart-inician-tramite-de-divorcio-tras-mas-de-20-anos-junt-1210.jpg",
-    "fecha": "2026-12-10T09:04:50.465901",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Chisme"
   }
 ]
