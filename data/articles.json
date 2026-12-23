@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Matt y Jeff Hardy renuevan con TNA para todo 2027",
+    "artista": "The Hardy Boyz",
+    "intro": "Matt y Jeff Hardy firman con TNA para todo 2027 tras semanas de dudas sobre su futuro.",
+    "telegraph_url": "https://telegra.ph/Matt-y-Jeff-Hardy-renuevan-con-TNA-para-todo-2027-12-23",
+    "url": "https://enelensayomedia.com/notas/matt-y-jeff-hardy-renuevan-con-tna-para-todo-2027-1223.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/matt-y-jeff-hardy-renuevan-con-tna-para-todo-2027-1223.jpg",
+    "fecha": "2026-12-23T10:26:46.843641",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reportaje"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Tráiler de Zelda live-action confirma doblaje latino",
     "artista": "The Legend of Zelda",
     "intro": "Nintendo difundió el primer tráiler oficial de la película live-action de The Legend of Zelda, la cual confirma doblaje al español latino para su llegada a las salas de cine.",
@@ -5835,19 +5849,5 @@
     "fecha_original": "2026-12-09T09:07:29.891397",
     "ultima_actualizacion": "2026-12-10T08:11:58.901998",
     "actualizada": true
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Stake US dejará de aceptar nuevos registros y recortará patrocinios en Kick",
-    "artista": "Kick",
-    "intro": "Stake US anunció que dejará de aceptar nuevos registros en Estados Unidos el 11 de diciembre y que cortará acuerdos con streamers y creadores de contenido.",
-    "telegraph_url": "https://telegra.ph/Stake-US-dejará-de-aceptar-nuevos-registros-y-recortará-patrocinios-en-Kick-12-10",
-    "url": "https://enelensayomedia.com/notas/stake-us-dejara-de-aceptar-nuevos-registros-y-recortara-patrocinios-en-1209.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/stake-us-dejara-de-aceptar-nuevos-registros-y-recortara-patrocinios-en-1209.jpg",
-    "fecha": "2026-12-09T21:11:57.063275",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Streaming"
   }
 ]
