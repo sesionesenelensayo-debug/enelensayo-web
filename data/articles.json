@@ -1,6 +1,21 @@
 [
   {
     "opinion": false,
+    "tipo": "reportaje",
+    "titulo": "Clint Eastwood: el legado del actor y director estadounidense",
+    "artista": "Clint Eastwood",
+    "intro": "El canal En el Ensayo Media presentó un video de 12 minutos dedicado al fallecimiento de Clint Eastwood…",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/clint-eastwood-el-legado-del-actor-y-director-estadounidense-1223.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/clint-eastwood-el-legado-del-actor-y-director-estadounidense-1223.jpg",
+    "fecha": "2026-12-23T12:09:03.657265",
+    "author": "Oliver Ken",
+    "views": 0,
+    "archivo": true,
+    "categoria": "Biografía"
+  },
+  {
+    "opinion": false,
     "tipo": "noticia",
     "titulo": "Luis Miguel anuncia conciertos en El Salvador para 27 y 29 de octubre de 2027",
     "artista": "Luis Miguel",
@@ -5835,19 +5850,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Chisme internacional"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "La Isla de las Muñecas: crónica de un misterio histórico en Xochimilco",
-    "artista": "la Isla de las Muñecas de Xochimilco",
-    "intro": "Una chinampa convertida en leyenda urbana por las cientos de muñecas colgadas por un hombre que buscaba redimir una tragedia.",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/la-isla-de-las-munecas-cronica-de-un-misterio-historico-en-xochimilco-1210.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/la-isla-de-las-munecas-cronica-de-un-misterio-historico-en-xochimilco-1210.jpg",
-    "fecha": "2026-12-10T09:22:34.089974",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Historias de terror"
   }
 ]

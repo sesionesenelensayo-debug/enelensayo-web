@@ -1,4 +1,40 @@
 {
+ "Biografía": {
+  "shorts": [
+   {
+    "id": "dkj7jYaKGLY",
+    "titulo": "María Félix: la boda que canceló y el hijo que perdió",
+    "fecha": "2026-12-20",
+    "nota": "https://enelensayomedia.com/notas/maria-felix-la-boda-que-cancelo-y-el-hijo-que-perdio-1220.html"
+   },
+   {
+    "id": "294LIPAaSrs",
+    "titulo": "El 29° aniversario de la muerte de Chris Farley y su conexión con John Belushi",
+    "fecha": "2026-12-18",
+    "nota": "https://enelensayomedia.com/notas/el-29-aniversario-de-la-muerte-de-chris-farley-y-su-conexion-con-john-1218.html"
+   }
+  ],
+  "longs": [
+   {
+    "id": "gyMapgFBvEE",
+    "titulo": "Clint Eastwood: el legado del actor y director estadounidense",
+    "fecha": "2026-12-23",
+    "nota": "https://enelensayomedia.com/notas/clint-eastwood-el-legado-del-actor-y-director-estadounidense-1223.html"
+   },
+   {
+    "id": "CM7LkPcUokQ",
+    "titulo": "Peter O'Toole: la vida y legado de un actor ícono del cine y el teatro",
+    "fecha": "2026-12-16",
+    "nota": "https://enelensayomedia.com/notas/peter-o-toole-la-vida-y-legado-de-un-actor-icono-del-cine-y-el-teatro-1216.html"
+   },
+   {
+    "id": "khplIgTK8BQ",
+    "titulo": "Warren Buffett (1930–2026): la vida completa",
+    "fecha": "2026-12-14",
+    "nota": "https://enelensayomedia.com/notas/warren-buffett-19302026-la-vida-completa-1214.html"
+   }
+  ]
+ },
  "Música": {
   "shorts": [
    {
@@ -47,36 +83,6 @@
     "titulo": "Descubrió una cueva con cristales de 13 metros… y nadie salió vivo 10 minutos después",
     "fecha": "2026-12-21",
     "nota": "https://enelensayomedia.com/notas/descubrio-una-cueva-con-cristales-de-13-metros-y-nadie-salio-vivo-10-m-1221.html"
-   }
-  ]
- },
- "Biografía": {
-  "shorts": [
-   {
-    "id": "dkj7jYaKGLY",
-    "titulo": "María Félix: la boda que canceló y el hijo que perdió",
-    "fecha": "2026-12-20",
-    "nota": "https://enelensayomedia.com/notas/maria-felix-la-boda-que-cancelo-y-el-hijo-que-perdio-1220.html"
-   },
-   {
-    "id": "294LIPAaSrs",
-    "titulo": "El 29° aniversario de la muerte de Chris Farley y su conexión con John Belushi",
-    "fecha": "2026-12-18",
-    "nota": "https://enelensayomedia.com/notas/el-29-aniversario-de-la-muerte-de-chris-farley-y-su-conexion-con-john-1218.html"
-   }
-  ],
-  "longs": [
-   {
-    "id": "CM7LkPcUokQ",
-    "titulo": "Peter O'Toole: la vida y legado de un actor ícono del cine y el teatro",
-    "fecha": "2026-12-16",
-    "nota": "https://enelensayomedia.com/notas/peter-o-toole-la-vida-y-legado-de-un-actor-icono-del-cine-y-el-teatro-1216.html"
-   },
-   {
-    "id": "khplIgTK8BQ",
-    "titulo": "Warren Buffett (1930–2026): la vida completa",
-    "fecha": "2026-12-14",
-    "nota": "https://enelensayomedia.com/notas/warren-buffett-19302026-la-vida-completa-1214.html"
    }
   ]
  },
