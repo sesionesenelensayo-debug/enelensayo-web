@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "El Cascanueces regresa al Auditorio Nacional con 240 artistas",
+    "artista": "El Cascanueces",
+    "intro": "El clásico ballet El Cascanueces vuelve al Auditorio Nacional de la Ciudad de México del 18 al 23 de diciembre de 2026, celebrando 25 años de presentaciones en este recinto.",
+    "telegraph_url": "https://telegra.ph/El-Cascanueces-regresa-al-Auditorio-Nacional-con-240-artistas-12-23",
+    "url": "https://enelensayomedia.com/notas/el-cascanueces-regresa-al-auditorio-nacional-con-240-artistas-1223.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/el-cascanueces-regresa-al-auditorio-nacional-con-240-artistas-1223.jpg",
+    "fecha": "2026-12-23T08:45:12.049071",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reportaje"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "La Isla de las Muñecas: historia y misterio en Xochimilco",
     "artista": "la Isla de las Muñecas de Xochimilco",
     "intro": "Crónica sobre el origen, el aislamiento de Don Julián, las miles de figuras colgadas y los mitos nocturnos en los canales de Xochimilco.",
@@ -5832,19 +5846,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Cine"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Prime Video estrena doblaje de 'Los Anillos de Poder' al cherokee",
-    "artista": "The Lord of the Rings",
-    "intro": "Prime Video estrenó la primera temporada de 'El Señor de los Anillos: Los Anillos de Poder' con un doblaje completo al cherokee, realizado por la Nación Cherokee.",
-    "telegraph_url": "https://telegra.ph/Prime-Video-estrena-doblaje-de-Los-Anillos-de-Poder-al-cherokee-12-10",
-    "url": "https://enelensayomedia.com/notas/prime-video-estrena-doblaje-de-los-anillos-de-poder-al-cherokee-1209.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/prime-video-estrena-doblaje-de-los-anillos-de-poder-al-cherokee-1209.jpg",
-    "fecha": "2026-12-09T18:24:05.021398",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Doblaje"
   }
 ]
