@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Clint Eastwood fallece a los 96 años en su casa de Carmel, California",
+    "artista": "Clint Eastwood",
+    "intro": "Clint Eastwood, reconocido actor y director estadounidense, falleció el martes 22 de diciembre de 2026 a los 96 años en su residencia de Carmel, California.",
+    "telegraph_url": "https://telegra.ph/Clint-Eastwood-fallece-a-los-96-años-en-su-casa-de-Carmel-California-12-23",
+    "url": "https://enelensayomedia.com/notas/clint-eastwood-fallece-a-los-96-anos-en-su-casa-de-carmel-california-1222.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/clint-eastwood-fallece-a-los-96-anos-en-su-casa-de-carmel-california-1222.jpg",
+    "fecha": "2026-12-22T20:02:13.708506",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "In memoriam"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Rauw Alejandro confirma paternidad con publicación en Instagram",
     "artista": "Rauw Alejandro",
     "intro": "El artista puertorriqueño reveló oficialmente a su hijo tras meses de rumores no confirmados.",
@@ -5829,19 +5843,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Luchas"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Charles Barkley descalifica a los panelistas de 'The View' en polémica entrevista",
-    "artista": "Charles Barkley",
-    "intro": "El comentarista de 'Inside the NBA' llama a las conductoras de 'The View' 'una banda de mujeres amargas' durante una charla en podcast.",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/charles-barkley-descalifica-a-los-panelistas-de-the-view-en-polemica-e-1209.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/charles-barkley-descalifica-a-los-panelistas-de-the-view-en-polemica-e-1209.jpg",
-    "fecha": "2026-12-09T16:15:56.153060",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Chisme internacional"
   }
 ]
