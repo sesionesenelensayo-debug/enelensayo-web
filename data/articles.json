@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "La Isla de las Muñecas: historia y misterio en Xochimilco",
+    "artista": "la Isla de las Muñecas de Xochimilco",
+    "intro": "Crónica sobre el origen, el aislamiento de Don Julián, las miles de figuras colgadas y los mitos nocturnos en los canales de Xochimilco.",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/la-isla-de-las-munecas-historia-y-misterio-en-xochimilco-1223.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/la-isla-de-las-munecas-historia-y-misterio-en-xochimilco-1223.jpg",
+    "fecha": "2026-12-23T08:17:09.876230",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Historias de terror"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Saber Interactive descarta lanzamiento día 1 de KOTOR en Xbox Game Pass",
     "artista": "Star Wars KOTOR",
     "intro": "El jefe de Saber Interactive, Matt Karch, confirmó que el remake de Star Wars: Knights of the Old Republic no será lanzado en día 1 en Xbox Game Pass…",
@@ -5832,19 +5846,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Doblaje"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Niurka expone por qué Kevyn Contreras no respetó a Bebeshita en La Granja VIP",
-    "artista": "Niurka vs Ivonne Montero",
-    "intro": "Niurka explicó en un video publicado por TV Azteca por qué considera que Kevyn Contreras 'NUNCA respetó' a Bebeshita en La Granja VIP.",
-    "telegraph_url": "https://telegra.ph/Niurka-expone-por-qué-Kevyn-Contreras-no-respetó-a-Bebeshita-en-La-Granja-VIP-12-09",
-    "url": "https://enelensayomedia.com/notas/niurka-expone-por-que-kevyn-contreras-no-respeto-a-bebeshita-en-la-gra-1209.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/niurka-expone-por-que-kevyn-contreras-no-respeto-a-bebeshita-en-la-gra-1209.jpg",
-    "fecha": "2026-12-09T17:51:26.504520",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Reality"
   }
 ]
