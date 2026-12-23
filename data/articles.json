@@ -1,5 +1,19 @@
 [
   {
+    "opinion": true,
+    "tipo": "reportaje",
+    "titulo": "Man of Tomorrow: la oscuridad que el DCU no supo crear",
+    "artista": "Superman",
+    "intro": "David Corenswet confesó que la secuela de Superman tendrá escenas 'sacadas de nuestras peores pesadillas', pero mientras los fanáticos esperan una película que realmente avance…",
+    "telegraph_url": "https://telegra.ph/Man-of-Tomorrow-la-oscuridad-que-el-DCU-no-supo-crear-12-23",
+    "url": "https://enelensayomedia.com/notas/man-of-tomorrow-la-oscuridad-que-el-dcu-no-supo-crear-1223.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/man-of-tomorrow-la-oscuridad-que-el-dcu-no-supo-crear-1223.jpg",
+    "fecha": "2026-12-23T12:18:57.987893",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Marvel y DCU"
+  },
+  {
     "opinion": false,
     "tipo": "reportaje",
     "titulo": "Wuthering Waves lanza la versión 4.0 'Embers of the Everbright' para 2027",
@@ -5836,19 +5850,5 @@
     "fecha_original": "2026-12-10T11:05:16.752618",
     "ultima_actualizacion": "2026-12-11T11:53:15.984024",
     "actualizada": true
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "María José celebra su concierto número 30 en el Auditorio Nacional",
-    "artista": "María José",
-    "intro": "María José canta hoy en el Auditorio Nacional en la Ciudad de México, celebrando su concierto número 30 en este recinto.",
-    "telegraph_url": "https://telegra.ph/María-José-celebra-su-concierto-número-30-en-el-Auditorio-Nacional-12-10",
-    "url": "https://enelensayomedia.com/notas/maria-jose-celebra-su-concierto-numero-30-en-el-auditorio-nacional-1210.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/maria-jose-celebra-su-concierto-numero-30-en-el-auditorio-nacional-1210.jpg",
-    "fecha": "2026-12-10T10:10:00.919008",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Conciertos"
   }
 ]
