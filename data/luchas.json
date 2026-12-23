@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23 03:59",
+ "actualizado": "2026-12-23 10:16",
  "campeones": {
   "WWE": [
    {
@@ -369,44 +369,68 @@
  },
  "eventos": [
   {
-   "nombre": "Alianzas",
+   "nombre": "Holiday Bash",
+   "promocion": "AEW",
+   "fecha": "2026-12-23",
+   "lugar": "Wintrust Arena",
+   "ciudad": "Chicago, IL",
+   "precio": "",
+   "campeonatos": [],
+   "fuente": "https://www.allelitewrestling.com/",
+   "img": "img/luchas/o-aew-holiday-bash.jpg",
+   "credito": "Imagen: AEW · allelitewrestling.com (sitio oficial)",
+   "credito_url": "https://www.allelitewrestling.com/"
+  },
+  {
+   "nombre": "Especial",
    "promocion": "CMLL",
    "fecha": "2026-12-25",
-   "lugar": "Arena México",
-   "ciudad": "Ciudad de México",
+   "lugar": "ARENA MÉXICO",
+   "ciudad": "",
    "precio": "",
    "campeonatos": [],
    "fuente": "https://cmll.com/cartelera/",
-   "img": "img/luchas/o-cmll-alianzas.jpg",
+   "img": "img/luchas/o-cmll-especial.jpg",
    "credito": "Imagen: CMLL · cmll.com (sitio oficial)",
    "credito_url": "https://cmll.com/cartelera/"
   },
   {
+   "nombre": "WWE Royal Rumble 2027",
+   "promocion": "WWE",
+   "fecha": "2027-01-01",
+   "lugar": "",
+   "ciudad": "",
+   "precio": "",
+   "campeonatos": [],
+   "fuente": "https://superluchas.com/el-mexicano-luis-mante-dejara-dragon-gate-e-ira-a-noah/",
+   "img": "img/luchas/o-wwe-wwe-royal-rumble-2027.jpg",
+   "credito": "Imagen: WWE · superluchas.com (sitio oficial)",
+   "credito_url": "https://superluchas.com/aaa-llega-a-la-arena-ciudad-de-mexico-sin-evento-magno/"
+  },
+  {
+   "nombre": "AEW Dynasty 2027",
+   "promocion": "AEW",
+   "fecha": "2027-01-01",
+   "lugar": "",
+   "ciudad": "",
+   "precio": "",
+   "campeonatos": [],
+   "fuente": "https://superluchas.com/el-mexicano-luis-mante-dejara-dragon-gate-e-ira-a-noah/",
+   "img": "img/luchas/o-aew-aew-dynasty-2027.jpg",
+   "credito": "Imagen: AEW · superluchas.com (sitio oficial)",
+   "credito_url": "https://superluchas.com/aaa-llega-a-la-arena-ciudad-de-mexico-sin-evento-magno/"
+  },
+  {
    "nombre": "DXCN × DRAGONGATE «MANILA GATE»",
-   "promocion": "Dragon Gate / DXCN",
+   "promocion": "Dragon Gate",
    "fecha": "2027-01-24",
    "lugar": "Bigger Pictures",
    "ciudad": "Mandaluyong",
    "precio": "",
-   "campeonatos": [
-    "Open the Brave Gate"
-   ],
-   "fuente": "https://superluchas.com/dragon-gate-anuncia-alianza-con-empresa-filipina/",
-   "img": "img/luchas/o-dragon-gate-dxcn-dxcn-dragongate-manila-gate.jpg",
-   "credito": "Imagen: Dragon Gate / DXCN · superluchas.com (sitio oficial)",
-   "credito_url": "https://superluchas.com/dragon-gate-anuncia-alianza-con-empresa-filipina/"
-  },
-  {
-   "nombre": "Gran combate en Manila",
-   "promocion": "Dragon Gate / DXCN",
-   "fecha": "2027-06-01",
-   "lugar": "",
-   "ciudad": "Manila",
-   "precio": "",
    "campeonatos": [],
    "fuente": "https://superluchas.com/dragon-gate-anuncia-alianza-con-empresa-filipina/",
-   "img": "img/luchas/o-dragon-gate-dxcn-gran-combate-en-manila.jpg",
-   "credito": "Imagen: Dragon Gate / DXCN · superluchas.com (sitio oficial)",
+   "img": "img/luchas/o-dragon-gate-dxcn-dragongate-manila-gate.jpg",
+   "credito": "Imagen: Dragon Gate · superluchas.com (sitio oficial)",
    "credito_url": "https://superluchas.com/dragon-gate-anuncia-alianza-con-empresa-filipina/"
   }
  ],
