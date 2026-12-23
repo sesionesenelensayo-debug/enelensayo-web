@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23 14:10",
+ "actualizado": "2026-12-23 16:11",
  "eventos": [],
  "api": false,
  "ticketmaster": {
@@ -109,12 +109,6 @@
  ],
  "noticias": [
   {
-   "titulo": "Calendario de Conciertos y Festivales México - Monterrey 360",
-   "fuente": "MTY360",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1kQ1AtQmRwd2x3N1ZkYnZvdXNNUFE2OXdZdXgyX2t3T0xnZEFRdkdOQUp5VlB5amxrb25TbzZrZFN3UVg0Qks4MkhUM0dGSExlWl92dV9zT0h1eHpFaDlESTRUUVFGV0hlSjNR?oc=5",
-   "fecha": "2026-12-19 21:56"
-  },
-  {
    "titulo": "Conciertos CDMX enero 2027: Qué artistas vienen, fechas, recintos y precio de los boletos",
    "fuente": "Reporte Indigo",
    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOWEhrYklJeFV3NVR6V1FvYU9jd2pycmxQQUx5WTNieXU0VGwxZ1ZaU0U4YlhWM3ppaWQ4bHN4RjdRNTQ5MG1HektTNzIwY2FqdjZSZXN5c3ZYVVRibnYyVm1YYmh5UXVuZjU0bGRicFV6WkNVcUc4QkdxUzk0dVktREw3MHd0VGVoTG5Fcm5hTVZzQVE1N21Pb1V4RkJMaVBCdjBpSEtUdVFFU0g4OWNCR2N6M01QcjV5WTZQeUh1Y1V1VTdwSndNc0FxT1Vma3c3a3dsVFNZUGRibTNjaVd3R0RQUDNLZw?oc=5",
@@ -125,6 +119,18 @@
    "fuente": "Reporte Indigo",
    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQNTlFNGhFYURGNTNuUWlzRXJDU3pNUi1ZUXYzWXo0eWFnMXo1TjVvWWpCTkVBV0hSSTZJelZEQ2JOTTYzU3dfMFZ1S0dtZWVoWVdaTDExSnBpal96Rm5oNGRtTEJhem55RmJkd00tVThzcURRTUFGVHZDQjRaZ3QzZ1Jtdkt5ZTJJZDVEUDBqYWtmRjJKMHZWUWpEcWM3cjJWbmdIYkZIX0hqRDF3emdERW4ySTRsZzhXbGo5WDg3bXNQTGE4VXhSeGtuLWhjZlR6LWpJZnY2OTlKYnVEZ0Ew?oc=5",
    "fecha": "2026-12-18 21:05"
+  },
+  {
+   "titulo": "Arranca este viernes la preventa para ver a Luis Miguel en el nuevo Estadio Nacional",
+   "fuente": "Diario La Página",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQYlhYQ3M2TjZZX3J2a1BvRjRKdFRuYzNIbkl4cTJYV05sRjQxeXF0d1hHdklCQVdoQzRmSnpWckxwYXhZUFp2VGJQRnJUNTRUSFpTeUVZVlVXTEpjbGMtOXpaTVh3b082VHJReUVWN3A0X1hZaXplZnQ4U0d2TkJDbXBkSnNfcUZBZmU5R2FvUXNTYVhVbkJtb0RmRFY1SGFKbzhRQ2RBcFR1MDlERFhZcXZwajlFTVkzd0FiMA?oc=5",
+   "fecha": "2026-12-18 15:18"
+  },
+  {
+   "titulo": "EL SALVADOR PRESENTA A LUIS MIGUEL: SE ANUNCIAN FECHAS DE SU RESIDENCIA CENTROAMERICANA 2027",
+   "fuente": "Diario La Página",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTW4xMmJDWGZYUFFvSFRBbmN1Y0I1SC1samI2aGtKeFFUUVEzS0xWelpHclVMSTVIS0g2NmFqQjVQUEhiOVh5bDBlYXh4bTlrLVp3emFGbEZsMkxzUlNBRGZCMVM2OGZyYWJKSWRRSENwa2lOX2d6R2ZWcEhKY0gwaURmQjlGa0s1T3g3R3ZJNlFkSGxLa0taTmdqUEdnNFF3cDc1UTR2bDg3QUM3QkVpV2ZDNUl5RzVxbF9vN2hIUmpIdw?oc=5",
+   "fecha": "2026-12-18 00:59"
   },
   {
    "titulo": "Jueves 2x1 de Ticketmaster del 17 de diciembre 2026: listado completo de conciertos y eventos en promoción",
@@ -145,10 +151,22 @@
    "fecha": "2026-12-16 23:43"
   },
   {
+   "titulo": "Lucero y Yuri se van de gira juntas en 2027: estas son las fechas de \"Entre Amigas Tour\" en Monterrey, CDMX y Querétaro",
+   "fuente": "Ella e Online",
+   "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQR1ZfSmYtamxNM2RMZGlRaThvTlU4dU50a3pkSmNUNHNWZmdPcndIaFRBdTNyWktHdVdRa3FPa3N1UlhHZUd0SDZpSDBsdXRsa3ZlMjZTT3l4WmRlMlM4VlpDV05ralpEeXVHNmowSFk1WF9uUkdlNlRwMzdVQl9hbDR6R1FkYU53ZThlbGlDLTBMUzloc1M2QktFTlY5a1VWbnd3d3VhUVZPaVNXd0VuM1BNNXlyaHRCeDJZTXBybzNGdjU2WHVkb2pEdmNPQ25kTzloaURTT3pLWG81MUdOOE5xdDlhSXpCbG90OFFyWE5pN3ZEUFVORnhSMFNLS1ZYVlFtNVJPaw?oc=5",
+   "fecha": "2026-12-16 22:08"
+  },
+  {
    "titulo": "Tame Impala en México: NUEVAS FECHAS, boletos, preventa y todo sobre sus conciertos",
    "fuente": "GQ México y Latinoamérica",
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcVZ5cFlZVWpLUkVVQkRZa1dQbktpc21XRnJzdE5NWFoycUtoRjhFQldWdWlNcUxVbWx0OVY2ZmZmS21RS09nbllHcW9wRG5PT0k0MkozdFRHZzlaYW13aUsyNUE3ZzlEZldBYXJzRHdtVkp2YmdocXFiNVc4QjcyczlRbTJDMG5fVU5RektkYVFDZC1RaGZTZWp4dktWLVZoemFUNU9MQQ?oc=5",
    "fecha": "2026-12-16 17:05"
+  },
+  {
+   "titulo": "¡Dos divas, un mismo escenario! Lucero y Yuri anuncian gira por México en 2027 y revelan fechas y boletos",
+   "fuente": "PostaMx",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQRThaaFpMRkx6cUN4X2tuaXV5SWV4OV9NOVlrTExfaTY0Y1hTQzd0Tm9Kazc4Nzk4QktRRklHaS1iVGFGTmgwZG5oWFA3b3hGOGhRYU1tMWVZZU1iQkxLZERyamZGRExzQkUwSEszUzBLV0hTVFVtcmhFVkFEeUpUUHVyUU83dUQ4Tng3RmpuQTd6eFFHQnItNl9wUTBZSURubFhxS3VUY0pHQTMteUhSZ0lFdlN5cHBYZ1FFX29mamFZeTlOQ0hDN0JaV2hKVU5VZVJMbXI4TTlfNjFp0gHiAUFVX3lxTE1RS1RlQmhxLVJBQzc3XzNVZVRUVXFxRjhjY1RoRHdwSG5LZmo1VlNYTlN6RUNpanhlb2NNQ0RBWlY0Rk1hLXpIN2tnd25IMm1xNDlSLVkwRE5XYldtNno3aklsN0t0YS1DaEhKSU53bGtuSlhKNE9KajZTSjFlX1B2R2NGdDlINGZKcUNEMWU4aVRQQlVTV3M4V1Z6a3pvbXgtU0d6OTZMRlk3V1g4WUZ3VjNRM2IxeEtMclhLUlJJb1hHTjk0R1RjSHJDZEs4TDRiVGdMRkZVSU43SVpOSWNDWEE?oc=5",
+   "fecha": "2026-12-16 02:11"
   },
   {
    "titulo": "Festival Tecate Pa’l Norte revela los precios de boletos individuales por día: desde cuándo se venderán",
@@ -157,40 +175,22 @@
    "fecha": "2026-12-15 08:00"
   },
   {
+   "titulo": "Wu-Tang Clan vuelve a México y esta vez el concierto tendrá un significado especial",
+   "fuente": "LifeBoxset",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBMRU8xTGRQNkpSMlRXa2pqdlZJTXkza0dXV255dllobllzd0duSG5PRnVQUlNEbGdFbHBOaWZmQ3J2VkozZnZ4VVFWajBjcnIwNzBRNHY3YnF3dHpmb3VETDRFUndtVE5aMHJMWWtDOHlVbENtY2c?oc=5",
+   "fecha": "2026-12-15 01:17"
+  },
+  {
    "titulo": "Santos Bravos en México 2027: cuánto cuestan los boletos por ciudad y cuándo es la preventa Banamex",
    "fuente": "Bloomberg Línea",
    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOdzg0UXVPVUtlVGtxYjNLN0lDTDdGU0N3VkVueTlYQlV0RWtRTEVUUGlNT1VKeHVHTGpJVGdJMy1wdjRweVdCS1Fsd0EycW9BZUhQMWNFMmRTNEFUdE5GYk83akVpaXpCOUxKanFFS1gxQ0JuUmZjWE5aYnpwVWdCZktyT2VGd0NUOVNLdGlzMFJZZUIwTkVwcDZPUkh2c1AxMm9WTFE4U0k4aXl3TktuYU1CTkJxemRBdVNBY1A1VlZReWo0TUxlNUphY3ByTjJaZ0JBZ3h2UWthZkRwcEHSAfIBQVVfeXFMUEpkV2gwNnNlWUZUT0xkT1RvdGtCV21JMWEtRkQ1cVdVLTZUSE9lRjNKWXNfazRaR2R0SVh2REZOUFJ0cnpzamFLUG9WWXdzYlQzeGlMWExrd0pjcXFNLU92d1k5dUozVjVsam54ZUJQY1BhbGQtNTgxUFRreFVPTTVjZXZ4NmtrZ1Q4U3VEQ2NUTmJyamJYRk1nMnFEZjZIcGdIMnRSd1VlUmMzXzJKUk5uNmF5cy03aTBCWjNmVXZlbVNaRUQ2YThYMkdaeHA1V1R1a1pMZDNmMGlnQk9UamZOYk1vZ1dxX3hLajA5UXpkaFE?oc=5",
    "fecha": "2026-12-14 08:00"
   },
   {
-   "titulo": "Luis Miguel en CdMx: ¿A qué hora inicia la VENTA general de boletos HOY 11 de diciembre en Ticketmaster? | LIN",
-   "fuente": "MILENIO",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNU1VURWNoTTJncWFGbHZTbEI3SFhGbHF0bjVhUEprcGhocVdES0lkcXd0cnhtcXlPMnhjY0FYczZhb2RwRDBBeTVibEM5MnZfMzJ5anAwUUVpVGdRWmlkTzRiaHlqMF9rU04zMmVyRzBmWkduOEtTRVRBMGtrWE55Z3B1NmsxdDVQWWFOWHdoWUc1Nm9DWFl5VWIySXhyYjY1TzdNaGFEeWJ3RnBxZmlITjZR0gGyAUFVX3lxTE5yTnJCeWtnRlJZWGx5aEtkMWlWb2Q0Vy1RZnZ6NF9yMnNQS1U2dzduNm9vdHJ1bDlTUXZoSzJQc0EyNEtkblRaaGdNaTZpS1Z4R1VqcC1CYlcxQ3gzY1pqUGt6eDRKcGJlRUZoRkZnWVo0UlpQYWtIR09veWxZY3E0MDQ0YWRzbE9Kem52RWJVVVN5THp3ZVVQbF9YdDJDYjd4aFJDWEh0cnBxLThYMVBqMFE?oc=5",
-   "fecha": "2026-12-11 08:00"
-  },
-  {
-   "titulo": "¿Cuánto cuesta el BOLETO más barato para ver a Luis Miguel en el Estadio GNP Seguros de CdMx? HOY 11 de diciem",
-   "fuente": "Milenio",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdHYwbF9qV0J3VHEzaHVSZEcweGdDYjYzV3I2SU10Si1GWUlCVk1hNU5YVmdENDJpUGMxbHRmZi1lSTZabVl2QmVGVW01REJGWkM4eVFPTDJ2cl9ac2lsME4wSU1lYlFRN2tmZGhhOG12YW00eURpZXJxczh5TG9ucWtWamloVTljTkZxWEpvbFAzRVRhVjl4R2dodnJqeW5MazlieGFid3VBdzBEQ2fSAa4BQVVfeXFMT3ZCYk9mXzdCcVlPWEFZTTMzejQzbDN0ZEVtejlaazVybVdtb1lBZ2VObGVJMXFiM3JsRVZBZHFOTVVSZUtyY2QtZmxsdVo4MG1lYjBmSUgzQk0wNkhIdGhhcmlmVjluZndRc1JlUzc0YUdfczBYM05aa1RkN3V4SW1MWW5LQXF6Zm5uakRtN0R0MjZqOVFfaDY0NUFiU0J6MlppdEh5a0JvRHhfVEhB?oc=5",
-   "fecha": "2026-12-11 08:00"
-  },
-  {
-   "titulo": "Backstreet Boys suman una sexta fecha a su tour en México: cuándo será y dónde comprar boletos",
-   "fuente": "La Crónica de Hoy",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOT2tMSm43bUdOV0VKVVg3QS1ianZpVEtZcFlaWHVQWUhUZG1NbGNFZ09KRWJENUpYc0Z6TDl0RGR1RW1fUG83cFppZTdoMzR3c2dnaWxCVHNjZzFSN004Qno1OWpGYVlDM2hwX3QwcjdxTE5YWG8wWlhGZUU3NWdNMURNb1pQeldZb3ZobGl1STJZQmZwTEF1ZHVyQktEa2M2ZTZJbzlfLTYwZVVHXzBweHMtYThVV3ZIX3lIMzdmSTFvOXpXRENiaE5iTTBIX1hGRVJKU0c4NUUzQQ?oc=5",
-   "fecha": "2026-12-10 08:00"
-  },
-  {
-   "titulo": "Luis Miguel anuncia dos nuevas fecha de su Tour 2027: Qué días son y cuándo es la preventa de los boletos",
-   "fuente": "Revista Merca2.0",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdWdOdUl1aFB6bHF4ZVJWSkk1RW1VcXFIZ05SUFVkbGw1b3VpWnB4MldBVXN5UVFEVUxfQngxaG5JVGxGbG1wTk1FcWY2Z3J6OVpWYVBKc214Z3Ewa2I1bVBUemFsWFctdi1wWm5nYk5wU09rbTZvMVRLWlVnQWo3aTJSLWJ3bWRmSGFjT0hZekxQQ2hWV2VpMmRXdEdjTHotUXRIQ2NHWXFtdWhENV90UEVDLUMtb0gtd1dac1czcF80MzAzT2s5eg?oc=5",
-   "fecha": "2026-12-10 08:00"
-  },
-  {
-   "titulo": "¡Luis Miguel suma sexto concierto en CdMx! Agota 5 shows en el Estadio GNP Seguros y anuncia nueva fecha: bole",
-   "fuente": "Milenio",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYmN5N245RVJuSzVGVG1ReHNFWTZXcTJuVmQ5a2FMUUZ0OVlzM0liYkRtdk01dFMxNzZ4bUdmOExGNm5jNzB1bVF5SkxiU1AtLVNlQ3FyU2pOZDJCVGwtYlNxNkNlZ1QwNmpnSHhvNFJudzFGYVhWSGhqWUZJR1ktMlBRS1ZmQ2s3YmNNVVplaE5yZ9IBkgFBVV95cUxPMUhzSXV4SFBualFrNFNPNWE1RWFoLWNVQkFSUXlOdzAzdThTcFBscU9NNEtWTnUtR1h3Wlp0R1ZYNm5wd2NzMHMyTFhTN0NDYW96WG92eUZpUW5UWm9lREZIWGE2Wk9IaE16S0JSTXU5S01kM1djZ0poUlNIY203RDc2M3Z6Z2tDbkVZUGJTNmtBUQ?oc=5",
-   "fecha": "2026-12-10 08:00"
+   "titulo": "Santos Bravos anuncia conciertos en México en 2027: fechas, precios de boletos y paquetes VIP",
+   "fuente": "Telediario",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNlZDcGVsVFVnallFLXBVMmdtWkt2QUFQd3g1VjQ0SEU4ajFfZWpDOE1PYndqS0ZfemhHWUpIcE5reTVLaG43aEw0SjY1elk5aE1NM19acUQ3VFpWTTJIMGxreUNoYTN3ZkM4V09qWEtuV3NGRG9kY2pmdXQ1eENNdndzZlFybEV0V015dGoxY05nZzJjWWxFOFdwZWI3dWhOWlFmNUItVVDSAagBQVVfeXFMTUllNE9ZUTA4ZkZGbjZrX3lYWEY1Z1luOXRDQ1REbVN2QVpDSEhSLXYxYW9RaVNmOVJlMlJ3OVZHMVV0MVNzQ3Z2aFN6N3RHbGYxSFBzSXRlU2ZrY01hWmItY3gycmN1YXU4M2JOWVBmQmdCZndVNnhuMC16cmFmRmpfYXR6bUI5bE5lekNvVEFSLTkwQWdWOGwyUTQybnFBQ0oyLW8ybUp2?oc=5",
+   "fecha": "2026-12-13 08:00"
   }
  ]
 }
