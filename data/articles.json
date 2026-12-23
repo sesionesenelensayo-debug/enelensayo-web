@@ -1,5 +1,19 @@
 [
   {
+    "opinion": false,
+    "tipo": "reportaje",
+    "titulo": "Junior H anuncia fechas de conciertos en México para 2027",
+    "artista": "Junior H",
+    "intro": "Junior H anunció nuevos ajustes en el calendario de su Tour Estadios México 2027, que comenzará durante enero.",
+    "telegraph_url": "https://telegra.ph/Junior-H-anuncia-fechas-de-conciertos-en-México-para-2027-12-23",
+    "url": "https://enelensayomedia.com/notas/junior-h-anuncia-fechas-de-conciertos-en-mexico-para-2027-1223.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/junior-h-anuncia-fechas-de-conciertos-en-mexico-para-2027-1223.jpg",
+    "fecha": "2026-12-23T12:24:15.705619",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Música"
+  },
+  {
     "opinion": true,
     "tipo": "reportaje",
     "titulo": "Man of Tomorrow: la oscuridad que el DCU no supo crear",
@@ -4598,21 +4612,6 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Historias de terror"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Beyoncé celebra 13 años de carrera profesional con su álbum homónimo",
-    "artista": "Beyoncé",
-    "intro": "En el video publicado por el canal En el Ensayo Media se celebra el 13º aniversario de la salida de Beyoncé, su primer álbum homónimo.",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/beyonce-celebra-13-anos-de-carrera-profesional-con-su-album-homonimo-1213.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/beyonce-celebra-13-anos-de-carrera-profesional-con-su-album-homonimo-1213.jpg",
-    "fecha": "2026-12-13T18:59:56.349715",
-    "author": "Oliver Ken",
-    "views": 0,
-    "archivo": true,
-    "categoria": "Música"
   },
   {
     "opinion": false,
