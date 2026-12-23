@@ -1,6 +1,23 @@
 [
   {
     "opinion": false,
+    "tipo": "noticia",
+    "titulo": "Luis Miguel anuncia conciertos en El Salvador para 27 y 29 de octubre de 2027",
+    "artista": "Luis Miguel",
+    "intro": "Luis Miguel realizará conciertos en El Salvador el 27 y 29 de octubre de 2027 en el Nuevo Estadio Nacional.",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/luis-miguel-anuncia-conciertos-en-el-salvador-para-27-y-29-de-octubre-1223.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/luis-miguel-anuncia-conciertos-en-el-salvador-para-27-y-29-de-octubre-1223.jpg",
+    "fecha": "2026-12-23T12:46:47.251059",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Conciertos",
+    "fecha_original": "2026-12-23T11:56:27.179714",
+    "ultima_actualizacion": "2026-12-23T12:46:47.251059",
+    "actualizada": true
+  },
+  {
+    "opinion": false,
     "tipo": "reportaje",
     "titulo": "Junior H anuncia fechas de conciertos en México para 2027",
     "artista": "Junior H",
@@ -69,20 +86,6 @@
     "views": 0,
     "archivo": true,
     "categoria": "Biografía"
-  },
-  {
-    "opinion": false,
-    "tipo": "noticia",
-    "titulo": "Luis Miguel anuncia conciertos en El Salvador para 27 y 29 de octubre de 2027",
-    "artista": "Luis Miguel",
-    "intro": "Luis Miguel realizará conciertos en El Salvador el 27 y 29 de octubre de 2027 en el Nuevo Estadio Nacional.",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/luis-miguel-anuncia-conciertos-en-el-salvador-para-27-y-29-de-octubre-1223.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/luis-miguel-anuncia-conciertos-en-el-salvador-para-27-y-29-de-octubre-1223.jpg",
-    "fecha": "2026-12-23T11:56:27.179714",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Conciertos"
   },
   {
     "opinion": false,
