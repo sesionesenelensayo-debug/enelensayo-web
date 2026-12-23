@@ -1,23 +1,17 @@
 {
- "Reportaje": {
+ "Datos curiosos": {
   "shorts": [
    {
     "id": "kaKsBS1LNBA",
-    "titulo": "Amy Winehouse: la voz que definió el soul británico y su legado en 2026",
+    "titulo": "5 curiosidades de Amy Winehouse",
     "fecha": "2026-12-23",
-    "nota": "https://enelensayomedia.com/notas/amy-winehouse-la-voz-que-definio-el-soul-britanico-y-su-legado-en-2026-1223.html"
+    "nota": "https://enelensayomedia.com/notas/5-curiosidades-de-amy-winehouse-1223.html"
    },
    {
-    "id": "TaxEmHtUwbw",
-    "titulo": "«Enamorada de ti» de Selena: la fusión freestyle-tejana que marcó décadas",
-    "fecha": "2026-12-16",
-    "nota": "https://enelensayomedia.com/notas/enamorada-de-ti-de-selena-la-fusion-freestyle-tejana-que-marco-decadas-1216.html"
-   },
-   {
-    "id": "7n39-gQhaN8",
-    "titulo": "Beyoncé celebra 13 años de su álbum homónimo con temática postfeminista y producción experimental",
-    "fecha": "2026-12-13",
-    "nota": "https://enelensayomedia.com/notas/beyonce-celebra-13-anos-de-su-album-homonimo-con-tematica-postfeminist-1213.html"
+    "id": "VQg5L3RfS8Q",
+    "titulo": "Mito del 10% del cerebro: la evidencia muestra actividad casi total",
+    "fecha": "2026-12-21",
+    "nota": "https://enelensayomedia.com/notas/mito-del-10-del-cerebro-la-evidencia-muestra-actividad-casi-total-1221.html"
    }
   ],
   "longs": []
@@ -81,17 +75,6 @@
   ],
   "longs": []
  },
- "Datos curiosos": {
-  "shorts": [
-   {
-    "id": "VQg5L3RfS8Q",
-    "titulo": "Mito del 10% del cerebro: la evidencia muestra actividad casi total",
-    "fecha": "2026-12-21",
-    "nota": "https://enelensayomedia.com/notas/mito-del-10-del-cerebro-la-evidencia-muestra-actividad-casi-total-1221.html"
-   }
-  ],
-  "longs": []
- },
  "Terror y misterio": {
   "shorts": [],
   "longs": [
@@ -102,6 +85,23 @@
     "nota": "https://enelensayomedia.com/notas/descubrio-una-cueva-con-cristales-de-13-metros-y-nadie-salio-vivo-10-m-1221.html"
    }
   ]
+ },
+ "Reportaje": {
+  "shorts": [
+   {
+    "id": "TaxEmHtUwbw",
+    "titulo": "«Enamorada de ti» de Selena: la fusión freestyle-tejana que marcó décadas",
+    "fecha": "2026-12-16",
+    "nota": "https://enelensayomedia.com/notas/enamorada-de-ti-de-selena-la-fusion-freestyle-tejana-que-marco-decadas-1216.html"
+   },
+   {
+    "id": "7n39-gQhaN8",
+    "titulo": "Beyoncé celebra 13 años de su álbum homónimo con temática postfeminista y producción experimental",
+    "fecha": "2026-12-13",
+    "nota": "https://enelensayomedia.com/notas/beyonce-celebra-13-anos-de-su-album-homonimo-con-tematica-postfeminist-1213.html"
+   }
+  ],
+  "longs": []
  },
  "Cine": {
   "shorts": [
