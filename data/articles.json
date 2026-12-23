@@ -1,6 +1,20 @@
 [
   {
     "opinion": false,
+    "tipo": "reportaje",
+    "titulo": "Amy Winehouse: la voz que definió el soul británico y su legado en 2026",
+    "artista": "Amy Winehouse",
+    "intro": "Amy Winehouse, fallecida el 23 de julio de 2011, dejó un legado musical inigualable.",
+    "telegraph_url": "https://telegra.ph/Amy-Winehouse-la-voz-que-definió-el-soul-británico-y-su-legado-en-2026-12-23",
+    "url": "https://enelensayomedia.com/notas/amy-winehouse-la-voz-que-definio-el-soul-britanico-y-su-legado-en-2026-1223.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/amy-winehouse-la-voz-que-definio-el-soul-britanico-y-su-legado-en-2026-1223.jpg",
+    "fecha": "2026-12-23T13:08:56.277552",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reportaje"
+  },
+  {
+    "opinion": false,
     "tipo": "noticia",
     "titulo": "Luis Miguel anuncia conciertos en El Salvador para 27 y 29 de octubre de 2027",
     "artista": "Luis Miguel",
@@ -5835,22 +5849,5 @@
     "views": 0,
     "nota_dia": true,
     "categoria": "In memoriam"
-  },
-  {
-    "opinion": false,
-    "tipo": "noticia",
-    "titulo": "BabyMonster se presentará en la Ciudad de México en 2027",
-    "artista": "BabyMonster",
-    "intro": "El grupo de K-pop BabyMonster llegará a la Ciudad de México en marzo de 2027 como parte de su gira mundial.",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/babymonster-se-presentara-en-la-ciudad-de-mexico-en-2027-1210.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/babymonster-se-presentara-en-la-ciudad-de-mexico-en-2027-1210.jpg",
-    "fecha": "2026-12-10T11:59:53.060972",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Conciertos",
-    "fecha_original": "2026-12-10T11:05:16.752618",
-    "ultima_actualizacion": "2026-12-11T11:53:15.984024",
-    "actualizada": true
   }
 ]
