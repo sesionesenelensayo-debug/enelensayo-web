@@ -1,10 +1,15 @@
 {
- "actualizado": "2026-12-22 17:00",
+ "actualizado": "2026-12-22 20:56",
  "general": [
   {
    "titulo": "Top 10 semanal: lo más escuchado en México y en el mundo (18 de diciembre)",
    "url": "https://enelensayomedia.com/notas/top-10-semanal-lo-mas-escuchado-en-mexico-y-en-el-mundo-18-de-diciembr-1218.html",
    "visitas": 9
+  },
+  {
+   "titulo": "Mito vs realidad: Solo usamos el 10% de nuestro cerebro",
+   "url": "https://enelensayomedia.com/notas/mito-vs-realidad-solo-usamos-el-10-de-nuestro-cerebro-1221.html",
+   "visitas": 8
   },
   {
    "titulo": "María Félix: la boda cancelada y el hijo perdido",
@@ -17,18 +22,13 @@
    "visitas": 7
   },
   {
-   "titulo": "«The Chronic» de Dr. Dre celebra 34 años con legado imborrable",
-   "url": "https://enelensayomedia.com/notas/the-chronic-de-dr-dre-celebra-34-anos-con-legado-imborrable-1215.html",
-   "visitas": 7
-  },
-  {
-   "titulo": "Mito vs realidad: Solo usamos el 10% de nuestro cerebro",
-   "url": "https://enelensayomedia.com/notas/mito-vs-realidad-solo-usamos-el-10-de-nuestro-cerebro-1221.html",
+   "titulo": "Masashi Kishimoto anuncia novedades de Naruto y nuevo videojuego",
+   "url": "https://enelensayomedia.com/notas/masashi-kishimoto-anuncia-novedades-de-naruto-y-nuevo-videojuego-1220.html",
    "visitas": 6
   },
   {
-   "titulo": "Masashi Kishimoto anuncia novedades de Naruto y nuevo videojuego",
-   "url": "https://enelensayomedia.com/notas/masashi-kishimoto-anuncia-novedades-de-naruto-y-nuevo-videojuego-1220.html",
+   "titulo": "Avengers: Doomsday rompe récord de preestrenos en EE.UU. y Canadá con $75 M",
+   "url": "https://enelensayomedia.com/notas/avengers-doomsday-rompe-record-de-preestrenos-en-ee-uu-y-canada-con-75-1219.html",
    "visitas": 6
   }
  ],
@@ -45,38 +45,21 @@
     "visitas": 7
    },
    {
-    "titulo": "Alex Casini sobre su nuevo sencillo: «un millón» de nuevos comienzos",
-    "url": "https://enelensayomedia.com/notas/alex-casini-sobre-su-nuevo-sencillo-un-millon-de-nuevos-comienzos-1218.html",
+    "titulo": "Christian Nodal y sus padres ganan batalla legal a Universal",
+    "url": "https://enelensayomedia.com/notas/christian-nodal-y-sus-padres-ganan-batalla-legal-a-universal-1218.html",
     "visitas": 6
    },
    {
-    "titulo": "Christian Nodal y sus padres ganan batalla legal a Universal",
-    "url": "https://enelensayomedia.com/notas/christian-nodal-y-sus-padres-ganan-batalla-legal-a-universal-1218.html",
-    "visitas": 5
-   }
-  ],
-  "reportaje": [
-   {
-    "titulo": "María Félix: la boda cancelada y el hijo perdido",
-    "url": "https://enelensayomedia.com/notas/maria-felix-la-boda-cancelada-y-el-hijo-perdido-1220.html",
-    "visitas": 8
-   },
-   {
-    "titulo": "«The Chronic» de Dr. Dre celebra 34 años con legado imborrable",
-    "url": "https://enelensayomedia.com/notas/the-chronic-de-dr-dre-celebra-34-anos-con-legado-imborrable-1215.html",
-    "visitas": 7
-   },
-   {
-    "titulo": "«Enamorada de ti» de Selena: la fusión freestyle-tejana que marcó décadas",
-    "url": "https://enelensayomedia.com/notas/enamorada-de-ti-de-selena-la-fusion-freestyle-tejana-que-marco-decadas-1216.html",
-    "visitas": 5
+    "titulo": "Alex Casini sobre su nuevo sencillo: «un millón» de nuevos comienzos",
+    "url": "https://enelensayomedia.com/notas/alex-casini-sobre-su-nuevo-sencillo-un-millon-de-nuevos-comienzos-1218.html",
+    "visitas": 6
    }
   ],
   "cultura": [
    {
     "titulo": "Mito vs realidad: Solo usamos el 10% de nuestro cerebro",
     "url": "https://enelensayomedia.com/notas/mito-vs-realidad-solo-usamos-el-10-de-nuestro-cerebro-1221.html",
-    "visitas": 6
+    "visitas": 8
    },
    {
     "titulo": "Doctor Doom y el fenómeno cultural tras el tráiler",
@@ -89,9 +72,21 @@
     "visitas": 3
    },
    {
-    "titulo": "Limpieza del Juicio Final revela técnica de pinceladas de Miguel Ángel",
-    "url": "https://enelensayomedia.com/notas/limpieza-del-juicio-final-revela-tecnica-de-pinceladas-de-miguel-angel-1219.html",
+    "titulo": "Vicente García Plana en Cuenca",
+    "url": "https://enelensayomedia.com/notas/vicente-garcia-plana-en-cuenca-1220.html",
     "visitas": 3
+   }
+  ],
+  "reportaje": [
+   {
+    "titulo": "María Félix: la boda cancelada y el hijo perdido",
+    "url": "https://enelensayomedia.com/notas/maria-felix-la-boda-cancelada-y-el-hijo-perdido-1220.html",
+    "visitas": 8
+   },
+   {
+    "titulo": "«Enamorada de ti» de Selena: la fusión freestyle-tejana que marcó décadas",
+    "url": "https://enelensayomedia.com/notas/enamorada-de-ti-de-selena-la-fusion-freestyle-tejana-que-marco-decadas-1216.html",
+    "visitas": 5
    }
   ],
   "videojuegos": [
@@ -126,6 +121,11 @@
     "titulo": "Timothée Chalamet comparte vídeo de casting con Zendaya para Dune",
     "url": "https://enelensayomedia.com/notas/timothee-chalamet-comparte-video-de-casting-con-zendaya-para-dune-1218.html",
     "visitas": 6
+   },
+   {
+    "titulo": "Sul Kyung-gu se impone a Tom Cruise en Florida",
+    "url": "https://enelensayomedia.com/notas/sul-kyung-gu-se-impone-a-tom-cruise-en-florida-1221.html",
+    "visitas": 3
    }
   ],
   "streaming": [
@@ -147,6 +147,28 @@
    {
     "titulo": "Luquitas Rodríguez en vivo: Párense de Manos 2026 se transmite este viernes",
     "url": "https://enelensayomedia.com/notas/luquitas-rodriguez-en-vivo-parense-de-manos-2026-se-transmite-este-vie-1218.html",
+    "visitas": 4
+   }
+  ],
+  "doblaje": [
+   {
+    "titulo": "Speechify elimina clonación de voz tras investigación de senadora Hassan",
+    "url": "https://enelensayomedia.com/notas/speechify-elimina-clonacion-de-voz-tras-investigacion-de-senadora-hass-1218.html",
+    "visitas": 6
+   },
+   {
+    "titulo": "It Takes Another Two confirma voces y textos en español latino",
+    "url": "https://enelensayomedia.com/notas/it-takes-another-two-confirma-voces-y-textos-en-espanol-latino-1219.html",
+    "visitas": 5
+   },
+   {
+    "titulo": "El Senado impulsa regulación de clonación de voz con IA para proteger derechos de autor",
+    "url": "https://enelensayomedia.com/notas/el-senado-impulsa-regulacion-de-clonacion-de-voz-con-ia-para-proteger-1219.html",
+    "visitas": 4
+   },
+   {
+    "titulo": "I Play Rocky: nuevo doblaje latino con Emmanuel Alejandro para digital",
+    "url": "https://enelensayomedia.com/notas/i-play-rocky-nuevo-doblaje-latino-con-emmanuel-alejandro-para-digital-1217.html",
     "visitas": 4
    }
   ],
@@ -172,12 +194,26 @@
     "visitas": 4
    }
   ],
-  "reality": [
+  "escena local": [
    {
-    "titulo": "Manelyk González en LIVO: ¿Logrará conservar el millón de pesos?",
-    "url": "https://enelensayomedia.com/notas/manelyk-gonzalez-en-livo-lograra-conservar-el-millon-de-pesos-1215.html",
-    "visitas": 6
+    "titulo": "NOR.BE presenta su álbum debut A Dream Come True",
+    "url": "https://enelensayomedia.com/notas/nor-be-presenta-su-album-debut-a-dream-come-true-1221.html",
+    "visitas": 5
+   }
+  ],
+  "televisión": [
+   {
+    "titulo": "¿Cuándo y dónde ver el episodio 11 de Dragon Ball Super: Beerus?",
+    "url": "https://enelensayomedia.com/notas/cuando-y-donde-ver-el-episodio-11-de-dragon-ball-super-beerus-1219.html",
+    "visitas": 5
    },
+   {
+    "titulo": "Dragon Ball Super: Beerus: Fecha del episodio 12 y dónde verlo en México",
+    "url": "https://enelensayomedia.com/notas/dragon-ball-super-beerus-fecha-del-episodio-12-y-donde-verlo-en-mexico-1220.html",
+    "visitas": 3
+   }
+  ],
+  "reality": [
    {
     "titulo": "Marie Claire Harp y Nicola Porcella conducirán Ring Royale 2",
     "url": "https://enelensayomedia.com/notas/marie-claire-harp-y-nicola-porcella-conduciran-ring-royale-2-1218.html",
@@ -192,52 +228,11 @@
     "titulo": "Votan en La Granja VIP 2026 para elegir al ganador y revelan planes con el dinero",
     "url": "https://enelensayomedia.com/notas/votan-en-la-granja-vip-2026-para-elegir-al-ganador-y-revelan-planes-co-1217.html",
     "visitas": 4
-   }
-  ],
-  "escena local": [
-   {
-    "titulo": "NOR.BE presenta su álbum debut A Dream Come True",
-    "url": "https://enelensayomedia.com/notas/nor-be-presenta-su-album-debut-a-dream-come-true-1221.html",
-    "visitas": 5
-   }
-  ],
-  "doblaje": [
-   {
-    "titulo": "It Takes Another Two confirma voces y textos en español latino",
-    "url": "https://enelensayomedia.com/notas/it-takes-another-two-confirma-voces-y-textos-en-espanol-latino-1219.html",
-    "visitas": 5
    },
    {
-    "titulo": "El Senado impulsa regulación de clonación de voz con IA para proteger derechos de autor",
-    "url": "https://enelensayomedia.com/notas/el-senado-impulsa-regulacion-de-clonacion-de-voz-con-ia-para-proteger-1219.html",
+    "titulo": "Montero y Niurka chocan en La Granja VIP por su vida sentimental",
+    "url": "https://enelensayomedia.com/notas/montero-y-niurka-chocan-en-la-granja-vip-por-su-vida-sentimental-1216.html",
     "visitas": 4
-   },
-   {
-    "titulo": "I Play Rocky: nuevo doblaje latino con Emmanuel Alejandro para digital",
-    "url": "https://enelensayomedia.com/notas/i-play-rocky-nuevo-doblaje-latino-con-emmanuel-alejandro-para-digital-1217.html",
-    "visitas": 4
-   },
-   {
-    "titulo": "Crunchyroll confirma redoblaje en el episodio 5 de 'Dragon Ball Super: Beerus'",
-    "url": "https://enelensayomedia.com/notas/crunchyroll-confirma-redoblaje-en-el-episodio-5-de-dragon-ball-super-b-1215.html",
-    "visitas": 4
-   }
-  ],
-  "televisión": [
-   {
-    "titulo": "¿Cuándo y dónde ver el episodio 11 de Dragon Ball Super: Beerus?",
-    "url": "https://enelensayomedia.com/notas/cuando-y-donde-ver-el-episodio-11-de-dragon-ball-super-beerus-1219.html",
-    "visitas": 5
-   },
-   {
-    "titulo": "AMC cancela 'The Walking Dead: Dead City' y prepara spin‑off de Negan",
-    "url": "https://enelensayomedia.com/notas/amc-cancela-the-walking-dead-dead-city-y-prepara-spinoff-de-negan-1215.html",
-    "visitas": 4
-   },
-   {
-    "titulo": "Dragon Ball Super: Beerus: Fecha del episodio 12 y dónde verlo en México",
-    "url": "https://enelensayomedia.com/notas/dragon-ball-super-beerus-fecha-del-episodio-12-y-donde-verlo-en-mexico-1220.html",
-    "visitas": 3
    }
   ],
   "chisme": [
@@ -259,13 +254,15 @@
     "visitas": 3
    },
    {
-    "titulo": "Mysterio deja AAA tras perder el Megacampeonato ante El Grande Americano",
-    "url": "https://enelensayomedia.com/notas/mysterio-deja-aaa-tras-perder-el-megacampeonato-ante-el-grande-america-1220.html",
-    "visitas": 3
-   },
-   {
     "titulo": "MJF recupera el Campeonato Mundial de AEW en Worlds End 2026",
     "url": "https://enelensayomedia.com/notas/mjf-recupera-el-campeonato-mundial-de-aew-en-worlds-end-2026-1220.html",
+    "visitas": 3
+   }
+  ],
+  "in memoriam": [
+   {
+    "titulo": "Clint Eastwood fallece a los 96 años en su casa de Carmel, California",
+    "url": "https://enelensayomedia.com/notas/clint-eastwood-fallece-a-los-96-anos-en-su-casa-de-carmel-california-1222.html",
     "visitas": 3
    }
   ],
@@ -280,11 +277,6 @@
    {
     "titulo": "Maná despide el año con dos conciertos en la Ciudad de México",
     "url": "https://enelensayomedia.com/notas/mana-despide-el-ano-con-dos-conciertos-en-la-ciudad-de-mexico-1221.html",
-    "visitas": 3
-   },
-   {
-    "titulo": "Lucero y Yuri revelan precios oficiales del Entre Amigas Tour 2027 en CDMX",
-    "url": "https://enelensayomedia.com/notas/lucero-y-yuri-revelan-precios-oficiales-del-entre-amigas-tour-2027-en-1218.html",
     "visitas": 3
    }
   ]
