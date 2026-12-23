@@ -1,6 +1,20 @@
 [
   {
     "opinion": false,
+    "tipo": "noticia",
+    "titulo": "Miranda! y Lali se presentan juntos en el Auditorio Nacional",
+    "artista": "Miranda! y Lali",
+    "intro": "Esta noche, el Auditorio Nacional de la Ciudad de México se prepara para recibir a dos figuras emblemáticas del pop latino: Miranda! y la cantante argentina Lali.",
+    "telegraph_url": "https://telegra.ph/Miranda-y-Lali-se-presentan-juntos-en-el-Auditorio-Nacional-12-23",
+    "url": "https://enelensayomedia.com/notas/miranda-y-lali-se-presentan-juntos-en-el-auditorio-nacional-1223.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/miranda-y-lali-se-presentan-juntos-en-el-auditorio-nacional-1223.jpg",
+    "fecha": "2026-12-23T15:00:52.166404",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Música"
+  },
+  {
+    "opinion": false,
     "tipo": "reportaje",
     "titulo": "María Antonieta de las Nieves celebra sus 80 años con trayectoria en El Chavo del 8",
     "artista": "María Antonieta",
@@ -4348,20 +4362,6 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Doblaje"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Tony Aguirre gana La Mansión VIP 2 tras superchats de Ballesteros y Cano",
-    "artista": "Tony Aguirre",
-    "intro": "El 13 de diciembre, Tony Aguirre, cantante de Ciudad Obregón, Sonora, se coronó campeón de la segunda temporada de La Mansión VIP tras recibir superchats de figuras del corrido tumbado y del regional…",
-    "telegraph_url": "https://telegra.ph/Tony-Aguirre-gana-La-Mansión-VIP-2-tras-superchats-de-Ballesteros-y-Cano-12-15",
-    "url": "https://enelensayomedia.com/notas/tony-aguirre-gana-la-mansion-vip-2-tras-superchats-de-ballesteros-y-ca-1215.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/tony-aguirre-gana-la-mansion-vip-2-tras-superchats-de-ballesteros-y-ca-1215.jpg",
-    "fecha": "2026-12-15T09:23:57.563933",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Música"
   },
   {
     "opinion": false,
