@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Tráiler de Zelda live-action confirma doblaje latino",
+    "artista": "The Legend of Zelda",
+    "intro": "Nintendo difundió el primer tráiler oficial de la película live-action de The Legend of Zelda, la cual confirma doblaje al español latino para su llegada a las salas de cine.",
+    "telegraph_url": "https://telegra.ph/Tráiler-de-Zelda-live-action-confirma-doblaje-latino-12-23",
+    "url": "https://enelensayomedia.com/notas/trailer-de-zelda-live-action-confirma-doblaje-latino-1223.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/trailer-de-zelda-live-action-confirma-doblaje-latino-1223.jpg",
+    "fecha": "2026-12-23T10:18:23.848346",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reportaje"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Kevin Feige confirma fin del multiverso en Secret Wars",
     "artista": "Avengers: Secret Wars",
     "intro": "Kevin Feige confirmó que Avengers: Secret Wars será la última película multiversal de Marvel.",
@@ -5835,22 +5849,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Streaming"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Dragon Ball Super: Beerus lidera streaming en México y 12 países",
-    "artista": "Dragon Ball Super",
-    "intro": "Dragon Ball Super: Beerus se consolida como fenómeno de streaming en México y otros mercados.",
-    "telegraph_url": "https://telegra.ph/Dragon-Ball-Super-Beerus-lidera-streaming-en-México-y-12-países-12-10",
-    "url": "https://enelensayomedia.com/notas/dragon-ball-super-beerus-lidera-streaming-en-mexico-y-12-paises-1209.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/dragon-ball-super-beerus-lidera-streaming-en-mexico-y-12-paises-1209.jpg",
-    "fecha": "2026-12-09T21:11:28.949213",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Televisión",
-    "fecha_original": "2026-12-09T21:11:28.949213",
-    "ultima_actualizacion": "2026-12-11T11:31:02.688583",
-    "actualizada": true
   }
 ]
