@@ -1,4 +1,27 @@
 {
+ "Reportaje": {
+  "shorts": [
+   {
+    "id": "kaKsBS1LNBA",
+    "titulo": "Amy Winehouse: la voz que definió el soul británico y su legado en 2026",
+    "fecha": "2026-12-23",
+    "nota": "https://enelensayomedia.com/notas/amy-winehouse-la-voz-que-definio-el-soul-britanico-y-su-legado-en-2026-1223.html"
+   },
+   {
+    "id": "TaxEmHtUwbw",
+    "titulo": "«Enamorada de ti» de Selena: la fusión freestyle-tejana que marcó décadas",
+    "fecha": "2026-12-16",
+    "nota": "https://enelensayomedia.com/notas/enamorada-de-ti-de-selena-la-fusion-freestyle-tejana-que-marco-decadas-1216.html"
+   },
+   {
+    "id": "7n39-gQhaN8",
+    "titulo": "Beyoncé celebra 13 años de su álbum homónimo con temática postfeminista y producción experimental",
+    "fecha": "2026-12-13",
+    "nota": "https://enelensayomedia.com/notas/beyonce-celebra-13-anos-de-su-album-homonimo-con-tematica-postfeminist-1213.html"
+   }
+  ],
+  "longs": []
+ },
  "Biografía": {
   "shorts": [
    {
@@ -79,23 +102,6 @@
     "nota": "https://enelensayomedia.com/notas/descubrio-una-cueva-con-cristales-de-13-metros-y-nadie-salio-vivo-10-m-1221.html"
    }
   ]
- },
- "Reportaje": {
-  "shorts": [
-   {
-    "id": "TaxEmHtUwbw",
-    "titulo": "«Enamorada de ti» de Selena: la fusión freestyle-tejana que marcó décadas",
-    "fecha": "2026-12-16",
-    "nota": "https://enelensayomedia.com/notas/enamorada-de-ti-de-selena-la-fusion-freestyle-tejana-que-marco-decadas-1216.html"
-   },
-   {
-    "id": "7n39-gQhaN8",
-    "titulo": "Beyoncé celebra 13 años de su álbum homónimo con temática postfeminista y producción experimental",
-    "fecha": "2026-12-13",
-    "nota": "https://enelensayomedia.com/notas/beyonce-celebra-13-anos-de-su-album-homonimo-con-tematica-postfeminist-1213.html"
-   }
-  ],
-  "longs": []
  },
  "Cine": {
   "shorts": [
