@@ -1,5 +1,19 @@
 [
   {
+    "opinion": true,
+    "tipo": "reportaje",
+    "titulo": "Reshoots de 'Man of Tomorrow' confirman el caos del DCU post-Gunn-Safran",
+    "artista": "Superman",
+    "intro": "Frank Grillo confirmó este jueves que realizará reshoots para 'Man of Tomorrow' entre el 10 y 12 de diciembre en Atlanta, revelando: 'Am I allowed to say that? Who cares? Everyone's fired'.",
+    "telegraph_url": "https://telegra.ph/Reshoots-de-Man-of-Tomorrow-confirman-el-caos-del-DCU-post-Gunn-Safran-12-23",
+    "url": "https://enelensayomedia.com/notas/reshoots-de-man-of-tomorrow-confirman-el-caos-del-dcu-post-gunn-safran-1222.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/reshoots-de-man-of-tomorrow-confirman-el-caos-del-dcu-post-gunn-safran-1222.jpg",
+    "fecha": "2026-12-22T20:50:32.659732",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Marvel y DCU"
+  },
+  {
     "opinion": false,
     "tipo": "reportaje",
     "titulo": "Lupillo Rivera contrae matrimonio en Hidalgo de forma secreta",
@@ -5826,19 +5840,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Esports"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Lupita D'Alessio abre segunda fecha en Auditorio Nacional para celebrar 55 años de carrera",
-    "artista": "Lupita D'Alessio",
-    "intro": "Lupita D'Alessio añadió una segunda función en el Auditorio Nacional de la Ciudad de México para el 27 de febrero de 2027, como parte de la celebración de sus 55 años de carrera.",
-    "telegraph_url": "https://telegra.ph/Lupita-DAlessio-abre-segunda-fecha-en-Auditorio-Nacional-para-celebrar-55-años-de-carrera-12-09",
-    "url": "https://enelensayomedia.com/notas/lupita-d-alessio-abre-segunda-fecha-en-auditorio-nacional-para-celebra-1209.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/lupita-d-alessio-abre-segunda-fecha-en-auditorio-nacional-para-celebra-1209.jpg",
-    "fecha": "2026-12-09T16:40:16.767586",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Conciertos"
   }
 ]
