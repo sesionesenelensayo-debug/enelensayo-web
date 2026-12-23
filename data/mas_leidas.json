@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23 03:20",
+ "actualizado": "2026-12-23 06:32",
  "general": [
   {
    "titulo": "Top 10 semanal: lo más escuchado en México y en el mundo (18 de diciembre)",
@@ -17,11 +17,6 @@
    "visitas": 8
   },
   {
-   "titulo": "Frankie Valli, voz de The Four Seasons, muere a los 92 años",
-   "url": "https://enelensayomedia.com/notas/frankie-valli-voz-de-the-four-seasons-muere-a-los-92-anos-1221.html",
-   "visitas": 7
-  },
-  {
    "titulo": "Avengers: Doomsday rompe récord de preestrenos en EE.UU. y Canadá con $75 M",
    "url": "https://enelensayomedia.com/notas/avengers-doomsday-rompe-record-de-preestrenos-en-ee-uu-y-canada-con-75-1219.html",
    "visitas": 7
@@ -29,6 +24,11 @@
   {
    "titulo": "Masashi Kishimoto anuncia novedades de Naruto y nuevo videojuego",
    "url": "https://enelensayomedia.com/notas/masashi-kishimoto-anuncia-novedades-de-naruto-y-nuevo-videojuego-1220.html",
+   "visitas": 6
+  },
+  {
+   "titulo": "Pattinson y Reeves rescatan 'The Hidden', el fracaso del DCU se multiplica",
+   "url": "https://enelensayomedia.com/notas/pattinson-y-reeves-rescatan-the-hidden-el-fracaso-del-dcu-se-multiplic-1219.html",
    "visitas": 6
   }
  ],
@@ -40,11 +40,6 @@
     "visitas": 9
    },
    {
-    "titulo": "Frankie Valli, voz de The Four Seasons, muere a los 92 años",
-    "url": "https://enelensayomedia.com/notas/frankie-valli-voz-de-the-four-seasons-muere-a-los-92-anos-1221.html",
-    "visitas": 7
-   },
-   {
     "titulo": "Christian Nodal y sus padres ganan batalla legal a Universal",
     "url": "https://enelensayomedia.com/notas/christian-nodal-y-sus-padres-ganan-batalla-legal-a-universal-1218.html",
     "visitas": 6
@@ -53,6 +48,11 @@
     "titulo": "Alex Casini sobre su nuevo sencillo: «un millón» de nuevos comienzos",
     "url": "https://enelensayomedia.com/notas/alex-casini-sobre-su-nuevo-sencillo-un-millon-de-nuevos-comienzos-1218.html",
     "visitas": 6
+   },
+   {
+    "titulo": "Los Vikingos del Norte cierran gira y destacan alcance de corridos tumbados",
+    "url": "https://enelensayomedia.com/notas/los-vikingos-del-norte-cierran-gira-y-destacan-alcance-de-corridos-tum-1221.html",
+    "visitas": 4
    }
   ],
   "cultura": [
@@ -96,6 +96,11 @@
     "visitas": 7
    },
    {
+    "titulo": "Timothée Chalamet comparte vídeo de casting con Zendaya para Dune",
+    "url": "https://enelensayomedia.com/notas/timothee-chalamet-comparte-video-de-casting-con-zendaya-para-dune-1218.html",
+    "visitas": 6
+   },
+   {
     "titulo": "Sul Kyung-gu se impone a Tom Cruise en Florida",
     "url": "https://enelensayomedia.com/notas/sul-kyung-gu-se-impone-a-tom-cruise-en-florida-1221.html",
     "visitas": 3
@@ -130,6 +135,11 @@
     "visitas": 6
    },
    {
+    "titulo": "Scarlett Johansson y The Batman 2: la deriva gris de un cine fallido",
+    "url": "https://enelensayomedia.com/notas/scarlett-johansson-y-the-batman-2-la-deriva-gris-de-un-cine-fallido-1217.html",
+    "visitas": 6
+   },
+   {
     "titulo": "Scarlett Johansson se suma a 'The Batman Part II' por amor a Robert Pattinson.",
     "url": "https://enelensayomedia.com/notas/scarlett-johansson-se-suma-a-the-batman-part-ii-por-amor-a-robert-patt-1220.html",
     "visitas": 4
@@ -137,11 +147,6 @@
    {
     "titulo": "Marvel Studios confirma a Almería para rodar 'Avengers: Secret Wars'",
     "url": "https://enelensayomedia.com/notas/marvel-studios-confirma-a-almeria-para-rodar-avengers-secret-wars-1220.html",
-    "visitas": 4
-   },
-   {
-    "titulo": "Man of Tomorrow: un logotipo y la desesperación de DC",
-    "url": "https://enelensayomedia.com/notas/man-of-tomorrow-un-logotipo-y-la-desesperacion-de-dc-1219.html",
     "visitas": 4
    }
   ],
@@ -159,7 +164,7 @@
    {
     "titulo": "El Senado impulsa regulación de clonación de voz con IA para proteger derechos de autor",
     "url": "https://enelensayomedia.com/notas/el-senado-impulsa-regulacion-de-clonacion-de-voz-con-ia-para-proteger-1219.html",
-    "visitas": 4
+    "visitas": 5
    },
    {
     "titulo": "I Play Rocky: nuevo doblaje latino con Emmanuel Alejandro para digital",
@@ -211,16 +216,18 @@
     "titulo": "Chelsea Green sufre lesión en el tobillo y se espera 6 meses de baja",
     "url": "https://enelensayomedia.com/notas/chelsea-green-sufre-lesion-en-el-tobillo-y-se-espera-6-meses-de-baja-1222.html",
     "visitas": 3
+   }
+  ],
+  "escena local": [
+   {
+    "titulo": "NOR.BE presenta su álbum debut A Dream Come True",
+    "url": "https://enelensayomedia.com/notas/nor-be-presenta-su-album-debut-a-dream-come-true-1221.html",
+    "visitas": 5
    },
    {
-    "titulo": "Mysterio deja AAA tras perder el Megacampeonato ante El Grande Americano",
-    "url": "https://enelensayomedia.com/notas/mysterio-deja-aaa-tras-perder-el-megacampeonato-ante-el-grande-america-1220.html",
-    "visitas": 3
-   },
-   {
-    "titulo": "MJF recupera el Campeonato Mundial de AEW en Worlds End 2026",
-    "url": "https://enelensayomedia.com/notas/mjf-recupera-el-campeonato-mundial-de-aew-en-worlds-end-2026-1220.html",
-    "visitas": 3
+    "titulo": "Marion Raw presenta su nuevo EP 'Palabras en un Bar'",
+    "url": "https://enelensayomedia.com/notas/marion-raw-presenta-su-nuevo-ep-palabras-en-un-bar-1219.html",
+    "visitas": 4
    }
   ],
   "reality": [
@@ -235,14 +242,26 @@
     "visitas": 5
    },
    {
-    "titulo": "Votan en La Granja VIP 2026 para elegir al ganador y revelan planes con el dinero",
-    "url": "https://enelensayomedia.com/notas/votan-en-la-granja-vip-2026-para-elegir-al-ganador-y-revelan-planes-co-1217.html",
+    "titulo": "Exatlón México 2026: Joana Vidal (Rojo) eliminada tras duelo contra Tanya Núñez",
+    "url": "https://enelensayomedia.com/notas/exatlon-mexico-2026-joana-vidal-rojo-eliminada-tras-duelo-contra-tanya-1219.html",
     "visitas": 4
    },
    {
-    "titulo": "Montero y Niurka chocan en La Granja VIP por su vida sentimental",
-    "url": "https://enelensayomedia.com/notas/montero-y-niurka-chocan-en-la-granja-vip-por-su-vida-sentimental-1216.html",
+    "titulo": "Votan en La Granja VIP 2026 para elegir al ganador y revelan planes con el dinero",
+    "url": "https://enelensayomedia.com/notas/votan-en-la-granja-vip-2026-para-elegir-al-ganador-y-revelan-planes-co-1217.html",
     "visitas": 4
+   }
+  ],
+  "conciertos": [
+   {
+    "titulo": "El Cascanueces 2026 en el Auditorio Nacional",
+    "url": "https://enelensayomedia.com/notas/el-cascanueces-2026-en-el-auditorio-nacional-1217.html",
+    "visitas": 4
+   },
+   {
+    "titulo": "Maná despide el año con dos conciertos en la Ciudad de México",
+    "url": "https://enelensayomedia.com/notas/mana-despide-el-ano-con-dos-conciertos-en-la-ciudad-de-mexico-1221.html",
+    "visitas": 3
    }
   ],
   "in memoriam": [
@@ -256,25 +275,6 @@
    {
     "titulo": "Mariah Carey suma 25 semanas en el No. 1 con su clásico navideño",
     "url": "https://enelensayomedia.com/notas/mariah-carey-suma-25-semanas-en-el-no-1-con-su-clasico-navideno-1222.html",
-    "visitas": 3
-   }
-  ],
-  "conciertos": [
-   {
-    "titulo": "Maná despide el año con dos conciertos en la Ciudad de México",
-    "url": "https://enelensayomedia.com/notas/mana-despide-el-ano-con-dos-conciertos-en-la-ciudad-de-mexico-1221.html",
-    "visitas": 3
-   }
-  ],
-  "chisme": [
-   {
-    "titulo": "Daniel Betancourth fallece a los 46 años en Guayaquil",
-    "url": "https://enelensayomedia.com/notas/daniel-betancourth-fallece-a-los-46-anos-en-guayaquil-1219.html",
-    "visitas": 3
-   },
-   {
-    "titulo": "Netflix estrena 'Secreto Millonario' con 12 celebridades mexicanas",
-    "url": "https://enelensayomedia.com/notas/netflix-estrena-secreto-millonario-con-12-celebridades-mexicanas-1219.html",
     "visitas": 3
    }
   ]
