@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23 10:16",
+ "actualizado": "2026-12-23 16:34",
  "campeones": {
   "WWE": [
    {
@@ -369,68 +369,74 @@
  },
  "eventos": [
   {
-   "nombre": "Holiday Bash",
-   "promocion": "AEW",
+   "nombre": "Wrestle Kingdom 21",
+   "promocion": "NJPW",
    "fecha": "2026-12-23",
-   "lugar": "Wintrust Arena",
-   "ciudad": "Chicago, IL",
-   "precio": "",
-   "campeonatos": [],
-   "fuente": "https://www.allelitewrestling.com/",
-   "img": "img/luchas/o-aew-holiday-bash.jpg",
-   "credito": "Imagen: AEW · allelitewrestling.com (sitio oficial)",
-   "credito_url": "https://www.allelitewrestling.com/"
-  },
-  {
-   "nombre": "Especial",
-   "promocion": "CMLL",
-   "fecha": "2026-12-25",
-   "lugar": "ARENA MÉXICO",
+   "lugar": "Tokyo Dome",
    "ciudad": "",
    "precio": "",
    "campeonatos": [],
+   "fuente": "https://wrestlepurists.com/mjf-states-ryohei-oiwa-is-pretty-solid-ahead-of-wrestle-kingdom-21-match/",
+   "img": "img/luchas/o-njpw-wrestle-kingdom-21.jpg",
+   "credito": "Imagen: NJPW · wrestlekingdom.njpw.co.jp (sitio oficial)",
+   "credito_url": "https://wrestlekingdom.njpw.co.jp/en/"
+  },
+  {
+   "nombre": "Especial viernes",
+   "promocion": "CMLL",
+   "fecha": "2026-12-25",
+   "lugar": "Arena México",
+   "ciudad": "Ciudad de México",
+   "precio": "",
+   "campeonatos": [],
    "fuente": "https://cmll.com/cartelera/",
-   "img": "img/luchas/o-cmll-especial.jpg",
+   "img": "img/luchas/o-cmll-especial-viernes.jpg",
    "credito": "Imagen: CMLL · cmll.com (sitio oficial)",
    "credito_url": "https://cmll.com/cartelera/"
   },
   {
-   "nombre": "WWE Royal Rumble 2027",
-   "promocion": "WWE",
-   "fecha": "2027-01-01",
-   "lugar": "",
-   "ciudad": "",
-   "precio": "",
+   "nombre": "Sábado",
+   "promocion": "CMLL",
+   "fecha": "2026-12-26",
+   "lugar": "Arena Coliseo",
+   "ciudad": "Ciudad de México",
+   "precio": "desde $22,500",
    "campeonatos": [],
-   "fuente": "https://superluchas.com/el-mexicano-luis-mante-dejara-dragon-gate-e-ira-a-noah/",
-   "img": "img/luchas/o-wwe-wwe-royal-rumble-2027.jpg",
-   "credito": "Imagen: WWE · superluchas.com (sitio oficial)",
-   "credito_url": "https://superluchas.com/aaa-llega-a-la-arena-ciudad-de-mexico-sin-evento-magno/"
+   "fuente": "https://cmll.com/cartelera/",
+   "precio_fuente": "https://www.clarosports.com/tendencias/musica/boletos-para-el-corona-capital-2026-disponibilidad-precios-por-dia-y-abono-para-todo-el-fin-de-semana/",
+   "img": "img/luchas/o-cmll-sabado.jpg",
+   "credito": "Imagen: CMLL · cmll.com (sitio oficial)",
+   "credito_url": "https://cmll.com/cartelera/"
   },
   {
-   "nombre": "AEW Dynasty 2027",
-   "promocion": "AEW",
-   "fecha": "2027-01-01",
-   "lugar": "",
+   "nombre": "NJPW Wrestle Kingdom 21",
+   "promocion": "NJPW",
+   "fecha": "2027-01-04",
+   "lugar": "Tokyo Dome",
    "ciudad": "",
-   "precio": "",
-   "campeonatos": [],
-   "fuente": "https://superluchas.com/el-mexicano-luis-mante-dejara-dragon-gate-e-ira-a-noah/",
-   "img": "img/luchas/o-aew-aew-dynasty-2027.jpg",
-   "credito": "Imagen: AEW · superluchas.com (sitio oficial)",
-   "credito_url": "https://superluchas.com/aaa-llega-a-la-arena-ciudad-de-mexico-sin-evento-magno/"
+   "precio": "$39.99",
+   "campeonatos": [
+    "IWGP Heavyweight Championship",
+    "IWGP Global Heavyweight Championship",
+    "IWGP Junior Heavyweight Championship",
+    "IWGP Junior Heavyweight Tag Team Championships"
+   ],
+   "fuente": "https://www.allelitewrestling.com/",
+   "img": "img/luchas/o-njpw-njpw-wrestle-kingdom-21.jpg",
+   "credito": "Imagen: NJPW · pwtorch.com (sitio oficial)",
+   "credito_url": "https://pwtorch.com/site/2026/12/15/new-japan-central-how-to-watch-new-japan-events-complete-list-of-upcoming-matches-and-lineups-english-and-japanese-commentary-availability"
   },
   {
    "nombre": "DXCN × DRAGONGATE «MANILA GATE»",
-   "promocion": "Dragon Gate",
+   "promocion": "Dragon Gate / DXCN P",
    "fecha": "2027-01-24",
    "lugar": "Bigger Pictures",
    "ciudad": "Mandaluyong",
    "precio": "",
    "campeonatos": [],
    "fuente": "https://superluchas.com/dragon-gate-anuncia-alianza-con-empresa-filipina/",
-   "img": "img/luchas/o-dragon-gate-dxcn-dragongate-manila-gate.jpg",
-   "credito": "Imagen: Dragon Gate · superluchas.com (sitio oficial)",
+   "img": "img/luchas/o-dragon-gate-dxcn-p-dxcn-dragongate-manila-gate.jpg",
+   "credito": "Imagen: Dragon Gate / DXCN P · superluchas.com (sitio oficial)",
    "credito_url": "https://superluchas.com/dragon-gate-anuncia-alianza-con-empresa-filipina/"
   }
  ],
