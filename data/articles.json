@@ -1,5 +1,19 @@
 [
   {
+    "opinion": false,
+    "tipo": "reportaje",
+    "titulo": "Mustafa Ali deja TNA y es contratado oficialmente por AEW",
+    "artista": "Mustafa Ali",
+    "intro": "Mustafa Ali ha dejado oficialmente Total Nonstop Action Wrestling (TNA) para firmar un nuevo contrato con All Elite Wrestling (AEW).",
+    "telegraph_url": "https://telegra.ph/Mustafa-Ali-deja-TNA-y-es-contratado-oficialmente-por-AEW-12-24",
+    "url": "https://enelensayomedia.com/notas/mustafa-ali-deja-tna-y-es-contratado-oficialmente-por-aew-1224.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/mustafa-ali-deja-tna-y-es-contratado-oficialmente-por-aew-1224.jpg",
+    "fecha": "2026-12-24T13:33:07.278869",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reportaje"
+  },
+  {
     "opinion": true,
     "tipo": "reportaje",
     "titulo": "El eterno cambio de Perry White en la gran pantalla",
@@ -5843,19 +5857,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Marvel y DCU"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Michael Douglas revela que su padre coqueteara con Catherine Zeta-Jones",
-    "artista": "Michael Douglas",
-    "intro": "El 8 de diciembre de 2026, Michael Douglas, de 82 años, contó en una entrevista con People que su difunto padre, Kirk Douglas, mostraba una inclinación por el coqueteo.",
-    "telegraph_url": "https://telegra.ph/Michael-Douglas-revela-que-su-padre-coqueteara-con-Catherine-Zeta-Jones-12-11",
-    "url": "https://enelensayomedia.com/notas/michael-douglas-revela-que-su-padre-coqueteara-con-catherine-zeta-jone-1210.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/michael-douglas-revela-que-su-padre-coqueteara-con-catherine-zeta-jone-1210.jpg",
-    "fecha": "2026-12-10T21:07:05.004254",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Cine"
   }
 ]
