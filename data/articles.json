@@ -1,5 +1,19 @@
 [
   {
+    "opinion": true,
+    "tipo": "reportaje",
+    "titulo": "El eterno cambio de Perry White en la gran pantalla",
+    "artista": "Perry White, el jefe de Superman, y el cambio de El hombre de acero",
+    "intro": "La elección de actores afroamericanos para encarnar al clásico editor en jefe del Daily Planet demuestra una tendencia de la industria que altera la continuidad original de Superman.",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/el-eterno-cambio-de-perry-white-en-la-gran-pantalla-1224.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/el-eterno-cambio-de-perry-white-en-la-gran-pantalla-1224.jpg",
+    "fecha": "2026-12-24T12:46:56.960460",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Agenda woke"
+  },
+  {
     "opinion": false,
     "tipo": "reportaje",
     "titulo": "Ely Guerra dará concierto gratuito en el Zócalo",
@@ -5843,19 +5857,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Cine"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Julián Gil exhibe documentos y niega no recibir pensión de su hijo Matías",
-    "artista": "Julián Gil",
-    "intro": "El actor y presentador Julián Gil publicó un video en Instagram en el que exhibió documentos y una carta certificada de la ANDA con fecha del 25 de noviembre de 2026…",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/julian-gil-exhibe-documentos-y-niega-no-recibir-pension-de-su-hijo-mat-1210.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/julian-gil-exhibe-documentos-y-niega-no-recibir-pension-de-su-hijo-mat-1210.jpg",
-    "fecha": "2026-12-10T21:04:04.270711",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Chisme"
   }
 ]
