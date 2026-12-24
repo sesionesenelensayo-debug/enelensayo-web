@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Se realizó la primera muestra de doblaje en La Paz, Baja California Sur",
+    "artista": "Voces locales en La Paz",
+    "intro": "El 22 de diciembre de 2026 se llevó a cabo un evento de doblaje en Cinépolis Forjadores, en La Paz, Baja California Sur…",
+    "telegraph_url": "https://telegra.ph/Se-realizó-la-primera-muestra-de-doblaje-en-La-Paz-Baja-California-Sur-12-24",
+    "url": "https://enelensayomedia.com/notas/se-realizo-la-primera-muestra-de-doblaje-en-la-paz-baja-california-sur-1223.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/se-realizo-la-primera-muestra-de-doblaje-en-la-paz-baja-california-sur-1223.jpg",
+    "fecha": "2026-12-23T18:03:52.269801",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reportaje"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "5 curiosidades de Amy Winehouse",
     "artista": "Amy Winehouse",
     "intro": "El canal En el Ensayo Media presenta un video de una minuto donde se enumeran cinco curiosidades sobre la vida de Amy Winehouse…",
@@ -5838,19 +5852,5 @@
     "fecha_original": "2026-12-10T13:18:52.787314",
     "ultima_actualizacion": "2026-12-12T12:00:49.893968",
     "actualizada": true
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Kevyn Contreras rechaza alianzas y cuestiona a Manelyk en La Granja VIP 2",
-    "artista": "Manelyk",
-    "intro": "Kevyn Contreras, primer finalista de La Granja VIP 2, rechazó alianzas y cuestionó las incongruencias de Manelyk, afirmando que 'manipulan todo'.",
-    "telegraph_url": "https://telegra.ph/Kevyn-Contreras-rechaza-alianzas-y-cuestiona-a-Manelyk-en-La-Granja-VIP-2-12-10",
-    "url": "https://enelensayomedia.com/notas/kevyn-contreras-rechaza-alianzas-y-cuestiona-a-manelyk-en-la-granja-vi-1210.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/kevyn-contreras-rechaza-alianzas-y-cuestiona-a-manelyk-en-la-granja-vi-1210.jpg",
-    "fecha": "2026-12-10T12:31:26.127345",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Reality"
   }
 ]
