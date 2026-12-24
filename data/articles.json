@@ -2,6 +2,23 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Mustafa Ali deja TNA y es contratado oficialmente por AEW",
+    "artista": "Mustafa Ali",
+    "intro": "Mustafa Ali ha dejado oficialmente Total Nonstop Action Wrestling (TNA) para firmar un nuevo contrato con All Elite Wrestling (AEW).",
+    "telegraph_url": "https://telegra.ph/Mustafa-Ali-deja-TNA-y-es-contratado-oficialmente-por-AEW-12-24",
+    "url": "https://enelensayomedia.com/notas/mustafa-ali-deja-tna-y-es-contratado-oficialmente-por-aew-1224.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/mustafa-ali-deja-tna-y-es-contratado-oficialmente-por-aew-1224.jpg",
+    "fecha": "2026-12-24T16:42:02.378944",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Luchas",
+    "fecha_original": "2026-12-24T13:33:07.278869",
+    "ultima_actualizacion": "2026-12-24T16:42:02.378944",
+    "actualizada": true
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Ballena Sound presenta 'Noventeo' el sábado 26 de diciembre",
     "artista": "Ballena Sound",
     "intro": "Ballena Sound ofrecerá el sábado 26 de diciembre de 2026, a las 18:00 h, un evento llamado 'Noventeo', bajo el lema 'El tardeo de una generación', con un recorrido por la música de los 90 y los 2000.",
@@ -11,7 +28,7 @@
     "fecha": "2026-12-24T16:35:07.751685",
     "author": "Oliver Ken",
     "views": 0,
-    "categoria": "Reportaje"
+    "categoria": "Conciertos"
   },
   {
     "opinion": false,
@@ -43,20 +60,6 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Marvel y DCU"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Mustafa Ali deja TNA y es contratado oficialmente por AEW",
-    "artista": "Mustafa Ali",
-    "intro": "Mustafa Ali ha dejado oficialmente Total Nonstop Action Wrestling (TNA) para firmar un nuevo contrato con All Elite Wrestling (AEW).",
-    "telegraph_url": "https://telegra.ph/Mustafa-Ali-deja-TNA-y-es-contratado-oficialmente-por-AEW-12-24",
-    "url": "https://enelensayomedia.com/notas/mustafa-ali-deja-tna-y-es-contratado-oficialmente-por-aew-1224.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/mustafa-ali-deja-tna-y-es-contratado-oficialmente-por-aew-1224.jpg",
-    "fecha": "2026-12-24T13:33:07.278869",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Luchas"
   },
   {
     "opinion": true,
