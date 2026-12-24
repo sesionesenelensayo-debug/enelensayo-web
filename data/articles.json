@@ -1,5 +1,19 @@
 [
   {
+    "opinion": true,
+    "tipo": "reportaje",
+    "titulo": "Superman: Man of Tomorrow y el hundimiento de un DCU fallido",
+    "artista": "David Corenswet",
+    "intro": "El cine de superhéroes sufre las consecuencias de una gestión desastrosa mientras el universo de DC intenta sostenerse sobre cimientos débiles.",
+    "telegraph_url": "https://telegra.ph/Superman-Man-of-Tomorrow-y-el-hundimiento-de-un-DCU-fallido-12-24",
+    "url": "https://enelensayomedia.com/notas/superman-man-of-tomorrow-y-el-hundimiento-de-un-dcu-fallido-1223.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/superman-man-of-tomorrow-y-el-hundimiento-de-un-dcu-fallido-1223.jpg",
+    "fecha": "2026-12-23T20:57:35.247684",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Marvel y DCU"
+  },
+  {
     "opinion": false,
     "tipo": "reportaje",
     "titulo": "El Hotel Cecil: crónica de un misterio histórico en el corazón de Los Ángeles",
@@ -5835,19 +5849,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Videojuegos"
-  },
-  {
-    "opinion": true,
-    "tipo": "reportaje",
-    "titulo": "Robert Pattinson y el colapso creativo de Hollywood",
-    "artista": "Robert Pattinson",
-    "intro": "Robert Pattinson ha respondido a los divertidos memes que aseguran que está acaparando todos los trabajos de la industria cinematográfica actual.",
-    "telegraph_url": "https://telegra.ph/Robert-Pattinson-y-el-colapso-creativo-de-Hollywood-12-10",
-    "url": "https://enelensayomedia.com/notas/robert-pattinson-y-el-colapso-creativo-de-hollywood-1210.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/robert-pattinson-y-el-colapso-creativo-de-hollywood-1210.jpg",
-    "fecha": "2026-12-10T14:33:32.564626",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Marvel y DCU"
   }
 ]
