@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Ballena Sound presenta 'Noventeo' el sábado 26 de diciembre",
+    "artista": "Ballena Sound",
+    "intro": "Ballena Sound ofrecerá el sábado 26 de diciembre de 2026, a las 18:00 h, un evento llamado 'Noventeo', bajo el lema 'El tardeo de una generación', con un recorrido por la música de los 90 y los 2000.",
+    "telegraph_url": "https://telegra.ph/Ballena-Sound-presenta-Noventeo-el-sábado-26-de-diciembre-12-24",
+    "url": "https://enelensayomedia.com/notas/ballena-sound-presenta-noventeo-el-sabado-26-de-diciembre-1224.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/ballena-sound-presenta-noventeo-el-sabado-26-de-diciembre-1224.jpg",
+    "fecha": "2026-12-24T16:35:07.751685",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reportaje"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "¡Blueface arma otro escándalo en Kick y se vuelve viral!",
     "artista": "Blueface",
     "intro": "¡Mi gente, el mundo del streaming no conoce la paz y Blueface nos acaba de regalar otra joyita imperdible en Kick!",
@@ -5842,23 +5856,6 @@
     "categoria": "Chisme",
     "fecha_original": "2026-12-10T07:59:43.561627",
     "ultima_actualizacion": "2026-12-10T21:19:54.821413",
-    "actualizada": true
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "The Game Awards 2026: Todos los ganadores y anuncios",
-    "artista": "The Game Awards",
-    "intro": "The Game Awards 2026 se celebró en el Peacock Theater de Los Ángeles durante su duodécima edición anual.",
-    "telegraph_url": "https://telegra.ph/The-Game-Awards-2026-Todos-los-ganadores-y-anuncios-12-11",
-    "url": "https://enelensayomedia.com/notas/the-game-awards-2026-todos-los-ganadores-y-anuncios-1210.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/the-game-awards-2026-todos-los-ganadores-y-anuncios-1210.jpg",
-    "fecha": "2026-12-10T21:16:33.877381",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Videojuegos",
-    "fecha_original": "2026-12-10T21:16:33.877381",
-    "ultima_actualizacion": "2026-12-12T07:09:50.041026",
     "actualizada": true
   }
 ]
