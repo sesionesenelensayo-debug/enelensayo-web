@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24 05:08",
+ "actualizado": "2026-12-24 11:29",
  "campeones": {
   "WWE": [
    {
@@ -369,85 +369,45 @@
  },
  "eventos": [
   {
-   "nombre": "Especial",
-   "promocion": "CMLL",
-   "fecha": "2026-12-25",
-   "lugar": "ARENA MÉXICO",
-   "ciudad": "",
-   "precio": "desde $885",
-   "campeonatos": [],
-   "fuente": "https://cmll.com/cartelera/",
-   "precio_fuente": "https://www.reporteindigo.com/entretenimiento/conciertos-cdmx-enero-2027-que-artistas-vienen-fechas-recintos-y-precio-de-los-boletos-20261219-0003.html",
-   "img": "img/luchas/o-cmll-especial.jpg",
-   "credito": "Imagen: CMLL · cmll.com (sitio oficial)",
-   "credito_url": "https://cmll.com/cartelera/"
-  },
-  {
-   "nombre": "Sábado",
-   "promocion": "CMLL",
-   "fecha": "2026-12-26",
-   "lugar": "ARENA COLISEO",
+   "nombre": "WWE Royal Rumble 2027",
+   "promocion": "WWE",
+   "fecha": "2027-01-01",
+   "lugar": "",
    "ciudad": "",
    "precio": "",
    "campeonatos": [],
-   "fuente": "https://cmll.com/cartelera/",
-   "img": "img/luchas/o-cmll-sabado.jpg",
-   "credito": "Imagen: CMLL · cmll.com (sitio oficial)",
-   "credito_url": "https://cmll.com/cartelera/"
+   "fuente": "https://superluchas.com/el-mexicano-luis-mante-dejara-dragon-gate-e-ira-a-noah/",
+   "img": "img/luchas/o-wwe-wwe-royal-rumble-2027.jpg",
+   "credito": "Imagen: WWE · superluchas.com (sitio oficial)",
+   "credito_url": "https://superluchas.com/aaa-llega-a-la-arena-ciudad-de-mexico-sin-evento-magno/"
   },
   {
-   "nombre": "Domingo Familiar",
-   "promocion": "CMLL",
-   "fecha": "2026-12-27",
-   "lugar": "ARENA MÉXICO",
+   "nombre": "AEW Dynasty 2027",
+   "promocion": "AEW",
+   "fecha": "2027-01-01",
+   "lugar": "",
    "ciudad": "",
    "precio": "",
    "campeonatos": [],
-   "fuente": "https://cmll.com/cartelera/",
-   "img": "img/luchas/o-cmll-domingo-familiar.jpg",
-   "credito": "Imagen: CMLL · cmll.com (sitio oficial)",
-   "credito_url": "https://cmll.com/cartelera/"
-  },
-  {
-   "nombre": "Lunes Clásico",
-   "promocion": "CMLL",
-   "fecha": "2026-12-28",
-   "lugar": "ARENA PUEBLA",
-   "ciudad": "",
-   "precio": "",
-   "campeonatos": [],
-   "fuente": "https://cmll.com/cartelera/",
-   "img": "img/luchas/o-cmll-lunes-clasico.jpg",
-   "credito": "Imagen: CMLL · cmll.com (sitio oficial)",
-   "credito_url": "https://cmll.com/cartelera/"
-  },
-  {
-   "nombre": "Martes",
-   "promocion": "CMLL",
-   "fecha": "2026-12-29",
-   "lugar": "ARENA COLISEO DE OCCIDENTE",
-   "ciudad": "",
-   "precio": "",
-   "campeonatos": [],
-   "fuente": "https://cmll.com/cartelera/",
-   "img": "img/luchas/o-cmll-martes.jpg",
-   "credito": "Imagen: CMLL · cmll.com (sitio oficial)",
-   "credito_url": "https://cmll.com/cartelera/"
+   "fuente": "https://superluchas.com/el-mexicano-luis-mante-dejara-dragon-gate-e-ira-a-noah/",
+   "img": "img/luchas/o-aew-aew-dynasty-2027.jpg",
+   "credito": "Imagen: AEW · superluchas.com (sitio oficial)",
+   "credito_url": "https://superluchas.com/aaa-llega-a-la-arena-ciudad-de-mexico-sin-evento-magno/"
   },
   {
    "nombre": "NJPW Wrestle Kingdom 21",
    "promocion": "NJPW",
    "fecha": "2027-01-04",
    "lugar": "Tokyo Dome",
-   "ciudad": "Tokyo",
-   "precio": "$39.99",
+   "ciudad": "",
+   "precio": "",
    "campeonatos": [
     "IWGP Heavyweight Championship",
     "IWGP Global Heavyweight Championship",
     "IWGP Junior Heavyweight Championship",
     "IWGP Junior Heavyweight Tag Team Championships"
    ],
-   "fuente": "https://www.allelitewrestling.com/",
+   "fuente": "https://sports.yahoo.com/articles/njpw-wrestle-kingdom-matches-announced-152736575.html",
    "img": "img/luchas/o-njpw-njpw-wrestle-kingdom-21.jpg",
    "credito": "Imagen: NJPW · pwtorch.com (sitio oficial)",
    "credito_url": "https://pwtorch.com/site/2026/12/15/new-japan-central-how-to-watch-new-japan-events-complete-list-of-upcoming-matches-and-lineups-english-and-japanese-commentary-availability"
@@ -457,7 +417,7 @@
    "promocion": "AEW",
    "fecha": "2027-01-06",
    "lugar": "H-E-B Center",
-   "ciudad": "Cedar Park",
+   "ciudad": "Cedar Park, TX",
    "precio": "",
    "campeonatos": [],
    "fuente": "https://www.allelitewrestling.com/",
