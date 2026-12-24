@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "El Hotel Cecil: crónica de un misterio histórico en el corazón de Los Ángeles",
+    "artista": "el Hotel Cecil de Los Ángeles",
+    "intro": "Un recorrido por los hechos documentados y leyendas que rodean al controvertido establecimiento.",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/el-hotel-cecil-cronica-de-un-misterio-historico-en-el-corazon-de-los-a-1223.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/el-hotel-cecil-cronica-de-un-misterio-historico-en-el-corazon-de-los-a-1223.jpg",
+    "fecha": "2026-12-23T20:14:16.592066",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Historias de terror"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Jimin de BTS supera los 1.500 millones de streams en Spotify con 'Like Crazy'",
     "artista": "Jimin (BTS)",
     "intro": "La canción 'Like Crazy' de Jimin de BTS alcanzó los 1.500 millones de reproducciones en Spotify, consolidando su posición como uno de los temas más escuchados del artista.",
@@ -5835,19 +5849,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Marvel y DCU"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "MGM+ renueva 'The Westies' para segunda temporada",
-    "artista": "Narcos",
-    "intro": "El 9 de diciembre de 2026, MGM+ anunció oficialmente la renovación de 'The Westies' para una segunda temporada.",
-    "telegraph_url": "https://telegra.ph/MGM-renueva-The-Westies-para-segunda-temporada-12-10",
-    "url": "https://enelensayomedia.com/notas/mgm-renueva-the-westies-para-segunda-temporada-1210.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/mgm-renueva-the-westies-para-segunda-temporada-1210.jpg",
-    "fecha": "2026-12-10T14:18:22.457183",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Televisión"
   }
 ]
