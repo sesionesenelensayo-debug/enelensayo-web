@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Fernando Lozada revela el futuro de Tlacoyo",
+    "artista": "Fernando Lozada y Tlacoyo (La Granja VIP)",
+    "intro": "El destino de Tlacoyo genera debate digital tras su paso por La Granja VIP. Fernando Lozada aclara la situación del perrito rescatado y responde a los cuestionamientos en redes sociales…",
+    "telegraph_url": "https://telegra.ph/Fernando-Lozada-revela-el-futuro-de-Tlacoyo-12-24",
+    "url": "https://enelensayomedia.com/notas/fernando-lozada-revela-el-futuro-de-tlacoyo-1224.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/fernando-lozada-revela-el-futuro-de-tlacoyo-1224.jpg",
+    "fecha": "2026-12-24T09:14:23.938434",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reality"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Álvaro Lozano inaugura el ciclo La Generación Ascendente en el Auditorio Nacional",
     "artista": "Álvaro Lozano",
     "intro": "El jueves 24 de diciembre de 2026, el violonchelista Álvaro Lozano abre el ciclo La Generación Ascendente con un concierto en el Auditorio Nacional de la Ciudad de México.",
@@ -5841,19 +5855,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Chisme internacional"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "14 voces del exilio cubano presentan '¿Quién Será?' en Miami",
-    "artista": "¿Quién Será?",
-    "intro": "El 9 de diciembre de 2026, 14 artistas del exilio cubano presentaron en la Torre de la Libertad de Miami la canción '¿Quién Será?'…",
-    "telegraph_url": "https://telegra.ph/14-voces-del-exilio-cubano-presentan-Quién-Será-en-Miami-12-10",
-    "url": "https://enelensayomedia.com/notas/14-voces-del-exilio-cubano-presentan-quien-sera-en-miami-1210.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/14-voces-del-exilio-cubano-presentan-quien-sera-en-miami-1210.jpg",
-    "fecha": "2026-12-10T15:36:04.736676",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Doblaje"
   }
 ]
