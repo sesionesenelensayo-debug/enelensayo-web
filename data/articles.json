@@ -1,6 +1,20 @@
 [
   {
     "opinion": false,
+    "tipo": "reportaje",
+    "titulo": "El Cascanueces se despide del Auditorio Nacional",
+    "artista": "El Cascanueces",
+    "intro": "¿Cómo celebra El Cascanueces un cuarto de siglo de historia en el Auditorio Nacional?",
+    "telegraph_url": "https://telegra.ph/El-Cascanueces-se-despide-del-Auditorio-Nacional-12-24",
+    "url": "https://enelensayomedia.com/notas/el-cascanueces-se-despide-del-auditorio-nacional-1224.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/el-cascanueces-se-despide-del-auditorio-nacional-1224.jpg",
+    "fecha": "2026-12-24T11:57:18.178538",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reportaje"
+  },
+  {
+    "opinion": false,
     "tipo": "noticia",
     "titulo": "Tame Impala anuncia conciertos en México para 2027",
     "artista": "Tame Impala",
@@ -5841,19 +5855,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Cine"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Marta Salas busca este viernes el pase a la final de 'La Voz'",
-    "artista": "Jerez",
-    "intro": "La cantante jerezana Marta Salas se juega este viernes su clasificación directa a la gran final del programa 'La Voz', emitido por Antena 3.",
-    "telegraph_url": "https://telegra.ph/Marta-Salas-busca-este-viernes-el-pase-a-la-final-de-La-Voz-12-11",
-    "url": "https://enelensayomedia.com/notas/marta-salas-busca-este-viernes-el-pase-a-la-final-de-la-voz-1210.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/marta-salas-busca-este-viernes-el-pase-a-la-final-de-la-voz-1210.jpg",
-    "fecha": "2026-12-10T19:30:14.676863",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Doblaje"
   }
 ]
