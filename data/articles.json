@@ -1,5 +1,22 @@
 [
   {
+    "opinion": false,
+    "tipo": "reportaje",
+    "titulo": "¡Blueface arma otro escándalo en Kick y se vuelve viral!",
+    "artista": "Blueface",
+    "intro": "¡Mi gente, el mundo del streaming no conoce la paz y Blueface nos acaba de regalar otra joyita imperdible en Kick!",
+    "telegraph_url": "https://telegra.ph/Blueface-arma-otro-escándalo-en-Kick-y-se-vuelve-viral-12-24",
+    "url": "https://enelensayomedia.com/notas/blueface-arma-otro-escandalo-en-kick-y-se-vuelve-viral-1224.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/blueface-arma-otro-escandalo-en-kick-y-se-vuelve-viral-1224.jpg",
+    "fecha": "2026-12-24T15:06:49.852506",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Streaming",
+    "fecha_original": "2026-12-24T10:57:37.046855",
+    "ultima_actualizacion": "2026-12-24T15:06:49.852506",
+    "actualizada": true
+  },
+  {
     "opinion": true,
     "tipo": "reportaje",
     "titulo": "Regrabaciones de urgencia y burlas: el desastre heredado de Superman",
@@ -127,20 +144,6 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Esports"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "¡Blueface arma otro escándalo en Kick y se vuelve viral!",
-    "artista": "Blueface",
-    "intro": "¡Mi gente, el mundo del streaming no conoce la paz y Blueface nos acaba de regalar otra joyita imperdible en Kick!",
-    "telegraph_url": "https://telegra.ph/Blueface-arma-otro-escándalo-en-Kick-y-se-vuelve-viral-12-24",
-    "url": "https://enelensayomedia.com/notas/blueface-arma-otro-escandalo-en-kick-y-se-vuelve-viral-1224.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/blueface-arma-otro-escandalo-en-kick-y-se-vuelve-viral-1224.jpg",
-    "fecha": "2026-12-24T10:57:37.046855",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Streaming"
   },
   {
     "opinion": false,
