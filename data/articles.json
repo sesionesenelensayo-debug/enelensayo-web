@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Ely Guerra dará concierto gratuito en el Zócalo",
+    "artista": "Ely Guerra",
+    "intro": "Está confirmado que Ely Guerra ofrecerá un concierto gratuito en el Zócalo de la Ciudad de México durante la verbena navideña.",
+    "telegraph_url": "https://telegra.ph/Ely-Guerra-dará-concierto-gratuito-en-el-Zócalo-12-24",
+    "url": "https://enelensayomedia.com/notas/ely-guerra-dara-concierto-gratuito-en-el-zocalo-1224.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/ely-guerra-dara-concierto-gratuito-en-el-zocalo-1224.jpg",
+    "fecha": "2026-12-24T12:45:50.153425",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Música"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Prime Video omite doblajes de anime en su lista de inteligencia artificial",
     "artista": "Prime Video",
     "intro": "Amazon publicó una lista detallada sobre el uso de la inteligencia artificial en Prime Video, generando controversia en redes sociales.",
@@ -4294,21 +4308,6 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Doblaje"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Los detalles del aniversario 34 de The Chronic de Dr. Dre",
-    "artista": "Dr. Dre",
-    "intro": "En el video del canal En el Ensayo Media se conmemora el trigésimo cuarto aniversario del lanzamiento del álbum The Chronic de Dr. Dre.",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/los-detalles-del-aniversario-34-de-the-chronic-de-dr-dre-1215.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/los-detalles-del-aniversario-34-de-the-chronic-de-dr-dre-1215.jpg",
-    "fecha": "2026-12-15T17:44:30.665163",
-    "author": "Oliver Ken",
-    "views": 0,
-    "archivo": true,
-    "categoria": "Música"
   },
   {
     "opinion": false,
