@@ -1,6 +1,20 @@
 [
   {
     "opinion": false,
+    "tipo": "noticia",
+    "titulo": "Tame Impala anuncia conciertos en México para 2027",
+    "artista": "Tame Impala",
+    "intro": "Tame Impala regresará a México en 2027 con cuatro conciertos como parte de su gira Deadbeat Tour, según Ocesa e Infobae.",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/tame-impala-anuncia-conciertos-en-mexico-para-2027-1224.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/tame-impala-anuncia-conciertos-en-mexico-para-2027-1224.jpg",
+    "fecha": "2026-12-24T11:18:12.267649",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Conciertos"
+  },
+  {
+    "opinion": false,
     "tipo": "reportaje",
     "titulo": "¡Blueface arma otro escándalo en Kick y se vuelve viral!",
     "artista": "Blueface",
@@ -5841,19 +5855,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Doblaje"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Anitta Verdugo confronta a Cony Rey en Gran Hermano Chile: 'La Cony nos tiene sordos'",
-    "artista": "Gran Hermano",
-    "intro": "En La Casa de Cristal de Gran Hermano Chile, la enfermera Anitta Verdugo le dijo en la cara a su compañera Constanza 'Cony' Rey: 'La Cony nos tiene sordos a todos'.",
-    "telegraph_url": "https://telegra.ph/Anitta-Verdugo-confronta-a-Cony-Rey-en-Gran-Hermano-Chile-La-Cony-nos-tiene-sordos-12-10",
-    "url": "https://enelensayomedia.com/notas/anitta-verdugo-confronta-a-cony-rey-en-gran-hermano-chile-la-cony-nos-1210.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/anitta-verdugo-confronta-a-cony-rey-en-gran-hermano-chile-la-cony-nos-1210.jpg",
-    "fecha": "2026-12-10T17:28:52.572108",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Reality"
   }
 ]
