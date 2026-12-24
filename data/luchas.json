@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23 16:34",
+ "actualizado": "2026-12-23 23:02",
  "campeones": {
   "WWE": [
    {
@@ -369,19 +369,6 @@
  },
  "eventos": [
   {
-   "nombre": "Wrestle Kingdom 21",
-   "promocion": "NJPW",
-   "fecha": "2026-12-23",
-   "lugar": "Tokyo Dome",
-   "ciudad": "",
-   "precio": "",
-   "campeonatos": [],
-   "fuente": "https://wrestlepurists.com/mjf-states-ryohei-oiwa-is-pretty-solid-ahead-of-wrestle-kingdom-21-match/",
-   "img": "img/luchas/o-njpw-wrestle-kingdom-21.jpg",
-   "credito": "Imagen: NJPW · wrestlekingdom.njpw.co.jp (sitio oficial)",
-   "credito_url": "https://wrestlekingdom.njpw.co.jp/en/"
-  },
-  {
    "nombre": "Especial viernes",
    "promocion": "CMLL",
    "fecha": "2026-12-25",
@@ -400,26 +387,91 @@
    "fecha": "2026-12-26",
    "lugar": "Arena Coliseo",
    "ciudad": "Ciudad de México",
-   "precio": "desde $22,500",
+   "precio": "desde $595",
    "campeonatos": [],
    "fuente": "https://cmll.com/cartelera/",
-   "precio_fuente": "https://www.clarosports.com/tendencias/musica/boletos-para-el-corona-capital-2026-disponibilidad-precios-por-dia-y-abono-para-todo-el-fin-de-semana/",
+   "precio_fuente": "https://www.reporteindigo.com/entretenimiento/conciertos-cdmx-enero-2027-que-artistas-vienen-fechas-recintos-y-precio-de-los-boletos-20261219-0003.html",
    "img": "img/luchas/o-cmll-sabado.jpg",
    "credito": "Imagen: CMLL · cmll.com (sitio oficial)",
    "credito_url": "https://cmll.com/cartelera/"
+  },
+  {
+   "nombre": "Domingo Familiar",
+   "promocion": "CMLL",
+   "fecha": "2026-12-27",
+   "lugar": "Arena México",
+   "ciudad": "Ciudad de México",
+   "precio": "",
+   "campeonatos": [],
+   "fuente": "https://cmll.com/cartelera/",
+   "img": "img/luchas/o-cmll-domingo-familiar.jpg",
+   "credito": "Imagen: CMLL · cmll.com (sitio oficial)",
+   "credito_url": "https://cmll.com/cartelera/"
+  },
+  {
+   "nombre": "Lunes Clásico",
+   "promocion": "CMLL",
+   "fecha": "2026-12-28",
+   "lugar": "Arena Puebla",
+   "ciudad": "Puebla",
+   "precio": "",
+   "campeonatos": [],
+   "fuente": "https://cmll.com/cartelera/",
+   "img": "img/luchas/o-cmll-lunes-clasico.jpg",
+   "credito": "Imagen: CMLL · cmll.com (sitio oficial)",
+   "credito_url": "https://cmll.com/cartelera/"
+  },
+  {
+   "nombre": "Martes",
+   "promocion": "CMLL",
+   "fecha": "2026-12-29",
+   "lugar": "Arena Coliseo de Occidente",
+   "ciudad": "Ciudad de México",
+   "precio": "",
+   "campeonatos": [],
+   "fuente": "https://cmll.com/cartelera/",
+   "img": "img/luchas/o-cmll-martes.jpg",
+   "credito": "Imagen: CMLL · cmll.com (sitio oficial)",
+   "credito_url": "https://cmll.com/cartelera/"
+  },
+  {
+   "nombre": "AEW Dynamite: New Year's Smash",
+   "promocion": "AEW",
+   "fecha": "2027-01-01",
+   "lugar": "Gateway Arena",
+   "ciudad": "Atlanta, GA",
+   "precio": "",
+   "campeonatos": [
+    "AEW World Title"
+   ],
+   "fuente": "https://www.allelitewrestling.com/",
+   "img": "img/luchas/o-aew-aew-dynamite-new-year-s-smash.jpg",
+   "credito": "Imagen: AEW · allelitewrestling.com (sitio oficial)",
+   "credito_url": "https://www.allelitewrestling.com/aew-events?lang=es"
+  },
+  {
+   "nombre": "AEW Revolution presented by Upper Deck",
+   "promocion": "AEW",
+   "fecha": "2027-01-01",
+   "lugar": "SoFi Stadium",
+   "ciudad": "",
+   "precio": "",
+   "campeonatos": [],
+   "fuente": "https://www.allelitewrestling.com/",
+   "img": "img/luchas/o-aew-aew-revolution-presented-by-upper-deck.jpg",
+   "credito": "Imagen: AEW · allelitewrestling.com (sitio oficial)",
+   "credito_url": "https://www.allelitewrestling.com/"
   },
   {
    "nombre": "NJPW Wrestle Kingdom 21",
    "promocion": "NJPW",
    "fecha": "2027-01-04",
    "lugar": "Tokyo Dome",
-   "ciudad": "",
+   "ciudad": "Tokyo",
    "precio": "$39.99",
    "campeonatos": [
     "IWGP Heavyweight Championship",
-    "IWGP Global Heavyweight Championship",
-    "IWGP Junior Heavyweight Championship",
-    "IWGP Junior Heavyweight Tag Team Championships"
+    "IWGP Junior Heavyweight Championship"
    ],
    "fuente": "https://www.allelitewrestling.com/",
    "img": "img/luchas/o-njpw-njpw-wrestle-kingdom-21.jpg",
@@ -427,17 +479,17 @@
    "credito_url": "https://pwtorch.com/site/2026/12/15/new-japan-central-how-to-watch-new-japan-events-complete-list-of-upcoming-matches-and-lineups-english-and-japanese-commentary-availability"
   },
   {
-   "nombre": "DXCN × DRAGONGATE «MANILA GATE»",
-   "promocion": "Dragon Gate / DXCN P",
-   "fecha": "2027-01-24",
-   "lugar": "Bigger Pictures",
-   "ciudad": "Mandaluyong",
+   "nombre": "AEW Dynamite: Cedar Park",
+   "promocion": "AEW",
+   "fecha": "2027-01-06",
+   "lugar": "H-E-B Center",
+   "ciudad": "Cedar Park, TX",
    "precio": "",
    "campeonatos": [],
-   "fuente": "https://superluchas.com/dragon-gate-anuncia-alianza-con-empresa-filipina/",
-   "img": "img/luchas/o-dragon-gate-dxcn-p-dxcn-dragongate-manila-gate.jpg",
-   "credito": "Imagen: Dragon Gate / DXCN P · superluchas.com (sitio oficial)",
-   "credito_url": "https://superluchas.com/dragon-gate-anuncia-alianza-con-empresa-filipina/"
+   "fuente": "https://www.allelitewrestling.com/",
+   "img": "img/luchas/o-aew-aew-dynamite-cedar-park.jpg",
+   "credito": "Imagen: AEW · allelitewrestling.com (sitio oficial)",
+   "credito_url": "https://www.allelitewrestling.com/aew-events"
   }
  ],
  "fuentes": "Campeones: Wikipedia. Funciones: páginas oficiales y de boletos citadas en cada tarjeta. Fotos: Wikimedia Commons (licencias libres) y sitios oficiales, con crédito en cada imagen."
