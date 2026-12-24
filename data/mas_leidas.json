@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23 23:19",
+ "actualizado": "2026-12-24 02:31",
  "general": [
   {
    "titulo": "El Equipo Azul gana la Villa 360 de Exatlón México 2026",
@@ -79,14 +79,14 @@
     "visitas": 8
    },
    {
-    "titulo": "Christian Nodal y sus padres ganan batalla legal a Universal",
-    "url": "https://enelensayomedia.com/notas/christian-nodal-y-sus-padres-ganan-batalla-legal-a-universal-1218.html",
-    "visitas": 6
-   },
-   {
     "titulo": "Alex Casini sobre su nuevo sencillo: «un millón» de nuevos comienzos",
     "url": "https://enelensayomedia.com/notas/alex-casini-sobre-su-nuevo-sencillo-un-millon-de-nuevos-comienzos-1218.html",
     "visitas": 6
+   },
+   {
+    "titulo": "Fallece Raúl Padovani a los 76 años",
+    "url": "https://enelensayomedia.com/notas/fallece-raul-padovani-a-los-76-anos-1220.html",
+    "visitas": 5
    }
   ],
   "doblaje": [
@@ -116,6 +116,11 @@
     "titulo": "Mito vs realidad: Solo usamos el 10% de nuestro cerebro",
     "url": "https://enelensayomedia.com/notas/mito-vs-realidad-solo-usamos-el-10-de-nuestro-cerebro-1221.html",
     "visitas": 8
+   },
+   {
+    "titulo": "Festival Luces de Invierno 2026: gratuito en el Zócalo de CDMX",
+    "url": "https://enelensayomedia.com/notas/festival-luces-de-invierno-2026-gratuito-en-el-zocalo-de-cdmx-1220.html",
+    "visitas": 4
    },
    {
     "titulo": "Limpieza del Juicio Final revela técnica de pinceladas de Miguel Ángel",
@@ -179,9 +184,9 @@
     "visitas": 5
    },
    {
-    "titulo": "Kevin Feige confirma fin del multiverso en Secret Wars",
-    "url": "https://enelensayomedia.com/notas/kevin-feige-confirma-fin-del-multiverso-en-secret-wars-1223.html",
-    "visitas": 4
+    "titulo": "Marvel Studios confirma a Almería para rodar 'Avengers: Secret Wars'",
+    "url": "https://enelensayomedia.com/notas/marvel-studios-confirma-a-almeria-para-rodar-avengers-secret-wars-1220.html",
+    "visitas": 5
    }
   ],
   "televisión": [
@@ -203,13 +208,13 @@
     "visitas": 5
    },
    {
-    "titulo": "Vegetta777 cobraría 7.777.777 € a Ibai para La Velada VII",
-    "url": "https://enelensayomedia.com/notas/vegetta777-cobraria-7-777-777-a-ibai-para-la-velada-vii-1223.html",
-    "visitas": 4
-   },
-   {
     "titulo": "Shelao, noqueado en segundos por Andoni en Buenos Aires",
     "url": "https://enelensayomedia.com/notas/shelao-noqueado-en-segundos-por-andoni-en-buenos-aires-1220.html",
+    "visitas": 5
+   },
+   {
+    "titulo": "Vegetta777 cobraría 7.777.777 € a Ibai para La Velada VII",
+    "url": "https://enelensayomedia.com/notas/vegetta777-cobraria-7-777-777-a-ibai-para-la-velada-vii-1223.html",
     "visitas": 4
    }
   ],
@@ -258,6 +263,13 @@
    {
     "titulo": "Clint Eastwood fallece a los 96 años en su casa de Carmel, California",
     "url": "https://enelensayomedia.com/notas/clint-eastwood-fallece-a-los-96-anos-en-su-casa-de-carmel-california-1222.html",
+    "visitas": 3
+   }
+  ],
+  "internacional": [
+   {
+    "titulo": "Mariah Carey suma 25 semanas en el No. 1 con su clásico navideño",
+    "url": "https://enelensayomedia.com/notas/mariah-carey-suma-25-semanas-en-el-no-1-con-su-clasico-navideno-1222.html",
     "visitas": 3
    }
   ]
