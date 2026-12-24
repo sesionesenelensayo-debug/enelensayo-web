@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24 05:42",
+ "actualizado": "2026-12-24 08:54",
  "general": [
   {
    "titulo": "El Equipo Azul gana la Villa 360 de Exatlón México 2026",
@@ -79,14 +79,14 @@
     "visitas": 8
    },
    {
-    "titulo": "Christian Nodal y sus padres ganan batalla legal a Universal",
-    "url": "https://enelensayomedia.com/notas/christian-nodal-y-sus-padres-ganan-batalla-legal-a-universal-1218.html",
-    "visitas": 6
-   },
-   {
     "titulo": "Alex Casini sobre su nuevo sencillo: «un millón» de nuevos comienzos",
     "url": "https://enelensayomedia.com/notas/alex-casini-sobre-su-nuevo-sencillo-un-millon-de-nuevos-comienzos-1218.html",
     "visitas": 6
+   },
+   {
+    "titulo": "La Granja VIP 2 se enfrenta en su gran final con 5 concursantes",
+    "url": "https://enelensayomedia.com/notas/la-granja-vip-2-se-enfrenta-en-su-gran-final-con-5-concursantes-1220.html",
+    "visitas": 5
    }
   ],
   "doblaje": [
@@ -135,6 +135,11 @@
     "visitas": 7
    },
    {
+    "titulo": "Call of Duty: Modern Warfare 4 ofrece prueba gratuita hasta el 21 de diciembre",
+    "url": "https://enelensayomedia.com/notas/call-of-duty-modern-warfare-4-ofrece-prueba-gratuita-hasta-el-21-de-di-1220.html",
+    "visitas": 6
+   },
+   {
     "titulo": "Sony pierde demanda colectiva por subida de precios de PS5 en EE. UU.",
     "url": "https://enelensayomedia.com/notas/sony-pierde-demanda-colectiva-por-subida-de-precios-de-ps5-en-ee-uu-1222.html",
     "visitas": 5
@@ -143,11 +148,6 @@
     "titulo": "Naruto: Shadow Rising anuncia estreno 2027 y nuevo manga en Jump Festa",
     "url": "https://enelensayomedia.com/notas/naruto-shadow-rising-anuncia-estreno-2027-y-nuevo-manga-en-jump-festa-1220.html",
     "visitas": 5
-   },
-   {
-    "titulo": "PS5 sube precio",
-    "url": "https://enelensayomedia.com/notas/ps5-sube-precio-1222.html",
-    "visitas": 4
    }
   ],
   "cine": [
@@ -208,13 +208,13 @@
     "visitas": 5
    },
    {
-    "titulo": "Shelao, noqueado en segundos por Andoni en Buenos Aires",
-    "url": "https://enelensayomedia.com/notas/shelao-noqueado-en-segundos-por-andoni-en-buenos-aires-1220.html",
-    "visitas": 5
-   },
-   {
     "titulo": "Vegetta777 cobraría 7.777.777 € a Ibai para La Velada VII",
     "url": "https://enelensayomedia.com/notas/vegetta777-cobraria-7-777-777-a-ibai-para-la-velada-vii-1223.html",
+    "visitas": 4
+   },
+   {
+    "titulo": "Luquitas Rodríguez en vivo: Párense de Manos 2026 se transmite este viernes",
+    "url": "https://enelensayomedia.com/notas/luquitas-rodriguez-en-vivo-parense-de-manos-2026-se-transmite-este-vie-1218.html",
     "visitas": 4
    }
   ],
@@ -257,6 +257,13 @@
     "titulo": "El Cascanueces 2026 en el Auditorio Nacional",
     "url": "https://enelensayomedia.com/notas/el-cascanueces-2026-en-el-auditorio-nacional-1217.html",
     "visitas": 4
+   }
+  ],
+  "biografía": [
+   {
+    "titulo": "Clint Eastwood: el legado del actor y director estadounidense",
+    "url": "https://enelensayomedia.com/notas/clint-eastwood-el-legado-del-actor-y-director-estadounidense-1223.html",
+    "visitas": 3
    }
   ],
   "in memoriam": [
