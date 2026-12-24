@@ -66,10 +66,11 @@
         if (localStorage.eem_d !== dk) { localStorage.eem_d = dk; hit('u-' + dk); }               // visitantes únicos del día
         if (!sessionStorage.eem_s) { sessionStorage.eem_s = '1'; hit('s-' + dk); hit((localStorage.eem_vv ? 'ur-' : 'un-') + dk); localStorage.eem_vv = '1'; hit((mov ? 'dm-' : 'de-') + dk); }   // sesiones, nuevos/recurrentes y dispositivo por día
         if (o === 'directo') { hit('od-' + pag); hit((mov ? 'odm-' : 'ode-') + dk); }              // directos por página y dispositivo
+        if (o === 'buscadores') { var bq = ref.split('/')[2] || ''; hit('rf-' + (/bing/.test(bq) ? 'bing' : /yahoo/.test(bq) ? 'yahoo' : /duckduck/.test(bq) ? 'duckduckgo' : /brave/.test(bq) ? 'brave' : /ecosia/.test(bq) ? 'ecosia' : 'otros-buscadores') + '-' + dk); }   // [claude .leon 2026-12-24]
         if (o === 'otro' && ref) {
           var rh = (ref.split('/')[2] || '').replace(/^www\./, ''), rn = /news\.google|discover/.test(rh) ? 'gnoticias' : /chatgpt|openai/.test(rh) ? 'chatgpt' : /perplexity/.test(rh) ? 'perplexity' : /reddit/.test(rh) ? 'reddit' :
             /linkedin|lnkd/.test(rh) ? 'linkedin' : /pinterest/.test(rh) ? 'pinterest' : /msn\.|bing/.test(rh) ? 'msn' : /mail\.|outlook|gmail/.test(rh) ? 'correo' : /brave|ecosia|qwant|yandex|baidu|naver/.test(rh) ? 'otros-buscadores' :
-            /feedly|flipboard|inoreader/.test(rh) ? 'lectores-rss' : /gemini|claude\.ai|copilot/.test(rh) ? 'ia' : 'otros';
+            /feedly|flipboard|inoreader/.test(rh) ? 'lectores-rss' : /gemini/.test(rh) ? 'gemini' : /copilot/.test(rh) ? 'copilot' : /claude\.ai/.test(rh) ? 'claude' : /grok|x\.ai/.test(rh) ? 'grok' : /deepseek|mistral|you\.com|poe\.com|meta\.ai/.test(rh) ? 'ia' : 'otros';
           hit('rf-' + rn + '-' + dk);                                                              // referidos conocidos
         }
         var tz = ''; try { tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ''; } catch (e) { }
