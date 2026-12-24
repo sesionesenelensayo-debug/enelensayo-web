@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23 20:08",
+ "actualizado": "2026-12-23 23:19",
  "general": [
   {
    "titulo": "El Equipo Azul gana la Villa 360 de Exatlón México 2026",
@@ -9,6 +9,11 @@
   {
    "titulo": "María Félix: la boda cancelada y el hijo perdido",
    "url": "https://enelensayomedia.com/notas/maria-felix-la-boda-cancelada-y-el-hijo-perdido-1220.html",
+   "visitas": 9
+  },
+  {
+   "titulo": "Top 10 semanal: lo más escuchado en México y en el mundo (18 de diciembre)",
+   "url": "https://enelensayomedia.com/notas/top-10-semanal-lo-mas-escuchado-en-mexico-y-en-el-mundo-18-de-diciembr-1218.html",
    "visitas": 9
   },
   {
@@ -25,11 +30,6 @@
    "titulo": "Mito vs realidad: Solo usamos el 10% de nuestro cerebro",
    "url": "https://enelensayomedia.com/notas/mito-vs-realidad-solo-usamos-el-10-de-nuestro-cerebro-1221.html",
    "visitas": 8
-  },
-  {
-   "titulo": "Masashi Kishimoto anuncia novedades de Naruto y nuevo videojuego",
-   "url": "https://enelensayomedia.com/notas/masashi-kishimoto-anuncia-novedades-de-naruto-y-nuevo-videojuego-1220.html",
-   "visitas": 7
   }
  ],
  "categorias": {
@@ -45,13 +45,13 @@
     "visitas": 5
    },
    {
-    "titulo": "La Granja VIP 2026: final hoy a las 20:00 y premio de 2 millones",
-    "url": "https://enelensayomedia.com/notas/la-granja-vip-2026-final-hoy-a-las-20-00-y-premio-de-2-millones-1220.html",
-    "visitas": 4
+    "titulo": "Marie Claire Harp y Nicola Porcella conducirán Ring Royale 2",
+    "url": "https://enelensayomedia.com/notas/marie-claire-harp-y-nicola-porcella-conduciran-ring-royale-2-1218.html",
+    "visitas": 5
    },
    {
-    "titulo": "Exatlón México 2026: Joana Vidal (Rojo) eliminada tras duelo contra Tanya Núñez",
-    "url": "https://enelensayomedia.com/notas/exatlon-mexico-2026-joana-vidal-rojo-eliminada-tras-duelo-contra-tanya-1219.html",
+    "titulo": "La Granja VIP 2026: final hoy a las 20:00 y premio de 2 millones",
+    "url": "https://enelensayomedia.com/notas/la-granja-vip-2026-final-hoy-a-las-20-00-y-premio-de-2-millones-1220.html",
     "visitas": 4
    }
   ],
@@ -65,6 +65,28 @@
     "titulo": "Amy Winehouse: la voz que definió el soul británico y su legado en 2026",
     "url": "https://enelensayomedia.com/notas/amy-winehouse-la-voz-que-definio-el-soul-britanico-y-su-legado-en-2026-1223.html",
     "visitas": 4
+   }
+  ],
+  "música": [
+   {
+    "titulo": "Top 10 semanal: lo más escuchado en México y en el mundo (18 de diciembre)",
+    "url": "https://enelensayomedia.com/notas/top-10-semanal-lo-mas-escuchado-en-mexico-y-en-el-mundo-18-de-diciembr-1218.html",
+    "visitas": 9
+   },
+   {
+    "titulo": "Frankie Valli, voz de The Four Seasons, muere a los 92 años",
+    "url": "https://enelensayomedia.com/notas/frankie-valli-voz-de-the-four-seasons-muere-a-los-92-anos-1221.html",
+    "visitas": 8
+   },
+   {
+    "titulo": "Christian Nodal y sus padres ganan batalla legal a Universal",
+    "url": "https://enelensayomedia.com/notas/christian-nodal-y-sus-padres-ganan-batalla-legal-a-universal-1218.html",
+    "visitas": 6
+   },
+   {
+    "titulo": "Alex Casini sobre su nuevo sencillo: «un millón» de nuevos comienzos",
+    "url": "https://enelensayomedia.com/notas/alex-casini-sobre-su-nuevo-sencillo-un-millon-de-nuevos-comienzos-1218.html",
+    "visitas": 6
    }
   ],
   "doblaje": [
@@ -89,38 +111,11 @@
     "visitas": 5
    }
   ],
-  "música": [
-   {
-    "titulo": "Frankie Valli, voz de The Four Seasons, muere a los 92 años",
-    "url": "https://enelensayomedia.com/notas/frankie-valli-voz-de-the-four-seasons-muere-a-los-92-anos-1221.html",
-    "visitas": 8
-   },
-   {
-    "titulo": "Christian Nodal y sus padres ganan batalla legal a Universal",
-    "url": "https://enelensayomedia.com/notas/christian-nodal-y-sus-padres-ganan-batalla-legal-a-universal-1218.html",
-    "visitas": 6
-   },
-   {
-    "titulo": "Alex Casini sobre su nuevo sencillo: «un millón» de nuevos comienzos",
-    "url": "https://enelensayomedia.com/notas/alex-casini-sobre-su-nuevo-sencillo-un-millon-de-nuevos-comienzos-1218.html",
-    "visitas": 6
-   },
-   {
-    "titulo": "Los Vikingos del Norte cierran gira y destacan alcance de corridos tumbados",
-    "url": "https://enelensayomedia.com/notas/los-vikingos-del-norte-cierran-gira-y-destacan-alcance-de-corridos-tum-1221.html",
-    "visitas": 4
-   }
-  ],
   "cultura": [
    {
     "titulo": "Mito vs realidad: Solo usamos el 10% de nuestro cerebro",
     "url": "https://enelensayomedia.com/notas/mito-vs-realidad-solo-usamos-el-10-de-nuestro-cerebro-1221.html",
     "visitas": 8
-   },
-   {
-    "titulo": "Festival Luces de Invierno 2026: gratuito en el Zócalo de CDMX",
-    "url": "https://enelensayomedia.com/notas/festival-luces-de-invierno-2026-gratuito-en-el-zocalo-de-cdmx-1220.html",
-    "visitas": 4
    },
    {
     "titulo": "Limpieza del Juicio Final revela técnica de pinceladas de Miguel Ángel",
@@ -165,11 +160,6 @@
     "titulo": "Timothée Chalamet comparte vídeo de casting con Zendaya para Dune",
     "url": "https://enelensayomedia.com/notas/timothee-chalamet-comparte-video-de-casting-con-zendaya-para-dune-1218.html",
     "visitas": 6
-   },
-   {
-    "titulo": "Sul Kyung-gu se impone a Tom Cruise en Florida",
-    "url": "https://enelensayomedia.com/notas/sul-kyung-gu-se-impone-a-tom-cruise-en-florida-1221.html",
-    "visitas": 3
    }
   ],
   "marvel y dcu": [
@@ -230,14 +220,19 @@
     "visitas": 5
    },
    {
+    "titulo": "Chelsea Green sufre lesión en el tobillo y se espera 6 meses de baja",
+    "url": "https://enelensayomedia.com/notas/chelsea-green-sufre-lesion-en-el-tobillo-y-se-espera-6-meses-de-baja-1222.html",
+    "visitas": 4
+   },
+   {
     "titulo": "Mysterio deja AAA tras perder el Megacampeonato ante El Grande Americano",
     "url": "https://enelensayomedia.com/notas/mysterio-deja-aaa-tras-perder-el-megacampeonato-ante-el-grande-america-1220.html",
     "visitas": 4
    },
    {
-    "titulo": "Chelsea Green sufre lesión en el tobillo y se espera 6 meses de baja",
-    "url": "https://enelensayomedia.com/notas/chelsea-green-sufre-lesion-en-el-tobillo-y-se-espera-6-meses-de-baja-1222.html",
-    "visitas": 3
+    "titulo": "MJF recupera el Campeonato Mundial de AEW en Worlds End 2026",
+    "url": "https://enelensayomedia.com/notas/mjf-recupera-el-campeonato-mundial-de-aew-en-worlds-end-2026-1220.html",
+    "visitas": 4
    }
   ],
   "escena local": [
@@ -263,13 +258,6 @@
    {
     "titulo": "Clint Eastwood fallece a los 96 años en su casa de Carmel, California",
     "url": "https://enelensayomedia.com/notas/clint-eastwood-fallece-a-los-96-anos-en-su-casa-de-carmel-california-1222.html",
-    "visitas": 3
-   }
-  ],
-  "internacional": [
-   {
-    "titulo": "Mariah Carey suma 25 semanas en el No. 1 con su clásico navideño",
-    "url": "https://enelensayomedia.com/notas/mariah-carey-suma-25-semanas-en-el-no-1-con-su-clasico-navideno-1222.html",
     "visitas": 3
    }
   ]
