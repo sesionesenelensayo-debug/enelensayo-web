@@ -1,20 +1,6 @@
 [
   {
     "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "El Cascanueces se despide del Auditorio Nacional",
-    "artista": "El Cascanueces",
-    "intro": "¿Cómo celebra El Cascanueces un cuarto de siglo de historia en el Auditorio Nacional?",
-    "telegraph_url": "https://telegra.ph/El-Cascanueces-se-despide-del-Auditorio-Nacional-12-24",
-    "url": "https://enelensayomedia.com/notas/el-cascanueces-se-despide-del-auditorio-nacional-1224.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/el-cascanueces-se-despide-del-auditorio-nacional-1224.jpg",
-    "fecha": "2026-12-24T11:57:18.178538",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Reportaje"
-  },
-  {
-    "opinion": false,
     "tipo": "noticia",
     "titulo": "Tame Impala anuncia conciertos en México para 2027",
     "artista": "Tame Impala",
@@ -272,7 +258,7 @@
     "views": 0,
     "categoria": "Conciertos",
     "fecha_original": "2026-12-23T11:56:27.179714",
-    "ultima_actualizacion": "2026-12-23T12:46:47.251059",
+    "ultima_actualizacion": "2026-12-24T12:02:28.566844",
     "actualizada": true
   },
   {
