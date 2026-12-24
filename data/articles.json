@@ -1,6 +1,20 @@
 [
   {
     "opinion": false,
+    "tipo": "reportaje",
+    "titulo": "Joe Russo defiende las críticas a Avengers: Doomsday",
+    "artista": "Avengers: Doomsday",
+    "intro": "Joe Russo ha respondido a las críticas y a la polarización generada en torno a 'Avengers: Doomsday' asegurando que se trata de producciones orientadas a las audiencias infantiles.",
+    "telegraph_url": "https://telegra.ph/Joe-Russo-defiende-las-críticas-a-Avengers-Doomsday-12-24",
+    "url": "https://enelensayomedia.com/notas/joe-russo-defiende-las-criticas-a-avengers-doomsday-1224.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/joe-russo-defiende-las-criticas-a-avengers-doomsday-1224.jpg",
+    "fecha": "2026-12-24T12:28:15.741151",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Marvel y DCU"
+  },
+  {
+    "opinion": false,
     "tipo": "noticia",
     "titulo": "Tame Impala anuncia conciertos en México para 2027",
     "artista": "Tame Impala",
@@ -5844,19 +5858,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Videojuegos"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Las 10 grandes decepciones de 2026 según la crítica: de Desert Warrior a The Mandalorian and Gr",
-    "artista": "las 10 grandes decepciones de 2026 según la crítica (peor calificadas con más expectativa)",
-    "intro": "Un ranking con las películas con más expectativa que terminaron por debajo de lo prometido según críticos y taquilla.",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/las-10-grandes-decepciones-de-2026-segun-la-critica-de-desert-warrior-1210.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/las-10-grandes-decepciones-de-2026-segun-la-critica-de-desert-warrior-1210.jpg",
-    "fecha": "2026-12-10T19:31:26.536901",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Cine"
   }
 ]
