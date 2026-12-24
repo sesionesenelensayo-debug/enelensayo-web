@@ -1,5 +1,19 @@
 [
   {
+    "opinion": true,
+    "tipo": "reportaje",
+    "titulo": "Regrabaciones de urgencia y burlas: el desastre heredado de Superman",
+    "artista": "Frank Grillo",
+    "intro": "El castillo de naipes que James Gunn y Peter Safran dejaron en ruinas sigue desmoronándose a la vista de todos.",
+    "telegraph_url": "https://telegra.ph/Regrabaciones-de-urgencia-y-burlas-el-desastre-heredado-de-Superman-12-24",
+    "url": "https://enelensayomedia.com/notas/regrabaciones-de-urgencia-y-burlas-el-desastre-heredado-de-superman-1224.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/regrabaciones-de-urgencia-y-burlas-el-desastre-heredado-de-superman-1224.jpg",
+    "fecha": "2026-12-24T14:42:34.693817",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Marvel y DCU"
+  },
+  {
     "opinion": false,
     "tipo": "reportaje",
     "titulo": "Mustafa Ali deja TNA y es contratado oficialmente por AEW",
@@ -5843,19 +5857,5 @@
     "fecha_original": "2026-12-10T21:16:33.877381",
     "ultima_actualizacion": "2026-12-12T07:09:50.041026",
     "actualizada": true
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Rumor: Denis Villeneuve quería posponer Dune 3 para evitar choque con Avengers: Doomsday",
-    "artista": "Dune: Parte 3",
-    "intro": "Se rumorea que Denis Villeneuve consideró retrasar el estreno de Dune: Parte 3 para evitar el duelo con Avengers: Doomsday el 18 de diciembre de 2026.",
-    "telegraph_url": "https://telegra.ph/Rumor-Denis-Villeneuve-quería-posponer-Dune-3-para-evitar-choque-con-Avengers-Doomsday-12-11",
-    "url": "https://enelensayomedia.com/notas/rumor-denis-villeneuve-queria-posponer-dune-3-para-evitar-choque-con-a-1210.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/rumor-denis-villeneuve-queria-posponer-dune-3-para-evitar-choque-con-a-1210.jpg",
-    "fecha": "2026-12-10T21:07:37.510887",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Marvel y DCU"
   }
 ]
