@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Harry Potter estrena temporada en HBO Max esta navidad",
+    "artista": "Harry Potter",
+    "intro": "HBO Max estrena la serie Harry Potter esta Navidad, mientras Netflix lanza la última temporada de Emily en París y el final de Secreto Millonario.",
+    "telegraph_url": "https://telegra.ph/Harry-Potter-estrena-temporada-en-HBO-Max-esta-navidad-12-24",
+    "url": "https://enelensayomedia.com/notas/harry-potter-estrena-temporada-en-hbo-max-esta-navidad-1224.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/harry-potter-estrena-temporada-en-hbo-max-esta-navidad-1224.jpg",
+    "fecha": "2026-12-24T17:37:38.423843",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Televisión"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Blessd lideró Spotify y Billboard Colombia en 2026",
     "artista": "Blessd",
     "intro": "Blessd consolidó su reinado en los rankings de Spotify y Billboard Colombia en 2026, superando 2.800 millones de reproducciones globales y posicionando 38 canciones en el Billboard Colombia Hot 100.",
@@ -5844,22 +5858,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Doblaje"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Coco Máxima y Wendy Guevara se enfrentarán en Ring Royale 2",
-    "artista": "Coco Máxima",
-    "intro": "El enfrentamiento entre Coco Máxima y Wendy Guevara en Ring Royale 2 marca uno de los duelos más mediáticos anunciados para la cartelera de boxeo de exhibición del evento organizado por Poncho…",
-    "telegraph_url": "https://telegra.ph/Coco-Máxima-y-Wendy-Guevara-se-enfrentarán-en-Ring-Royale-2-12-10",
-    "url": "https://enelensayomedia.com/notas/coco-maxima-y-wendy-guevara-se-enfrentaran-en-ring-royale-2-1210.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/coco-maxima-y-wendy-guevara-se-enfrentaran-en-ring-royale-2-1210.jpg",
-    "fecha": "2026-12-10T21:19:54.821413",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Chisme",
-    "fecha_original": "2026-12-10T07:59:43.561627",
-    "ultima_actualizacion": "2026-12-10T21:19:54.821413",
-    "actualizada": true
   }
 ]
