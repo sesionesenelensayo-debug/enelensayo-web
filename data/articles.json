@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Anuncian el remake oficial de The Simpsons: Hit & Run",
+    "artista": "The Simpsons",
+    "intro": "¿Es posible el regreso de uno de los videojuegos más recordados de la televisión?",
+    "telegraph_url": "https://telegra.ph/Anuncian-el-remake-oficial-de-The-Simpsons-Hit--Run-12-25",
+    "url": "https://enelensayomedia.com/notas/anuncian-el-remake-oficial-de-the-simpsons-hit-run-1225.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/anuncian-el-remake-oficial-de-the-simpsons-hit-run-1225.jpg",
+    "fecha": "2026-12-25T12:01:34.346412",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Videojuegos"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "El secreto detrás de la muerte de George Michael",
     "artista": "George Michael",
     "intro": "En el video del canal En el Ensayo Media se aborda el trágico final del músico George Michael en el día de Navidad de 2016.",
@@ -5842,19 +5856,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Luchas"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Justin Timberlake estrena serie documental y revive polémicas",
-    "artista": "Justin Timberlake",
-    "intro": "El 11 de diciembre de 2026, Justin Timberlake estrenó una serie documental de cuatro episodios titulada «Timberlake», bajo la dirección de Fisher Stevens a través de la plataforma Apple TV.",
-    "telegraph_url": "https://telegra.ph/Justin-Timberlake-estrena-serie-documental-y-revive-polémicas-12-11",
-    "url": "https://enelensayomedia.com/notas/justin-timberlake-estrena-serie-documental-y-revive-polemicas-1211.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/justin-timberlake-estrena-serie-documental-y-revive-polemicas-1211.jpg",
-    "fecha": "2026-12-11T16:20:57.207912",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Cultura"
   }
 ]
