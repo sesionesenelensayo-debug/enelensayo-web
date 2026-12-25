@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Exatlón México 2026: Rojos vs Azules en duelo decisivo por La Villa 360",
+    "artista": "Exatlón México 2026",
+    "intro": "El 24 de diciembre de 2026, Exatlón México 2026 presenta una de sus contiendas más importantes: los equipos Rojos y Azules se enfrentan en un duelo decisivo por la posesión de La Villa 360.",
+    "telegraph_url": "https://telegra.ph/Exatlón-México-2026-Rojos-vs-Azules-en-duelo-decisivo-por-La-Villa-360-12-25",
+    "url": "https://enelensayomedia.com/notas/exatlon-mexico-2026-rojos-vs-azules-en-duelo-decisivo-por-la-villa-360-1224.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/exatlon-mexico-2026-rojos-vs-azules-en-duelo-decisivo-por-la-villa-360-1224.jpg",
+    "fecha": "2026-12-24T20:36:26.716055",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reality"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Nicky Jam lanza 'School by Deer', una escuela para formar artistas",
     "artista": "Nicky Jam",
     "intro": "Nicky Jam presentó el martes pasado 'School by Deer', una iniciativa educativa que busca capacitar a nuevas generaciones no solo en música, sino también en el negocio de la industria.",
@@ -5838,19 +5852,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Chisme internacional"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "El Hospital Psiquiátrico de Waverly Hills: Un legado de tuberculosis y leyendas",
-    "artista": "el Hospital Psiquiátrico de Waverly Hills",
-    "intro": "Un sanatorio de Louisville, Kentucky, testigo de miles de muertes y múltiples rumores sobrenaturales.",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/el-hospital-psiquiatrico-de-waverly-hills-un-legado-de-tuberculosis-y-1211.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/el-hospital-psiquiatrico-de-waverly-hills-un-legado-de-tuberculosis-y-1211.jpg",
-    "fecha": "2026-12-11T09:26:01.269673",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Historias de terror"
   }
 ]
