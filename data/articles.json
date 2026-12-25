@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Discos de la semana: de STILLZ a Ariana Grande",
+    "artista": "Discos de la semana",
+    "intro": "Arrancamos el repaso musical en En El Ensayo Media. Esta semana los lanzamientos que llegaron a las plataformas digitales provienen de la mano de diversos sellos discográficos y abarcan distintas…",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/discos-de-la-semana-de-stillz-a-ariana-grande-1225.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/discos-de-la-semana-de-stillz-a-ariana-grande-1225.jpg",
+    "fecha": "2026-12-25T13:08:50.284761",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reportaje"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "¡Brutal nocaut a Jake Paul en Dubai!",
     "artista": "Jake Paul",
     "intro": "¡El internet se paraliza! Nuestro streamer y titán favorito del entretenimiento digital, Jake Paul…",
@@ -3445,20 +3459,6 @@
   {
     "opinion": false,
     "tipo": "reportaje",
-    "titulo": "Ariana Grande y Feid lanzan discos en días consecutivos",
-    "artista": "Discos de la semana",
-    "intro": "Esta semana el mapa musical latino y pop recibe nuevos lanzamientos que cubren géneros desde el R&B hasta el hip-hop.",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/ariana-grande-y-feid-lanzan-discos-en-dias-consecutivos-1218.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/ariana-grande-y-feid-lanzan-discos-en-dias-consecutivos-1218.jpg",
-    "fecha": "2026-12-18T15:23:06.493188",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Reportaje"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
     "titulo": "Christian Nodal y sus padres ganan batalla legal a Universal",
     "artista": "Christian Nodal",
     "intro": "Lo que está confirmado es que el Juzgado Sexto de lo Civil de la Ciudad de México decretó la caducidad de la instancia en el juicio que Universal Music mantenía contra Christian Nodal…",
@@ -5839,19 +5839,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Streaming"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Místico y Soberano Jr. se enfrentarán en el Viernes Espectacular del CMLL",
-    "artista": "Místico",
-    "intro": "El Consejo Mundial de Lucha Libre (CMLL) presentará el Viernes Espectacular en la Arena México este viernes 11 de diciembre a las 8:30 p.m., con un cartel que incluye a Místico…",
-    "telegraph_url": "https://telegra.ph/Místico-y-Soberano-Jr-se-enfrentarán-en-el-Viernes-Espectacular-del-CMLL-12-11",
-    "url": "https://enelensayomedia.com/notas/mistico-y-soberano-jr-se-enfrentaran-en-el-viernes-espectacular-del-cm-1211.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/mistico-y-soberano-jr-se-enfrentaran-en-el-viernes-espectacular-del-cm-1211.jpg",
-    "fecha": "2026-12-11T16:43:20.803275",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Luchas"
   }
 ]
