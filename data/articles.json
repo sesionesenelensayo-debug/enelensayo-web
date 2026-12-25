@@ -1,6 +1,20 @@
 [
   {
     "opinion": false,
+    "tipo": "noticia",
+    "titulo": "Wendy Guevara acusa a Sergio Mayer de falsedad y traición",
+    "artista": "Wendy Guevara y Sergio Mayer",
+    "intro": "Wendy Guevara, participante de La Casa de los Famosos México, calificó a Sergio Mayer como \"uno de los más falsos\" del medio del espectáculo en una entrevista con la creadora de contenido Steff…",
+    "telegraph_url": "https://telegra.ph/Wendy-Guevara-acusa-a-Sergio-Mayer-de-falsedad-y-traición-12-25",
+    "url": "https://enelensayomedia.com/notas/wendy-guevara-acusa-a-sergio-mayer-de-falsedad-y-traicion-1225.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/wendy-guevara-acusa-a-sergio-mayer-de-falsedad-y-traicion-1225.jpg",
+    "fecha": "2026-12-25T09:08:58.197476",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Chisme"
+  },
+  {
+    "opinion": false,
     "tipo": "reportaje",
     "titulo": "La Venganza del Charro Negro rompe taquilla",
     "artista": "La Venganza del Charro Negro",
@@ -5844,19 +5858,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Cine"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Syot lanza 'Tomorrow Was Nice', sencillo inspirado en Francia",
-    "artista": "Syot",
-    "intro": "Syot presenta 'Tomorrow Was Nice', su nuevo sencillo que surge de una estancia en el sur de Francia marcada por contratiempos y tensiones entre los integrantes.",
-    "telegraph_url": "https://telegra.ph/Syot-lanza-Tomorrow-Was-Nice-sencillo-inspirado-en-Francia-12-11",
-    "url": "https://enelensayomedia.com/notas/syot-lanza-tomorrow-was-nice-sencillo-inspirado-en-francia-1211.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/syot-lanza-tomorrow-was-nice-sencillo-inspirado-en-francia-1211.jpg",
-    "fecha": "2026-12-11T11:00:42.567075",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Escena local"
   }
 ]
