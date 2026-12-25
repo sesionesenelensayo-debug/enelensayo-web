@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Xbox Game Pass anuncia 35 juegos para 2027",
+    "artista": "Xbox Game Pass",
+    "intro": "Xbox Game Pass reveló 35 títulos programados para 2027, entre ellos juegos de rol, acción, terror y estrategia.",
+    "telegraph_url": "https://telegra.ph/Xbox-Game-Pass-anuncia-35-juegos-para-2027-12-25",
+    "url": "https://enelensayomedia.com/notas/xbox-game-pass-anuncia-35-juegos-para-2027-1225.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/xbox-game-pass-anuncia-35-juegos-para-2027-1225.jpg",
+    "fecha": "2026-12-25T16:05:51.730990",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Videojuegos"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Cintia Cossio se suma a la demanda legal contra Jesús",
     "artista": "Cintia Cossio y Yetsus",
     "intro": "Tras su paso por La Mansión VIP, el panorama legal para Jesús se complica. Cintia Cossio decidió unirse a la acción legal emprendida por Bellakath…",
@@ -5839,22 +5853,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Chisme"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "IShowSpeed llega a China y robots humanoides lo escoltan en vivo",
-    "artista": "IShowSpeed",
-    "intro": "¡Speed ya está en el futuro! El streamer más eléctrico del planeta aterrizó en Shenzhen y la bienvenida fue de otro nivel…",
-    "telegraph_url": "https://telegra.ph/IShowSpeed-llega-a-China-y-robots-humanoides-lo-escoltan-en-vivo-12-12",
-    "url": "https://enelensayomedia.com/notas/ishowspeed-llega-a-china-y-robots-humanoides-lo-escoltan-en-vivo-1211.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/ishowspeed-llega-a-china-y-robots-humanoides-lo-escoltan-en-vivo-1211.jpg",
-    "fecha": "2026-12-11T19:47:49.491126",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Streaming",
-    "fecha_original": "2026-12-11T19:47:49.491126",
-    "ultima_actualizacion": "2026-12-15T10:34:19.978124",
-    "actualizada": true
   }
 ]
