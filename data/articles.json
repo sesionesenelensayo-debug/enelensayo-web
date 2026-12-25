@@ -1,6 +1,20 @@
 [
   {
     "opinion": false,
+    "tipo": "reportaje",
+    "titulo": "Exatlón México: Equipo Azul gana Villa 360",
+    "artista": "Exatlón México",
+    "intro": "El Equipo Azul obtuvo el poder de la Villa 360 en una nueva jornada de Exatlón México, asegurando las mejores comodidades de la competencia y la oportunidad de donar juguetes a los niños del Teletón.",
+    "telegraph_url": "https://telegra.ph/Exatlón-México-Equipo-Azul-gana-Villa-360-12-25",
+    "url": "https://enelensayomedia.com/notas/exatlon-mexico-equipo-azul-gana-villa-360-1225.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/exatlon-mexico-equipo-azul-gana-villa-360-1225.jpg",
+    "fecha": "2026-12-25T09:09:49.276809",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reality"
+  },
+  {
+    "opinion": false,
     "tipo": "noticia",
     "titulo": "Wendy Guevara acusa a Sergio Mayer de falsedad y traición",
     "artista": "Wendy Guevara y Sergio Mayer",
@@ -5844,19 +5858,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Videojuegos"
-  },
-  {
-    "opinion": false,
-    "tipo": "noticia",
-    "titulo": "La nueva película de Robert Pattinson llegará a Netflix México",
-    "artista": "Robert Pattinson",
-    "intro": "La nueva película titulada 'Perspectiva' llegará a Netflix México en enero de 2027.",
-    "telegraph_url": "https://telegra.ph/La-nueva-película-de-Robert-Pattinson-llegará-a-Netflix-México-12-11",
-    "url": "https://enelensayomedia.com/notas/la-nueva-pelicula-de-robert-pattinson-llegara-a-netflix-mexico-1211.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/la-nueva-pelicula-de-robert-pattinson-llegara-a-netflix-mexico-1211.jpg",
-    "fecha": "2026-12-11T11:15:48.732504",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Cine"
   }
 ]
