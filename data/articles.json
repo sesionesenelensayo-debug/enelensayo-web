@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Los fantasmas de la Casa de los Azulejos en la CDMX",
+    "artista": "la Casa de los Azulejos y sus fantasmas",
+    "intro": "Crónica sobre el emblemático edificio novohispano del Centro Histórico, su historia documentada y las leyendas de apariciones que rondan sus pasillos.",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/los-fantasmas-de-la-casa-de-los-azulejos-en-la-cdmx-1225.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/los-fantasmas-de-la-casa-de-los-azulejos-en-la-cdmx-1225.jpg",
+    "fecha": "2026-12-25T08:10:54.885264",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Historias de terror"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Rumor: Tom Holland como Spider-Man en Avengers: Secret Wars, dicen los hermanos Russo",
     "artista": "Avengers: Secret Wars",
     "intro": "Los hermanos Russo insinuaron que el traje de Spider-Man que apareció en Avengers: Doomsday corresponde al de Tom Holland, lo que ha alimentado rumores sobre su posible regreso en Avengers…",
@@ -5838,19 +5852,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Conciertos"
-  },
-  {
-    "opinion": false,
-    "tipo": "noticia",
-    "titulo": "Iman Vellani confirma su regreso como Ms. Marvel en Avengers: Doomsday",
-    "artista": "Iman Vellani",
-    "intro": "Iman Vellani formará parte de 'Avengers: Doomsday' como Ms. Marvel. La confirmación se dio a conocer el 10 de diciembre de 2026…",
-    "telegraph_url": "https://telegra.ph/Iman-Vellani-confirma-su-regreso-como-Ms-Marvel-en-Avengers-Doomsday-12-11",
-    "url": "https://enelensayomedia.com/notas/iman-vellani-confirma-su-regreso-como-ms-marvel-en-avengers-doomsday-1211.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/iman-vellani-confirma-su-regreso-como-ms-marvel-en-avengers-doomsday-1211.jpg",
-    "fecha": "2026-12-11T10:09:27.591212",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Marvel y DCU"
   }
 ]
