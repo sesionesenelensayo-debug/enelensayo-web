@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Confusión mediática enlace muerte de Jannette Hernández con José Lupa",
+    "artista": "José Lupa",
+    "intro": "Titulares confusos sobre fallecimiento de percusionista vinculan rumores con artista venezolano.",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/confusion-mediatica-enlace-muerte-de-jannette-hernandez-con-jose-lupa-1225.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/confusion-mediatica-enlace-muerte-de-jannette-hernandez-con-jose-lupa-1225.jpg",
+    "fecha": "2026-12-25T16:13:44.155201",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Chisme internacional"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Xbox Game Pass anuncia 35 juegos para 2027",
     "artista": "Xbox Game Pass",
     "intro": "Xbox Game Pass reveló 35 títulos programados para 2027, entre ellos juegos de rol, acción, terror y estrategia.",
@@ -5838,20 +5852,6 @@
     "author": "Oliver Ken",
     "views": 0,
     "archivo": true,
-    "categoria": "Chisme"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Enrique Guzmán sufre fuerte caída en su domicilio",
-    "artista": "Enrique Guzmán",
-    "intro": "Hasta el momento, trasciende que el cantante Enrique Guzmán sufrió una fuerte caída en su casa durante la madrugada del jueves 10 de diciembre de 2026…",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/enrique-guzman-sufre-fuerte-caida-en-su-domicilio-1211.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/enrique-guzman-sufre-fuerte-caida-en-su-domicilio-1211.jpg",
-    "fecha": "2026-12-11T21:02:29.883787",
-    "author": "Oliver Ken",
-    "views": 0,
     "categoria": "Chisme"
   }
 ]
