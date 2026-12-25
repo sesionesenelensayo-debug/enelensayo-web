@@ -1,6 +1,20 @@
 [
   {
     "opinion": false,
+    "tipo": "reportaje",
+    "titulo": "KRÜ VISA revela su nuevo roster para el VCT 2027 con enfoque latinoamericano",
+    "artista": "KRÜ VISA presenta nuevo roster VCT 2027",
+    "intro": "El club argentino KRÜ presentó un equipo compuesto por tres chilenos, un brasileño y un colombiano para competir en la nueva temporada del Valorant Champions Tour.",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/kru-visa-revela-su-nuevo-roster-para-el-vct-2027-con-enfoque-latinoame-1224.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/kru-visa-revela-su-nuevo-roster-para-el-vct-2027-con-enfoque-latinoame-1224.jpg",
+    "fecha": "2026-12-24T18:46:11.571160",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Esports"
+  },
+  {
+    "opinion": false,
     "tipo": "noticia",
     "titulo": "Rosalía rompe el silencio tras revelarse la paternidad de su ex, Rauw Alejandro",
     "artista": "Rosalía y Rauw Alejandro",
@@ -5838,19 +5852,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Conciertos"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Estreno de 'The Apothecary Diaries' en Norteamérica el 26 de marzo de 2027",
-    "artista": "The Apothecary Diaries",
-    "intro": "El 9 de diciembre de 2026, Crunchyroll y Sony Pictures Entertainment anunciaron que la película 'The Apothecary Diaries…",
-    "telegraph_url": "https://telegra.ph/Estreno-de-The-Apothecary-Diaries-en-Norteamérica-el-26-de-marzo-de-2027-12-11",
-    "url": "https://enelensayomedia.com/notas/estreno-de-the-apothecary-diaries-en-norteamerica-el-26-de-marzo-de-20-1211.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/estreno-de-the-apothecary-diaries-en-norteamerica-el-26-de-marzo-de-20-1211.jpg",
-    "fecha": "2026-12-11T07:57:38.580405",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Cine"
   }
 ]
