@@ -1,10 +1,10 @@
 {
- "actualizado": "2026-12-24 12:37",
+ "actualizado": "2026-12-25 02:23",
  "general": [
   {
    "titulo": "El Equipo Azul gana la Villa 360 de Exatlón México 2026",
    "url": "https://enelensayomedia.com/notas/el-equipo-azul-gana-la-villa-360-de-exatlon-mexico-2026-1222.html",
-   "visitas": 9
+   "visitas": 10
   },
   {
    "titulo": "María Félix: la boda cancelada y el hijo perdido",
@@ -37,7 +37,12 @@
    {
     "titulo": "El Equipo Azul gana la Villa 360 de Exatlón México 2026",
     "url": "https://enelensayomedia.com/notas/el-equipo-azul-gana-la-villa-360-de-exatlon-mexico-2026-1222.html",
-    "visitas": 9
+    "visitas": 10
+   },
+   {
+    "titulo": "Exatlón México 2026: Rojos vs Azules en duelo decisivo por La Villa 360",
+    "url": "https://enelensayomedia.com/notas/exatlon-mexico-2026-rojos-vs-azules-en-duelo-decisivo-por-la-villa-360-1224.html",
+    "visitas": 5
    },
    {
     "titulo": "Polémicas y romances sacuden La Granja VIP",
@@ -48,11 +53,6 @@
     "titulo": "Marie Claire Harp y Nicola Porcella conducirán Ring Royale 2",
     "url": "https://enelensayomedia.com/notas/marie-claire-harp-y-nicola-porcella-conduciran-ring-royale-2-1218.html",
     "visitas": 5
-   },
-   {
-    "titulo": "Tanya Rabbit Núñez es la eliminada del Equipo Azul en Exatlón México 10ª temporada",
-    "url": "https://enelensayomedia.com/notas/tanya-rabbit-nunez-es-la-eliminada-del-equipo-azul-en-exatlon-mexico-1-1221.html",
-    "visitas": 4
    }
   ],
   "reportaje": [
@@ -126,11 +126,6 @@
     "titulo": "Limpieza del Juicio Final revela técnica de pinceladas de Miguel Ángel",
     "url": "https://enelensayomedia.com/notas/limpieza-del-juicio-final-revela-tecnica-de-pinceladas-de-miguel-angel-1219.html",
     "visitas": 4
-   },
-   {
-    "titulo": "Doctor Doom y el fenómeno cultural tras el tráiler",
-    "url": "https://enelensayomedia.com/notas/doctor-doom-y-el-fenomeno-cultural-tras-el-trailer-1217.html",
-    "visitas": 4
    }
   ],
   "videojuegos": [
@@ -140,13 +135,13 @@
     "visitas": 8
    },
    {
-    "titulo": "Call of Duty: Modern Warfare 4 ofrece prueba gratuita hasta el 21 de diciembre",
-    "url": "https://enelensayomedia.com/notas/call-of-duty-modern-warfare-4-ofrece-prueba-gratuita-hasta-el-21-de-di-1220.html",
-    "visitas": 6
-   },
-   {
     "titulo": "Sony pierde demanda colectiva por subida de precios de PS5 en EE. UU.",
     "url": "https://enelensayomedia.com/notas/sony-pierde-demanda-colectiva-por-subida-de-precios-de-ps5-en-ee-uu-1222.html",
+    "visitas": 5
+   },
+   {
+    "titulo": "PS5 sube precio",
+    "url": "https://enelensayomedia.com/notas/ps5-sube-precio-1222.html",
     "visitas": 5
    },
    {
@@ -218,6 +213,11 @@
     "visitas": 6
    },
    {
+    "titulo": "Harry Potter estrena temporada en HBO Max esta navidad",
+    "url": "https://enelensayomedia.com/notas/harry-potter-estrena-temporada-en-hbo-max-esta-navidad-1224.html",
+    "visitas": 5
+   },
+   {
     "titulo": "Dragon Ball Super: Beerus: Fecha del episodio 12 y dónde verlo en México",
     "url": "https://enelensayomedia.com/notas/dragon-ball-super-beerus-fecha-del-episodio-12-y-donde-verlo-en-mexico-1220.html",
     "visitas": 5
@@ -230,6 +230,11 @@
     "visitas": 5
    },
    {
+    "titulo": "Mustafa Ali deja TNA y es contratado oficialmente por AEW",
+    "url": "https://enelensayomedia.com/notas/mustafa-ali-deja-tna-y-es-contratado-oficialmente-por-aew-1224.html",
+    "visitas": 4
+   },
+   {
     "titulo": "Chelsea Green sufre lesión en el tobillo y se espera 6 meses de baja",
     "url": "https://enelensayomedia.com/notas/chelsea-green-sufre-lesion-en-el-tobillo-y-se-espera-6-meses-de-baja-1222.html",
     "visitas": 4
@@ -237,11 +242,6 @@
    {
     "titulo": "Mysterio deja AAA tras perder el Megacampeonato ante El Grande Americano",
     "url": "https://enelensayomedia.com/notas/mysterio-deja-aaa-tras-perder-el-megacampeonato-ante-el-grande-america-1220.html",
-    "visitas": 4
-   },
-   {
-    "titulo": "MJF recupera el Campeonato Mundial de AEW en Worlds End 2026",
-    "url": "https://enelensayomedia.com/notas/mjf-recupera-el-campeonato-mundial-de-aew-en-worlds-end-2026-1220.html",
     "visitas": 4
    }
   ],
@@ -266,15 +266,13 @@
   ],
   "conciertos": [
    {
-    "titulo": "Álvaro Lozano inaugura el ciclo La Generación Ascendente en el Auditorio Nacional",
-    "url": "https://enelensayomedia.com/notas/alvaro-lozano-inaugura-el-ciclo-la-generacion-ascendente-en-el-auditor-1224.html",
-    "visitas": 3
-   }
-  ],
-  "biografía": [
+    "titulo": "División Minúscula celebra 30 años con concierto en el Palacio de los Deportes",
+    "url": "https://enelensayomedia.com/notas/division-minuscula-celebra-30-anos-con-concierto-en-el-palacio-de-los-1219.html",
+    "visitas": 4
+   },
    {
-    "titulo": "Clint Eastwood: el legado del actor y director estadounidense",
-    "url": "https://enelensayomedia.com/notas/clint-eastwood-el-legado-del-actor-y-director-estadounidense-1223.html",
+    "titulo": "Ballena Sound presenta 'Noventeo' el sábado 26 de diciembre",
+    "url": "https://enelensayomedia.com/notas/ballena-sound-presenta-noventeo-el-sabado-26-de-diciembre-1224.html",
     "visitas": 3
    }
   ]
