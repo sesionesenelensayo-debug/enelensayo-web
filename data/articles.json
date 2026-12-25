@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "El Cascanueces celebra 25 años en el Auditorio Nacional",
+    "artista": "El Cascanueces",
+    "intro": "El Cascanueces regresa al Auditorio Nacional con su 25.º aniversario. La temporada 2026 inició el 18 de diciembre y reúne a 240 artistas…",
+    "telegraph_url": "https://telegra.ph/El-Cascanueces-celebra-25-años-en-el-Auditorio-Nacional-12-25",
+    "url": "https://enelensayomedia.com/notas/el-cascanueces-celebra-25-anos-en-el-auditorio-nacional-1225.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/el-cascanueces-celebra-25-anos-en-el-auditorio-nacional-1225.jpg",
+    "fecha": "2026-12-25T08:39:04.211090",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reportaje"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Sonic Racing: CrossWorlds anuncia DLC oficial de Evangelion para enero 2027",
     "artista": "Sonic Racing: CrossWorlds",
     "intro": "SEGA confirmó que el contenido descargable de Evangelion llegará a Sonic Racing: CrossWorlds el 13 de enero de 2027.",
@@ -5838,19 +5852,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Reality"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Estrenos en streaming del 7 al 13 de diciembre: qué ver en Netflix, Prime Video, HBO Max y Disney+",
-    "artista": "Netflix",
-    "intro": "Netflix, Disney+, Prime Video y HBO Max ofrecen nuevos contenidos entre el 7 y el 13 de diciembre de 2026.",
-    "telegraph_url": "https://telegra.ph/Estrenos-en-streaming-del-7-al-13-de-diciembre-qué-ver-en-Netflix-Prime-Video-HBO-Max-y-Disney-12-11",
-    "url": "https://enelensayomedia.com/notas/estrenos-en-streaming-del-7-al-13-de-diciembre-que-ver-en-netflix-prim-1211.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/estrenos-en-streaming-del-7-al-13-de-diciembre-que-ver-en-netflix-prim-1211.jpg",
-    "fecha": "2026-12-11T10:28:56.251342",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Cultura"
   }
 ]
