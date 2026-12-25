@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "El legado de George Michael en el pop",
+    "artista": "George Michael",
+    "intro": "George Michael, nacido como Georgios Kyriacos Panayiotou el 25 de junio de 1963, falleció el 25 de diciembre de 2016 en Goring-on-Thames, Oxfordshire.",
+    "telegraph_url": "https://telegra.ph/El-legado-de-George-Michael-en-el-pop-12-25",
+    "url": "https://enelensayomedia.com/notas/el-legado-de-george-michael-en-el-pop-1225.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/el-legado-de-george-michael-en-el-pop-1225.jpg",
+    "fecha": "2026-12-25T11:04:53.957846",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reportaje"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Avengers: Doomsday supera mil mdd en seis días y arrasa en México",
     "artista": "Avengers: Doomsday",
     "intro": "El estreno de Avengers: Doomsday dejó un balance histórico: más de mil millones de dólares en seis días…",
@@ -5841,19 +5855,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Chisme"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "La Cobra arremeta contra el fútbol chileno en su stream: 'Es la Kings League'",
-    "artista": "La Cobra",
-    "intro": "La Cobra defendió al club histórico, mencionando su título de Copa Libertadores 1991. El debate generó polémica y controversia en redes sociales.",
-    "telegraph_url": "https://telegra.ph/La-Cobra-arremeta-contra-el-fútbol-chileno-en-su-stream-Es-la-Kings-League-12-11",
-    "url": "https://enelensayomedia.com/notas/la-cobra-arremeta-contra-el-futbol-chileno-en-su-stream-es-la-kings-le-1211.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/la-cobra-arremeta-contra-el-futbol-chileno-en-su-stream-es-la-kings-le-1211.jpg",
-    "fecha": "2026-12-11T15:12:36.686073",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Streaming"
   }
 ]
