@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Pim Pau celebra diez años de Recreo en el Teatro Cantoral",
+    "artista": "Pim Pau",
+    "intro": "La agrupación argentina-brasileña Pim Pau festeja una década de su disco debut 'Recreo' con un concierto familiar en la Ciudad de México.",
+    "telegraph_url": "https://telegra.ph/Pim-Pau-celebra-diez-años-de-Recreo-en-el-Teatro-Cantoral-12-25",
+    "url": "https://enelensayomedia.com/notas/pim-pau-celebra-diez-anos-de-recreo-en-el-teatro-cantoral-1225.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/pim-pau-celebra-diez-anos-de-recreo-en-el-teatro-cantoral-1225.jpg",
+    "fecha": "2026-12-25T16:33:56.016611",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reportaje"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Confusión mediática enlace muerte de Jannette Hernández con José Lupa",
     "artista": "José Lupa",
     "intro": "Titulares confusos sobre fallecimiento de percusionista vinculan rumores con artista venezolano.",
@@ -5838,20 +5852,5 @@
     "fecha_original": "2026-12-11T10:13:18.822672",
     "ultima_actualizacion": "2026-12-12T07:06:14.919239",
     "actualizada": true
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Chisme de Nodal: Belinda, Cazzu y Ángela, tres mujeres y un romance conturbado",
-    "artista": "Nodal",
-    "intro": "En el video 'El chisme de Nodal: Belinda, Cazzu y Ángela: así dicen que pasó todo' del canal En el Ensayo Media se narra el romance del cantante Christian Nodal con tres mujeres públicas…",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/chisme-de-nodal-belinda-cazzu-y-angela-tres-mujeres-y-un-romance-contu-1211.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/chisme-de-nodal-belinda-cazzu-y-angela-tres-mujeres-y-un-romance-contu-1211.jpg",
-    "fecha": "2026-12-11T21:49:12.477395",
-    "author": "Oliver Ken",
-    "views": 0,
-    "archivo": true,
-    "categoria": "Chisme"
   }
 ]
