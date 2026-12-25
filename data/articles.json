@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Jorge D’Alessio confirma romance con Ferka",
+    "artista": "Jorge D’Alessio",
+    "intro": "El panorama sentimental de la escena musical mexicana da un giro inesperado. Jorge D’Alessio confirmó oficialmente su relación con la conductora María Fernanda Quiroz, conocida como Ferka.",
+    "telegraph_url": "https://telegra.ph/Jorge-DAlessio-confirma-romance-con-Ferka-12-25",
+    "url": "https://enelensayomedia.com/notas/jorge-dalessio-confirma-romance-con-ferka-1225.html",
+    "imagen_url": "https://enelensayomedia.com/img/prensa/cara_aa086f4dcd92.jpg",
+    "fecha": "2026-12-25T14:04:01.478076",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Chisme"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Mini Vikingo vuelve al ring dos meses después de su lesión",
     "artista": "Mini Vikingo",
     "intro": "Mini Vikingo sorprendió al público al regresar al cuadrilátero apenas dos meses después de una operación de codo que le obligó a abandonar la competición.",
@@ -5839,19 +5853,5 @@
     "fecha_original": "2026-12-11T09:07:35.157263",
     "ultima_actualizacion": "2026-12-11T17:50:53.817323",
     "actualizada": true
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Adriano Zendejas camina 120 km con la Virgen en la espalda y llega a Guadalupe",
-    "artista": "Adriano Zendejas",
-    "intro": "Adriano Zendejas, conocido como 'Maestro Shifu', realizó una peregrinación a pie de más de 120 kilómetros desde Pachuca hasta la Basílica de Guadalupe…",
-    "telegraph_url": "https://telegra.ph/Adriano-Zendejas-camina-120-km-con-la-Virgen-en-la-espalda-y-llega-a-Guadalupe-12-11",
-    "url": "https://enelensayomedia.com/notas/adriano-zendejas-camina-120-km-con-la-virgen-en-la-espalda-y-llega-a-g-1211.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/adriano-zendejas-camina-120-km-con-la-virgen-en-la-espalda-y-llega-a-g-1211.jpg",
-    "fecha": "2026-12-11T17:13:14.071357",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Streaming"
   }
 ]
