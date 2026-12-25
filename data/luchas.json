@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24 23:55",
+ "actualizado": "2026-12-25 06:00",
  "campeones": {
   "WWE": [
    {
@@ -369,7 +369,7 @@
  },
  "eventos": [
   {
-   "nombre": "Especial viernes",
+   "nombre": "Especial",
    "promocion": "CMLL",
    "fecha": "2026-12-25",
    "lugar": "Arena México",
@@ -377,21 +377,7 @@
    "precio": "",
    "campeonatos": [],
    "fuente": "https://cmll.com/cartelera/",
-   "img": "img/luchas/o-cmll-especial-viernes.jpg",
-   "credito": "Imagen: CMLL · cmll.com (sitio oficial)",
-   "credito_url": "https://cmll.com/cartelera/"
-  },
-  {
-   "nombre": "Sábado",
-   "promocion": "CMLL",
-   "fecha": "2026-12-26",
-   "lugar": "Arena Coliseo",
-   "ciudad": "Ciudad de México",
-   "precio": "desde $300",
-   "campeonatos": [],
-   "fuente": "https://cmll.com/cartelera/",
-   "precio_fuente": "https://www.posta.com.mx/cdmx/retro-game-fest-2026-llega-a-cdmx-fechas-sede-y-precio-de-los-boletos/vl2289516",
-   "img": "img/luchas/o-cmll-sabado.jpg",
+   "img": "img/luchas/o-cmll-especial.jpg",
    "credito": "Imagen: CMLL · cmll.com (sitio oficial)",
    "credito_url": "https://cmll.com/cartelera/"
   },
@@ -422,71 +408,61 @@
    "credito_url": "https://cmll.com/cartelera/"
   },
   {
-   "nombre": "Martes",
-   "promocion": "CMLL",
-   "fecha": "2026-12-29",
-   "lugar": "Arena Coliseo de Occidente",
-   "ciudad": "Ciudad de México",
+   "nombre": "defensa del campeonato mundial",
+   "promocion": "AEW",
+   "fecha": "2027-01-01",
+   "lugar": "",
+   "ciudad": "",
    "precio": "",
-   "campeonatos": [],
-   "fuente": "https://cmll.com/cartelera/",
-   "img": "img/luchas/o-cmll-martes.jpg",
-   "credito": "Imagen: CMLL · cmll.com (sitio oficial)",
-   "credito_url": "https://cmll.com/cartelera/"
+   "campeonatos": [
+    "Campeonato Mundial de AEW"
+   ],
+   "fuente": "https://www.prwrestling.com/nw/mjf-desata-polemica-antes-de-wrestle-kingdom-al-comparar-a-los-luchadores-de-japon-con-ninos-de-kinder/",
+   "img": "img/luchas/o-aew-defensa-del-campeonato-mundial.jpg",
+   "credito": "Imagen: AEW · prwrestling.com (sitio oficial)",
+   "credito_url": "https://www.prwrestling.com/nw/mjf-desata-polemica-antes-de-wrestle-kingdom-al-comparar-a-los-luchadores-de-japon-con-ninos-de-kinder/"
   },
   {
-   "nombre": "NJPW Wrestle Kingdom 21",
+   "nombre": "Wrestle Kingdom 21",
    "promocion": "NJPW",
    "fecha": "2027-01-04",
    "lugar": "Tokyo Dome",
-   "ciudad": "Tokio",
-   "precio": "$39.99",
+   "ciudad": "Tokyo",
+   "precio": "",
    "campeonatos": [
+    "IWGP Junior Heavyweight Championship",
     "IWGP Heavyweight Championship"
    ],
-   "fuente": "https://www.allelitewrestling.com/",
-   "img": "img/luchas/o-njpw-njpw-wrestle-kingdom-21.jpg",
-   "credito": "Imagen: NJPW · pwtorch.com (sitio oficial)",
-   "credito_url": "https://pwtorch.com/site/2026/12/15/new-japan-central-how-to-watch-new-japan-events-complete-list-of-upcoming-matches-and-lineups-english-and-japanese-commentary-availability"
+   "fuente": "https://sports.yahoo.com/articles/aew-mjf-set-njpw-debut-155318763.html",
+   "img": "img/luchas/o-njpw-wrestle-kingdom-21.jpg",
+   "credito": "Imagen: NJPW · wrestlekingdom.njpw.co.jp (sitio oficial)",
+   "credito_url": "https://wrestlekingdom.njpw.co.jp/en/"
   },
   {
-   "nombre": "AEW Dynamite: Cedar Park",
-   "promocion": "AEW",
-   "fecha": "2027-01-06",
-   "lugar": "H-E-B Center",
-   "ciudad": "Cedar Park",
-   "precio": "",
-   "campeonatos": [],
-   "fuente": "https://www.allelitewrestling.com/",
-   "img": "img/luchas/o-aew-aew-dynamite-cedar-park.jpg",
-   "credito": "Imagen: AEW · allelitewrestling.com (sitio oficial)",
-   "credito_url": "https://www.allelitewrestling.com/aew-events"
-  },
-  {
-   "nombre": "WWE Royal Rumble 2027",
+   "nombre": "Royal Rumble",
    "promocion": "WWE",
-   "fecha": "2027-01-29",
-   "lugar": "",
-   "ciudad": "",
+   "fecha": "2027-02-06",
+   "lugar": "State Farm Stadium",
+   "ciudad": "Glendale",
    "precio": "",
    "campeonatos": [],
-   "fuente": "https://superluchas.com/dragon-gate-resultados-the-gate-of-miyane-2026/",
-   "img": "img/luchas/o-wwe-wwe-royal-rumble-2027.jpg",
-   "credito": "Imagen: WWE · superluchas.com (sitio oficial)",
-   "credito_url": "https://superluchas.com/aaa-llega-a-la-arena-ciudad-de-mexico-sin-evento-magno/"
+   "fuente": "https://ahoramismo.com/deportes/pro-wrestling/wwe-evalua-adelantar-summerslam-2027-por-aew-revolution/",
+   "img": "img/luchas/o-wwe-royal-rumble.jpg",
+   "credito": "Imagen: WWE · sportsbrackets.net (sitio oficial)",
+   "credito_url": "https://sportsbrackets.net/2026/07/29/2026-wwe-ppv-schedule/"
   },
   {
-   "nombre": "AEW Dynasty 2027",
+   "nombre": "AEW Revolution 2027",
    "promocion": "AEW",
-   "fecha": "2027-04-08",
-   "lugar": "",
-   "ciudad": "",
-   "precio": "",
+   "fecha": "2027-04-10",
+   "lugar": "SoFi Stadium",
+   "ciudad": "Inglewood",
+   "precio": "a partir de 78.95 dólares",
    "campeonatos": [],
-   "fuente": "https://superluchas.com/dragon-gate-resultados-the-gate-of-miyane-2026/",
-   "img": "img/luchas/o-aew-aew-dynasty-2027.jpg",
-   "credito": "Imagen: AEW · superluchas.com (sitio oficial)",
-   "credito_url": "https://superluchas.com/aaa-llega-a-la-arena-ciudad-de-mexico-sin-evento-magno/"
+   "fuente": "https://www.prwrestling.com/nw/corrigen-la-cifra-de-boletos-de-aew-revolution-2027-tras-descubrir-mas-de-3400-entradas-que-quedaron-fuera-del-conteo/",
+   "img": "img/luchas/o-promo-aew.jpg",
+   "credito": "Imagen: AEW · allelitewrestling.com (sitio oficial)",
+   "credito_url": "https://www.allelitewrestling.com/"
   }
  ],
  "fuentes": "Campeones: Wikipedia. Funciones: páginas oficiales y de boletos citadas en cada tarjeta. Fotos: Wikimedia Commons (licencias libres) y sitios oficiales, con crédito en cada imagen."
