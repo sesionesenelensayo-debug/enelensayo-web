@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Shah Rukh Khan supera taquilla con su película",
+    "artista": "Shah Rukh Khan",
+    "intro": "El estreno mundial de la película de acción protagonizada por Shah Rukh Khan se registra este 24 de diciembre de 2026, marcando el regreso del actor como protagonista tras un paréntesis de tres años.",
+    "telegraph_url": "https://telegra.ph/Shah-Rukh-Khan-supera-taquilla-con-su-película-12-25",
+    "url": "https://enelensayomedia.com/notas/shah-rukh-khan-supera-taquilla-con-su-pelicula-1225.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/shah-rukh-khan-supera-taquilla-con-su-pelicula-1225.jpg",
+    "fecha": "2026-12-25T09:24:20.461047",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Cine"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Blanca Romero y su ruptura con Quique Sánchez Flores: detalles y polémicas",
     "artista": "Blanca Romero",
     "intro": "La mediática separación entre la actriz Blanca Romero y el entrenador Quique Sánchez Flores genera controversia tras revelaciones televisivas y entrevistas exclusivas.",
@@ -5841,22 +5855,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Agenda woke"
-  },
-  {
-    "opinion": false,
-    "tipo": "noticia",
-    "titulo": "Cazzu inicia venta de boletos para su gira 'Adiós Latinaje Tour' en México",
-    "artista": "Cazzu",
-    "intro": "La venta general de boletos comenzó el 10 de diciembre de 2026 para conciertos en CDMX, Guadalajara y Monterrey.",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/cazzu-inicia-venta-de-boletos-para-su-gira-adios-latinaje-tour-en-mexi-1211.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/cazzu-inicia-venta-de-boletos-para-su-gira-adios-latinaje-tour-en-mexi-1211.jpg",
-    "fecha": "2026-12-11T11:51:26.937649",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Conciertos",
-    "fecha_original": "2026-12-11T11:05:53.102708",
-    "ultima_actualizacion": "2026-12-14T11:10:45.172600",
-    "actualizada": true
   }
 ]
