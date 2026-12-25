@@ -2,6 +2,21 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "El secreto detrás de la muerte de George Michael",
+    "artista": "George Michael",
+    "intro": "En el video del canal En el Ensayo Media se aborda el trágico final del músico George Michael en el día de Navidad de 2016.",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/el-secreto-detras-de-la-muerte-de-george-michael-1225.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/el-secreto-detras-de-la-muerte-de-george-michael-1225.jpg",
+    "fecha": "2026-12-25T11:55:39.532367",
+    "author": "Oliver Ken",
+    "views": 0,
+    "archivo": true,
+    "categoria": "Biografía"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Erik Rubín exhibe a falso valet parking tras incidente vial",
     "artista": "Erik Rubín",
     "intro": "El cantante y actor mexicano Erik Rubín denunció y exhibió recientemente a través de sus historias de Instagram a un supuesto valet parking al que atrapó echando carreritas con su vehículo en lugar…",
@@ -783,7 +798,7 @@
     "views": 0,
     "categoria": "Conciertos",
     "fecha_original": "2026-12-23T11:56:27.179714",
-    "ultima_actualizacion": "2026-12-24T12:02:28.566844",
+    "ultima_actualizacion": "2026-12-25T11:56:08.480345",
     "actualizada": true
   },
   {
@@ -5838,20 +5853,6 @@
     "url": "https://enelensayomedia.com/notas/justin-timberlake-estrena-serie-documental-y-revive-polemicas-1211.html",
     "imagen_url": "https://enelensayomedia.com/img/notas/justin-timberlake-estrena-serie-documental-y-revive-polemicas-1211.jpg",
     "fecha": "2026-12-11T16:20:57.207912",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Cultura"
-  },
-  {
-    "opinion": false,
-    "tipo": "entrevista",
-    "titulo": "Britney Spears concede inusual entrevista sobre Instagram y rechaza citas",
-    "artista": "Britney Spears",
-    "intro": "Britney Spears concedió una entrevista tipo preguntas y respuestas a Interview Magazine el 9 de diciembre de 2026, donde abordó su presencia en Instagram y rechazó cualquier intento de relacionarse.",
-    "telegraph_url": "https://telegra.ph/Britney-Spears-concede-inusual-entrevista-sobre-Instagram-y-rechaza-citas-12-11",
-    "url": "https://enelensayomedia.com/notas/britney-spears-concede-inusual-entrevista-sobre-instagram-y-rechaza-ci-1211.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/britney-spears-concede-inusual-entrevista-sobre-instagram-y-rechaza-ci-1211.jpg",
-    "fecha": "2026-12-11T16:19:26.005219",
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Cultura"

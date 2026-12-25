@@ -1,52 +1,12 @@
 {
- "Reportaje": {
+ "Biografía": {
   "shorts": [
    {
     "id": "d2D21Yao0xs",
-    "titulo": "El legado de George Michael en el pop",
+    "titulo": "El secreto detrás de la muerte de George Michael",
     "fecha": "2026-12-25",
-    "nota": "https://enelensayomedia.com/notas/el-legado-de-george-michael-en-el-pop-1225.html"
+    "nota": "https://enelensayomedia.com/notas/el-secreto-detras-de-la-muerte-de-george-michael-1225.html"
    },
-   {
-    "id": "TaxEmHtUwbw",
-    "titulo": "«Enamorada de ti» de Selena: la fusión freestyle-tejana que marcó décadas",
-    "fecha": "2026-12-16",
-    "nota": "https://enelensayomedia.com/notas/enamorada-de-ti-de-selena-la-fusion-freestyle-tejana-que-marco-decadas-1216.html"
-   },
-   {
-    "id": "avE2Bsl6hMo",
-    "titulo": "«The Chronic» de Dr. Dre celebra 34 años con legado imborrable",
-    "fecha": "2026-12-15",
-    "nota": "https://enelensayomedia.com/notas/the-chronic-de-dr-dre-celebra-34-anos-con-legado-imborrable-1215.html"
-   },
-   {
-    "id": "7n39-gQhaN8",
-    "titulo": "Beyoncé celebra 13 años de su álbum homónimo con temática postfeminista y producción experimental",
-    "fecha": "2026-12-13",
-    "nota": "https://enelensayomedia.com/notas/beyonce-celebra-13-anos-de-su-album-homonimo-con-tematica-postfeminist-1213.html"
-   }
-  ],
-  "longs": []
- },
- "Datos curiosos": {
-  "shorts": [
-   {
-    "id": "kaKsBS1LNBA",
-    "titulo": "5 curiosidades de Amy Winehouse",
-    "fecha": "2026-12-23",
-    "nota": "https://enelensayomedia.com/notas/5-curiosidades-de-amy-winehouse-1223.html"
-   },
-   {
-    "id": "VQg5L3RfS8Q",
-    "titulo": "Mito del 10% del cerebro: la evidencia muestra actividad casi total",
-    "fecha": "2026-12-21",
-    "nota": "https://enelensayomedia.com/notas/mito-del-10-del-cerebro-la-evidencia-muestra-actividad-casi-total-1221.html"
-   }
-  ],
-  "longs": []
- },
- "Biografía": {
-  "shorts": [
    {
     "id": "dkj7jYaKGLY",
     "titulo": "María Félix: la boda que canceló y el hijo que perdió",
@@ -81,6 +41,23 @@
    }
   ]
  },
+ "Datos curiosos": {
+  "shorts": [
+   {
+    "id": "kaKsBS1LNBA",
+    "titulo": "5 curiosidades de Amy Winehouse",
+    "fecha": "2026-12-23",
+    "nota": "https://enelensayomedia.com/notas/5-curiosidades-de-amy-winehouse-1223.html"
+   },
+   {
+    "id": "VQg5L3RfS8Q",
+    "titulo": "Mito del 10% del cerebro: la evidencia muestra actividad casi total",
+    "fecha": "2026-12-21",
+    "nota": "https://enelensayomedia.com/notas/mito-del-10-del-cerebro-la-evidencia-muestra-actividad-casi-total-1221.html"
+   }
+  ],
+  "longs": []
+ },
  "Música": {
   "shorts": [
    {
@@ -108,6 +85,29 @@
     "nota": "https://enelensayomedia.com/notas/descubrio-una-cueva-con-cristales-de-13-metros-y-nadie-salio-vivo-10-m-1221.html"
    }
   ]
+ },
+ "Reportaje": {
+  "shorts": [
+   {
+    "id": "TaxEmHtUwbw",
+    "titulo": "«Enamorada de ti» de Selena: la fusión freestyle-tejana que marcó décadas",
+    "fecha": "2026-12-16",
+    "nota": "https://enelensayomedia.com/notas/enamorada-de-ti-de-selena-la-fusion-freestyle-tejana-que-marco-decadas-1216.html"
+   },
+   {
+    "id": "avE2Bsl6hMo",
+    "titulo": "«The Chronic» de Dr. Dre celebra 34 años con legado imborrable",
+    "fecha": "2026-12-15",
+    "nota": "https://enelensayomedia.com/notas/the-chronic-de-dr-dre-celebra-34-anos-con-legado-imborrable-1215.html"
+   },
+   {
+    "id": "7n39-gQhaN8",
+    "titulo": "Beyoncé celebra 13 años de su álbum homónimo con temática postfeminista y producción experimental",
+    "fecha": "2026-12-13",
+    "nota": "https://enelensayomedia.com/notas/beyonce-celebra-13-anos-de-su-album-homonimo-con-tematica-postfeminist-1213.html"
+   }
+  ],
+  "longs": []
  },
  "Cine": {
   "shorts": [
