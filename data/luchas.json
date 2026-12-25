@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24 17:49",
+ "actualizado": "2026-12-24 23:55",
  "campeones": {
   "WWE": [
    {
@@ -369,25 +369,12 @@
  },
  "eventos": [
   {
-   "nombre": "AEW Revolution presented by Upper Deck at SoFi Stadium",
-   "promocion": "AEW",
-   "fecha": "2026-12-24",
-   "lugar": "SoFi Stadium",
-   "ciudad": "Los Ángeles",
-   "precio": "",
-   "campeonatos": [],
-   "fuente": "https://www.allelitewrestling.com/",
-   "img": "img/luchas/o-aew-aew-revolution-presented-by-upper-deck-at-sofi.jpg",
-   "credito": "Imagen: AEW · allelitewrestling.com (sitio oficial)",
-   "credito_url": "https://www.allelitewrestling.com/"
-  },
-  {
    "nombre": "Especial viernes",
    "promocion": "CMLL",
    "fecha": "2026-12-25",
    "lugar": "Arena México",
    "ciudad": "Ciudad de México",
-   "precio": "Boletos →",
+   "precio": "",
    "campeonatos": [],
    "fuente": "https://cmll.com/cartelera/",
    "img": "img/luchas/o-cmll-especial-viernes.jpg",
@@ -400,9 +387,10 @@
    "fecha": "2026-12-26",
    "lugar": "Arena Coliseo",
    "ciudad": "Ciudad de México",
-   "precio": "Boletos →",
+   "precio": "desde $300",
    "campeonatos": [],
    "fuente": "https://cmll.com/cartelera/",
+   "precio_fuente": "https://www.posta.com.mx/cdmx/retro-game-fest-2026-llega-a-cdmx-fechas-sede-y-precio-de-los-boletos/vl2289516",
    "img": "img/luchas/o-cmll-sabado.jpg",
    "credito": "Imagen: CMLL · cmll.com (sitio oficial)",
    "credito_url": "https://cmll.com/cartelera/"
@@ -413,7 +401,7 @@
    "fecha": "2026-12-27",
    "lugar": "Arena México",
    "ciudad": "Ciudad de México",
-   "precio": "Boletos →",
+   "precio": "",
    "campeonatos": [],
    "fuente": "https://cmll.com/cartelera/",
    "img": "img/luchas/o-cmll-domingo-familiar.jpg",
@@ -426,7 +414,7 @@
    "fecha": "2026-12-28",
    "lugar": "Arena Puebla",
    "ciudad": "Puebla",
-   "precio": "Boletos →",
+   "precio": "",
    "campeonatos": [],
    "fuente": "https://cmll.com/cartelera/",
    "img": "img/luchas/o-cmll-lunes-clasico.jpg",
@@ -439,7 +427,7 @@
    "fecha": "2026-12-29",
    "lugar": "Arena Coliseo de Occidente",
    "ciudad": "Ciudad de México",
-   "precio": "Boletos →",
+   "precio": "",
    "campeonatos": [],
    "fuente": "https://cmll.com/cartelera/",
    "img": "img/luchas/o-cmll-martes.jpg",
@@ -451,9 +439,11 @@
    "promocion": "NJPW",
    "fecha": "2027-01-04",
    "lugar": "Tokyo Dome",
-   "ciudad": "Tokyo",
+   "ciudad": "Tokio",
    "precio": "$39.99",
-   "campeonatos": [],
+   "campeonatos": [
+    "IWGP Heavyweight Championship"
+   ],
    "fuente": "https://www.allelitewrestling.com/",
    "img": "img/luchas/o-njpw-njpw-wrestle-kingdom-21.jpg",
    "credito": "Imagen: NJPW · pwtorch.com (sitio oficial)",
@@ -473,53 +463,30 @@
    "credito_url": "https://www.allelitewrestling.com/aew-events"
   },
   {
-   "nombre": "Royal Rumble 2027",
+   "nombre": "WWE Royal Rumble 2027",
    "promocion": "WWE",
-   "fecha": "2027-02-06",
-   "lugar": "State Farm Stadium",
-   "ciudad": "Glendale",
+   "fecha": "2027-01-29",
+   "lugar": "",
+   "ciudad": "",
    "precio": "",
    "campeonatos": [],
-   "fuente": "https://ahoramismo.com/deportes/pro-wrestling/wwe-evalua-adelantar-summerslam-2027-por-aew-revolution/",
-   "img": "img/luchas/o-wwe-royal-rumble-2027.jpg",
-   "credito": "Imagen: WWE · wrestleseek.com (sitio oficial)",
-   "credito_url": "https://wrestleseek.com/upcoming-ples/"
+   "fuente": "https://superluchas.com/dragon-gate-resultados-the-gate-of-miyane-2026/",
+   "img": "img/luchas/o-wwe-wwe-royal-rumble-2027.jpg",
+   "credito": "Imagen: WWE · superluchas.com (sitio oficial)",
+   "credito_url": "https://superluchas.com/aaa-llega-a-la-arena-ciudad-de-mexico-sin-evento-magno/"
   },
   {
-   "nombre": "AEW Revolution 2027",
+   "nombre": "AEW Dynasty 2027",
    "promocion": "AEW",
-   "fecha": "2027-04-10",
-   "lugar": "SoFi Stadium",
-   "ciudad": "Inglewood",
+   "fecha": "2027-04-08",
+   "lugar": "",
+   "ciudad": "",
    "precio": "",
    "campeonatos": [],
-   "fuente": "https://ahoramismo.com/deportes/pro-wrestling/wwe-evalua-adelantar-summerslam-2027-por-aew-revolution/",
-   "img": "img/luchas/o-promo-aew.jpg",
-   "credito": "Imagen: AEW · allelitewrestling.com (sitio oficial)",
-   "credito_url": "https://www.allelitewrestling.com/"
-  },
-  {
-   "nombre": "NXT Stand & Deliver 2027",
-   "promocion": "WWE",
-   "fecha": "2027-04-16",
-   "lugar": "Infosys Theater at Madison Square Garden",
-   "ciudad": "Nueva York",
-   "precio": "",
-   "campeonatos": [],
-   "fuente": "https://ahoramismo.com/deportes/pro-wrestling/wwe-evalua-adelantar-summerslam-2027-por-aew-revolution/"
-  },
-  {
-   "nombre": "WrestleMania 43",
-   "promocion": "WWE",
-   "fecha": "2027-04-20",
-   "lugar": "Riad, Arabia Saudita",
-   "ciudad": "Riad",
-   "precio": "",
-   "campeonatos": [],
-   "fuente": "https://ahoramismo.com/deportes/pro-wrestling/wwe-evalua-adelantar-summerslam-2027-por-aew-revolution/",
-   "img": "img/luchas/o-wwe-wrestlemania-43.jpg",
-   "credito": "Imagen: WWE · sportsbrackets.net (sitio oficial)",
-   "credito_url": "https://sportsbrackets.net/2026/07/29/2026-wwe-ppv-schedule/"
+   "fuente": "https://superluchas.com/dragon-gate-resultados-the-gate-of-miyane-2026/",
+   "img": "img/luchas/o-aew-aew-dynasty-2027.jpg",
+   "credito": "Imagen: AEW · superluchas.com (sitio oficial)",
+   "credito_url": "https://superluchas.com/aaa-llega-a-la-arena-ciudad-de-mexico-sin-evento-magno/"
   }
  ],
  "fuentes": "Campeones: Wikipedia. Funciones: páginas oficiales y de boletos citadas en cada tarjeta. Fotos: Wikimedia Commons (licencias libres) y sitios oficiales, con crédito en cada imagen."
