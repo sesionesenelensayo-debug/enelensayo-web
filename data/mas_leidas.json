@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25 05:34",
+ "actualizado": "2026-12-25 08:45",
  "general": [
   {
    "titulo": "El Equipo Azul gana la Villa 360 de Exatlón México 2026",
@@ -84,9 +84,9 @@
     "visitas": 6
    },
    {
-    "titulo": "Alex Casini sobre su nuevo sencillo: «un millón» de nuevos comienzos",
-    "url": "https://enelensayomedia.com/notas/alex-casini-sobre-su-nuevo-sencillo-un-millon-de-nuevos-comienzos-1218.html",
-    "visitas": 6
+    "titulo": "La Granja VIP 2 se enfrenta en su gran final con 5 concursantes",
+    "url": "https://enelensayomedia.com/notas/la-granja-vip-2-se-enfrenta-en-su-gran-final-con-5-concursantes-1220.html",
+    "visitas": 5
    }
   ],
   "doblaje": [
@@ -106,9 +106,9 @@
     "visitas": 6
    },
    {
-    "titulo": "Speechify elimina clonación de voz tras investigación de senadora Hassan",
-    "url": "https://enelensayomedia.com/notas/speechify-elimina-clonacion-de-voz-tras-investigacion-de-senadora-hass-1218.html",
-    "visitas": 6
+    "titulo": "Hit & Run remaster llega con doblaje al español latino y castellano en 2027",
+    "url": "https://enelensayomedia.com/notas/hit-run-remaster-llega-con-doblaje-al-espanol-latino-y-castellano-en-2-1224.html",
+    "visitas": 4
    }
   ],
   "cultura": [
@@ -135,6 +135,11 @@
     "visitas": 8
    },
    {
+    "titulo": "Call of Duty: Modern Warfare 4 ofrece prueba gratuita hasta el 21 de diciembre",
+    "url": "https://enelensayomedia.com/notas/call-of-duty-modern-warfare-4-ofrece-prueba-gratuita-hasta-el-21-de-di-1220.html",
+    "visitas": 6
+   },
+   {
     "titulo": "Sony pierde demanda colectiva por subida de precios de PS5 en EE. UU.",
     "url": "https://enelensayomedia.com/notas/sony-pierde-demanda-colectiva-por-subida-de-precios-de-ps5-en-ee-uu-1222.html",
     "visitas": 5
@@ -143,10 +148,22 @@
     "titulo": "PS5 sube precio",
     "url": "https://enelensayomedia.com/notas/ps5-sube-precio-1222.html",
     "visitas": 5
+   }
+  ],
+  "televisión": [
+   {
+    "titulo": "Dragon Ball Super: Beerus: Fecha del episodio 12 y dónde verlo en México",
+    "url": "https://enelensayomedia.com/notas/dragon-ball-super-beerus-fecha-del-episodio-12-y-donde-verlo-en-mexico-1220.html",
+    "visitas": 7
    },
    {
-    "titulo": "Naruto: Shadow Rising anuncia estreno 2027 y nuevo manga en Jump Festa",
-    "url": "https://enelensayomedia.com/notas/naruto-shadow-rising-anuncia-estreno-2027-y-nuevo-manga-en-jump-festa-1220.html",
+    "titulo": "¿Cuándo y dónde ver el episodio 11 de Dragon Ball Super: Beerus?",
+    "url": "https://enelensayomedia.com/notas/cuando-y-donde-ver-el-episodio-11-de-dragon-ball-super-beerus-1219.html",
+    "visitas": 6
+   },
+   {
+    "titulo": "Harry Potter estrena temporada en HBO Max esta navidad",
+    "url": "https://enelensayomedia.com/notas/harry-potter-estrena-temporada-en-hbo-max-esta-navidad-1224.html",
     "visitas": 5
    }
   ],
@@ -206,23 +223,6 @@
     "visitas": 4
    }
   ],
-  "televisión": [
-   {
-    "titulo": "¿Cuándo y dónde ver el episodio 11 de Dragon Ball Super: Beerus?",
-    "url": "https://enelensayomedia.com/notas/cuando-y-donde-ver-el-episodio-11-de-dragon-ball-super-beerus-1219.html",
-    "visitas": 6
-   },
-   {
-    "titulo": "Harry Potter estrena temporada en HBO Max esta navidad",
-    "url": "https://enelensayomedia.com/notas/harry-potter-estrena-temporada-en-hbo-max-esta-navidad-1224.html",
-    "visitas": 5
-   },
-   {
-    "titulo": "Dragon Ball Super: Beerus: Fecha del episodio 12 y dónde verlo en México",
-    "url": "https://enelensayomedia.com/notas/dragon-ball-super-beerus-fecha-del-episodio-12-y-donde-verlo-en-mexico-1220.html",
-    "visitas": 5
-   }
-  ],
   "luchas": [
    {
     "titulo": "Rey Mysterio registra 'The Last 619' rumbo al retiro",
@@ -230,18 +230,13 @@
     "visitas": 5
    },
    {
-    "titulo": "Mustafa Ali deja TNA y es contratado oficialmente por AEW",
-    "url": "https://enelensayomedia.com/notas/mustafa-ali-deja-tna-y-es-contratado-oficialmente-por-aew-1224.html",
-    "visitas": 4
-   },
-   {
-    "titulo": "Chelsea Green sufre lesión en el tobillo y se espera 6 meses de baja",
-    "url": "https://enelensayomedia.com/notas/chelsea-green-sufre-lesion-en-el-tobillo-y-se-espera-6-meses-de-baja-1222.html",
-    "visitas": 4
-   },
-   {
     "titulo": "Mysterio deja AAA tras perder el Megacampeonato ante El Grande Americano",
     "url": "https://enelensayomedia.com/notas/mysterio-deja-aaa-tras-perder-el-megacampeonato-ante-el-grande-america-1220.html",
+    "visitas": 4
+   },
+   {
+    "titulo": "MJF recupera el Campeonato Mundial de AEW en Worlds End 2026",
+    "url": "https://enelensayomedia.com/notas/mjf-recupera-el-campeonato-mundial-de-aew-en-worlds-end-2026-1220.html",
     "visitas": 4
    }
   ],
@@ -267,6 +262,11 @@
     "titulo": "División Minúscula celebra 30 años con concierto en el Palacio de los Deportes",
     "url": "https://enelensayomedia.com/notas/division-minuscula-celebra-30-anos-con-concierto-en-el-palacio-de-los-1219.html",
     "visitas": 4
+   },
+   {
+    "titulo": "Ballena Sound presenta 'Noventeo' el sábado 26 de diciembre",
+    "url": "https://enelensayomedia.com/notas/ballena-sound-presenta-noventeo-el-sabado-26-de-diciembre-1224.html",
+    "visitas": 3
    }
   ],
   "chisme": [
