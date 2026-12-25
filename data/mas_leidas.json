@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25 02:23",
+ "actualizado": "2026-12-25 05:34",
  "general": [
   {
    "titulo": "El Equipo Azul gana la Villa 360 de Exatlón México 2026",
@@ -120,7 +120,7 @@
    {
     "titulo": "Festival Luces de Invierno 2026: gratuito en el Zócalo de CDMX",
     "url": "https://enelensayomedia.com/notas/festival-luces-de-invierno-2026-gratuito-en-el-zocalo-de-cdmx-1220.html",
-    "visitas": 4
+    "visitas": 5
    },
    {
     "titulo": "Limpieza del Juicio Final revela técnica de pinceladas de Miguel Ángel",
@@ -257,23 +257,23 @@
     "visitas": 4
    }
   ],
+  "conciertos": [
+   {
+    "titulo": "Maná despide el año con dos conciertos en la Ciudad de México",
+    "url": "https://enelensayomedia.com/notas/mana-despide-el-ano-con-dos-conciertos-en-la-ciudad-de-mexico-1221.html",
+    "visitas": 4
+   },
+   {
+    "titulo": "División Minúscula celebra 30 años con concierto en el Palacio de los Deportes",
+    "url": "https://enelensayomedia.com/notas/division-minuscula-celebra-30-anos-con-concierto-en-el-palacio-de-los-1219.html",
+    "visitas": 4
+   }
+  ],
   "chisme": [
    {
     "titulo": "Tini Stoessel y Rodrigo De Paul se casan en El Dok Haras con ceremonia íntima y privacidad total",
     "url": "https://enelensayomedia.com/notas/tini-stoessel-y-rodrigo-de-paul-se-casan-en-el-dok-haras-con-ceremonia-1220.html",
     "visitas": 4
-   }
-  ],
-  "conciertos": [
-   {
-    "titulo": "División Minúscula celebra 30 años con concierto en el Palacio de los Deportes",
-    "url": "https://enelensayomedia.com/notas/division-minuscula-celebra-30-anos-con-concierto-en-el-palacio-de-los-1219.html",
-    "visitas": 4
-   },
-   {
-    "titulo": "Ballena Sound presenta 'Noventeo' el sábado 26 de diciembre",
-    "url": "https://enelensayomedia.com/notas/ballena-sound-presenta-noventeo-el-sabado-26-de-diciembre-1224.html",
-    "visitas": 3
    }
   ]
  }
