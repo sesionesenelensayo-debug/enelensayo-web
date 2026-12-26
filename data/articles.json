@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Netflix y doblaje en Alemania: 1,500 actores protestan por cláusulas de IA",
+    "artista": "Netflix y doblaje en Alemania",
+    "intro": "Unos 1,500 actores de doblaje alemanes protestaron y dejaron de trabajar temporalmente tras la introducción de contratos de Netflix con cláusulas sobre inteligencia artificial.",
+    "telegraph_url": "https://telegra.ph/Netflix-y-doblaje-en-Alemania-1500-actores-protestan-por-cláusulas-de-IA-12-26",
+    "url": "https://enelensayomedia.com/notas/netflix-y-doblaje-en-alemania-1-500-actores-protestan-por-clausulas-de-1226.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/netflix-y-doblaje-en-alemania-1-500-actores-protestan-por-clausulas-de-1226.jpg",
+    "fecha": "2026-12-26T12:06:10.139349",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reportaje"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Jared Leto actor y músico estadounidense: a 55 años de su nacimiento",
     "artista": "Jared Leto actor y músico estadounidense",
     "intro": "Hoy se cumplen 55 años del nacimiento de Jared Leto, actor y músico estadounidense que transita entre la consolidación en la industria cinematográfica y musical…",
@@ -5837,19 +5851,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Televisión"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Motel en el Teatro Metropólitan: Todo sobre el concierto",
-    "artista": "Motel",
-    "intro": "¿Qué preparativos rodean la presentación de Motel en el Teatro Metropólitan de la Ciudad de México?",
-    "telegraph_url": "https://telegra.ph/Motel-en-el-Teatro-Metropólitan-Todo-sobre-el-concierto-12-12",
-    "url": "https://enelensayomedia.com/notas/motel-en-el-teatro-metropolitan-todo-sobre-el-concierto-1212.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/motel-en-el-teatro-metropolitan-todo-sobre-el-concierto-1212.jpg",
-    "fecha": "2026-12-12T17:52:46.324596",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Conciertos"
   }
 ]
