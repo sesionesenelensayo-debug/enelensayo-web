@@ -2,6 +2,21 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Shakira, Piqué y Clara Chía: la polémica ruptura y sus repercusiones",
+    "artista": "Shakira",
+    "intro": "El canal En el Ensayo Media publicó un video de aproximadamente 10 minutos en el que se recopilan los hechos y rumores que han rodeado a Shakira, Gerard Piqué y Clara Chía desde 2010 hasta 2026.",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/shakira-pique-y-clara-chia-la-polemica-ruptura-y-sus-repercusiones-1225.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/shakira-pique-y-clara-chia-la-polemica-ruptura-y-sus-repercusiones-1225.jpg",
+    "fecha": "2026-12-25T18:57:28.012350",
+    "author": "Oliver Ken",
+    "views": 0,
+    "archivo": true,
+    "categoria": "Chisme"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "KRÜ Esports lanza su nuevo quinteto para VCT 2027 con campeón mundial",
     "artista": "KRÜ VISA VCT 2027",
     "intro": "KRÜ Esports presenta una alineación sudamericana de cinco jugadores, liderada por el campeón mundial Darker, para iniciar la temporada VCT 2027 en São Paulo oficialmente.",
@@ -5835,19 +5850,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Historias de terror"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Mario Casas revela su ritual navideño: 'Ver sagas de películas enteras'",
-    "artista": "Mario Casas",
-    "intro": "El 9 de diciembre de 2026, El Español publicó una entrevista con Mario Casas, actor de 40 años y protagonista de 'No matarás'…",
-    "telegraph_url": "https://telegra.ph/Mario-Casas-revela-su-ritual-navideño-Ver-sagas-de-películas-enteras-12-12",
-    "url": "https://enelensayomedia.com/notas/mario-casas-revela-su-ritual-navideno-ver-sagas-de-peliculas-enteras-1212.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/mario-casas-revela-su-ritual-navideno-ver-sagas-de-peliculas-enteras-1212.jpg",
-    "fecha": "2026-12-12T08:14:43.765258",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Cine"
   }
 ]
