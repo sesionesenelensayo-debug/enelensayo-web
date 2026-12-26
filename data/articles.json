@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Sanatorio Durán: Historia, misterios y leyendas",
+    "artista": "el Hospital Abandonado de Sanatorio Duran",
+    "intro": "Recorrido histórico y testimonios sobre el Sanatorio Durán, un centro médico en las montañas de Cartago que hoy es famoso por sus relatos de misterio.",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/sanatorio-duran-historia-misterios-y-leyendas-1226.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/sanatorio-duran-historia-misterios-y-leyendas-1226.jpg",
+    "fecha": "2026-12-26T08:14:30.960914",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Historias de terror"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Por qué 'Jurassic Park: Survival' sigue sin fecha de lanzamiento",
     "artista": "Jurassic Park: Survival",
     "intro": "¿Por qué 'Jurassic Park: Survival' sigue sin fecha de lanzamiento? Se reporta que el desarrollo del título ha requerido múltiples prototipos…",
@@ -5839,19 +5853,5 @@
     "fecha_original": "2026-12-12T11:07:52.700076",
     "ultima_actualizacion": "2026-12-16T10:04:40.878058",
     "actualizada": true
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Luisito Comunica lidera la lista de los 9 streamers mexicanos más ricos, según Debate",
-    "artista": "Debate",
-    "intro": "El 11 de diciembre de 2026, la plataforma de debate publicó una lista con los nueve youtubers y streamers mexicanos que ostentan las mayores fortunas del internet.",
-    "telegraph_url": "https://telegra.ph/Luisito-Comunica-lidera-la-lista-de-los-9-streamers-mexicanos-más-ricos-según-Debate-12-12",
-    "url": "https://enelensayomedia.com/notas/luisito-comunica-lidera-la-lista-de-los-9-streamers-mexicanos-mas-rico-1212.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/luisito-comunica-lidera-la-lista-de-los-9-streamers-mexicanos-mas-rico-1212.jpg",
-    "fecha": "2026-12-12T10:26:21.942628",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Streaming"
   }
 ]
