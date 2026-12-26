@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "El fallecimiento de Pedro Armendáriz Jr. en Nueva York",
+    "artista": "Pedro Armendáriz Jr",
+    "intro": "El 26 de diciembre de 2011, el actor mexicano Pedro Armendáriz Jr. falleció a los 71 años en Nueva York, Estados Unidos.",
+    "telegraph_url": "https://telegra.ph/El-fallecimiento-de-Pedro-Armendáriz-Jr-en-Nueva-York-12-26",
+    "url": "https://enelensayomedia.com/notas/el-fallecimiento-de-pedro-armendariz-jr-en-nueva-york-1226.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/el-fallecimiento-de-pedro-armendariz-jr-en-nueva-york-1226.jpg",
+    "fecha": "2026-12-26T11:05:08.111845",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reportaje"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Equipo Azul gana la Batalla por la Supervivencia en Exatlón México",
     "artista": "Equipo Azul (Exatlón México)",
     "intro": "La competencia alcanza un punto crítico. El Equipo Azul logra superar al Equipo Rojo y obtiene la victoria en la Batalla por la Supervivencia el 25 de diciembre en Exatlón México.",
@@ -5836,19 +5850,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Chisme"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Exatlón México 2026: Rojos y Azules dividen la Supervivencia en edición del 11 de diciembre",
-    "artista": "Exatlón México 2026",
-    "intro": "El 11 de diciembre de 2026, los equipos Rojos y Azules se repartieron las Batallas por la Supervivencia en Exatlón México 2026…",
-    "telegraph_url": "https://telegra.ph/Exatlón-México-2026-Rojos-y-Azules-dividen-la-Supervivencia-en-edición-del-11-de-diciembre-12-12",
-    "url": "https://enelensayomedia.com/notas/exatlon-mexico-2026-rojos-y-azules-dividen-la-supervivencia-en-edicion-1212.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/exatlon-mexico-2026-rojos-y-azules-dividen-la-supervivencia-en-edicion-1212.jpg",
-    "fecha": "2026-12-12T12:21:20.545524",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Reality"
   }
 ]
