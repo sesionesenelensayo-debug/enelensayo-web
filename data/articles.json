@@ -2,6 +2,21 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Jared Leto actor y músico estadounidense: a 55 años de su nacimiento",
+    "artista": "Jared Leto actor y músico estadounidense",
+    "intro": "Hoy se cumplen 55 años del nacimiento de Jared Leto, actor y músico estadounidense que transita entre la consolidación en la industria cinematográfica y musical…",
+    "telegraph_url": "https://telegra.ph/Jared-Leto-actor-y-músico-estadounidense-a-55-años-de-su-nacimiento-12-26",
+    "url": "https://enelensayomedia.com/notas/jared-leto-actor-y-musico-estadounidense-a-55-anos-de-su-nacimiento-1226.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/jared-leto-actor-y-musico-estadounidense-a-55-anos-de-su-nacimiento-1226.jpg",
+    "fecha": "2026-12-26T12:04:17.451470",
+    "author": "Oliver Ken",
+    "views": 0,
+    "nota_dia": true,
+    "categoria": "Reportaje"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Demon Slayer estrena ilustración de Navidad y alianza con McDonald's",
     "artista": "Demon Slayer",
     "intro": "El 25 de diciembre de 2026, el estudio ufotable presentó oficialmente en Japón una nueva ilustración navideña protagonizada por Tanjiro, Nezuko y los Pilares.",
@@ -5836,19 +5851,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Conciertos"
-  },
-  {
-    "opinion": true,
-    "tipo": "reportaje",
-    "titulo": "Injustice 3: el último intento de DC de salvar su legado fallido",
-    "artista": "Injustice 3",
-    "intro": "DC vuelve a lanzar un título de lucha bajo la bandera de Injustice, pero la noticia no es más que otro grito desesperado de un universo que se hunde bajo su propio peso.",
-    "telegraph_url": "https://telegra.ph/Injustice-3-el-último-intento-de-DC-de-salvar-su-legado-fallido-12-12",
-    "url": "https://enelensayomedia.com/notas/injustice-3-el-ultimo-intento-de-dc-de-salvar-su-legado-fallido-1212.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/injustice-3-el-ultimo-intento-de-dc-de-salvar-su-legado-fallido-1212.jpg",
-    "fecha": "2026-12-12T16:38:44.700963",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Marvel y DCU"
   }
 ]
