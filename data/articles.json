@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Lugares para apreciar la obra de David Manzur tras su partida",
+    "artista": "David Manzur",
+    "intro": "¿Dónde se puede apreciar el legado artístico de David Manzur tras su partida? El pintor colombiano falleció el pasado 24 de diciembre de 2026 en Barichara, Santander, a los 97 años…",
+    "telegraph_url": "https://telegra.ph/Lugares-para-apreciar-la-obra-de-David-Manzur-tras-su-partida-12-26",
+    "url": "https://enelensayomedia.com/notas/lugares-para-apreciar-la-obra-de-david-manzur-tras-su-partida-1226.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/lugares-para-apreciar-la-obra-de-david-manzur-tras-su-partida-1226.jpg",
+    "fecha": "2026-12-26T10:42:23.754484",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Cultura"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Kevin Feige confirma un solo universo en el UCM tras Secret Wars",
     "artista": "Kevin Feige",
     "intro": "¿Cómo cambiará el futuro del Universo Cinematográfico de Marvel tras los próximos eventos cinematográficos?",
@@ -5836,19 +5850,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Doblaje"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Banda El Recodo regresa al Auditorio Nacional en agosto de 2027",
-    "artista": "Banda El Recodo",
-    "intro": "Banda El Recodo anunció su regreso al Auditorio Nacional el 7 de agosto de 2027, 24 años después de su última actuación en el recinto.",
-    "telegraph_url": "https://telegra.ph/Banda-El-Recodo-regresa-al-Auditorio-Nacional-en-agosto-de-2027-12-12",
-    "url": "https://enelensayomedia.com/notas/banda-el-recodo-regresa-al-auditorio-nacional-en-agosto-de-2027-1212.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/banda-el-recodo-regresa-al-auditorio-nacional-en-agosto-de-2027-1212.jpg",
-    "fecha": "2026-12-12T11:49:28.743442",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Conciertos"
   }
 ]
