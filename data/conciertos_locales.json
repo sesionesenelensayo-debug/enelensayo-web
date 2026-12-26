@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26 00:21",
+ "actualizado": "2026-12-26 09:01",
  "eventos": [
   {
    "id": "will-of-one|san-luis-potosi||x",
@@ -26135,6 +26135,86 @@
    "fuente": "Sitio de Maestro maguey",
    "tipo": "show",
    "fuente_url": "https://maestromaguey.com/"
+  },
+  {
+   "id": "rem-rse|monterrey||x",
+   "banda": "Remørse",
+   "ciudad": "Monterrey",
+   "estado": "Nuevo León",
+   "lat": 25.6866,
+   "lon": -100.3161,
+   "recinto": "",
+   "fecha": "",
+   "hora": "",
+   "boletos": "",
+   "precio": "",
+   "genero": "",
+   "fuente": "búsqueda de bandas EEM",
+   "tipo": "banda"
+  },
+  {
+   "id": "|monterrey||x",
+   "banda": "💀𝕰𝖑 𝕮𝖚𝖆𝖗𝖙𝖔 𝕺𝖘𝖈𝖚𝖗𝖔 𝕸𝖙𝖞💀",
+   "ciudad": "Monterrey",
+   "estado": "Nuevo León",
+   "lat": 25.6866,
+   "lon": -100.3161,
+   "recinto": "",
+   "fecha": "",
+   "hora": "",
+   "boletos": "",
+   "precio": "",
+   "genero": "",
+   "fuente": "búsqueda de bandas EEM",
+   "tipo": "banda"
+  },
+  {
+   "id": "realm26|monterrey||x",
+   "banda": "Realm26",
+   "ciudad": "Monterrey",
+   "estado": "Nuevo León",
+   "lat": 25.6866,
+   "lon": -100.3161,
+   "recinto": "",
+   "fecha": "",
+   "hora": "",
+   "boletos": "",
+   "precio": "",
+   "genero": "",
+   "fuente": "búsqueda de bandas EEM",
+   "tipo": "banda"
+  },
+  {
+   "id": "drims|leon|zona-del-campestre--en-la-casa-de-uno-de-sus-fans|x",
+   "banda": "DRIMS",
+   "ciudad": "León",
+   "estado": "Guanajuato",
+   "lat": 21.125,
+   "lon": -101.686,
+   "recinto": "zona del Campestre (en la casa de uno de sus fans)",
+   "fecha": "",
+   "hora": "",
+   "boletos": "https://www.am.com.mx/espectaculos/2025/06/03/la-banda-de-indie-pop-drims-estara-en-leon-para-tocar-en-la-casa-de-uno-de-sus-fans-asi-puedes-asistir-741894.html",
+   "precio": "568 pesos",
+   "genero": "",
+   "fuente": "búsqueda de bandas EEM",
+   "tipo": "banda"
+  },
+  {
+   "id": "drims|monterrey||x",
+   "banda": "DRIMS",
+   "ciudad": "Monterrey",
+   "estado": "Nuevo León",
+   "lat": 25.6866,
+   "lon": -100.3161,
+   "recinto": "",
+   "fecha": "",
+   "hora": "",
+   "boletos": "",
+   "precio": "",
+   "genero": "",
+   "fuente": "búsqueda de bandas EEM",
+   "tipo": "banda"
   }
  ]
 }
