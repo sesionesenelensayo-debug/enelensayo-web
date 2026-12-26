@@ -1,10 +1,10 @@
 {
- "actualizado": "2026-12-26 01:03",
+ "actualizado": "2026-12-26 04:34",
  "general": [
   {
    "titulo": "El Equipo Azul gana la Villa 360 de Exatlón México 2026",
    "url": "https://enelensayomedia.com/notas/el-equipo-azul-gana-la-villa-360-de-exatlon-mexico-2026-1222.html",
-   "visitas": 10
+   "visitas": 11
   },
   {
    "titulo": "Mito vs realidad: Solo usamos el 10% de nuestro cerebro",
@@ -37,7 +37,7 @@
    {
     "titulo": "El Equipo Azul gana la Villa 360 de Exatlón México 2026",
     "url": "https://enelensayomedia.com/notas/el-equipo-azul-gana-la-villa-360-de-exatlon-mexico-2026-1222.html",
-    "visitas": 10
+    "visitas": 11
    },
    {
     "titulo": "Exatlón México 2026: Rojos vs Azules en duelo decisivo por La Villa 360",
@@ -140,11 +140,6 @@
     "visitas": 8
    },
    {
-    "titulo": "Sony pierde demanda colectiva por subida de precios de PS5 en EE. UU.",
-    "url": "https://enelensayomedia.com/notas/sony-pierde-demanda-colectiva-por-subida-de-precios-de-ps5-en-ee-uu-1222.html",
-    "visitas": 6
-   },
-   {
     "titulo": "Call of Duty: Modern Warfare 4 ofrece prueba gratuita hasta el 21 de diciembre",
     "url": "https://enelensayomedia.com/notas/call-of-duty-modern-warfare-4-ofrece-prueba-gratuita-hasta-el-21-de-di-1220.html",
     "visitas": 6
@@ -153,22 +148,10 @@
     "titulo": "PS5 sube precio",
     "url": "https://enelensayomedia.com/notas/ps5-sube-precio-1222.html",
     "visitas": 5
-   }
-  ],
-  "televisión": [
-   {
-    "titulo": "Dragon Ball Super: Beerus: Fecha del episodio 12 y dónde verlo en México",
-    "url": "https://enelensayomedia.com/notas/dragon-ball-super-beerus-fecha-del-episodio-12-y-donde-verlo-en-mexico-1220.html",
-    "visitas": 7
    },
    {
-    "titulo": "¿Cuándo y dónde ver el episodio 11 de Dragon Ball Super: Beerus?",
-    "url": "https://enelensayomedia.com/notas/cuando-y-donde-ver-el-episodio-11-de-dragon-ball-super-beerus-1219.html",
-    "visitas": 6
-   },
-   {
-    "titulo": "Harry Potter estrena temporada en HBO Max esta navidad",
-    "url": "https://enelensayomedia.com/notas/harry-potter-estrena-temporada-en-hbo-max-esta-navidad-1224.html",
+    "titulo": "Naruto: Shadow Rising anuncia estreno 2027 y nuevo manga en Jump Festa",
+    "url": "https://enelensayomedia.com/notas/naruto-shadow-rising-anuncia-estreno-2027-y-nuevo-manga-en-jump-festa-1220.html",
     "visitas": 5
    }
   ],
@@ -189,6 +172,11 @@
     "titulo": "Donovan Carrillo lleva lucha libre al hielo en 'PASSIO 2026' en Guadalajara",
     "url": "https://enelensayomedia.com/notas/donovan-carrillo-lleva-lucha-libre-al-hielo-en-passio-2026-en-guadalaj-1222.html",
     "visitas": 6
+   },
+   {
+    "titulo": "Shelao, noqueado en segundos por Andoni en Buenos Aires",
+    "url": "https://enelensayomedia.com/notas/shelao-noqueado-en-segundos-por-andoni-en-buenos-aires-1220.html",
+    "visitas": 5
    },
    {
     "titulo": "Luquitas Rodríguez en vivo: Párense de Manos 2026 se transmite este viernes",
@@ -220,14 +208,26 @@
     "visitas": 5
    },
    {
-    "titulo": "Marvel Studios confirma a Almería para rodar 'Avengers: Secret Wars'",
-    "url": "https://enelensayomedia.com/notas/marvel-studios-confirma-a-almeria-para-rodar-avengers-secret-wars-1220.html",
-    "visitas": 5
-   },
-   {
     "titulo": "Kevin Feige confirma fin del multiverso en Secret Wars",
     "url": "https://enelensayomedia.com/notas/kevin-feige-confirma-fin-del-multiverso-en-secret-wars-1223.html",
     "visitas": 4
+   },
+   {
+    "titulo": "Tom Holland llama 'horrendo' al primer montaje de 'Spider-Man: Brand New Day'",
+    "url": "https://enelensayomedia.com/notas/tom-holland-llama-horrendo-al-primer-montaje-de-spider-man-brand-new-d-1222.html",
+    "visitas": 4
+   }
+  ],
+  "televisión": [
+   {
+    "titulo": "¿Cuándo y dónde ver el episodio 11 de Dragon Ball Super: Beerus?",
+    "url": "https://enelensayomedia.com/notas/cuando-y-donde-ver-el-episodio-11-de-dragon-ball-super-beerus-1219.html",
+    "visitas": 6
+   },
+   {
+    "titulo": "Harry Potter estrena temporada en HBO Max esta navidad",
+    "url": "https://enelensayomedia.com/notas/harry-potter-estrena-temporada-en-hbo-max-esta-navidad-1224.html",
+    "visitas": 5
    }
   ],
   "luchas": [
