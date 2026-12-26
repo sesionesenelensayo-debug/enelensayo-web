@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26 04:34",
+ "actualizado": "2026-12-26 07:45",
  "general": [
   {
    "titulo": "El Equipo Azul gana la Villa 360 de Exatlón México 2026",
@@ -101,13 +101,13 @@
     "visitas": 6
    },
    {
-    "titulo": "It Takes Another Two confirma voces y textos en español latino",
-    "url": "https://enelensayomedia.com/notas/it-takes-another-two-confirma-voces-y-textos-en-espanol-latino-1219.html",
-    "visitas": 6
-   },
-   {
     "titulo": "Hit & Run remaster llega con doblaje al español latino y castellano en 2027",
     "url": "https://enelensayomedia.com/notas/hit-run-remaster-llega-con-doblaje-al-espanol-latino-y-castellano-en-2-1224.html",
+    "visitas": 4
+   },
+   {
+    "titulo": "Polémica por voz masculina al doblar a Paolita Suárez en 'Secreto Millonario'",
+    "url": "https://enelensayomedia.com/notas/polemica-por-voz-masculina-al-doblar-a-paolita-suarez-en-secreto-millo-1223.html",
     "visitas": 4
    }
   ],
@@ -140,6 +140,11 @@
     "visitas": 8
    },
    {
+    "titulo": "Sony pierde demanda colectiva por subida de precios de PS5 en EE. UU.",
+    "url": "https://enelensayomedia.com/notas/sony-pierde-demanda-colectiva-por-subida-de-precios-de-ps5-en-ee-uu-1222.html",
+    "visitas": 6
+   },
+   {
     "titulo": "Call of Duty: Modern Warfare 4 ofrece prueba gratuita hasta el 21 de diciembre",
     "url": "https://enelensayomedia.com/notas/call-of-duty-modern-warfare-4-ofrece-prueba-gratuita-hasta-el-21-de-di-1220.html",
     "visitas": 6
@@ -147,11 +152,6 @@
    {
     "titulo": "PS5 sube precio",
     "url": "https://enelensayomedia.com/notas/ps5-sube-precio-1222.html",
-    "visitas": 5
-   },
-   {
-    "titulo": "Naruto: Shadow Rising anuncia estreno 2027 y nuevo manga en Jump Festa",
-    "url": "https://enelensayomedia.com/notas/naruto-shadow-rising-anuncia-estreno-2027-y-nuevo-manga-en-jump-festa-1220.html",
     "visitas": 5
    }
   ],
@@ -179,8 +179,30 @@
     "visitas": 5
    },
    {
-    "titulo": "Luquitas Rodríguez en vivo: Párense de Manos 2026 se transmite este viernes",
-    "url": "https://enelensayomedia.com/notas/luquitas-rodriguez-en-vivo-parense-de-manos-2026-se-transmite-este-vie-1218.html",
+    "titulo": "¡Ibai arrasa! Supera a Rubius en Twitch este 2026",
+    "url": "https://enelensayomedia.com/notas/ibai-arrasa-supera-a-rubius-en-twitch-este-2026-1221.html",
+    "visitas": 4
+   }
+  ],
+  "luchas": [
+   {
+    "titulo": "Rey Mysterio registra 'The Last 619' rumbo al retiro",
+    "url": "https://enelensayomedia.com/notas/rey-mysterio-registra-the-last-619-rumbo-al-retiro-1222.html",
+    "visitas": 6
+   },
+   {
+    "titulo": "Chelsea Green sufre lesión en el tobillo y se espera 6 meses de baja",
+    "url": "https://enelensayomedia.com/notas/chelsea-green-sufre-lesion-en-el-tobillo-y-se-espera-6-meses-de-baja-1222.html",
+    "visitas": 5
+   },
+   {
+    "titulo": "Mustafa Ali deja TNA y es contratado oficialmente por AEW",
+    "url": "https://enelensayomedia.com/notas/mustafa-ali-deja-tna-y-es-contratado-oficialmente-por-aew-1224.html",
+    "visitas": 4
+   },
+   {
+    "titulo": "Mysterio deja AAA tras perder el Megacampeonato ante El Grande Americano",
+    "url": "https://enelensayomedia.com/notas/mysterio-deja-aaa-tras-perder-el-megacampeonato-ante-el-grande-america-1220.html",
     "visitas": 4
    }
   ],
@@ -189,11 +211,6 @@
     "titulo": "NOR.BE presenta su álbum debut A Dream Come True",
     "url": "https://enelensayomedia.com/notas/nor-be-presenta-su-album-debut-a-dream-come-true-1221.html",
     "visitas": 6
-   },
-   {
-    "titulo": "Marion Raw presenta su nuevo EP 'Palabras en un Bar'",
-    "url": "https://enelensayomedia.com/notas/marion-raw-presenta-su-nuevo-ep-palabras-en-un-bar-1219.html",
-    "visitas": 4
    }
   ],
   "marvel y dcu": [
@@ -230,28 +247,6 @@
     "visitas": 5
    }
   ],
-  "luchas": [
-   {
-    "titulo": "Rey Mysterio registra 'The Last 619' rumbo al retiro",
-    "url": "https://enelensayomedia.com/notas/rey-mysterio-registra-the-last-619-rumbo-al-retiro-1222.html",
-    "visitas": 5
-   },
-   {
-    "titulo": "Chelsea Green sufre lesión en el tobillo y se espera 6 meses de baja",
-    "url": "https://enelensayomedia.com/notas/chelsea-green-sufre-lesion-en-el-tobillo-y-se-espera-6-meses-de-baja-1222.html",
-    "visitas": 5
-   },
-   {
-    "titulo": "Mustafa Ali deja TNA y es contratado oficialmente por AEW",
-    "url": "https://enelensayomedia.com/notas/mustafa-ali-deja-tna-y-es-contratado-oficialmente-por-aew-1224.html",
-    "visitas": 4
-   },
-   {
-    "titulo": "Mysterio deja AAA tras perder el Megacampeonato ante El Grande Americano",
-    "url": "https://enelensayomedia.com/notas/mysterio-deja-aaa-tras-perder-el-megacampeonato-ante-el-grande-america-1220.html",
-    "visitas": 4
-   }
-  ],
   "conciertos": [
    {
     "titulo": "Pim Pau celebra diez años de Recreo en el Teatro Cantoral",
@@ -261,6 +256,20 @@
    {
     "titulo": "Maná despide el año con dos conciertos en la Ciudad de México",
     "url": "https://enelensayomedia.com/notas/mana-despide-el-ano-con-dos-conciertos-en-la-ciudad-de-mexico-1221.html",
+    "visitas": 4
+   }
+  ],
+  "in memoriam": [
+   {
+    "titulo": "Clint Eastwood fallece a los 96 años en su casa de Carmel, California",
+    "url": "https://enelensayomedia.com/notas/clint-eastwood-fallece-a-los-96-anos-en-su-casa-de-carmel-california-1222.html",
+    "visitas": 4
+   }
+  ],
+  "internacional": [
+   {
+    "titulo": "Mariah Carey suma 25 semanas en el No. 1 con su clásico navideño",
+    "url": "https://enelensayomedia.com/notas/mariah-carey-suma-25-semanas-en-el-no-1-con-su-clasico-navideno-1222.html",
     "visitas": 4
    }
   ],
