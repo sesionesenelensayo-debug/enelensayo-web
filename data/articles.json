@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "La voz francesa de Clint Eastwood y el susurro que lo logró",
+    "artista": "Clint Eastwood",
+    "intro": "Tras el fallecimiento del actor y director estadounidense Clint Eastwood a los 96 años, ocurrido el martes 22 de diciembre en su casa de Carmel, California…",
+    "telegraph_url": "https://telegra.ph/La-voz-francesa-de-Clint-Eastwood-y-el-susurro-que-lo-logró-12-26",
+    "url": "https://enelensayomedia.com/notas/la-voz-francesa-de-clint-eastwood-y-el-susurro-que-lo-logro-1225.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/la-voz-francesa-de-clint-eastwood-y-el-susurro-que-lo-logro-1225.jpg",
+    "fecha": "2026-12-25T20:13:56.489036",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reportaje"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Ricardo Montaner publica 'La Familia', cierre navideño de 'Sentimiento Venezolano'",
     "artista": "Ricardo Montaner",
     "intro": "Este viernes 25 de diciembre de 2026, Ricardo Montaner lanzó en todas las plataformas digitales la canción navideña 'La Familia', que da el cierre a su reciente álbum de estudio.",
@@ -5836,19 +5850,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Reality"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Alicia Villarreal",
-    "artista": "Alicia Villarreal",
-    "intro": "Alicia Villarreal, cantante de regional mexicano, generó rumores sobre su relación con Cibad Hernández después de un comentario en su concierto en el YouTube Theater de Los Ángeles.",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/alicia-villarreal-1212.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/alicia-villarreal-1212.jpg",
-    "fecha": "2026-12-12T09:03:28.052022",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Chisme"
   }
 ]
