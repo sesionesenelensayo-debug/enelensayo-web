@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Shade of the Marionette detalla su sistema de combate en un tráiler",
+    "artista": "Shade of the Marionette",
+    "intro": "El RPG de acción Shade of the Marionette: The Story of Piyorita ha publicado su segundo tráiler oficial.",
+    "telegraph_url": "https://telegra.ph/Shade-of-the-Marionette-detalla-su-sistema-de-combate-en-un-tráiler-12-26",
+    "url": "https://enelensayomedia.com/notas/shade-of-the-marionette-detalla-su-sistema-de-combate-en-un-trailer-1226.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/shade-of-the-marionette-detalla-su-sistema-de-combate-en-un-trailer-1226.jpg",
+    "fecha": "2026-12-26T13:33:14.680446",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Videojuegos"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Pedro Armendáriz Jr.: 15 años de su muerte",
     "artista": "Pedro Armendáriz Jr",
     "intro": "Se explica su paso de la arquitectura a la actuación, su vínculo con el Museo Nacional de Antropología y su lugar en la historia cultural…",
@@ -5838,19 +5852,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Chisme internacional"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "El Palacio de Lecumberri: historia de una cárcel y sus extraños fenómenos",
-    "artista": "el Palacio de Lecumberri",
-    "intro": "Inaugurado en 1900, el edificio albergó a miles de presos y hoy es un archivo histórico con relatos de actividad paranormal.",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/el-palacio-de-lecumberri-historia-de-una-carcel-y-sus-extranos-fenomen-1213.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/el-palacio-de-lecumberri-historia-de-una-carcel-y-sus-extranos-fenomen-1213.jpg",
-    "fecha": "2026-12-13T08:09:04.236646",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Historias de terror"
   }
 ]
