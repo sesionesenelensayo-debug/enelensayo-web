@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Ricardo Montaner publica 'La Familia', cierre navideño de 'Sentimiento Venezolano'",
+    "artista": "Ricardo Montaner",
+    "intro": "Este viernes 25 de diciembre de 2026, Ricardo Montaner lanzó en todas las plataformas digitales la canción navideña 'La Familia', que da el cierre a su reciente álbum de estudio.",
+    "telegraph_url": "https://telegra.ph/Ricardo-Montaner-publica-La-Familia-cierre-navideño-de-Sentimiento-Venezolano-12-26",
+    "url": "https://enelensayomedia.com/notas/ricardo-montaner-publica-la-familia-cierre-navideno-de-sentimiento-ven-1225.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/ricardo-montaner-publica-la-familia-cierre-navideno-de-sentimiento-ven-1225.jpg",
+    "fecha": "2026-12-25T19:32:32.258639",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Música"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Shakira, Piqué y Clara Chía: la polémica ruptura y sus repercusiones",
     "artista": "Shakira",
     "intro": "El canal En el Ensayo Media publicó un video de aproximadamente 10 minutos en el que se recopilan los hechos y rumores que han rodeado a Shakira, Gerard Piqué y Clara Chía desde 2010 hasta 2026.",
@@ -5836,19 +5850,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Chisme"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "El Poltergeist de Enfield",
-    "artista": "el caso Enfield Poltergeist",
-    "intro": "Fenómenos paranormales en una casa de Londres",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/el-poltergeist-de-enfield-1212.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/el-poltergeist-de-enfield-1212.jpg",
-    "fecha": "2026-12-12T08:21:41.657948",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Historias de terror"
   }
 ]
