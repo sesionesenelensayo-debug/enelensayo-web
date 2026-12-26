@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Robert Downey Jr. revela detalles de Vengadores",
+    "artista": "Robert Downey Jr.",
+    "intro": "Robert Downey Jr. redefine el modelo de Marvel con un nuevo concepto de rentismo cinematográfico.",
+    "telegraph_url": "https://telegra.ph/Robert-Downey-Jr-revela-detalles-de-Vengadores-12-26",
+    "url": "https://enelensayomedia.com/notas/robert-downey-jr-revela-detalles-de-vengadores-1226.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/robert-downey-jr-revela-detalles-de-vengadores-1226.jpg",
+    "fecha": "2026-12-26T08:15:44.058133",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Cine"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Sanatorio Durán: Historia, misterios y leyendas",
     "artista": "el Hospital Abandonado de Sanatorio Duran",
     "intro": "Recorrido histórico y testimonios sobre el Sanatorio Durán, un centro médico en las montañas de Cartago que hoy es famoso por sus relatos de misterio.",
@@ -5836,22 +5850,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Televisión"
-  },
-  {
-    "opinion": false,
-    "tipo": "noticia",
-    "titulo": "Luis Miguel anuncia conciertos en CDMX para junio de 2027",
-    "artista": "Luis Miguel",
-    "intro": "Luis Miguel regresará a la Ciudad de México con dos presentaciones en el Estadio GNP Seguros los días 3 y 5 de junio de 2027.",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/luis-miguel-anuncia-conciertos-en-cdmx-para-junio-de-2027-1212.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/luis-miguel-anuncia-conciertos-en-cdmx-para-junio-de-2027-1212.jpg",
-    "fecha": "2026-12-12T11:07:52.700076",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Conciertos",
-    "fecha_original": "2026-12-12T11:07:52.700076",
-    "ultima_actualizacion": "2026-12-16T10:04:40.878058",
-    "actualizada": true
   }
 ]
