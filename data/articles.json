@@ -2,6 +2,21 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Pedro Armendáriz Jr.: 15 años de su muerte",
+    "artista": "Pedro Armendáriz Jr",
+    "intro": "Se explica su paso de la arquitectura a la actuación, su vínculo con el Museo Nacional de Antropología y su lugar en la historia cultural…",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/pedro-armendariz-jr-15-anos-de-su-muerte-1226.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/pedro-armendariz-jr-15-anos-de-su-muerte-1226.jpg",
+    "fecha": "2026-12-26T13:27:22.639437",
+    "author": "Oliver Ken",
+    "views": 0,
+    "archivo": true,
+    "categoria": "Biografía"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Karla Sofía Gascón se ve como villana junto a Robert Pattinson",
     "artista": "Karla Sofía Gascón",
     "intro": "Está confirmado que la actriz española Karla Sofía Gascón declaró que se ve más en un papel de villana junto a Robert Pattinson que como chica Bond.",
@@ -5837,19 +5852,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Historias de terror"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Fallece Lee Majors, actor de 'El hombre nuclear', a los 87 años",
-    "artista": "Lee Majors",
-    "intro": "El actor Lee Majors, reconocido por su interpretación de Steve Austin en 'El hombre nuclear' y Colt Seavers en 'The Fall Guy', falleció el 12 de diciembre de 2026 a la edad de 87 años.",
-    "telegraph_url": "https://telegra.ph/Fallece-Lee-Majors-actor-de-El-hombre-nuclear-a-los-87-años-12-13",
-    "url": "https://enelensayomedia.com/notas/fallece-lee-majors-actor-de-el-hombre-nuclear-a-los-87-anos-1213.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/fallece-lee-majors-actor-de-el-hombre-nuclear-a-los-87-anos-1213.jpg",
-    "fecha": "2026-12-13T06:43:44.989263",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "In memoriam"
   }
 ]

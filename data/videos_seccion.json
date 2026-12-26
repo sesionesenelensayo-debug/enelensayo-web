@@ -1,46 +1,12 @@
 {
- "Reportaje": {
+ "Biografía": {
   "shorts": [
    {
     "id": "dLO7EjP0NbU",
-    "titulo": "El fallecimiento de Pedro Armendáriz Jr. en Nueva York",
+    "titulo": "Pedro Armendáriz Jr.: 15 años de su muerte",
     "fecha": "2026-12-26",
-    "nota": "https://enelensayomedia.com/notas/el-fallecimiento-de-pedro-armendariz-jr-en-nueva-york-1226.html"
+    "nota": "https://enelensayomedia.com/notas/pedro-armendariz-jr-15-anos-de-su-muerte-1226.html"
    },
-   {
-    "id": "TaxEmHtUwbw",
-    "titulo": "«Enamorada de ti» de Selena: la fusión freestyle-tejana que marcó décadas",
-    "fecha": "2026-12-16",
-    "nota": "https://enelensayomedia.com/notas/enamorada-de-ti-de-selena-la-fusion-freestyle-tejana-que-marco-decadas-1216.html"
-   },
-   {
-    "id": "avE2Bsl6hMo",
-    "titulo": "«The Chronic» de Dr. Dre celebra 34 años con legado imborrable",
-    "fecha": "2026-12-15",
-    "nota": "https://enelensayomedia.com/notas/the-chronic-de-dr-dre-celebra-34-anos-con-legado-imborrable-1215.html"
-   },
-   {
-    "id": "7n39-gQhaN8",
-    "titulo": "Beyoncé celebra 13 años de su álbum homónimo con temática postfeminista y producción experimental",
-    "fecha": "2026-12-13",
-    "nota": "https://enelensayomedia.com/notas/beyonce-celebra-13-anos-de-su-album-homonimo-con-tematica-postfeminist-1213.html"
-   }
-  ],
-  "longs": []
- },
- "Chisme": {
-  "shorts": [],
-  "longs": [
-   {
-    "id": "Ot5AuRH9uwM",
-    "titulo": "Shakira, Piqué y Clara Chía: la polémica ruptura y sus repercusiones",
-    "fecha": "2026-12-25",
-    "nota": "https://enelensayomedia.com/notas/shakira-pique-y-clara-chia-la-polemica-ruptura-y-sus-repercusiones-1225.html"
-   }
-  ]
- },
- "Biografía": {
-  "shorts": [
    {
     "id": "d2D21Yao0xs",
     "titulo": "El secreto detrás de la muerte de George Michael",
@@ -78,6 +44,17 @@
     "titulo": "Warren Buffett (1930–2026): la vida completa",
     "fecha": "2026-12-14",
     "nota": "https://enelensayomedia.com/notas/warren-buffett-19302026-la-vida-completa-1214.html"
+   }
+  ]
+ },
+ "Chisme": {
+  "shorts": [],
+  "longs": [
+   {
+    "id": "Ot5AuRH9uwM",
+    "titulo": "Shakira, Piqué y Clara Chía: la polémica ruptura y sus repercusiones",
+    "fecha": "2026-12-25",
+    "nota": "https://enelensayomedia.com/notas/shakira-pique-y-clara-chia-la-polemica-ruptura-y-sus-repercusiones-1225.html"
    }
   ]
  },
@@ -125,6 +102,29 @@
     "nota": "https://enelensayomedia.com/notas/descubrio-una-cueva-con-cristales-de-13-metros-y-nadie-salio-vivo-10-m-1221.html"
    }
   ]
+ },
+ "Reportaje": {
+  "shorts": [
+   {
+    "id": "TaxEmHtUwbw",
+    "titulo": "«Enamorada de ti» de Selena: la fusión freestyle-tejana que marcó décadas",
+    "fecha": "2026-12-16",
+    "nota": "https://enelensayomedia.com/notas/enamorada-de-ti-de-selena-la-fusion-freestyle-tejana-que-marco-decadas-1216.html"
+   },
+   {
+    "id": "avE2Bsl6hMo",
+    "titulo": "«The Chronic» de Dr. Dre celebra 34 años con legado imborrable",
+    "fecha": "2026-12-15",
+    "nota": "https://enelensayomedia.com/notas/the-chronic-de-dr-dre-celebra-34-anos-con-legado-imborrable-1215.html"
+   },
+   {
+    "id": "7n39-gQhaN8",
+    "titulo": "Beyoncé celebra 13 años de su álbum homónimo con temática postfeminista y producción experimental",
+    "fecha": "2026-12-13",
+    "nota": "https://enelensayomedia.com/notas/beyonce-celebra-13-anos-de-su-album-homonimo-con-tematica-postfeminist-1213.html"
+   }
+  ],
+  "longs": []
  },
  "Cine": {
   "shorts": [
