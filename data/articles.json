@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Panteón Rococó cierra su historia hoy en el Estadio GNP",
+    "artista": "Panteón Rococó",
+    "intro": "Panteón Rococó se presenta este sábado 26 de diciembre en el Estadio GNP Seguros de la Ciudad de México para ofrecer un concierto que marca el cierre de más de 30 años de trayectoria y de su actual…",
+    "telegraph_url": "https://telegra.ph/Panteón-Rococó-cierra-su-historia-hoy-en-el-Estadio-GNP-12-26",
+    "url": "https://enelensayomedia.com/notas/panteon-rococo-cierra-su-historia-hoy-en-el-estadio-gnp-1226.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/panteon-rococo-cierra-su-historia-hoy-en-el-estadio-gnp-1226.jpg",
+    "fecha": "2026-12-26T08:37:45.932640",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reportaje"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Robert Downey Jr. revela detalles de Vengadores",
     "artista": "Robert Downey Jr.",
     "intro": "Robert Downey Jr. redefine el modelo de Marvel con un nuevo concepto de rentismo cinematográfico.",
@@ -5836,19 +5850,5 @@
     "fecha_original": "2026-12-12T11:12:55.172948",
     "ultima_actualizacion": "2026-12-15T12:19:02.836944",
     "actualizada": true
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "The Knight of the Seven Kingdoms lanza teaser y póster de su segunda temporada",
-    "artista": "The Knight of the Seven Kingdoms",
-    "intro": "HBO publicó este viernes el primer avance oficial y el póster de la segunda temporada de The Knight of the Seven Kingdoms.",
-    "telegraph_url": "https://telegra.ph/The-Knight-of-the-Seven-Kingdoms-lanza-teaser-y-póster-de-su-segunda-temporada-12-12",
-    "url": "https://enelensayomedia.com/notas/the-knight-of-the-seven-kingdoms-lanza-teaser-y-poster-de-su-segunda-t-1212.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/the-knight-of-the-seven-kingdoms-lanza-teaser-y-poster-de-su-segunda-t-1212.jpg",
-    "fecha": "2026-12-12T11:12:51.637454",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Televisión"
   }
 ]
