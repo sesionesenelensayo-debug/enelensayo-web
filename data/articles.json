@@ -1,5 +1,19 @@
 [
   {
+    "opinion": true,
+    "tipo": "reportaje",
+    "titulo": "Rumor: Superman Arkham y la decepción que hereda el DCU de Gunn",
+    "artista": "Superman Arkham game",
+    "intro": "De acuerdo con reportes no confirmados provenientes de filtradores en X, WB Games Montreal estaría desarrollando un nuevo videojuego de Superman ligado al desacreditado universo cinematográfico…",
+    "telegraph_url": "https://telegra.ph/Rumor-Superman-Arkham-y-la-decepción-que-hereda-el-DCU-de-Gunn-12-26",
+    "url": "https://enelensayomedia.com/notas/rumor-superman-arkham-y-la-decepcion-que-hereda-el-dcu-de-gunn-1226.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/rumor-superman-arkham-y-la-decepcion-que-hereda-el-dcu-de-gunn-1226.jpg",
+    "fecha": "2026-12-26T16:34:53.952675",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Marvel y DCU"
+  },
+  {
     "opinion": false,
     "tipo": "noticia",
     "titulo": "Productor de Silent Hill confirma remake del juego original para 2027",
@@ -5841,19 +5855,5 @@
     "views": 0,
     "archivo": true,
     "categoria": "Biografía"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "El Sanatorio Durán: historia médica y leyendas de un hospital abandonado en Cartago",
-    "artista": "el Hospital Abandonado de Sanatorio Duran",
-    "intro": "Este antiguo centro de tuberculosis, fundado en 1918, combina testimonios documentados con rumores sobre espíritus y aislamiento.",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/el-sanatorio-duran-historia-medica-y-leyendas-de-un-hospital-abandonad-1214.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/el-sanatorio-duran-historia-medica-y-leyendas-de-un-hospital-abandonad-1214.jpg",
-    "fecha": "2026-12-14T08:25:38.317190",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Historias de terror"
   }
 ]
