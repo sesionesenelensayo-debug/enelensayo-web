@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "El Señor de los Anillos llega a Fortnite",
+    "artista": "El Señor de los Anillos",
+    "intro": "Epic Games anunció una colaboración oficial entre Fortnite y El Señor de los Anillos mediante el lanzamiento de un primer tráiler.",
+    "telegraph_url": "https://telegra.ph/El-Señor-de-los-Anillos-llega-a-Fortnite-12-26",
+    "url": "https://enelensayomedia.com/notas/el-senor-de-los-anillos-llega-a-fortnite-1226.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/el-senor-de-los-anillos-llega-a-fortnite-1226.jpg",
+    "fecha": "2026-12-26T13:58:23.070564",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Videojuegos"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "CMLL Cierra 2026: Místico y Templario Triunfan en Navidad",
     "artista": "CMLL",
     "intro": "El Consejo Mundial de Lucha Libre celebró su función especial de Navidad el 25 de diciembre de 2026 en la Arena México, marcando el cierre de los Viernes Espectaculares de dicho año.",
@@ -5835,22 +5849,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Agenda woke"
-  },
-  {
-    "opinion": true,
-    "tipo": "reportaje",
-    "titulo": "Man of Tomorrow: el rumor que no crece en un universo que ya no sirve",
-    "artista": "Man of Tomorrow",
-    "intro": "Se rumorea que DC Studios está considerando un nuevo proyecto titulado 'Man of Tomorrow' para Superman & Lois. Pero este eco no es nueva vida, es desespero.",
-    "telegraph_url": "https://telegra.ph/Man-of-Tomorrow-el-rumor-que-no-crece-en-un-universo-que-ya-no-sirve-12-12",
-    "url": "https://enelensayomedia.com/notas/man-of-tomorrow-el-rumor-que-no-crece-en-un-universo-que-ya-no-sirve-1212.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/man-of-tomorrow-el-rumor-que-no-crece-en-un-universo-que-ya-no-sirve-1212.jpg",
-    "fecha": "2026-12-13T11:47:39.650171",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Televisión",
-    "fecha_original": "2026-12-12T14:28:43.014211",
-    "ultima_actualizacion": "2026-12-13T11:47:39.650171",
-    "actualizada": true
   }
 ]
