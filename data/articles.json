@@ -1,5 +1,19 @@
 [
   {
+    "opinion": false,
+    "tipo": "reportaje",
+    "titulo": "Carolin Kebekus en Das NEINhorn",
+    "artista": "Carolin Kebekus",
+    "intro": "Carolin Kebekus será la voz de una osa polar en la película de animación Das NEINhorn – Der Film!, que se estrenará el 1 de enero de 2027.",
+    "telegraph_url": "https://telegra.ph/Carolin-Kebekus-en-Das-NEINhorn-12-26",
+    "url": "https://enelensayomedia.com/notas/carolin-kebekus-en-das-neinhorn-1226.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/carolin-kebekus-en-das-neinhorn-1226.jpg",
+    "fecha": "2026-12-26T17:48:28.944089",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reportaje"
+  },
+  {
     "opinion": true,
     "tipo": "reportaje",
     "titulo": "Rumor: Superman Arkham y la decepción que hereda el DCU de Gunn",
@@ -5840,20 +5854,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Chisme internacional"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Warren Buffett (1930–2026): la vida completa",
-    "artista": "Warren Buffett",
-    "intro": "El video 'Warren Buffett (1930–2026): la vida completa', producido por el canal En el Ensayo Media, presenta una síntesis de la vida y legado del famoso inversor estadounidense.",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/warren-buffett-19302026-la-vida-completa-1214.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/warren-buffett-19302026-la-vida-completa-1214.jpg",
-    "fecha": "2026-12-14T09:01:45.171120",
-    "author": "Oliver Ken",
-    "views": 0,
-    "archivo": true,
-    "categoria": "Biografía"
   }
 ]
