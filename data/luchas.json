@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25 18:32",
+ "actualizado": "2026-12-26 00:40",
  "campeones": {
   "WWE": [
    {
@@ -369,22 +369,22 @@
  },
  "eventos": [
   {
-   "nombre": "Especial viernes",
+   "nombre": "ARENA COLISEO",
    "promocion": "CMLL",
-   "fecha": "2026-12-25",
-   "lugar": "ARENA MÉXICO",
-   "ciudad": "Ciudad de México",
+   "fecha": "2026-12-26",
+   "lugar": "ARENA COLISEO",
+   "ciudad": "",
    "precio": "",
    "campeonatos": [],
    "fuente": "https://cmll.com/cartelera/",
-   "img": "img/luchas/o-cmll-especial-viernes.jpg",
+   "img": "img/luchas/o-cmll-arena-coliseo.jpg",
    "credito": "Imagen: CMLL · cmll.com (sitio oficial)",
    "credito_url": "https://cmll.com/cartelera/"
   },
   {
    "nombre": "AEW Worlds End 2026",
    "promocion": "AEW",
-   "fecha": "2026-12-25",
+   "fecha": "2026-12-26",
    "lugar": "",
    "ciudad": "",
    "precio": "",
@@ -395,72 +395,56 @@
    "credito_url": "https://www.thesmackdownhotel.com/events-results/ppv-special/aew-worlds-end-2026"
   },
   {
-   "nombre": "Sábado",
-   "promocion": "CMLL",
-   "fecha": "2026-12-26",
-   "lugar": "ARENA COLISEO",
-   "ciudad": "Ciudad de México",
-   "precio": "desde $595",
-   "campeonatos": [],
-   "fuente": "https://cmll.com/cartelera/",
-   "precio_fuente": "https://www.reporteindigo.com/entretenimiento/conciertos-cdmx-enero-2027-que-artistas-vienen-fechas-recintos-y-precio-de-los-boletos-20261219-0003.html",
-   "img": "img/luchas/o-cmll-sabado.jpg",
-   "credito": "Imagen: CMLL · cmll.com (sitio oficial)",
-   "credito_url": "https://cmll.com/cartelera/"
-  },
-  {
-   "nombre": "Domingo Familiar",
+   "nombre": "ARENA MÉXICO",
    "promocion": "CMLL",
    "fecha": "2026-12-27",
    "lugar": "ARENA MÉXICO",
-   "ciudad": "Ciudad de México",
+   "ciudad": "",
    "precio": "",
    "campeonatos": [],
    "fuente": "https://cmll.com/cartelera/",
-   "img": "img/luchas/o-cmll-domingo-familiar.jpg",
+   "img": "img/luchas/o-cmll-arena-mexico.jpg",
    "credito": "Imagen: CMLL · cmll.com (sitio oficial)",
    "credito_url": "https://cmll.com/cartelera/"
   },
   {
-   "nombre": "Lunes Clásico",
+   "nombre": "ARENA PUEBLA",
    "promocion": "CMLL",
    "fecha": "2026-12-28",
    "lugar": "ARENA PUEBLA",
-   "ciudad": "Puebla",
+   "ciudad": "",
    "precio": "",
    "campeonatos": [],
    "fuente": "https://cmll.com/cartelera/",
-   "img": "img/luchas/o-cmll-lunes-clasico.jpg",
+   "img": "img/luchas/o-cmll-arena-puebla.jpg",
    "credito": "Imagen: CMLL · cmll.com (sitio oficial)",
-   "credito_url": "https://cmll.com/cartelera/"
+   "credito_url": "https://cmll.com/cartelera"
   },
   {
-   "nombre": "Martes",
+   "nombre": "ARENA COLISEO DE OCCIDENTE",
    "promocion": "CMLL",
    "fecha": "2026-12-29",
    "lugar": "ARENA COLISEO DE OCCIDENTE",
-   "ciudad": "Ciudad de México",
+   "ciudad": "",
    "precio": "",
    "campeonatos": [],
    "fuente": "https://cmll.com/cartelera/",
-   "img": "img/luchas/o-cmll-martes.jpg",
+   "img": "img/luchas/o-cmll-arena-coliseo-de-occidente.jpg",
    "credito": "Imagen: CMLL · cmll.com (sitio oficial)",
    "credito_url": "https://cmll.com/cartelera/"
   },
   {
-   "nombre": "Defensa del Campeonato Mundial de AEW",
+   "nombre": "Grand Slam México",
    "promocion": "AEW",
    "fecha": "2027-01-01",
    "lugar": "",
    "ciudad": "",
    "precio": "",
-   "campeonatos": [
-    "Campeonato Mundial de AEW"
-   ],
-   "fuente": "https://www.prwrestling.com/nw/mjf-desata-polemica-antes-de-wrestle-kingdom-al-comparar-a-los-luchadores-de-japon-con-ninos-de-kinder/",
-   "img": "img/luchas/o-aew-defensa-del-campeonato-mundial-de-aew.jpg",
-   "credito": "Imagen: AEW · prwrestling.com (sitio oficial)",
-   "credito_url": "https://www.prwrestling.com/nw/mjf-desata-polemica-antes-de-wrestle-kingdom-al-comparar-a-los-luchadores-de-japon-con-ninos-de-kinder/"
+   "campeonatos": [],
+   "fuente": "https://record.com.mx/historia/wwe-aew-pelearan-terrenos-mexicanos-2027-2026122516495737729",
+   "img": "img/luchas/o-aew-grand-slam-mexico.jpg",
+   "credito": "Imagen: AEW · record.com.mx (sitio oficial)",
+   "credito_url": "https://record.com.mx/historia/wwe-aew-pelearan-terrenos-mexicanos-2027-2026122516495737729"
   },
   {
    "nombre": "Winter Is Coming",
@@ -489,24 +473,6 @@
    "credito_url": "https://record.com.mx/historia/wwe-aew-pelearan-terrenos-mexicanos-2027-2026122516495737729"
   },
   {
-   "nombre": "NJPW Wrestle Kingdom 21",
-   "promocion": "NJPW",
-   "fecha": "2027-01-04",
-   "lugar": "Tokyo Dome",
-   "ciudad": "Tokyo",
-   "precio": "$39.99",
-   "campeonatos": [
-    "IWGP Heavyweight Championship",
-    "IWGP Junior Heavyweight Championship",
-    "IWGP Global Heavyweight Championship",
-    "CMLL World Heavyweight Championship"
-   ],
-   "fuente": "https://allelitewrestling.com/news/watch-njpw-wrestle-kingdom-21-live-on-myaew",
-   "img": "img/luchas/o-njpw-njpw-wrestle-kingdom-21.jpg",
-   "credito": "Imagen: NJPW · pwtorch.com (sitio oficial)",
-   "credito_url": "https://pwtorch.com/site/2026/12/15/new-japan-central-how-to-watch-new-japan-events-complete-list-of-upcoming-matches-and-lineups-english-and-japanese-commentary-availability"
-  },
-  {
    "nombre": "WWE Royal Rumble 2027",
    "promocion": "WWE",
    "fecha": "2027-01-29",
@@ -522,7 +488,7 @@
   {
    "nombre": "AEW Dynasty 2027",
    "promocion": "AEW",
-   "fecha": "2027-04-08",
+   "fecha": "2027-04-07",
    "lugar": "",
    "ciudad": "",
    "precio": "",
@@ -533,20 +499,7 @@
    "credito_url": "https://superluchas.com/aaa-llega-a-la-arena-ciudad-de-mexico-sin-evento-magno/"
   },
   {
-   "nombre": "AEW Revolution",
-   "promocion": "AEW",
-   "fecha": "2027-04-10",
-   "lugar": "SoFi Stadium",
-   "ciudad": "Los Angeles",
-   "precio": "",
-   "campeonatos": [],
-   "fuente": "https://allelitewrestling.com/news/watch-njpw-wrestle-kingdom-21-live-on-myaew",
-   "img": "img/luchas/o-aew-aew-revolution.jpg",
-   "credito": "Imagen: AEW · allelitewrestling.com (sitio oficial)",
-   "credito_url": "https://www.allelitewrestling.com/events"
-  },
-  {
-   "nombre": "Rey Mysterio de regreso al Estadio Azteca",
+   "nombre": "Rey Mysterio de despedida en el Estadio Azteca",
    "promocion": "WWE",
    "fecha": "2027-06-12",
    "lugar": "Estadio Azteca",
@@ -554,7 +507,7 @@
    "precio": "",
    "campeonatos": [],
    "fuente": "https://record.com.mx/historia/wwe-aew-pelearan-terrenos-mexicanos-2027-2026122516495737729",
-   "img": "img/luchas/o-wwe-rey-mysterio-de-regreso-al-estadio-azteca.jpg",
+   "img": "img/luchas/o-wwe-rey-mysterio-de-despedida-en-el-estadio-azteca.jpg",
    "credito": "Imagen: WWE · record.com.mx (sitio oficial)",
    "credito_url": "https://record.com.mx/historia/wwe-aew-pelearan-terrenos-mexicanos-2027-2026122516495737729"
   }
