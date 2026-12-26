@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Panteón de San Fernando: Historia, tumbas y leyendas en CDMX",
+    "artista": "el Panteón de San Fernando y sus leyendas",
+    "intro": "Crónica sobre el histórico Panteón de San Fernando, sus personajes célebres, el contexto de su fundación y las leyendas que rodean sus antiguas instalaciones.",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/panteon-de-san-fernando-historia-tumbas-y-leyendas-en-cdmx-1225.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/panteon-de-san-fernando-historia-tumbas-y-leyendas-en-cdmx-1225.jpg",
+    "fecha": "2026-12-25T20:14:58.471166",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Historias de terror"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "La voz francesa de Clint Eastwood y el susurro que lo logró",
     "artista": "Clint Eastwood",
     "intro": "Tras el fallecimiento del actor y director estadounidense Clint Eastwood a los 96 años, ocurrido el martes 22 de diciembre en su casa de Carmel, California…",
@@ -11,7 +25,7 @@
     "fecha": "2026-12-25T20:13:56.489036",
     "author": "Oliver Ken",
     "views": 0,
-    "categoria": "Reportaje"
+    "categoria": "Doblaje"
   },
   {
     "opinion": false,
@@ -5836,19 +5850,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Chisme internacional"
-  },
-  {
-    "opinion": false,
-    "tipo": "noticia",
-    "titulo": "Violenta pelea y reto en la Casa de Cristal de Gran Hermano Chile",
-    "artista": "Big Brother",
-    "intro": "Una acalorada disputa estalló en la Casa de Cristal de Gran Hermano Chile cuando el influencer Diego Pánico se acercó al recinto y dejó un mensaje provocador en una pizarra.",
-    "telegraph_url": "https://telegra.ph/Violenta-pelea-y-reto-en-la-Casa-de-Cristal-de-Gran-Hermano-Chile-12-12",
-    "url": "https://enelensayomedia.com/notas/violenta-pelea-y-reto-en-la-casa-de-cristal-de-gran-hermano-chile-1212.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/violenta-pelea-y-reto-en-la-casa-de-cristal-de-gran-hermano-chile-1212.jpg",
-    "fecha": "2026-12-12T09:13:44.749558",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Reality"
   }
 ]
