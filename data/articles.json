@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Equipo Azul gana la Batalla por la Supervivencia en Exatlón México",
+    "artista": "Equipo Azul (Exatlón México)",
+    "intro": "La competencia alcanza un punto crítico. El Equipo Azul logra superar al Equipo Rojo y obtiene la victoria en la Batalla por la Supervivencia el 25 de diciembre en Exatlón México.",
+    "telegraph_url": "https://telegra.ph/Equipo-Azul-gana-la-Batalla-por-la-Supervivencia-en-Exatlón-México-12-26",
+    "url": "https://enelensayomedia.com/notas/equipo-azul-gana-la-batalla-por-la-supervivencia-en-exatlon-mexico-1226.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/equipo-azul-gana-la-batalla-por-la-supervivencia-en-exatlon-mexico-1226.jpg",
+    "fecha": "2026-12-26T10:55:39.951347",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reality"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Lugares para apreciar la obra de David Manzur tras su partida",
     "artista": "David Manzur",
     "intro": "¿Dónde se puede apreciar el legado artístico de David Manzur tras su partida? El pintor colombiano falleció el pasado 24 de diciembre de 2026 en Barichara, Santander, a los 97 años…",
@@ -5836,19 +5850,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Reality"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Crunchyroll confirma redoblaje en el episodio 5 de 'Dragon Ball Super: Beerus'",
-    "artista": "Crunchyroll",
-    "intro": "Crunchyroll estrenó el episodio 5 de 'Dragon Ball Super: Beerus' con doblaje al español latino el pasado 10 de diciembre de 2026, revelando nuevos cambios en su redoblaje.",
-    "telegraph_url": "https://telegra.ph/Crunchyroll-confirma-redoblaje-en-el-episodio-5-de-Dragon-Ball-Super-Beerus-12-12",
-    "url": "https://enelensayomedia.com/notas/crunchyroll-confirma-redoblaje-en-el-episodio-5-de-dragon-ball-super-b-1212.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/crunchyroll-confirma-redoblaje-en-el-episodio-5-de-dragon-ball-super-b-1212.jpg",
-    "fecha": "2026-12-12T11:52:13.016933",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Doblaje"
   }
 ]
