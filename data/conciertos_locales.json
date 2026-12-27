@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27 00:08",
+ "actualizado": "2026-12-27 09:01",
  "eventos": [
   {
    "id": "will-of-one|san-luis-potosi||x",
@@ -26083,6 +26083,86 @@
    "tipo": "show",
    "fuente_url": "https://www.facebook.com/permalink.php",
    "zona": "Zona Sur, Tlalpan"
+  },
+  {
+   "id": "labandadelciervo|merida||x",
+   "banda": "LaBandaDelCiervo",
+   "ciudad": "Mérida",
+   "estado": "Yucatán",
+   "lat": 20.9674,
+   "lon": -89.5926,
+   "recinto": "",
+   "fecha": "",
+   "hora": "",
+   "boletos": "",
+   "precio": "",
+   "genero": "",
+   "fuente": "búsqueda de bandas EEM",
+   "tipo": "banda"
+  },
+  {
+   "id": "yucarnal|merida||x",
+   "banda": "Yucarnal",
+   "ciudad": "Mérida",
+   "estado": "Yucatán",
+   "lat": 20.9674,
+   "lon": -89.5926,
+   "recinto": "",
+   "fecha": "",
+   "hora": "",
+   "boletos": "",
+   "precio": "",
+   "genero": "",
+   "fuente": "búsqueda de bandas EEM",
+   "tipo": "banda"
+  },
+  {
+   "id": "the-sainte-catherines|merida||x",
+   "banda": "The Sainte Catherines",
+   "ciudad": "Mérida",
+   "estado": "Yucatán",
+   "lat": 20.9674,
+   "lon": -89.5926,
+   "recinto": "",
+   "fecha": "",
+   "hora": "",
+   "boletos": "",
+   "precio": "",
+   "genero": "",
+   "fuente": "búsqueda de bandas EEM",
+   "tipo": "banda"
+  },
+  {
+   "id": "coraje-carnavalero|oaxaca||x",
+   "banda": "Coraje Carnavalero",
+   "ciudad": "Oaxaca",
+   "estado": "Oaxaca",
+   "lat": 17.0732,
+   "lon": -96.7266,
+   "recinto": "",
+   "fecha": "",
+   "hora": "",
+   "boletos": "",
+   "precio": "",
+   "genero": "",
+   "fuente": "búsqueda de bandas EEM",
+   "tipo": "banda"
+  },
+  {
+   "id": "nemesys-los-reyes-oficial|oaxaca||x",
+   "banda": "Nemesys Los Reyes Oficial",
+   "ciudad": "Oaxaca",
+   "estado": "Oaxaca",
+   "lat": 17.0732,
+   "lon": -96.7266,
+   "recinto": "",
+   "fecha": "",
+   "hora": "",
+   "boletos": "",
+   "precio": "",
+   "genero": "",
+   "fuente": "búsqueda de bandas EEM",
+   "tipo": "banda"
   }
  ]
 }
