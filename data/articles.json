@@ -1,6 +1,20 @@
 [
   {
     "opinion": false,
+    "tipo": "noticia",
+    "titulo": "Emmanuel presenta concierto sinfónico en tres ciudades",
+    "artista": "Emmanuel",
+    "intro": "Emmanuel anuncia concierto sinfónico en tres ciudades con nuevas interpretaciones de su repertorio.",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/emmanuel-presenta-concierto-sinfonico-en-tres-ciudades-1227.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/emmanuel-presenta-concierto-sinfonico-en-tres-ciudades-1227.jpg",
+    "fecha": "2026-12-27T13:40:24.338826",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Conciertos"
+  },
+  {
+    "opinion": false,
     "tipo": "reportaje",
     "titulo": "El Cascanueces celebra 25 años en el Auditorio Nacional",
     "artista": "El Cascanueces (25 años)",
@@ -5844,19 +5858,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Luchas"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Master One suspendido dos años tras acusaciones de software externo",
-    "artista": "Escándalo de suspensiones en Venezuela",
-    "intro": "El equipo venezolano campeón Counter‑Strike 2 enfrenta una suspensión de dos años después de que los organizadores detectaran el uso de programas externos durante partidos.",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/master-one-suspendido-dos-anos-tras-acusaciones-de-software-externo-1215.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/master-one-suspendido-dos-anos-tras-acusaciones-de-software-externo-1215.jpg",
-    "fecha": "2026-12-15T10:37:08.476957",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Esports"
   }
 ]
