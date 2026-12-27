@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "El Cascanueces celebra 25 años en el Auditorio Nacional",
+    "artista": "El Cascanueces (25 años)",
+    "intro": "El 18 al 23 de diciembre de 2026, el Auditorio Nacional fue escenario de la celebración del 25.º aniversario del ballet 'El Cascanueces'…",
+    "telegraph_url": "https://telegra.ph/El-Cascanueces-celebra-25-años-en-el-Auditorio-Nacional-12-27-2",
+    "url": "https://enelensayomedia.com/notas/el-cascanueces-celebra-25-anos-en-el-auditorio-nacional-1227.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/el-cascanueces-celebra-25-anos-en-el-auditorio-nacional-1227.jpg",
+    "fecha": "2026-12-27T13:18:56.835505",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reportaje"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Adjoa Andoh da voz a Mog en el especial animado 'Mog's Bad Thing' de Channel 4",
     "artista": "Mog's Bad Thing",
     "intro": "La actriz Adjoa Andoh es la encargada de dar voz a Mog, protagonista del especial animado 'Mog's Bad Thing', producido por Channel 4.",
@@ -5841,19 +5855,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Esports"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Los Bukis cierran gira 'Tuyos por Siempre' ante 65 mil en CDMX",
-    "artista": "Los Bukis – Despedida de gira",
-    "intro": "El 12 de diciembre de 2026 Los Bukis cerraron su gira “Tuyos por Siempre” en el Estadio GNP Seguros de la Ciudad de México.",
-    "telegraph_url": "https://telegra.ph/Los-Bukis-cierran-gira-Tuyos-por-Siempre-ante-65-mil-en-CDMX-12-15",
-    "url": "https://enelensayomedia.com/notas/los-bukis-cierran-gira-tuyos-por-siempre-ante-65-mil-en-cdmx-1215.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/los-bukis-cierran-gira-tuyos-por-siempre-ante-65-mil-en-cdmx-1215.jpg",
-    "fecha": "2026-12-15T10:22:14.464137",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Conciertos"
   }
 ]
