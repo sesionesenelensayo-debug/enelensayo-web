@@ -1,4 +1,15 @@
 {
+ "Agenda woke": {
+  "shorts": [],
+  "longs": [
+   {
+    "id": "5wUzpKCAD6k",
+    "titulo": "Snape ya estaba escrito: HBO, Rowling y la agenda que corrige los libros",
+    "fecha": "2026-12-27",
+    "nota": "https://enelensayomedia.com/notas/snape-ya-estaba-escrito-hbo-rowling-y-la-agenda-que-corrige-los-libros-1227.html"
+   }
+  ]
+ },
  "Reportaje": {
   "shorts": [
    {
@@ -119,16 +130,5 @@
     "nota": "https://enelensayomedia.com/notas/descubrio-una-cueva-con-cristales-de-13-metros-y-nadie-salio-vivo-10-m-1221.html"
    }
   ]
- },
- "Cine": {
-  "shorts": [
-   {
-    "id": "J8tVBeraBCE",
-    "titulo": "El mito de rodar en orden cronológico en Hollywood",
-    "fecha": "2026-12-15",
-    "nota": "https://enelensayomedia.com/notas/el-mito-de-rodar-en-orden-cronologico-en-hollywood-1215.html"
-   }
-  ],
-  "longs": []
  }
 }
