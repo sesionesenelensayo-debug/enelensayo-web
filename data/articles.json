@@ -1,6 +1,20 @@
 [
   {
     "opinion": false,
+    "tipo": "noticia",
+    "titulo": "Gate Guard Simulator",
+    "artista": "Gate Guard Simulator",
+    "intro": "El estudio Redox Interactive presentó un nuevo tráiler de Gate Guard Simulator y reveló su fecha de lanzamiento para el 26 de enero de 2027.",
+    "telegraph_url": "https://telegra.ph/Gate-Guard-Simulator-12-27",
+    "url": "https://enelensayomedia.com/notas/gate-guard-simulator-1226.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/gate-guard-simulator-1226.jpg",
+    "fecha": "2026-12-26T18:49:07.134008",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Videojuegos"
+  },
+  {
+    "opinion": false,
     "tipo": "reportaje",
     "titulo": "Bridgerton estrena quinta temporada el 13 de mayo de 2027",
     "artista": "Bridgerton",
@@ -5840,19 +5854,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Conciertos"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "GIFT estrena 'The Fly', el tercer adelanto de Frenzy For The Thrill",
-    "artista": "GIFT",
-    "intro": "GIFT lanzó hoy 'The Fly' como el tercer adelanto de su próximo álbum Frenzy For The Thrill, previsto para el 15 de enero de 2027 bajo el sello Captured Tracks.",
-    "telegraph_url": "https://telegra.ph/GIFT-estrena-The-Fly-el-tercer-adelanto-de-Frenzy-For-The-Thrill-12-14",
-    "url": "https://enelensayomedia.com/notas/gift-estrena-the-fly-el-tercer-adelanto-de-frenzy-for-the-thrill-1214.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/gift-estrena-the-fly-el-tercer-adelanto-de-frenzy-for-the-thrill-1214.jpg",
-    "fecha": "2026-12-14T10:16:14.606565",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Escena local"
   }
 ]
