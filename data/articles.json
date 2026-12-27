@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Claudia Sheinbaum corre al ritmo de Maná en video publicado en redes",
+    "artista": "Claudia Sheinbaum",
+    "intro": "La presidenta Claudia Sheinbaum publicó un video en redes sociales donde aparece su sombra corriendo al ritmo de la canción 'Oye Mi Amor' de Manña.",
+    "telegraph_url": "https://telegra.ph/Claudia-Sheinbaum-corre-al-ritmo-de-Maná-en-video-publicado-en-redes-12-27",
+    "url": "https://enelensayomedia.com/notas/claudia-sheinbaum-corre-al-ritmo-de-mana-en-video-publicado-en-redes-1227.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/claudia-sheinbaum-corre-al-ritmo-de-mana-en-video-publicado-en-redes-1227.jpg",
+    "fecha": "2026-12-27T16:32:26.994076",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Cultura"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Vuelven God of War, Final Fantasy y Kingdom Hearts con nuevos títulos para 2027",
     "artista": "God of War",
     "intro": "Los 34 videojuegos más esperados de 2027 incluyen el regreso de God of War, Final Fantasy y Kingdom Hearts.",
@@ -5850,19 +5864,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Conciertos"
-  },
-  {
-    "opinion": true,
-    "tipo": "reportaje",
-    "titulo": "The Batman 2 confirma rodaje cronológico: una película más en el agujero negro del DCU",
-    "artista": "The Batman 2",
-    "intro": "The Batman 2 se roda en orden cronológico, una decisión que suena a innovadora pero que en realidad revela la desesperación de un universo cinematográfico que no entiende ni sus personajes…",
-    "telegraph_url": "https://telegra.ph/The-Batman-2-confirma-rodaje-cronológico-una-película-más-en-el-agujero-negro-del-DCU-12-15",
-    "url": "https://enelensayomedia.com/notas/the-batman-2-confirma-rodaje-cronologico-una-pelicula-mas-en-el-agujer-1215.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/the-batman-2-confirma-rodaje-cronologico-una-pelicula-mas-en-el-agujer-1215.jpg",
-    "fecha": "2026-12-15T12:29:36.360440",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Marvel y DCU"
   }
 ]
