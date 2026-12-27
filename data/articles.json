@@ -1,5 +1,19 @@
 [
   {
+    "opinion": true,
+    "tipo": "reportaje",
+    "titulo": "El DCU de Gunn: rumores, retrasos y un Batman que no encaja",
+    "artista": "James Gunn",
+    "intro": "El 18 de diciembre de 2026, James Gunn respondió a los rumores de un conflicto con Matt Reeves con una frase que resume todo el desastre: «¿Qué situación de conflicto? Amo a Matt».",
+    "telegraph_url": "https://telegra.ph/El-DCU-de-Gunn-rumores-retrasos-y-un-Batman-que-no-encaja-12-27",
+    "url": "https://enelensayomedia.com/notas/el-dcu-de-gunn-rumores-retrasos-y-un-batman-que-no-encaja-1227.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/el-dcu-de-gunn-rumores-retrasos-y-un-batman-que-no-encaja-1227.jpg",
+    "fecha": "2026-12-27T14:31:50.178350",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Marvel y DCU"
+  },
+  {
     "opinion": false,
     "tipo": "reportaje",
     "titulo": "Una familia de diez cierra su historia: último capítulo hoy a las 20:00 por Las Estrellas",
@@ -5847,19 +5861,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Chisme internacional"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Cristina Porta, primera expulsada de GH VIP 9, reaparece y asegura estar en terapia",
-    "artista": "Big Brother VIP",
-    "intro": "El pasado jueves 3 de diciembre, Cristina Porta fue la primera expulsada de la novena edición de Gran Hermano VIP tras perder un duelo contra Gianmarco Onestini, con un 55,1 % de los votos en contra.",
-    "telegraph_url": "https://telegra.ph/Cristina-Porta-primera-expulsada-de-GH-VIP-9-reaparece-y-asegura-estar-en-terapia-12-15",
-    "url": "https://enelensayomedia.com/notas/cristina-porta-primera-expulsada-de-gh-vip-9-reaparece-y-asegura-estar-1215.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/cristina-porta-primera-expulsada-de-gh-vip-9-reaparece-y-asegura-estar-1215.jpg",
-    "fecha": "2026-12-15T10:55:55.690184",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Reality"
   }
 ]
