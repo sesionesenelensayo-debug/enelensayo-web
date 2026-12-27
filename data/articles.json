@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Guerra de Titanes 2026: Resultados de la segunda noche",
+    "artista": "Lucha Libre AAA",
+    "intro": "Lucha Libre AAA celebró la segunda noche de Guerra de Titanes el sábado 26 de diciembre de 2026 en la Arena Guadalajara, en el estado de Jalisco.",
+    "telegraph_url": "https://telegra.ph/Guerra-de-Titanes-2026-Resultados-de-la-segunda-noche-12-27",
+    "url": "https://enelensayomedia.com/notas/guerra-de-titanes-2026-resultados-de-la-segunda-noche-1227.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/guerra-de-titanes-2026-resultados-de-la-segunda-noche-1227.jpg",
+    "fecha": "2026-12-27T10:11:06.989096",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reportaje"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Melty Blood: Type Lumina supera las 800,000 unidades vendidas",
     "artista": "Melty Blood: Type Lumina",
     "intro": "Project LUMINA anunció el 25 de diciembre que Melty Blood: Type Lumina superó las 800,000 unidades distribuidas y vendidas en todo el mundo.",
@@ -5841,19 +5855,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Marvel y DCU"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Taylor Swift celebra su cumpleaños 37 con cena íntima en Nueva York",
-    "artista": "Taylor Swift birthday party",
-    "intro": "La artista desayunó con amigos cercanos en el Waverly Inn mientras Travis Kelce jugaba un partido de fútbol americano.",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/taylor-swift-celebra-su-cumpleanos-37-con-cena-intima-en-nueva-york-1214.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/taylor-swift-celebra-su-cumpleanos-37-con-cena-intima-en-nueva-york-1214.jpg",
-    "fecha": "2026-12-14T16:07:32.402642",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Chisme internacional"
   }
 ]
