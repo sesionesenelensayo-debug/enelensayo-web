@@ -1,15 +1,4 @@
 {
- "Agenda woke": {
-  "shorts": [],
-  "longs": [
-   {
-    "id": "5wUzpKCAD6k",
-    "titulo": "Snape ya estaba escrito: HBO, Rowling y la agenda que corrige los libros",
-    "fecha": "2026-12-27",
-    "nota": "https://enelensayomedia.com/notas/snape-ya-estaba-escrito-hbo-rowling-y-la-agenda-que-corrige-los-libros-1227.html"
-   }
-  ]
- },
  "Reportaje": {
   "shorts": [
    {
@@ -32,6 +21,17 @@
    }
   ],
   "longs": []
+ },
+ "Agenda woke": {
+  "shorts": [],
+  "longs": [
+   {
+    "id": "5wUzpKCAD6k",
+    "titulo": "Snape ya estaba escrito: HBO, Rowling y la agenda que corrige los libros",
+    "fecha": "2026-12-27",
+    "nota": "https://enelensayomedia.com/notas/snape-ya-estaba-escrito-hbo-rowling-y-la-agenda-que-corrige-los-libros-1227.html"
+   }
+  ]
  },
  "Biografía": {
   "shorts": [
