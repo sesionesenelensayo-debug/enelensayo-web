@@ -5,8 +5,10 @@ self.addEventListener('activate', function (e) { e.waitUntil(self.clients.claim(
 self.addEventListener('fetch', function () { });
 // El aviso llega vacío; el texto se pide a /ultimo (así no hace falta cifrar contenido)
 self.addEventListener('push', function (e) {
-  e.waitUntil(fetch(API + '/ultimo', { cache: 'no-store' }).then(function (r) { return r.json() }).catch(function () { return {} }).then(function (d) {
-    return self.registration.showNotification(d.titulo || 'En el Ensayo Media', { body: d.cuerpo || 'Hay una nota nueva', icon: '/img/icon-192.png', badge: '/img/icon-192.png', data: { url: d.url || '/' }, tag: 'eem-ultimo' });
+  e.waitUntil(self.registration.pushManager.getSubscription().then(function (s) {   // [claude .leon 2026-12-26] «Avísame cuando toque»: aviso propio de este celular
+    return fetch(API + '/ultimo', { method: 'POST', cache: 'no-store', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ endpoint: s ? s.endpoint : '' }) });
+  }).then(function (r) { return r.json() }).catch(function () { return {} }).then(function (d) {
+    return self.registration.showNotification(d.titulo || 'En el Ensayo Media', { body: d.cuerpo || 'Hay una nota nueva', icon: '/img/icon-192.png', badge: '/img/icon-192.png', data: { url: d.url || '/' }, tag: d.url || 'eem-ultimo' });
   }));
 });
 self.addEventListener('notificationclick', function (e) {
