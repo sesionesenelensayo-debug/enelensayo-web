@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Bridgerton estrena quinta temporada el 13 de mayo de 2027",
+    "artista": "Bridgerton",
+    "intro": "Netflix anunció la fecha de estreno de la quinta temporada de Bridgerton, que se emitirá el 13 de mayo de 2027.",
+    "telegraph_url": "https://telegra.ph/Bridgerton-estrena-quinta-temporada-el-13-de-mayo-de-2027-12-27",
+    "url": "https://enelensayomedia.com/notas/bridgerton-estrena-quinta-temporada-el-13-de-mayo-de-2027-1226.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/bridgerton-estrena-quinta-temporada-el-13-de-mayo-de-2027-1226.jpg",
+    "fecha": "2026-12-26T18:34:52.806319",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Cultura"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Emma Watson completa maestría en Escritura Creativa de Oxford",
     "artista": "Emma Watson",
     "intro": "Emma Watson celebró el 24 de diciembre de 2026 en Instagram el logro de obtener una maestría en Escritura Creativa de la Universidad de Oxford.",
@@ -5840,19 +5854,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Escena local"
-  },
-  {
-    "opinion": true,
-    "tipo": "reportaje",
-    "titulo": "Reshoots de 'Man of Tomorrow' confirman la crisis del nuevo DCU",
-    "artista": "Man of Tomorrow",
-    "intro": "Esta semana se reanudan los rodajes de nuevas escenas de \"Man of Tomorrow\" en Atlanta, marcando el tercer intento de rescatar un Superman 2 que ya lleva años tambaleándose.",
-    "telegraph_url": "https://telegra.ph/Reshoots-de-Man-of-Tomorrow-confirman-la-crisis-del-nuevo-DCU-12-14",
-    "url": "https://enelensayomedia.com/notas/reshoots-de-man-of-tomorrow-confirman-la-crisis-del-nuevo-dcu-1214.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/reshoots-de-man-of-tomorrow-confirman-la-crisis-del-nuevo-dcu-1214.jpg",
-    "fecha": "2026-12-14T10:15:52.235046",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Marvel y DCU"
   }
 ]
