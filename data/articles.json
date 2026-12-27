@@ -2,6 +2,23 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Jenni Rivera: Lo confirmado de su último vuelo",
+    "artista": "Jenni Rivera",
+    "intro": "A casi catorce años del trágico suceso, se encuentra plenamente confirmado que Jenni Rivera ofreció su última presentación en la Arena Monterrey el 8 de diciembre de 2012 y que la madrugada…",
+    "telegraph_url": "https://telegra.ph/Jenni-Rivera-Lo-confirmado-de-su-último-vuelo-12-27",
+    "url": "https://enelensayomedia.com/notas/jenni-rivera-lo-confirmado-de-su-ultimo-vuelo-1227.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/jenni-rivera-lo-confirmado-de-su-ultimo-vuelo-1227.jpg",
+    "fecha": "2026-12-27T17:38:14.136140",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reportaje",
+    "fecha_original": "2026-12-27T15:18:37.058517",
+    "ultima_actualizacion": "2026-12-27T17:38:14.136140",
+    "actualizada": true
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Liam Neeson y Julianne Moore: Detalles de Sin escalas",
     "artista": "Liam Neeson y Julianne Moore",
     "intro": "Repaso de la colaboración cinematográfica entre Liam Neeson y Julianne Moore en el thriller aéreo estrenado en 2014.",
@@ -85,20 +102,6 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Chisme"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Jenni Rivera: Lo confirmado de su último vuelo",
-    "artista": "Jenni Rivera",
-    "intro": "A casi catorce años del trágico suceso, se encuentra plenamente confirmado que Jenni Rivera ofreció su última presentación en la Arena Monterrey el 8 de diciembre de 2012 y que la madrugada…",
-    "telegraph_url": "https://telegra.ph/Jenni-Rivera-Lo-confirmado-de-su-último-vuelo-12-27",
-    "url": "https://enelensayomedia.com/notas/jenni-rivera-lo-confirmado-de-su-ultimo-vuelo-1227.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/jenni-rivera-lo-confirmado-de-su-ultimo-vuelo-1227.jpg",
-    "fecha": "2026-12-27T15:18:37.058517",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Reportaje"
   },
   {
     "opinion": true,
