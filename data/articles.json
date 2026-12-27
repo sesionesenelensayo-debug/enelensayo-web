@@ -1,6 +1,23 @@
 [
   {
     "opinion": false,
+    "tipo": "reportaje",
+    "titulo": "Ángela Aguilar y Christian Nodal bromejan sobre 'divorcio' en vlog de Navidad",
+    "artista": "Ángela Aguilar",
+    "intro": "Ángela Aguilar y Christian Nodal publicaron un vlog el 25 de diciembre donde preparan buñuelos y bromean sobre un supuesto divorcio.",
+    "telegraph_url": "https://telegra.ph/Ángela-Aguilar-y-Christian-Nodal-bromejan-sobre-divorcio-en-vlog-de-Navidad-12-27",
+    "url": "https://enelensayomedia.com/notas/angela-aguilar-y-christian-nodal-bromejan-sobre-divorcio-en-vlog-de-na-1226.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/angela-aguilar-y-christian-nodal-bromejan-sobre-divorcio-en-vlog-de-na-1226.jpg",
+    "fecha": "2026-12-27T13:59:44.352290",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Música",
+    "fecha_original": "2026-12-26T22:30:40.839152",
+    "ultima_actualizacion": "2026-12-27T13:59:44.352290",
+    "actualizada": true
+  },
+  {
+    "opinion": false,
     "tipo": "noticia",
     "titulo": "Emmanuel presenta concierto sinfónico en tres ciudades",
     "artista": "Emmanuel",
@@ -253,20 +270,6 @@
     "url": "https://enelensayomedia.com/notas/jisoo-anuncia-blur-su-primer-album-solista-para-abril-de-2027-1227.html",
     "imagen_url": "https://enelensayomedia.com/img/notas/jisoo-anuncia-blur-su-primer-album-solista-para-abril-de-2027-1227.jpg",
     "fecha": "2026-12-27T07:56:52.825451",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Música"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Ángela Aguilar y Christian Nodal bromejan sobre 'divorcio' en vlog de Navidad",
-    "artista": "Ángela Aguilar",
-    "intro": "Ángela Aguilar y Christian Nodal publicaron un vlog el 25 de diciembre donde preparan buñuelos y bromean sobre un supuesto divorcio.",
-    "telegraph_url": "https://telegra.ph/Ángela-Aguilar-y-Christian-Nodal-bromejan-sobre-divorcio-en-vlog-de-Navidad-12-27",
-    "url": "https://enelensayomedia.com/notas/angela-aguilar-y-christian-nodal-bromejan-sobre-divorcio-en-vlog-de-na-1226.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/angela-aguilar-y-christian-nodal-bromejan-sobre-divorcio-en-vlog-de-na-1226.jpg",
-    "fecha": "2026-12-26T22:30:40.839152",
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Música"
