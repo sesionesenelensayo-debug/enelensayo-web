@@ -1,6 +1,20 @@
 [
   {
     "opinion": false,
+    "tipo": "reportaje",
+    "titulo": "Elizabeth Debicki revela por qué abofeteó a Brad Pitt en The Further Mis-Adventures of Cliff Booth",
+    "artista": "Elizabeth Debicki",
+    "intro": "Elizabeth Debicki confesó en una entrevista publicada el 26 de diciembre por qué le puso nerviosa abofetear a Brad Pitt en The Further Mis-Adventures of Cliff Booth…",
+    "telegraph_url": "https://telegra.ph/Elizabeth-Debicki-revela-por-qué-abofeteó-a-Brad-Pitt-en-The-Further-Mis-Adventures-of-Cliff-Booth-12-27",
+    "url": "https://enelensayomedia.com/notas/elizabeth-debicki-revela-por-que-abofeteo-a-brad-pitt-en-the-further-m-1227.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/elizabeth-debicki-revela-por-que-abofeteo-a-brad-pitt-en-the-further-m-1227.jpg",
+    "fecha": "2026-12-27T13:10:50.461987",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Cine"
+  },
+  {
+    "opinion": false,
     "tipo": "noticia",
     "titulo": "Emmanuel llega a Monterrey el 27 de febrero con Emmanuel Sinfónico",
     "artista": "Emmanuel Sinfónico",
@@ -5841,19 +5855,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Reality"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "El Panteón de San Fernando: historia, homenajes y leyendas que rodean sus tumbas",
-    "artista": "el Panteón de San Fernando y sus leyendas",
-    "intro": "Un recorrido por el cementerio más emblemático de la Ciudad de México, sus restos de héroes y las historias que circulan sobre sus espíritus.",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/el-panteon-de-san-fernando-historia-homenajes-y-leyendas-que-rodean-su-1215.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/el-panteon-de-san-fernando-historia-homenajes-y-leyendas-que-rodean-su-1215.jpg",
-    "fecha": "2026-12-15T08:25:52.256021",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Historias de terror"
   }
 ]
