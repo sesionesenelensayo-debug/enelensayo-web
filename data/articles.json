@@ -1,6 +1,20 @@
 [
   {
     "opinion": false,
+    "tipo": "reportaje",
+    "titulo": "GAM Esports redefine su futuro competitivo tras doce años de historia",
+    "artista": "GAM Esports: 12 años y impulso a los esports vietnamitas",
+    "intro": "GAM Esports reestructura su plantilla de League of Legends con talento internacional y debuta oficialmente en el torneo VALORANT Champions Tour.",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/gam-esports-redefine-su-futuro-competitivo-tras-doce-anos-de-historia-1227.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/gam-esports-redefine-su-futuro-competitivo-tras-doce-anos-de-historia-1227.jpg",
+    "fecha": "2026-12-27T10:24:23.333796",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Esports"
+  },
+  {
+    "opinion": false,
     "tipo": "noticia",
     "titulo": "Robert Downey Jr. publica lista de 85 nombres de Doctor Doom",
     "artista": "Doctor Doom wish list",
@@ -5838,22 +5852,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Conciertos"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "MASTER ONE suspendido dos años por supuesto uso de programas externos",
-    "artista": "De campeones a suspendidos por dos años",
-    "intro": "El equipo venezolano MASTER ONE enfrenta una dura sanción de dos años tras ser acusado de usar programas externos en torneos de Counter-Strike 2.",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/master-one-suspendido-dos-anos-por-supuesto-uso-de-programas-externos-1214.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/master-one-suspendido-dos-anos-por-supuesto-uso-de-programas-externos-1214.jpg",
-    "fecha": "2026-12-14T18:05:24.133474",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Esports",
-    "fecha_original": "2026-12-14T18:05:24.133474",
-    "ultima_actualizacion": "2026-12-16T11:01:23.108652",
-    "actualizada": true
   }
 ]
