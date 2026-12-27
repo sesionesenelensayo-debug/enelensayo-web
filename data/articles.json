@@ -1,6 +1,20 @@
 [
   {
     "opinion": false,
+    "tipo": "noticia",
+    "titulo": "Robert Downey Jr. publica lista de 85 nombres de Doctor Doom",
+    "artista": "Doctor Doom wish list",
+    "intro": "Robert Downey Jr. subió a Instagram una ilustración que muestra la lista de deseos navideños de su personaje Doctor Doom.",
+    "telegraph_url": "https://telegra.ph/Robert-Downey-Jr-publica-lista-de-85-nombres-de-Doctor-Doom-12-27",
+    "url": "https://enelensayomedia.com/notas/robert-downey-jr-publica-lista-de-85-nombres-de-doctor-doom-1227.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/robert-downey-jr-publica-lista-de-85-nombres-de-doctor-doom-1227.jpg",
+    "fecha": "2026-12-27T10:19:25.078794",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Marvel y DCU"
+  },
+  {
+    "opinion": false,
     "tipo": "reportaje",
     "titulo": "Guerra de Titanes 2026: Resultados de la segunda noche",
     "artista": "Lucha Libre AAA",
