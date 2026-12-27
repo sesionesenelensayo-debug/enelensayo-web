@@ -1,6 +1,20 @@
 [
   {
     "opinion": false,
+    "tipo": "noticia",
+    "titulo": "Emmanuel llega a Monterrey el 27 de febrero con Emmanuel Sinfónico",
+    "artista": "Emmanuel Sinfónico",
+    "intro": "El cantante se presentará en el Auditorio Banamex dentro de su gira por 50 años de trayectoria con formato sinfónico.",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/emmanuel-llega-a-monterrey-el-27-de-febrero-con-emmanuel-sinfonico-1227.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/emmanuel-llega-a-monterrey-el-27-de-febrero-con-emmanuel-sinfonico-1227.jpg",
+    "fecha": "2026-12-27T12:04:07.347889",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Conciertos"
+  },
+  {
+    "opinion": false,
     "tipo": "reportaje",
     "titulo": "Spike Chunsoft prepara anuncio sorpresa y juegos para 2027",
     "artista": "Spike Chunsoft",
@@ -5838,19 +5852,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Chisme"
-  },
-  {
-    "opinion": true,
-    "tipo": "reportaje",
-    "titulo": "The Batman 2 rueda en orden cronológico: una locura creativa en un universo caído",
-    "artista": "The Batman 2",
-    "intro": "The Batman 2 se rueda en orden cronológico, una decisión poco habitual en Hollywood que revela la desesperación creativa de un estudio en crisis.",
-    "telegraph_url": "https://telegra.ph/The-Batman-2-rueda-en-orden-cronológico-una-locura-creativa-en-un-universo-caído-12-15",
-    "url": "https://enelensayomedia.com/notas/the-batman-2-rueda-en-orden-cronologico-una-locura-creativa-en-un-univ-1214.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/the-batman-2-rueda-en-orden-cronologico-una-locura-creativa-en-un-univ-1214.jpg",
-    "fecha": "2026-12-14T20:38:13.601053",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Marvel y DCU"
   }
 ]
