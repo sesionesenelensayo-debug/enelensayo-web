@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Rumor: Secret Wars contemplaría Maestro, simbiontes y Miles Morales",
+    "artista": "Avengers: Secret Wars",
+    "intro": "Según reportes no confirmados, Avengers: Secret Wars incluiría planes para Maestro, simbiontes, Ghost Rider y el posible debut de Miles Morales en el UCM.",
+    "telegraph_url": "https://telegra.ph/Rumor-Secret-Wars-contemplaría-Maestro-simbiontes-y-Miles-Morales-12-27",
+    "url": "https://enelensayomedia.com/notas/rumor-secret-wars-contemplaria-maestro-simbiontes-y-miles-morales-1227.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/rumor-secret-wars-contemplaria-maestro-simbiontes-y-miles-morales-1227.jpg",
+    "fecha": "2026-12-27T17:14:07.824056",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Marvel y DCU"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Claudia Sheinbaum corre al ritmo de Maná en video publicado en redes",
     "artista": "Claudia Sheinbaum",
     "intro": "La presidenta Claudia Sheinbaum publicó un video en redes sociales donde aparece su sombra corriendo al ritmo de la canción 'Oye Mi Amor' de Manña.",
@@ -5850,19 +5864,5 @@
     "views": 0,
     "archivo": true,
     "categoria": "Cine"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Earth, Wind & Fire Experience se presenta hoy en el Pepsi Center WTC",
-    "artista": "Earth, Wind & Fire Experience",
-    "intro": "Earth, Wind & Fire Experience toca hoy en la Ciudad de México. El espectáculo tiene como sede el Pepsi Center WTC…",
-    "telegraph_url": "https://telegra.ph/Earth-Wind--Fire-Experience-se-presenta-hoy-en-el-Pepsi-Center-WTC-12-15",
-    "url": "https://enelensayomedia.com/notas/earth-wind-fire-experience-se-presenta-hoy-en-el-pepsi-center-wtc-1215.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/earth-wind-fire-experience-se-presenta-hoy-en-el-pepsi-center-wtc-1215.jpg",
-    "fecha": "2026-12-15T13:27:39.917249",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Conciertos"
   }
 ]
