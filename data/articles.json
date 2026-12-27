@@ -1,6 +1,23 @@
 [
   {
     "opinion": false,
+    "tipo": "noticia",
+    "titulo": "Emmanuel llega a Monterrey el 27 de febrero con Emmanuel Sinfónico",
+    "artista": "Emmanuel Sinfónico",
+    "intro": "El cantante se presentará en el Auditorio Banamex dentro de su gira por 50 años de trayectoria con formato sinfónico.",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/emmanuel-llega-a-monterrey-el-27-de-febrero-con-emmanuel-sinfonico-1227.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/emmanuel-llega-a-monterrey-el-27-de-febrero-con-emmanuel-sinfonico-1227.jpg",
+    "fecha": "2026-12-27T12:52:04.752247",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Conciertos",
+    "fecha_original": "2026-12-27T12:04:07.347889",
+    "ultima_actualizacion": "2026-12-27T12:52:04.752247",
+    "actualizada": true
+  },
+  {
+    "opinion": false,
     "tipo": "reportaje",
     "titulo": "Kevin Feige confirma que 'Avengers: Secret Wars' será el único estreno de MCU en cines en 2027",
     "artista": "Marvel Studios 2027",
@@ -12,20 +29,6 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Marvel y DCU"
-  },
-  {
-    "opinion": false,
-    "tipo": "noticia",
-    "titulo": "Emmanuel llega a Monterrey el 27 de febrero con Emmanuel Sinfónico",
-    "artista": "Emmanuel Sinfónico",
-    "intro": "El cantante se presentará en el Auditorio Banamex dentro de su gira por 50 años de trayectoria con formato sinfónico.",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/emmanuel-llega-a-monterrey-el-27-de-febrero-con-emmanuel-sinfonico-1227.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/emmanuel-llega-a-monterrey-el-27-de-febrero-con-emmanuel-sinfonico-1227.jpg",
-    "fecha": "2026-12-27T12:04:07.347889",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Conciertos"
   },
   {
     "opinion": false,
