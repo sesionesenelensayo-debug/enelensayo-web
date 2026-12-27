@@ -1,6 +1,20 @@
 [
   {
     "opinion": false,
+    "tipo": "reportaje",
+    "titulo": "El Equipo Azul gana la Batalla por la Supervivencia y se asegura repetir en Exatlón México 2026",
+    "artista": "Exatlón México 2026",
+    "intro": "El Equipo Azul se consagró vencedor de la Batalla por la Supervivencia el viernes 25 de diciembre en Exatlón México 2026, asegurando el beneficio de repetir en una carrera futura.",
+    "telegraph_url": "https://telegra.ph/El-Equipo-Azul-gana-la-Batalla-por-la-Supervivencia-y-se-asegura-repetir-en-Exatlón-México-2026-12-27",
+    "url": "https://enelensayomedia.com/notas/el-equipo-azul-gana-la-batalla-por-la-supervivencia-y-se-asegura-repet-1226.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/el-equipo-azul-gana-la-batalla-por-la-supervivencia-y-se-asegura-repet-1226.jpg",
+    "fecha": "2026-12-26T20:17:19.886231",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reality"
+  },
+  {
+    "opinion": false,
     "tipo": "noticia",
     "titulo": "Gate Guard Simulator",
     "artista": "Gate Guard Simulator",
@@ -5840,19 +5854,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Esports"
-  },
-  {
-    "opinion": false,
-    "tipo": "noticia",
-    "titulo": "Backstreet Boys presenta conciertos en CDMX en abril de 2027",
-    "artista": "Backstreet Boys",
-    "intro": "La banda estadounidense regresa a México con shows en el Estadio GNP Seguros.",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/backstreet-boys-presenta-conciertos-en-cdmx-en-abril-de-2027-1214.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/backstreet-boys-presenta-conciertos-en-cdmx-en-abril-de-2027-1214.jpg",
-    "fecha": "2026-12-14T11:09:31.110420",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Conciertos"
   }
 ]
