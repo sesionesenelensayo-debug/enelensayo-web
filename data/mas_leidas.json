@@ -1,6 +1,11 @@
 {
- "actualizado": "2026-12-26 15:12",
+ "actualizado": "2026-12-26 18:24",
  "general": [
+  {
+   "titulo": "El Equipo Azul gana la Villa 360 de Exatlón México 2026",
+   "url": "https://enelensayomedia.com/notas/el-equipo-azul-gana-la-villa-360-de-exatlon-mexico-2026-1222.html",
+   "visitas": 11
+  },
   {
    "titulo": "Mito vs realidad: Solo usamos el 10% de nuestro cerebro",
    "url": "https://enelensayomedia.com/notas/mito-vs-realidad-solo-usamos-el-10-de-nuestro-cerebro-1221.html",
@@ -12,6 +17,11 @@
    "visitas": 9
   },
   {
+   "titulo": "El legado de George Michael en el pop",
+   "url": "https://enelensayomedia.com/notas/el-legado-de-george-michael-en-el-pop-1225.html",
+   "visitas": 8
+  },
+  {
    "titulo": "María Antonieta de las Nieves celebra sus 80 años con trayectoria en El Chavo del 8",
    "url": "https://enelensayomedia.com/notas/maria-antonieta-de-las-nieves-celebra-sus-80-anos-con-trayectoria-en-e-1223.html",
    "visitas": 8
@@ -20,19 +30,31 @@
    "titulo": "Frankie Valli, voz de The Four Seasons, muere a los 92 años",
    "url": "https://enelensayomedia.com/notas/frankie-valli-voz-de-the-four-seasons-muere-a-los-92-anos-1221.html",
    "visitas": 8
-  },
-  {
-   "titulo": "Masashi Kishimoto anuncia novedades de Naruto y nuevo videojuego",
-   "url": "https://enelensayomedia.com/notas/masashi-kishimoto-anuncia-novedades-de-naruto-y-nuevo-videojuego-1220.html",
-   "visitas": 8
-  },
-  {
-   "titulo": "Dragon Ball Super: Beerus: Fecha del episodio 12 y dónde verlo en México",
-   "url": "https://enelensayomedia.com/notas/dragon-ball-super-beerus-fecha-del-episodio-12-y-donde-verlo-en-mexico-1220.html",
-   "visitas": 7
   }
  ],
  "categorias": {
+  "reality": [
+   {
+    "titulo": "El Equipo Azul gana la Villa 360 de Exatlón México 2026",
+    "url": "https://enelensayomedia.com/notas/el-equipo-azul-gana-la-villa-360-de-exatlon-mexico-2026-1222.html",
+    "visitas": 11
+   },
+   {
+    "titulo": "Exatlón México 2026: Rojos vs Azules en duelo decisivo por La Villa 360",
+    "url": "https://enelensayomedia.com/notas/exatlon-mexico-2026-rojos-vs-azules-en-duelo-decisivo-por-la-villa-360-1224.html",
+    "visitas": 5
+   },
+   {
+    "titulo": "Polémicas y romances sacuden La Granja VIP",
+    "url": "https://enelensayomedia.com/notas/polemicas-y-romances-sacuden-la-granja-vip-1220.html",
+    "visitas": 5
+   },
+   {
+    "titulo": "Yanet García, exparticipante de 'La Casa de los Famosos', exige descuentos a quienes la ayudan",
+    "url": "https://enelensayomedia.com/notas/yanet-garcia-exparticipante-de-la-casa-de-los-famosos-exige-descuentos-1221.html",
+    "visitas": 4
+   }
+  ],
   "cultura": [
    {
     "titulo": "Mito vs realidad: Solo usamos el 10% de nuestro cerebro",
@@ -43,16 +65,6 @@
     "titulo": "Festival Luces de Invierno 2026: gratuito en el Zócalo de CDMX",
     "url": "https://enelensayomedia.com/notas/festival-luces-de-invierno-2026-gratuito-en-el-zocalo-de-cdmx-1220.html",
     "visitas": 5
-   },
-   {
-    "titulo": "Limpieza del Juicio Final revela técnica de pinceladas de Miguel Ángel",
-    "url": "https://enelensayomedia.com/notas/limpieza-del-juicio-final-revela-tecnica-de-pinceladas-de-miguel-angel-1219.html",
-    "visitas": 4
-   },
-   {
-    "titulo": "Lugares para apreciar la obra de David Manzur tras su partida",
-    "url": "https://enelensayomedia.com/notas/lugares-para-apreciar-la-obra-de-david-manzur-tras-su-partida-1226.html",
-    "visitas": 3
    }
   ],
   "reportaje": [
@@ -62,9 +74,19 @@
     "visitas": 9
    },
    {
+    "titulo": "El legado de George Michael en el pop",
+    "url": "https://enelensayomedia.com/notas/el-legado-de-george-michael-en-el-pop-1225.html",
+    "visitas": 8
+   },
+   {
     "titulo": "El fallecimiento de Pedro Armendáriz Jr. en Nueva York",
     "url": "https://enelensayomedia.com/notas/el-fallecimiento-de-pedro-armendariz-jr-en-nueva-york-1226.html",
     "visitas": 5
+   },
+   {
+    "titulo": "Amy Winehouse: la voz que definió el soul británico y su legado en 2026",
+    "url": "https://enelensayomedia.com/notas/amy-winehouse-la-voz-que-definio-el-soul-britanico-y-su-legado-en-2026-1223.html",
+    "visitas": 4
    }
   ],
   "doblaje": [
@@ -79,13 +101,13 @@
     "visitas": 6
    },
    {
-    "titulo": "It Takes Another Two confirma voces y textos en español latino",
-    "url": "https://enelensayomedia.com/notas/it-takes-another-two-confirma-voces-y-textos-en-espanol-latino-1219.html",
-    "visitas": 6
-   },
-   {
     "titulo": "Hit & Run remaster llega con doblaje al español latino y castellano en 2027",
     "url": "https://enelensayomedia.com/notas/hit-run-remaster-llega-con-doblaje-al-espanol-latino-y-castellano-en-2-1224.html",
+    "visitas": 4
+   },
+   {
+    "titulo": "Polémica por voz masculina al doblar a Paolita Suárez en 'Secreto Millonario'",
+    "url": "https://enelensayomedia.com/notas/polemica-por-voz-masculina-al-doblar-a-paolita-suarez-en-secreto-millo-1223.html",
     "visitas": 4
    }
   ],
@@ -101,36 +123,14 @@
     "visitas": 5
    },
    {
-    "titulo": "La Granja VIP 2 se enfrenta en su gran final con 5 concursantes",
-    "url": "https://enelensayomedia.com/notas/la-granja-vip-2-se-enfrenta-en-su-gran-final-con-5-concursantes-1220.html",
-    "visitas": 5
-   },
-   {
     "titulo": "Fallece Raúl Padovani a los 76 años",
     "url": "https://enelensayomedia.com/notas/fallece-raul-padovani-a-los-76-anos-1220.html",
     "visitas": 5
-   }
-  ],
-  "videojuegos": [
-   {
-    "titulo": "Masashi Kishimoto anuncia novedades de Naruto y nuevo videojuego",
-    "url": "https://enelensayomedia.com/notas/masashi-kishimoto-anuncia-novedades-de-naruto-y-nuevo-videojuego-1220.html",
-    "visitas": 8
    },
    {
-    "titulo": "Sony pierde demanda colectiva por subida de precios de PS5 en EE. UU.",
-    "url": "https://enelensayomedia.com/notas/sony-pierde-demanda-colectiva-por-subida-de-precios-de-ps5-en-ee-uu-1222.html",
-    "visitas": 6
-   },
-   {
-    "titulo": "Call of Duty: Modern Warfare 4 ofrece prueba gratuita hasta el 21 de diciembre",
-    "url": "https://enelensayomedia.com/notas/call-of-duty-modern-warfare-4-ofrece-prueba-gratuita-hasta-el-21-de-di-1220.html",
-    "visitas": 6
-   },
-   {
-    "titulo": "PS5 sube precio",
-    "url": "https://enelensayomedia.com/notas/ps5-sube-precio-1222.html",
-    "visitas": 5
+    "titulo": "Lupillo Rivera contrae matrimonio en Hidalgo de forma secreta",
+    "url": "https://enelensayomedia.com/notas/lupillo-rivera-contrae-matrimonio-en-hidalgo-de-forma-secreta-1222.html",
+    "visitas": 4
    }
   ],
   "televisión": [
@@ -145,21 +145,26 @@
     "visitas": 5
    }
   ],
-  "cine": [
+  "marvel y dcu": [
    {
-    "titulo": "Avengers: Doomsday rompe récord de preestrenos en EE.UU. y Canadá con $75 M",
-    "url": "https://enelensayomedia.com/notas/avengers-doomsday-rompe-record-de-preestrenos-en-ee-uu-y-canada-con-75-1219.html",
-    "visitas": 7
+    "titulo": "Rumor: Superman Arkham y la decepción que hereda el DCU de Gunn",
+    "url": "https://enelensayomedia.com/notas/rumor-superman-arkham-y-la-decepcion-que-hereda-el-dcu-de-gunn-1226.html",
+    "visitas": 6
    },
    {
-    "titulo": "Sul Kyung-gu se impone a Tom Cruise en Florida",
-    "url": "https://enelensayomedia.com/notas/sul-kyung-gu-se-impone-a-tom-cruise-en-florida-1221.html",
-    "visitas": 4
+    "titulo": "Pattinson y Reeves rescatan 'The Hidden', el fracaso del DCU se multiplica",
+    "url": "https://enelensayomedia.com/notas/pattinson-y-reeves-rescatan-the-hidden-el-fracaso-del-dcu-se-multiplic-1219.html",
+    "visitas": 6
    },
    {
-    "titulo": "Avengers: Doomsday recauda 975 millones en su estreno mundial",
-    "url": "https://enelensayomedia.com/notas/avengers-doomsday-recauda-975-millones-en-su-estreno-mundial-1225.html",
-    "visitas": 3
+    "titulo": "Kevin Feige confirma el reinicio del UCM tras Avengers: Secret Wars",
+    "url": "https://enelensayomedia.com/notas/kevin-feige-confirma-el-reinicio-del-ucm-tras-avengers-secret-wars-1226.html",
+    "visitas": 5
+   },
+   {
+    "titulo": "Kevin Feige confirma un solo universo en el UCM tras Secret Wars",
+    "url": "https://enelensayomedia.com/notas/kevin-feige-confirma-un-solo-universo-en-el-ucm-tras-secret-wars-1226.html",
+    "visitas": 5
    }
   ],
   "streaming": [
@@ -206,43 +211,33 @@
     "visitas": 4
    }
   ],
-  "marvel y dcu": [
+  "videojuegos": [
    {
-    "titulo": "Pattinson y Reeves rescatan 'The Hidden', el fracaso del DCU se multiplica",
-    "url": "https://enelensayomedia.com/notas/pattinson-y-reeves-rescatan-the-hidden-el-fracaso-del-dcu-se-multiplic-1219.html",
+    "titulo": "Sony pierde demanda colectiva por subida de precios de PS5 en EE. UU.",
+    "url": "https://enelensayomedia.com/notas/sony-pierde-demanda-colectiva-por-subida-de-precios-de-ps5-en-ee-uu-1222.html",
     "visitas": 6
    },
    {
-    "titulo": "Scarlett Johansson se suma a 'The Batman Part II' por amor a Robert Pattinson.",
-    "url": "https://enelensayomedia.com/notas/scarlett-johansson-se-suma-a-the-batman-part-ii-por-amor-a-robert-patt-1220.html",
+    "titulo": "Call of Duty: Modern Warfare 4 ofrece prueba gratuita hasta el 21 de diciembre",
+    "url": "https://enelensayomedia.com/notas/call-of-duty-modern-warfare-4-ofrece-prueba-gratuita-hasta-el-21-de-di-1220.html",
+    "visitas": 6
+   },
+   {
+    "titulo": "PS5 sube precio",
+    "url": "https://enelensayomedia.com/notas/ps5-sube-precio-1222.html",
     "visitas": 5
    },
    {
-    "titulo": "Marvel Studios confirma a Almería para rodar 'Avengers: Secret Wars'",
-    "url": "https://enelensayomedia.com/notas/marvel-studios-confirma-a-almeria-para-rodar-avengers-secret-wars-1220.html",
+    "titulo": "Naruto: Shadow Rising anuncia estreno 2027 y nuevo manga en Jump Festa",
+    "url": "https://enelensayomedia.com/notas/naruto-shadow-rising-anuncia-estreno-2027-y-nuevo-manga-en-jump-festa-1220.html",
     "visitas": 5
-   },
-   {
-    "titulo": "Kevin Feige confirma el reinicio del UCM tras Avengers: Secret Wars",
-    "url": "https://enelensayomedia.com/notas/kevin-feige-confirma-el-reinicio-del-ucm-tras-avengers-secret-wars-1226.html",
-    "visitas": 4
    }
   ],
-  "reality": [
+  "escena local": [
    {
-    "titulo": "Polémicas y romances sacuden La Granja VIP",
-    "url": "https://enelensayomedia.com/notas/polemicas-y-romances-sacuden-la-granja-vip-1220.html",
-    "visitas": 5
-   },
-   {
-    "titulo": "Yanet García, exparticipante de 'La Casa de los Famosos', exige descuentos a quienes la ayudan",
-    "url": "https://enelensayomedia.com/notas/yanet-garcia-exparticipante-de-la-casa-de-los-famosos-exige-descuentos-1221.html",
-    "visitas": 4
-   },
-   {
-    "titulo": "Tanya Rabbit Núñez es la eliminada del Equipo Azul en Exatlón México 10ª temporada",
-    "url": "https://enelensayomedia.com/notas/tanya-rabbit-nunez-es-la-eliminada-del-equipo-azul-en-exatlon-mexico-1-1221.html",
-    "visitas": 4
+    "titulo": "NOR.BE presenta su álbum debut A Dream Come True",
+    "url": "https://enelensayomedia.com/notas/nor-be-presenta-su-album-debut-a-dream-come-true-1221.html",
+    "visitas": 6
    }
   ],
   "conciertos": [
@@ -268,6 +263,13 @@
    {
     "titulo": "Mariah Carey suma 25 semanas en el No. 1 con su clásico navideño",
     "url": "https://enelensayomedia.com/notas/mariah-carey-suma-25-semanas-en-el-no-1-con-su-clasico-navideno-1222.html",
+    "visitas": 4
+   }
+  ],
+  "cine": [
+   {
+    "titulo": "Sul Kyung-gu se impone a Tom Cruise en Florida",
+    "url": "https://enelensayomedia.com/notas/sul-kyung-gu-se-impone-a-tom-cruise-en-florida-1221.html",
     "visitas": 4
    }
   ],
