@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27 11:12",
+ "actualizado": "2026-12-27 15:30",
  "general": [
   {
    "titulo": "El Equipo Azul gana la Villa 360 de Exatlón México 2026",
@@ -17,13 +17,13 @@
    "visitas": 9
   },
   {
-   "titulo": "María Félix: la boda cancelada y el hijo perdido",
-   "url": "https://enelensayomedia.com/notas/maria-felix-la-boda-cancelada-y-el-hijo-perdido-1220.html",
-   "visitas": 9
-  },
-  {
    "titulo": "El legado de George Michael en el pop",
    "url": "https://enelensayomedia.com/notas/el-legado-de-george-michael-en-el-pop-1225.html",
+   "visitas": 8
+  },
+  {
+   "titulo": "Vegetta777 cobraría 7.777.777 € a Ibai para La Velada VII",
+   "url": "https://enelensayomedia.com/notas/vegetta777-cobraria-7-777-777-a-ibai-para-la-velada-vii-1223.html",
    "visitas": 8
   },
   {
@@ -86,11 +86,6 @@
   ],
   "reportaje": [
    {
-    "titulo": "María Félix: la boda cancelada y el hijo perdido",
-    "url": "https://enelensayomedia.com/notas/maria-felix-la-boda-cancelada-y-el-hijo-perdido-1220.html",
-    "visitas": 9
-   },
-   {
     "titulo": "El legado de George Michael en el pop",
     "url": "https://enelensayomedia.com/notas/el-legado-de-george-michael-en-el-pop-1225.html",
     "visitas": 8
@@ -104,6 +99,28 @@
     "titulo": "Amy Winehouse: la voz que definió el soul británico y su legado en 2026",
     "url": "https://enelensayomedia.com/notas/amy-winehouse-la-voz-que-definio-el-soul-britanico-y-su-legado-en-2026-1223.html",
     "visitas": 5
+   }
+  ],
+  "streaming": [
+   {
+    "titulo": "Vegetta777 cobraría 7.777.777 € a Ibai para La Velada VII",
+    "url": "https://enelensayomedia.com/notas/vegetta777-cobraria-7-777-777-a-ibai-para-la-velada-vii-1223.html",
+    "visitas": 8
+   },
+   {
+    "titulo": "Donovan Carrillo lleva lucha libre al hielo en 'PASSIO 2026' en Guadalajara",
+    "url": "https://enelensayomedia.com/notas/donovan-carrillo-lleva-lucha-libre-al-hielo-en-passio-2026-en-guadalaj-1222.html",
+    "visitas": 6
+   },
+   {
+    "titulo": "El millonario caché que Vegetta pediría para La Velada del Año VII",
+    "url": "https://enelensayomedia.com/notas/el-millonario-cache-que-vegetta-pediria-para-la-velada-del-ano-vii-1224.html",
+    "visitas": 4
+   },
+   {
+    "titulo": "¡Ibai arrasa! Supera a Rubius en Twitch este 2026",
+    "url": "https://enelensayomedia.com/notas/ibai-arrasa-supera-a-rubius-en-twitch-este-2026-1221.html",
+    "visitas": 4
    }
   ],
   "música": [
@@ -123,31 +140,9 @@
     "visitas": 5
    },
    {
-    "titulo": "La Granja VIP 2 se enfrenta en su gran final con 5 concursantes",
-    "url": "https://enelensayomedia.com/notas/la-granja-vip-2-se-enfrenta-en-su-gran-final-con-5-concursantes-1220.html",
+    "titulo": "Los Vikingos del Norte cierran gira y destacan alcance de corridos tumbados",
+    "url": "https://enelensayomedia.com/notas/los-vikingos-del-norte-cierran-gira-y-destacan-alcance-de-corridos-tum-1221.html",
     "visitas": 5
-   }
-  ],
-  "streaming": [
-   {
-    "titulo": "Vegetta777 cobraría 7.777.777 € a Ibai para La Velada VII",
-    "url": "https://enelensayomedia.com/notas/vegetta777-cobraria-7-777-777-a-ibai-para-la-velada-vii-1223.html",
-    "visitas": 7
-   },
-   {
-    "titulo": "Donovan Carrillo lleva lucha libre al hielo en 'PASSIO 2026' en Guadalajara",
-    "url": "https://enelensayomedia.com/notas/donovan-carrillo-lleva-lucha-libre-al-hielo-en-passio-2026-en-guadalaj-1222.html",
-    "visitas": 6
-   },
-   {
-    "titulo": "Shelao, noqueado en segundos por Andoni en Buenos Aires",
-    "url": "https://enelensayomedia.com/notas/shelao-noqueado-en-segundos-por-andoni-en-buenos-aires-1220.html",
-    "visitas": 5
-   },
-   {
-    "titulo": "¡Ibai arrasa! Supera a Rubius en Twitch este 2026",
-    "url": "https://enelensayomedia.com/notas/ibai-arrasa-supera-a-rubius-en-twitch-este-2026-1221.html",
-    "visitas": 4
    }
   ],
   "televisión": [
@@ -162,6 +157,28 @@
     "visitas": 5
    }
   ],
+  "conciertos": [
+   {
+    "titulo": "El Cascanueces celebra 25 años en el Auditorio Nacional",
+    "url": "https://enelensayomedia.com/notas/el-cascanueces-celebra-25-anos-en-el-auditorio-nacional-1227.html",
+    "visitas": 6
+   },
+   {
+    "titulo": "Pim Pau celebra diez años de Recreo en el Teatro Cantoral",
+    "url": "https://enelensayomedia.com/notas/pim-pau-celebra-diez-anos-de-recreo-en-el-teatro-cantoral-1225.html",
+    "visitas": 4
+   },
+   {
+    "titulo": "Álvaro Lozano inaugura el ciclo La Generación Ascendente en el Auditorio Nacional",
+    "url": "https://enelensayomedia.com/notas/alvaro-lozano-inaugura-el-ciclo-la-generacion-ascendente-en-el-auditor-1224.html",
+    "visitas": 4
+   },
+   {
+    "titulo": "Maná despide el año con dos conciertos en la Ciudad de México",
+    "url": "https://enelensayomedia.com/notas/mana-despide-el-ano-con-dos-conciertos-en-la-ciudad-de-mexico-1221.html",
+    "visitas": 4
+   }
+  ],
   "marvel y dcu": [
    {
     "titulo": "Rumor: Superman Arkham y la decepción que hereda el DCU de Gunn",
@@ -169,8 +186,8 @@
     "visitas": 6
    },
    {
-    "titulo": "Kevin Feige confirma el reinicio del UCM tras Avengers: Secret Wars",
-    "url": "https://enelensayomedia.com/notas/kevin-feige-confirma-el-reinicio-del-ucm-tras-avengers-secret-wars-1226.html",
+    "titulo": "Kevin Feige confirma que 'Avengers: Secret Wars' será el único estreno de MCU en cines en 2027",
+    "url": "https://enelensayomedia.com/notas/kevin-feige-confirma-que-avengers-secret-wars-sera-el-unico-estreno-de-1227.html",
     "visitas": 5
    },
    {
@@ -206,12 +223,14 @@
     "visitas": 5
    }
   ],
-  "luchas": [
+  "escena local": [
    {
-    "titulo": "Rey Mysterio registra 'The Last 619' rumbo al retiro",
-    "url": "https://enelensayomedia.com/notas/rey-mysterio-registra-the-last-619-rumbo-al-retiro-1222.html",
+    "titulo": "NOR.BE presenta su álbum debut A Dream Come True",
+    "url": "https://enelensayomedia.com/notas/nor-be-presenta-su-album-debut-a-dream-come-true-1221.html",
     "visitas": 6
-   },
+   }
+  ],
+  "luchas": [
    {
     "titulo": "Chelsea Green sufre lesión en el tobillo y se espera 6 meses de baja",
     "url": "https://enelensayomedia.com/notas/chelsea-green-sufre-lesion-en-el-tobillo-y-se-espera-6-meses-de-baja-1222.html",
@@ -225,30 +244,6 @@
    {
     "titulo": "Matt y Jeff Hardy renuevan con TNA para todo 2027",
     "url": "https://enelensayomedia.com/notas/matt-y-jeff-hardy-renuevan-con-tna-para-todo-2027-1223.html",
-    "visitas": 4
-   }
-  ],
-  "escena local": [
-   {
-    "titulo": "NOR.BE presenta su álbum debut A Dream Come True",
-    "url": "https://enelensayomedia.com/notas/nor-be-presenta-su-album-debut-a-dream-come-true-1221.html",
-    "visitas": 6
-   }
-  ],
-  "conciertos": [
-   {
-    "titulo": "Pim Pau celebra diez años de Recreo en el Teatro Cantoral",
-    "url": "https://enelensayomedia.com/notas/pim-pau-celebra-diez-anos-de-recreo-en-el-teatro-cantoral-1225.html",
-    "visitas": 4
-   },
-   {
-    "titulo": "Álvaro Lozano inaugura el ciclo La Generación Ascendente en el Auditorio Nacional",
-    "url": "https://enelensayomedia.com/notas/alvaro-lozano-inaugura-el-ciclo-la-generacion-ascendente-en-el-auditor-1224.html",
-    "visitas": 4
-   },
-   {
-    "titulo": "Maná despide el año con dos conciertos en la Ciudad de México",
-    "url": "https://enelensayomedia.com/notas/mana-despide-el-ano-con-dos-conciertos-en-la-ciudad-de-mexico-1221.html",
     "visitas": 4
    }
   ],
