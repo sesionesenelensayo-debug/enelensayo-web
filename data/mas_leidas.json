@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27 08:01",
+ "actualizado": "2026-12-27 11:12",
  "general": [
   {
    "titulo": "El Equipo Azul gana la Villa 360 de Exatlón México 2026",
@@ -45,13 +45,13 @@
     "visitas": 5
    },
    {
-    "titulo": "Polémicas y romances sacuden La Granja VIP",
-    "url": "https://enelensayomedia.com/notas/polemicas-y-romances-sacuden-la-granja-vip-1220.html",
-    "visitas": 5
-   },
-   {
     "titulo": "Fernando Lozada revela el futuro de Tlacoyo",
     "url": "https://enelensayomedia.com/notas/fernando-lozada-revela-el-futuro-de-tlacoyo-1224.html",
+    "visitas": 4
+   },
+   {
+    "titulo": "Yanet García, exparticipante de 'La Casa de los Famosos', exige descuentos a quienes la ayudan",
+    "url": "https://enelensayomedia.com/notas/yanet-garcia-exparticipante-de-la-casa-de-los-famosos-exige-descuentos-1221.html",
     "visitas": 4
    }
   ],
@@ -62,14 +62,14 @@
     "visitas": 9
    },
    {
-    "titulo": "Polémica por voz masculina al doblar a Paolita Suárez en 'Secreto Millonario'",
-    "url": "https://enelensayomedia.com/notas/polemica-por-voz-masculina-al-doblar-a-paolita-suarez-en-secreto-millo-1223.html",
+    "titulo": "Hit & Run remaster llega con doblaje al español latino y castellano en 2027",
+    "url": "https://enelensayomedia.com/notas/hit-run-remaster-llega-con-doblaje-al-espanol-latino-y-castellano-en-2-1224.html",
     "visitas": 5
    },
    {
-    "titulo": "Hit & Run remaster llega con doblaje al español latino y castellano en 2027",
-    "url": "https://enelensayomedia.com/notas/hit-run-remaster-llega-con-doblaje-al-espanol-latino-y-castellano-en-2-1224.html",
-    "visitas": 4
+    "titulo": "Polémica por voz masculina al doblar a Paolita Suárez en 'Secreto Millonario'",
+    "url": "https://enelensayomedia.com/notas/polemica-por-voz-masculina-al-doblar-a-paolita-suarez-en-secreto-millo-1223.html",
+    "visitas": 5
    }
   ],
   "cultura": [
@@ -113,40 +113,18 @@
     "visitas": 8
    },
    {
-    "titulo": "Los Vikingos del Norte cierran gira y destacan alcance de corridos tumbados",
-    "url": "https://enelensayomedia.com/notas/los-vikingos-del-norte-cierran-gira-y-destacan-alcance-de-corridos-tum-1221.html",
+    "titulo": "Rodrigo habría liderado 2026 con seis semanas en el #1 de Billboard 200",
+    "url": "https://enelensayomedia.com/notas/rodrigo-habria-liderado-2026-con-seis-semanas-en-el-1-de-billboard-200-1227.html",
+    "visitas": 5
+   },
+   {
+    "titulo": "Junior H anuncia fechas de conciertos en México para 2027",
+    "url": "https://enelensayomedia.com/notas/junior-h-anuncia-fechas-de-conciertos-en-mexico-para-2027-1223.html",
     "visitas": 5
    },
    {
     "titulo": "La Granja VIP 2 se enfrenta en su gran final con 5 concursantes",
     "url": "https://enelensayomedia.com/notas/la-granja-vip-2-se-enfrenta-en-su-gran-final-con-5-concursantes-1220.html",
-    "visitas": 5
-   },
-   {
-    "titulo": "Fallece Raúl Padovani a los 76 años",
-    "url": "https://enelensayomedia.com/notas/fallece-raul-padovani-a-los-76-anos-1220.html",
-    "visitas": 5
-   }
-  ],
-  "videojuegos": [
-   {
-    "titulo": "Masashi Kishimoto anuncia novedades de Naruto y nuevo videojuego",
-    "url": "https://enelensayomedia.com/notas/masashi-kishimoto-anuncia-novedades-de-naruto-y-nuevo-videojuego-1220.html",
-    "visitas": 8
-   },
-   {
-    "titulo": "Sony pierde demanda colectiva por subida de precios de PS5 en EE. UU.",
-    "url": "https://enelensayomedia.com/notas/sony-pierde-demanda-colectiva-por-subida-de-precios-de-ps5-en-ee-uu-1222.html",
-    "visitas": 6
-   },
-   {
-    "titulo": "Call of Duty: Modern Warfare 4 ofrece prueba gratuita hasta el 21 de diciembre",
-    "url": "https://enelensayomedia.com/notas/call-of-duty-modern-warfare-4-ofrece-prueba-gratuita-hasta-el-21-de-di-1220.html",
-    "visitas": 6
-   },
-   {
-    "titulo": "PS5 sube precio",
-    "url": "https://enelensayomedia.com/notas/ps5-sube-precio-1222.html",
     "visitas": 5
    }
   ],
@@ -206,6 +184,28 @@
     "visitas": 5
    }
   ],
+  "videojuegos": [
+   {
+    "titulo": "LEGO Los Increíbles desaparece de las tiendas digitales",
+    "url": "https://enelensayomedia.com/notas/lego-los-increibles-desaparece-de-las-tiendas-digitales-1224.html",
+    "visitas": 6
+   },
+   {
+    "titulo": "Sony pierde demanda colectiva por subida de precios de PS5 en EE. UU.",
+    "url": "https://enelensayomedia.com/notas/sony-pierde-demanda-colectiva-por-subida-de-precios-de-ps5-en-ee-uu-1222.html",
+    "visitas": 6
+   },
+   {
+    "titulo": "Call of Duty: Modern Warfare 4 ofrece prueba gratuita hasta el 21 de diciembre",
+    "url": "https://enelensayomedia.com/notas/call-of-duty-modern-warfare-4-ofrece-prueba-gratuita-hasta-el-21-de-di-1220.html",
+    "visitas": 6
+   },
+   {
+    "titulo": "PS5 sube precio",
+    "url": "https://enelensayomedia.com/notas/ps5-sube-precio-1222.html",
+    "visitas": 5
+   }
+  ],
   "luchas": [
    {
     "titulo": "Rey Mysterio registra 'The Last 619' rumbo al retiro",
@@ -249,6 +249,13 @@
    {
     "titulo": "Maná despide el año con dos conciertos en la Ciudad de México",
     "url": "https://enelensayomedia.com/notas/mana-despide-el-ano-con-dos-conciertos-en-la-ciudad-de-mexico-1221.html",
+    "visitas": 4
+   }
+  ],
+  "biografía": [
+   {
+    "titulo": "Clint Eastwood: el legado del actor y director estadounidense",
+    "url": "https://enelensayomedia.com/notas/clint-eastwood-el-legado-del-actor-y-director-estadounidense-1223.html",
     "visitas": 4
    }
   ],
