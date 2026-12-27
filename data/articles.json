@@ -1,6 +1,20 @@
 [
   {
     "opinion": false,
+    "tipo": "reportaje",
+    "titulo": "Kevin Feige confirma que 'Avengers: Secret Wars' será el único estreno de MCU en cines en 2027",
+    "artista": "Marvel Studios 2027",
+    "intro": "El presidente de Marvel Studios, Kevin Feige, reveló el calendario de estrenos para 2027 en el podcast “HUGE Conversations”.",
+    "telegraph_url": "https://telegra.ph/Kevin-Feige-confirma-que-Avengers-Secret-Wars-será-el-único-estreno-de-MCU-en-cines-en-2027-12-27",
+    "url": "https://enelensayomedia.com/notas/kevin-feige-confirma-que-avengers-secret-wars-sera-el-unico-estreno-de-1227.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/kevin-feige-confirma-que-avengers-secret-wars-sera-el-unico-estreno-de-1227.jpg",
+    "fecha": "2026-12-27T12:23:09.395985",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Marvel y DCU"
+  },
+  {
+    "opinion": false,
     "tipo": "noticia",
     "titulo": "Emmanuel llega a Monterrey el 27 de febrero con Emmanuel Sinfónico",
     "artista": "Emmanuel Sinfónico",
@@ -5838,19 +5852,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Historias de terror"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Cynthia Rodríguez da a luz a su hija María en pleno día de la Virgen de Guadalupe",
-    "artista": "Cynthia Rodríguez",
-    "intro": "Cynthia Rodríguez dio a luz a su hija María el 11 de diciembre de 2026, coincidiendo con la celebración de la Virgen de Guadalupe.",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/cynthia-rodriguez-da-a-luz-a-su-hija-maria-en-pleno-dia-de-la-virgen-d-1214.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/cynthia-rodriguez-da-a-luz-a-su-hija-maria-en-pleno-dia-de-la-virgen-d-1214.jpg",
-    "fecha": "2026-12-14T21:05:02.992146",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Chisme"
   }
 ]
