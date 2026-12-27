@@ -1,5 +1,19 @@
 [
   {
+    "opinion": false,
+    "tipo": "reportaje",
+    "titulo": "Jenni Rivera: Lo confirmado de su último vuelo",
+    "artista": "Jenni Rivera",
+    "intro": "A casi catorce años del trágico suceso, se encuentra plenamente confirmado que Jenni Rivera ofreció su última presentación en la Arena Monterrey el 8 de diciembre de 2012 y que la madrugada…",
+    "telegraph_url": "https://telegra.ph/Jenni-Rivera-Lo-confirmado-de-su-último-vuelo-12-27",
+    "url": "https://enelensayomedia.com/notas/jenni-rivera-lo-confirmado-de-su-ultimo-vuelo-1227.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/jenni-rivera-lo-confirmado-de-su-ultimo-vuelo-1227.jpg",
+    "fecha": "2026-12-27T15:18:37.058517",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reportaje"
+  },
+  {
     "opinion": true,
     "tipo": "reportaje",
     "titulo": "El DCU de Gunn: rumores, retrasos y un Batman que no encaja",
@@ -5847,19 +5861,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Televisión"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "NBC presenta edición de celebridades de 'The Voice'",
-    "artista": "The Voice: Celebrity",
-    "intro": "NBC revela elenco y fecha de estreno de 'The Voice: Celebrity'.",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/nbc-presenta-edicion-de-celebridades-de-the-voice-1215.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/nbc-presenta-edicion-de-celebridades-de-the-voice-1215.jpg",
-    "fecha": "2026-12-15T11:04:31.206029",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Chisme internacional"
   }
 ]
