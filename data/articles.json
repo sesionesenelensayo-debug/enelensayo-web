@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "El Cascanueces celebra 25 años en el Auditorio Nacional",
+    "artista": "El Cascanueces",
+    "intro": "La temporada 2026 de El Cascanueces celebra 25 años de presentaciones en el Auditorio Nacional de la Ciudad de México, un hito que reafirma la vigencia de esta obra clásica en la capital del país.",
+    "telegraph_url": "https://telegra.ph/El-Cascanueces-celebra-25-años-en-el-Auditorio-Nacional-12-27",
+    "url": "https://enelensayomedia.com/notas/el-cascanueces-celebra-25-anos-en-el-auditorio-nacional-1227.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/el-cascanueces-celebra-25-anos-en-el-auditorio-nacional-1227.jpg",
+    "fecha": "2026-12-27T10:15:52.090431",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reportaje"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Guerra de Titanes 2026: Resultados de la segunda noche",
     "artista": "Lucha Libre AAA",
     "intro": "Lucha Libre AAA celebró la segunda noche de Guerra de Titanes el sábado 26 de diciembre de 2026 en la Arena Guadalajara, en el estado de Jalisco.",
@@ -5841,19 +5855,5 @@
     "fecha_original": "2026-12-14T18:05:24.133474",
     "ultima_actualizacion": "2026-12-16T11:01:23.108652",
     "actualizada": true
-  },
-  {
-    "opinion": true,
-    "tipo": "reportaje",
-    "titulo": "Constantine 2 recupera esperanza mientras el DCU se hunde en la oscuridad",
-    "artista": "Constantine 2",
-    "intro": "Constantine 2, con Keanu Reeves, muestra que aún hay espacio para la esperanza en un sector donde las películas de DC Studios se hunden en la desesperación.",
-    "telegraph_url": "https://telegra.ph/Constantine-2-recupera-esperanza-mientras-el-DCU-se-hunde-en-la-oscuridad-12-14",
-    "url": "https://enelensayomedia.com/notas/constantine-2-recupera-esperanza-mientras-el-dcu-se-hunde-en-la-oscuri-1214.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/constantine-2-recupera-esperanza-mientras-el-dcu-se-hunde-en-la-oscuri-1214.jpg",
-    "fecha": "2026-12-14T16:32:30.016521",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Marvel y DCU"
   }
 ]
