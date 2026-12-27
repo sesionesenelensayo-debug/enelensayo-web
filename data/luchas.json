@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26 19:20",
+ "actualizado": "2026-12-27 01:26",
  "campeones": {
   "WWE": [
    {
@@ -369,40 +369,12 @@
  },
  "eventos": [
   {
-   "nombre": "CMLL reúne a figuras nacionales e internacionales en función de la Arena Coliseo",
-   "promocion": "CMLL",
-   "fecha": "2026-12-26",
-   "lugar": "Arena Coliseo",
-   "ciudad": "Ciudad de México",
-   "precio": "desde los 75 pesos en gradas hasta los 450 pesos en las prim",
-   "campeonatos": [],
-   "fuente": "https://www.contrareplica.mx/nota-CMLL-reune-a-figuras-nacionales-e-internacionales-en-funcion-de-la-Arena-Coliseo--2026251239",
-   "img": "img/luchas/o-cmll-cmll-reune-a-figuras-nacionales-e-internacion.jpg",
-   "credito": "Imagen: CMLL · contrareplica.mx (sitio oficial)",
-   "credito_url": "https://www.contrareplica.mx/nota-CMLL-reune-a-figuras-nacionales-e-internacionales-en-funcion-de-la-Arena-Coliseo--2026251239"
-  },
-  {
-   "nombre": "AEW Worlds End 2026 Buy In",
-   "promocion": "AEW",
-   "fecha": "2026-12-26",
-   "lugar": "",
-   "ciudad": "",
-   "precio": "",
-   "campeonatos": [
-    "AEW World Championship"
-   ],
-   "fuente": "https://www.allelitewrestling.com/",
-   "img": "img/luchas/o-aew-aew-worlds-end-2026-buy-in.jpg",
-   "credito": "Imagen: AEW · allelitewrestling.com (sitio oficial)",
-   "credito_url": "https://www.allelitewrestling.com/"
-  },
-  {
    "nombre": "Domingo Familiar",
    "promocion": "CMLL",
    "fecha": "2026-12-27",
-   "lugar": "ARENA MÉXICO",
+   "lugar": "Arena México",
    "ciudad": "Ciudad de México",
-   "precio": "Boletos →",
+   "precio": "Boletos agotados",
    "campeonatos": [],
    "fuente": "https://cmll.com/cartelera/",
    "img": "img/luchas/o-cmll-domingo-familiar.jpg",
@@ -410,15 +382,15 @@
    "credito_url": "https://cmll.com/cartelera/"
   },
   {
-   "nombre": "Lunes Clásico",
+   "nombre": "Clásico",
    "promocion": "CMLL",
    "fecha": "2026-12-28",
-   "lugar": "ARENA PUEBLA",
-   "ciudad": "",
+   "lugar": "Arena Puebla",
+   "ciudad": "Puebla",
    "precio": "Boletos →",
    "campeonatos": [],
    "fuente": "https://cmll.com/cartelera/",
-   "img": "img/luchas/o-cmll-lunes-clasico.jpg",
+   "img": "img/luchas/o-cmll-clasico.jpg",
    "credito": "Imagen: CMLL · cmll.com (sitio oficial)",
    "credito_url": "https://cmll.com/cartelera/"
   },
@@ -426,8 +398,8 @@
    "nombre": "Martes",
    "promocion": "CMLL",
    "fecha": "2026-12-29",
-   "lugar": "ARENA COLISEO DE OCCIDENTE",
-   "ciudad": "",
+   "lugar": "Arena Coliseo de Occidente",
+   "ciudad": "Guadalajara",
    "precio": "Boletos →",
    "campeonatos": [],
    "fuente": "https://cmll.com/cartelera/",
@@ -436,31 +408,17 @@
    "credito_url": "https://cmll.com/cartelera/"
   },
   {
-   "nombre": "Alianza con DXCN Pro-Wrestling",
-   "promocion": "Dragon Gate",
-   "fecha": "2027-01-01",
-   "lugar": "",
-   "ciudad": "",
-   "precio": "",
-   "campeonatos": [],
-   "fuente": "https://superluchas.com/dragon-gate/"
-  },
-  {
-   "nombre": "NJRWrestle Kingdom 21",
+   "nombre": "NJPW Wrestle Kingdom 21",
    "promocion": "NJPW",
    "fecha": "2027-01-04",
    "lugar": "Tokyo Dome",
-   "ciudad": "Tokyo",
+   "ciudad": "Tokio",
    "precio": "$39.99",
-   "campeonatos": [
-    "IWGP Heavyweight Championship",
-    "IWGP Global Heavyweight Championship",
-    "IWGP Junior Heavyweight Tag Team Championships"
-   ],
+   "campeonatos": [],
    "fuente": "https://www.allelitewrestling.com/",
-   "img": "img/luchas/o-njpw-njrwrestle-kingdom-21.jpg",
-   "credito": "Imagen: NJPW · allelitewrestling.com (sitio oficial)",
-   "credito_url": "https://www.allelitewrestling.com/"
+   "img": "img/luchas/o-njpw-njpw-wrestle-kingdom-21.jpg",
+   "credito": "Imagen: NJPW · pwtorch.com (sitio oficial)",
+   "credito_url": "https://pwtorch.com/site/2026/12/15/new-japan-central-how-to-watch-new-japan-events-complete-list-of-upcoming-matches-and-lineups-english-and-japanese-commentary-availability"
   },
   {
    "nombre": "AEW Dynamite: Cedar Park",
@@ -476,23 +434,10 @@
    "credito_url": "https://www.allelitewrestling.com/aew-events"
   },
   {
-   "nombre": "WWE Royal Rumble 2027",
-   "promocion": "WWE",
-   "fecha": "2027-01-29",
-   "lugar": "",
-   "ciudad": "",
-   "precio": "",
-   "campeonatos": [],
-   "fuente": "https://superluchas.com/el-mexicano-luis-mante-dejara-dragon-gate-e-ira-a-noah/",
-   "img": "img/luchas/o-wwe-wwe-royal-rumble-2027.jpg",
-   "credito": "Imagen: WWE · superluchas.com (sitio oficial)",
-   "credito_url": "https://superluchas.com/aaa-llega-a-la-arena-ciudad-de-mexico-sin-evento-magno/"
-  },
-  {
    "nombre": "AEW Dynasty",
    "promocion": "AEW",
    "fecha": "2027-02-07",
-   "lugar": "",
+   "lugar": "Desconocida",
    "ciudad": "Liverpool",
    "precio": "",
    "campeonatos": [],
@@ -506,26 +451,13 @@
    "promocion": "AEW",
    "fecha": "2027-02-10",
    "lugar": "The O2 Arena",
-   "ciudad": "London",
+   "ciudad": "Londres",
    "precio": "",
    "campeonatos": [],
    "fuente": "https://www.allelitewrestling.com/",
    "img": "img/luchas/o-aew-aew-grand-slam-london.jpg",
    "credito": "Imagen: AEW · allelitewrestling.com (sitio oficial)",
    "credito_url": "https://allelitewrestling.com/news/watch-njpw-wrestle-kingdom-21-live-on-myaew"
-  },
-  {
-   "nombre": "lucha de retiro",
-   "promocion": "AAA",
-   "fecha": "2027-06-12",
-   "lugar": "Estadio Banorte",
-   "ciudad": "",
-   "precio": "",
-   "campeonatos": [],
-   "fuente": "https://grupoanimal.mx/deportes/lucha-libre-aaa-puebla-hoy-horario-donde-ver",
-   "img": "img/luchas/o-aaa-lucha-de-retiro.jpg",
-   "credito": "Imagen: AAA · grupoanimal.mx (sitio oficial)",
-   "credito_url": "https://grupoanimal.mx/deportes/lucha-libre-aaa-puebla-hoy-horario-donde-ver"
   }
  ],
  "fuentes": "Campeones: Wikipedia. Funciones: páginas oficiales y de boletos citadas en cada tarjeta. Fotos: Wikimedia Commons (licencias libres) y sitios oficiales, con crédito en cada imagen."
