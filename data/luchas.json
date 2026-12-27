@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27 07:32",
+ "actualizado": "2026-12-27 13:51",
  "campeones": {
   "WWE": [
    {
@@ -373,7 +373,7 @@
    "promocion": "CMLL",
    "fecha": "2026-12-27",
    "lugar": "ARENA MÉXICO",
-   "ciudad": "CDMX",
+   "ciudad": "",
    "precio": "",
    "campeonatos": [],
    "fuente": "https://cmll.com/cartelera/",
@@ -386,7 +386,7 @@
    "promocion": "CMLL",
    "fecha": "2026-12-28",
    "lugar": "ARENA PUEBLA",
-   "ciudad": "Puebla",
+   "ciudad": "",
    "precio": "",
    "campeonatos": [],
    "fuente": "https://cmll.com/cartelera/",
@@ -443,8 +443,8 @@
    "campeonatos": [
     "IWGP Heavyweight Championship",
     "IWGP Global Heavyweight Championship",
-    "IWGP Junior Heavyweight Tag Team Championships",
-    "AEW World Championship"
+    "IWGP Junior Heavyweight Championship",
+    "IWGP Junior Heavyweight Tag Team Championships"
    ],
    "fuente": "https://www.allelitewrestling.com/",
    "img": "img/luchas/o-njpw-njpw-wrestle-kingdom-21.jpg",
