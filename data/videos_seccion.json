@@ -1,4 +1,27 @@
 {
+ "Reportaje": {
+  "shorts": [
+   {
+    "id": "DjFNbi5rhAA",
+    "titulo": "La trayectoria y legado de Lemmy Kilmister",
+    "fecha": "2026-12-28",
+    "nota": "https://enelensayomedia.com/notas/la-trayectoria-y-legado-de-lemmy-kilmister-1228.html"
+   },
+   {
+    "id": "AhXEQvIGS2s",
+    "titulo": "Jenni Rivera: Lo confirmado de su último vuelo",
+    "fecha": "2026-12-27",
+    "nota": "https://enelensayomedia.com/notas/jenni-rivera-lo-confirmado-de-su-ultimo-vuelo-1227.html"
+   },
+   {
+    "id": "TaxEmHtUwbw",
+    "titulo": "«Enamorada de ti» de Selena: la fusión freestyle-tejana que marcó décadas",
+    "fecha": "2026-12-16",
+    "nota": "https://enelensayomedia.com/notas/enamorada-de-ti-de-selena-la-fusion-freestyle-tejana-que-marco-decadas-1216.html"
+   }
+  ],
+  "longs": []
+ },
  "Biografía": {
   "shorts": [
    {
@@ -46,23 +69,6 @@
     "nota": "https://enelensayomedia.com/notas/peter-o-toole-la-vida-y-legado-de-un-actor-icono-del-cine-y-el-teatro-1216.html"
    }
   ]
- },
- "Reportaje": {
-  "shorts": [
-   {
-    "id": "AhXEQvIGS2s",
-    "titulo": "Jenni Rivera: Lo confirmado de su último vuelo",
-    "fecha": "2026-12-27",
-    "nota": "https://enelensayomedia.com/notas/jenni-rivera-lo-confirmado-de-su-ultimo-vuelo-1227.html"
-   },
-   {
-    "id": "TaxEmHtUwbw",
-    "titulo": "«Enamorada de ti» de Selena: la fusión freestyle-tejana que marcó décadas",
-    "fecha": "2026-12-16",
-    "nota": "https://enelensayomedia.com/notas/enamorada-de-ti-de-selena-la-fusion-freestyle-tejana-que-marco-decadas-1216.html"
-   }
-  ],
-  "longs": []
  },
  "Agenda woke": {
   "shorts": [],
