@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27 18:41",
+ "actualizado": "2026-12-27 21:52",
  "general": [
   {
    "titulo": "El Equipo Azul gana la Villa 360 de Exatlón México 2026",
@@ -42,7 +42,7 @@
    {
     "titulo": "Exatlón México 2026: Rojos vs Azules en duelo decisivo por La Villa 360",
     "url": "https://enelensayomedia.com/notas/exatlon-mexico-2026-rojos-vs-azules-en-duelo-decisivo-por-la-villa-360-1224.html",
-    "visitas": 5
+    "visitas": 6
    },
    {
     "titulo": "Fernando Lozada revela el futuro de Tlacoyo",
@@ -70,6 +70,11 @@
     "titulo": "Polémica por voz masculina al doblar a Paolita Suárez en 'Secreto Millonario'",
     "url": "https://enelensayomedia.com/notas/polemica-por-voz-masculina-al-doblar-a-paolita-suarez-en-secreto-millo-1223.html",
     "visitas": 5
+   },
+   {
+    "titulo": "One Punch Man: doblaje y cierre de pelea contra Garou en febrero",
+    "url": "https://enelensayomedia.com/notas/one-punch-man-doblaje-y-cierre-de-pelea-contra-garou-en-febrero-1227.html",
+    "visitas": 3
    }
   ],
   "cultura": [
@@ -150,9 +155,31 @@
     "visitas": 5
    },
    {
-    "titulo": "La Granja VIP 2 se enfrenta en su gran final con 5 concursantes",
-    "url": "https://enelensayomedia.com/notas/la-granja-vip-2-se-enfrenta-en-su-gran-final-con-5-concursantes-1220.html",
+    "titulo": "Los Vikingos del Norte cierran gira y destacan alcance de corridos tumbados",
+    "url": "https://enelensayomedia.com/notas/los-vikingos-del-norte-cierran-gira-y-destacan-alcance-de-corridos-tum-1221.html",
     "visitas": 5
+   }
+  ],
+  "conciertos": [
+   {
+    "titulo": "El Cascanueces celebra 25 años en el Auditorio Nacional",
+    "url": "https://enelensayomedia.com/notas/el-cascanueces-celebra-25-anos-en-el-auditorio-nacional-1227.html",
+    "visitas": 6
+   },
+   {
+    "titulo": "Pim Pau celebra diez años de Recreo en el Teatro Cantoral",
+    "url": "https://enelensayomedia.com/notas/pim-pau-celebra-diez-anos-de-recreo-en-el-teatro-cantoral-1225.html",
+    "visitas": 4
+   },
+   {
+    "titulo": "Álvaro Lozano inaugura el ciclo La Generación Ascendente en el Auditorio Nacional",
+    "url": "https://enelensayomedia.com/notas/alvaro-lozano-inaugura-el-ciclo-la-generacion-ascendente-en-el-auditor-1224.html",
+    "visitas": 4
+   },
+   {
+    "titulo": "Maná despide el año con dos conciertos en la Ciudad de México",
+    "url": "https://enelensayomedia.com/notas/mana-despide-el-ano-con-dos-conciertos-en-la-ciudad-de-mexico-1221.html",
+    "visitas": 4
    }
   ],
   "marvel y dcu": [
@@ -174,28 +201,6 @@
    {
     "titulo": "Kevin Feige confirma el reinicio del UCM tras Avengers: Secret Wars",
     "url": "https://enelensayomedia.com/notas/kevin-feige-confirma-el-reinicio-del-ucm-tras-avengers-secret-wars-1226.html",
-    "visitas": 5
-   }
-  ],
-  "videojuegos": [
-   {
-    "titulo": "LEGO Los Increíbles desaparece de las tiendas digitales",
-    "url": "https://enelensayomedia.com/notas/lego-los-increibles-desaparece-de-las-tiendas-digitales-1224.html",
-    "visitas": 6
-   },
-   {
-    "titulo": "Sony pierde demanda colectiva por subida de precios de PS5 en EE. UU.",
-    "url": "https://enelensayomedia.com/notas/sony-pierde-demanda-colectiva-por-subida-de-precios-de-ps5-en-ee-uu-1222.html",
-    "visitas": 6
-   },
-   {
-    "titulo": "Call of Duty: Modern Warfare 4 ofrece prueba gratuita hasta el 21 de diciembre",
-    "url": "https://enelensayomedia.com/notas/call-of-duty-modern-warfare-4-ofrece-prueba-gratuita-hasta-el-21-de-di-1220.html",
-    "visitas": 6
-   },
-   {
-    "titulo": "Sonic Racing: CrossWorlds anuncia DLC oficial de Evangelion para enero 2027",
-    "url": "https://enelensayomedia.com/notas/sonic-racing-crossworlds-anuncia-dlc-oficial-de-evangelion-para-enero-1225.html",
     "visitas": 5
    }
   ],
@@ -221,11 +226,40 @@
     "visitas": 4
    }
   ],
+  "videojuegos": [
+   {
+    "titulo": "Sony pierde demanda colectiva por subida de precios de PS5 en EE. UU.",
+    "url": "https://enelensayomedia.com/notas/sony-pierde-demanda-colectiva-por-subida-de-precios-de-ps5-en-ee-uu-1222.html",
+    "visitas": 6
+   },
+   {
+    "titulo": "Call of Duty: Modern Warfare 4 ofrece prueba gratuita hasta el 21 de diciembre",
+    "url": "https://enelensayomedia.com/notas/call-of-duty-modern-warfare-4-ofrece-prueba-gratuita-hasta-el-21-de-di-1220.html",
+    "visitas": 6
+   },
+   {
+    "titulo": "Sonic Racing: CrossWorlds anuncia DLC oficial de Evangelion para enero 2027",
+    "url": "https://enelensayomedia.com/notas/sonic-racing-crossworlds-anuncia-dlc-oficial-de-evangelion-para-enero-1225.html",
+    "visitas": 5
+   },
+   {
+    "titulo": "PS5 sube precio",
+    "url": "https://enelensayomedia.com/notas/ps5-sube-precio-1222.html",
+    "visitas": 5
+   }
+  ],
   "escena local": [
    {
     "titulo": "NOR.BE presenta su álbum debut A Dream Come True",
     "url": "https://enelensayomedia.com/notas/nor-be-presenta-su-album-debut-a-dream-come-true-1221.html",
     "visitas": 6
+   }
+  ],
+  "televisión": [
+   {
+    "titulo": "Harry Potter estrena temporada en HBO Max esta navidad",
+    "url": "https://enelensayomedia.com/notas/harry-potter-estrena-temporada-en-hbo-max-esta-navidad-1224.html",
+    "visitas": 5
    }
   ],
   "agenda woke": [
@@ -235,27 +269,15 @@
     "visitas": 4
    }
   ],
-  "conciertos": [
+  "cine": [
    {
-    "titulo": "Pim Pau celebra diez años de Recreo en el Teatro Cantoral",
-    "url": "https://enelensayomedia.com/notas/pim-pau-celebra-diez-anos-de-recreo-en-el-teatro-cantoral-1225.html",
+    "titulo": "Joe Russo defiende las críticas a Avengers: Doomsday",
+    "url": "https://enelensayomedia.com/notas/joe-russo-defiende-las-criticas-a-avengers-doomsday-1224.html",
     "visitas": 4
    },
    {
-    "titulo": "Álvaro Lozano inaugura el ciclo La Generación Ascendente en el Auditorio Nacional",
-    "url": "https://enelensayomedia.com/notas/alvaro-lozano-inaugura-el-ciclo-la-generacion-ascendente-en-el-auditor-1224.html",
-    "visitas": 4
-   },
-   {
-    "titulo": "Maná despide el año con dos conciertos en la Ciudad de México",
-    "url": "https://enelensayomedia.com/notas/mana-despide-el-ano-con-dos-conciertos-en-la-ciudad-de-mexico-1221.html",
-    "visitas": 4
-   }
-  ],
-  "biografía": [
-   {
-    "titulo": "Clint Eastwood: el legado del actor y director estadounidense",
-    "url": "https://enelensayomedia.com/notas/clint-eastwood-el-legado-del-actor-y-director-estadounidense-1223.html",
+    "titulo": "Sul Kyung-gu se impone a Tom Cruise en Florida",
+    "url": "https://enelensayomedia.com/notas/sul-kyung-gu-se-impone-a-tom-cruise-en-florida-1221.html",
     "visitas": 4
    }
   ],
@@ -270,13 +292,6 @@
    {
     "titulo": "Mariah Carey suma 25 semanas en el No. 1 con su clásico navideño",
     "url": "https://enelensayomedia.com/notas/mariah-carey-suma-25-semanas-en-el-no-1-con-su-clasico-navideno-1222.html",
-    "visitas": 4
-   }
-  ],
-  "cine": [
-   {
-    "titulo": "Sul Kyung-gu se impone a Tom Cruise en Florida",
-    "url": "https://enelensayomedia.com/notas/sul-kyung-gu-se-impone-a-tom-cruise-en-florida-1221.html",
     "visitas": 4
    }
   ]
