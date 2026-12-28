@@ -1,6 +1,11 @@
 {
- "actualizado": "2026-12-28 04:14",
+ "actualizado": "2026-12-28 07:24",
  "general": [
+  {
+   "titulo": "El Equipo Azul gana la Villa 360 de Exatlón México 2026",
+   "url": "https://enelensayomedia.com/notas/el-equipo-azul-gana-la-villa-360-de-exatlon-mexico-2026-1222.html",
+   "visitas": 12
+  },
   {
    "titulo": "María Antonieta de las Nieves celebra sus 80 años con trayectoria en El Chavo del 8",
    "url": "https://enelensayomedia.com/notas/maria-antonieta-de-las-nieves-celebra-sus-80-anos-con-trayectoria-en-e-1223.html",
@@ -25,14 +30,31 @@
    "titulo": "Frankie Valli, voz de The Four Seasons, muere a los 92 años",
    "url": "https://enelensayomedia.com/notas/frankie-valli-voz-de-the-four-seasons-muere-a-los-92-anos-1221.html",
    "visitas": 8
-  },
-  {
-   "titulo": "El Cascanueces celebra 25 años en el Auditorio Nacional",
-   "url": "https://enelensayomedia.com/notas/el-cascanueces-celebra-25-anos-en-el-auditorio-nacional-1227.html",
-   "visitas": 6
   }
  ],
  "categorias": {
+  "reality": [
+   {
+    "titulo": "El Equipo Azul gana la Villa 360 de Exatlón México 2026",
+    "url": "https://enelensayomedia.com/notas/el-equipo-azul-gana-la-villa-360-de-exatlon-mexico-2026-1222.html",
+    "visitas": 12
+   },
+   {
+    "titulo": "Exatlón México 2026: Rojos vs Azules en duelo decisivo por La Villa 360",
+    "url": "https://enelensayomedia.com/notas/exatlon-mexico-2026-rojos-vs-azules-en-duelo-decisivo-por-la-villa-360-1224.html",
+    "visitas": 6
+   },
+   {
+    "titulo": "Exatlón México: Equipo Azul gana Villa 360",
+    "url": "https://enelensayomedia.com/notas/exatlon-mexico-equipo-azul-gana-villa-360-1225.html",
+    "visitas": 4
+   },
+   {
+    "titulo": "Fernando Lozada revela el futuro de Tlacoyo",
+    "url": "https://enelensayomedia.com/notas/fernando-lozada-revela-el-futuro-de-tlacoyo-1224.html",
+    "visitas": 4
+   }
+  ],
   "doblaje": [
    {
     "titulo": "María Antonieta de las Nieves celebra sus 80 años con trayectoria en El Chavo del 8",
@@ -62,11 +84,6 @@
     "visitas": 9
    },
    {
-    "titulo": "Festival Luces de Invierno 2026: gratuito en el Zócalo de CDMX",
-    "url": "https://enelensayomedia.com/notas/festival-luces-de-invierno-2026-gratuito-en-el-zocalo-de-cdmx-1220.html",
-    "visitas": 5
-   },
-   {
     "titulo": "Paapa Essiedu y la controversia por Severus Snape",
     "url": "https://enelensayomedia.com/notas/paapa-essiedu-y-la-controversia-por-severus-snape-1227.html",
     "visitas": 4
@@ -86,6 +103,11 @@
    {
     "titulo": "El fallecimiento de Pedro Armendáriz Jr. en Nueva York",
     "url": "https://enelensayomedia.com/notas/el-fallecimiento-de-pedro-armendariz-jr-en-nueva-york-1226.html",
+    "visitas": 5
+   },
+   {
+    "titulo": "Amy Winehouse: la voz que definió el soul británico y su legado en 2026",
+    "url": "https://enelensayomedia.com/notas/amy-winehouse-la-voz-que-definio-el-soul-britanico-y-su-legado-en-2026-1223.html",
     "visitas": 5
    }
   ],
@@ -145,11 +167,6 @@
     "visitas": 4
    },
    {
-    "titulo": "Álvaro Lozano inaugura el ciclo La Generación Ascendente en el Auditorio Nacional",
-    "url": "https://enelensayomedia.com/notas/alvaro-lozano-inaugura-el-ciclo-la-generacion-ascendente-en-el-auditor-1224.html",
-    "visitas": 4
-   },
-   {
     "titulo": "Maná despide el año con dos conciertos en la Ciudad de México",
     "url": "https://enelensayomedia.com/notas/mana-despide-el-ano-con-dos-conciertos-en-la-ciudad-de-mexico-1221.html",
     "visitas": 4
@@ -175,28 +192,6 @@
     "titulo": "Kevin Feige confirma el reinicio del UCM tras Avengers: Secret Wars",
     "url": "https://enelensayomedia.com/notas/kevin-feige-confirma-el-reinicio-del-ucm-tras-avengers-secret-wars-1226.html",
     "visitas": 5
-   }
-  ],
-  "reality": [
-   {
-    "titulo": "Exatlón México 2026: Rojos vs Azules en duelo decisivo por La Villa 360",
-    "url": "https://enelensayomedia.com/notas/exatlon-mexico-2026-rojos-vs-azules-en-duelo-decisivo-por-la-villa-360-1224.html",
-    "visitas": 6
-   },
-   {
-    "titulo": "Fernando Lozada revela el futuro de Tlacoyo",
-    "url": "https://enelensayomedia.com/notas/fernando-lozada-revela-el-futuro-de-tlacoyo-1224.html",
-    "visitas": 4
-   },
-   {
-    "titulo": "Yanet García, exparticipante de 'La Casa de los Famosos', exige descuentos a quienes la ayudan",
-    "url": "https://enelensayomedia.com/notas/yanet-garcia-exparticipante-de-la-casa-de-los-famosos-exige-descuentos-1221.html",
-    "visitas": 4
-   },
-   {
-    "titulo": "Tanya Rabbit Núñez es la eliminada del Equipo Azul en Exatlón México 10ª temporada",
-    "url": "https://enelensayomedia.com/notas/tanya-rabbit-nunez-es-la-eliminada-del-equipo-azul-en-exatlon-mexico-1-1221.html",
-    "visitas": 4
    }
   ],
   "videojuegos": [
@@ -243,6 +238,13 @@
     "visitas": 4
    }
   ],
+  "escena local": [
+   {
+    "titulo": "NOR.BE presenta su álbum debut A Dream Come True",
+    "url": "https://enelensayomedia.com/notas/nor-be-presenta-su-album-debut-a-dream-come-true-1221.html",
+    "visitas": 6
+   }
+  ],
   "cine": [
    {
     "titulo": "Joe Russo defiende las críticas a Avengers: Doomsday",
@@ -280,13 +282,6 @@
    {
     "titulo": "Clint Eastwood fallece a los 96 años en su casa de Carmel, California",
     "url": "https://enelensayomedia.com/notas/clint-eastwood-fallece-a-los-96-anos-en-su-casa-de-carmel-california-1222.html",
-    "visitas": 4
-   }
-  ],
-  "internacional": [
-   {
-    "titulo": "Mariah Carey suma 25 semanas en el No. 1 con su clásico navideño",
-    "url": "https://enelensayomedia.com/notas/mariah-carey-suma-25-semanas-en-el-no-1-con-su-clasico-navideno-1222.html",
     "visitas": 4
    }
   ],
