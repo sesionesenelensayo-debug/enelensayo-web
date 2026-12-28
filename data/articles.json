@@ -1,6 +1,20 @@
 [
   {
     "opinion": false,
+    "tipo": "noticia",
+    "titulo": "Valery responde a Fernando tras declaración en Exatlón México",
+    "artista": "Valery",
+    "intro": "Valery respondió a la declaración de amor que Fernando le hizo en Exatlón México.",
+    "telegraph_url": "https://telegra.ph/Valery-responde-a-Fernando-tras-declaración-en-Exatlón-México-12-28",
+    "url": "https://enelensayomedia.com/notas/valery-responde-a-fernando-tras-declaracion-en-exatlon-mexico-1228.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/valery-responde-a-fernando-tras-declaracion-en-exatlon-mexico-1228.jpg",
+    "fecha": "2026-12-28T15:54:57.798367",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reality"
+  },
+  {
+    "opinion": false,
     "tipo": "reportaje",
     "titulo": "Bautizo de Santiago, hijo de Yeison Jiménez, en Fusagasugá",
     "artista": "Yeison Jiménez",
@@ -5859,19 +5873,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Doblaje"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Kit Harington confirma que el spin-off de Jon Snow sigue vivo y critica los desnudos forzados",
-    "artista": "Game of Thrones",
-    "intro": "Kit Harington, conocido por interpretar a Jon Snow en Game of Thrones, confirmó en una entrevista con The Times el 15 de diciembre de 2026 que el spin-off de su personaje mantiene vigencia y aún…",
-    "telegraph_url": "https://telegra.ph/Kit-Harington-confirma-que-el-spin-off-de-Jon-Snow-sigue-vivo-y-critica-los-desnudos-forzados-12-16",
-    "url": "https://enelensayomedia.com/notas/kit-harington-confirma-que-el-spin-off-de-jon-snow-sigue-vivo-y-critic-1216.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/kit-harington-confirma-que-el-spin-off-de-jon-snow-sigue-vivo-y-critic-1216.jpg",
-    "fecha": "2026-12-16T14:55:03.078865",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Televisión"
   }
 ]
