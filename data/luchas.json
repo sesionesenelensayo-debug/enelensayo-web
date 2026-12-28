@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28 08:11",
+ "actualizado": "2026-12-28 14:32",
  "campeones": {
   "WWE": [
    {
@@ -369,46 +369,24 @@
  },
  "eventos": [
   {
-   "nombre": "Lunes Clásico",
+   "nombre": "Clásico",
    "promocion": "CMLL",
    "fecha": "2026-12-28",
-   "lugar": "Arena Puebla",
+   "lugar": "ARENA PUEBLA",
    "ciudad": "",
-   "precio": "",
+   "precio": "desde $704",
    "campeonatos": [],
    "fuente": "https://cmll.com/cartelera/",
-   "img": "img/luchas/o-cmll-lunes-clasico.jpg",
+   "precio_fuente": "https://amp.milenio.com/futbol/liga-mx/boletos-para-el-clasico-nacional-2026-precio-y-donde-comprar-entradas",
+   "img": "img/luchas/o-cmll-clasico.jpg",
    "credito": "Imagen: CMLL · cmll.com (sitio oficial)",
    "credito_url": "https://cmll.com/cartelera/"
-  },
-  {
-   "nombre": "Wrestlepalooza 2026",
-   "promocion": "WWE",
-   "fecha": "2026-12-28",
-   "lugar": "",
-   "ciudad": "",
-   "precio": "",
-   "campeonatos": [],
-   "fuente": "https://superluchas.com/aew/"
-  },
-  {
-   "nombre": "AEW Worlds End 2026",
-   "promocion": "AEW",
-   "fecha": "2026-12-28",
-   "lugar": "",
-   "ciudad": "",
-   "precio": "",
-   "campeonatos": [],
-   "fuente": "https://superluchas.com/aew/",
-   "img": "img/luchas/o-aew-aew-worlds-end-2026.jpg",
-   "credito": "Imagen: AEW · thesmackdownhotel.com (sitio oficial)",
-   "credito_url": "https://www.thesmackdownhotel.com/events-results/ppv-special/aew-worlds-end-2026"
   },
   {
    "nombre": "Martes",
    "promocion": "CMLL",
    "fecha": "2026-12-29",
-   "lugar": "Arena México",
+   "lugar": "ARENA MÉXICO",
    "ciudad": "",
    "precio": "",
    "campeonatos": [],
@@ -421,7 +399,7 @@
    "nombre": "Martes",
    "promocion": "CMLL",
    "fecha": "2026-12-29",
-   "lugar": "Arena Coliseo de Occidente",
+   "lugar": "ARENA COLISEO DE OCCIDENTE",
    "ciudad": "",
    "precio": "",
    "campeonatos": [],
@@ -431,56 +409,17 @@
    "credito_url": "https://cmll.com/cartelera/"
   },
   {
-   "nombre": "AEW Dynasty 2027",
-   "promocion": "AEW",
-   "fecha": "2027-01-01",
-   "lugar": "",
-   "ciudad": "",
-   "precio": "",
-   "campeonatos": [],
-   "fuente": "https://superluchas.com/aew/",
-   "img": "img/luchas/o-aew-aew-dynasty-2027.jpg",
-   "credito": "Imagen: AEW · superluchas.com (sitio oficial)",
-   "credito_url": "https://superluchas.com/aaa-llega-a-la-arena-ciudad-de-mexico-sin-evento-magno/"
-  },
-  {
-   "nombre": "WWE Royal Rumble 2027",
-   "promocion": "WWE",
-   "fecha": "2027-01-01",
-   "lugar": "",
-   "ciudad": "",
-   "precio": "",
-   "campeonatos": [],
-   "fuente": "https://superluchas.com/aew/",
-   "img": "img/luchas/o-wwe-wwe-royal-rumble-2027.jpg",
-   "credito": "Imagen: WWE · superluchas.com (sitio oficial)",
-   "credito_url": "https://superluchas.com/aaa-llega-a-la-arena-ciudad-de-mexico-sin-evento-magno/"
-  },
-  {
-   "nombre": "AEW Dynamite",
-   "promocion": "AEW",
-   "fecha": "2027-01-01",
-   "lugar": "Gateway Center Arena",
-   "ciudad": "College Park, Georgia",
-   "precio": "",
-   "campeonatos": [],
-   "fuente": "https://superluchas.com/aew/",
-   "img": "img/luchas/o-aew-aew-dynamite.jpg",
-   "credito": "Imagen: AEW · allelitewrestling.com (sitio oficial)",
-   "credito_url": "https://www.allelitewrestling.com/"
-  },
-  {
-   "nombre": "AEW Collision",
-   "promocion": "AEW",
+   "nombre": "New Year Party",
+   "promocion": "NJPW",
    "fecha": "2027-01-02",
-   "lugar": "Gateway Center Arena",
-   "ciudad": "College Park, Georgia",
+   "lugar": "",
+   "ciudad": "",
    "precio": "",
    "campeonatos": [],
-   "fuente": "https://superluchas.com/aew/",
-   "img": "img/luchas/o-aew-aew-collision.jpg",
-   "credito": "Imagen: AEW · allelitewrestling.com (sitio oficial)",
-   "credito_url": "https://www.allelitewrestling.com/"
+   "fuente": "https://wrestlekingdom.njpw.co.jp/en/",
+   "img": "img/luchas/o-njpw-new-year-party.jpg",
+   "credito": "Imagen: NJPW · wrestlekingdom.njpw.co.jp (sitio oficial)",
+   "credito_url": "https://wrestlekingdom.njpw.co.jp/en/"
   },
   {
    "nombre": "NJPW Wrestle Kingdom 21",
@@ -492,26 +431,26 @@
    "campeonatos": [
     "IWGP Heavyweight Championship",
     "IWGP Global Heavyweight Championship",
-    "IWGP Junior Heavyweight Championship",
-    "IWGP Junior Heavyweight Tag Team Championships"
+    "IWGP Junior Heavyweight Tag Team Championships",
+    "AEW World Championship"
    ],
-   "fuente": "https://sports.yahoo.com/articles/njpw-wrestle-kingdom-matches-announced-152736575.html",
+   "fuente": "https://www.wrestlinginc.com/2310318/aew-njpw-wrestle-kingdom-21-dave-meltzer-breaks-down-backstage-politics-presence/",
    "img": "img/luchas/o-njpw-njpw-wrestle-kingdom-21.jpg",
    "credito": "Imagen: NJPW · pwtorch.com (sitio oficial)",
    "credito_url": "https://pwtorch.com/site/2026/12/15/new-japan-central-how-to-watch-new-japan-events-complete-list-of-upcoming-matches-and-lineups-english-and-japanese-commentary-availability"
   },
   {
-   "nombre": "Royal Rumble",
-   "promocion": "WWE",
-   "fecha": "2027-02-06",
-   "lugar": "State Farm Stadium",
-   "ciudad": "Glendale",
+   "nombre": "Lucha de retiro de Rey Mysterio",
+   "promocion": "AAA",
+   "fecha": "2027-06-12",
+   "lugar": "Estadio Banorte",
+   "ciudad": "",
    "precio": "",
    "campeonatos": [],
-   "fuente": "https://ahoramismo.com/deportes/pro-wrestling/wwe-evalua-adelantar-summerslam-2027-por-aew-revolution/",
-   "img": "img/luchas/o-wwe-royal-rumble.jpg",
-   "credito": "Imagen: WWE · sportsbrackets.net (sitio oficial)",
-   "credito_url": "https://sportsbrackets.net/2026/07/29/2026-wwe-ppv-schedule/"
+   "fuente": "https://grupoanimal.mx/deportes/lucha-libre-aaa-puebla-hoy-horario-donde-ver",
+   "img": "img/luchas/o-aaa-lucha-de-retiro-de-rey-mysterio.jpg",
+   "credito": "Imagen: AAA · grupoanimal.mx (sitio oficial)",
+   "credito_url": "https://grupoanimal.mx/deportes/lucha-libre-aaa-puebla-hoy-horario-donde-ver"
   }
  ],
  "fuentes": "Campeones: Wikipedia. Funciones: páginas oficiales y de boletos citadas en cada tarjeta. Fotos: Wikimedia Commons (licencias libres) y sitios oficiales, con crédito en cada imagen."
