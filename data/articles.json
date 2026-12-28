@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "La maldición de Tutankamón: mito y realidad del faraón",
+    "artista": "la maldición de la tumba de Tutankamón",
+    "intro": "Crónica sobre el hallazgo de la tumba de Tutankamón, las muertes asociadas a la expedición y el origen de la famosa leyenda.",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/la-maldicion-de-tutankamon-mito-y-realidad-del-faraon-1228.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/la-maldicion-de-tutankamon-mito-y-realidad-del-faraon-1228.jpg",
+    "fecha": "2026-12-28T08:16:18.450761",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Historias de terror"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Dune: Parte tres acumula cerca de 350 millones y rompe récord IMAX",
     "artista": "Denis Villeneuve",
     "intro": "Dune: Parte tres, la nueva película de Denis Villeneuve, acumula cerca de 350 millones de dólares en taquilla mundial durante sus primeras semanas.",
@@ -5856,19 +5870,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Doblaje"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "AMC cancela 'The Walking Dead: Dead City' y prepara spin‑off de Negan",
-    "artista": "The Walking Dead",
-    "intro": "AMC anunció la cancelación de 'The Walking Dead: Dead City' tras tres temporadas, dejando sin cuarta temporada al proyecto que culminó su tercera entrega en septiembre de 2026.",
-    "telegraph_url": "https://telegra.ph/AMC-cancela-The-Walking-Dead-Dead-City-y-prepara-spinoff-de-Negan-12-15",
-    "url": "https://enelensayomedia.com/notas/amc-cancela-the-walking-dead-dead-city-y-prepara-spinoff-de-negan-1215.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/amc-cancela-the-walking-dead-dead-city-y-prepara-spinoff-de-negan-1215.jpg",
-    "fecha": "2026-12-15T17:44:09.055973",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Televisión"
   }
 ]
