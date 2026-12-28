@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28 13:18",
+ "actualizado": "2026-12-28 14:01",
  "eventos": [
   {
    "id": "will-of-one|san-luis-potosi||x",
@@ -26430,6 +26430,38 @@
    "tipo": "show",
    "fuente_url": "https://www.facebook.com/permalink.php",
    "zona": "Zona Sur, Tlalpan"
+  },
+  {
+   "id": "codice-x|ciudad-de-mexico||x",
+   "banda": "Codice X",
+   "ciudad": "Ciudad de México",
+   "estado": "CDMX",
+   "lat": 19.4326,
+   "lon": -99.1332,
+   "recinto": "",
+   "fecha": "",
+   "hora": "",
+   "boletos": "",
+   "precio": "",
+   "genero": "",
+   "fuente": "búsqueda de bandas EEM",
+   "tipo": "banda"
+  },
+  {
+   "id": "sonidero-total|ciudad-de-mexico||x",
+   "banda": "SONIDERO TOTAL",
+   "ciudad": "Ciudad de México",
+   "estado": "CDMX",
+   "lat": 19.4326,
+   "lon": -99.1332,
+   "recinto": "",
+   "fecha": "",
+   "hora": "",
+   "boletos": "",
+   "precio": "",
+   "genero": "",
+   "fuente": "búsqueda de bandas EEM",
+   "tipo": "banda"
   }
  ]
 }
