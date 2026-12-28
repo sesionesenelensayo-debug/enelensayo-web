@@ -1,6 +1,23 @@
 [
   {
     "opinion": false,
+    "tipo": "noticia",
+    "titulo": "Lucero y Yuri en Monterrey: Fechas y boletos",
+    "artista": "Yuri y Lucero",
+    "intro": "Lucero y Yuri anunciaron su gira conjunta Entre Amigas Tour con presentaciones en Monterrey, Ciudad de México y Querétaro para 2027.",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/lucero-y-yuri-en-monterrey-fechas-y-boletos-1228.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/lucero-y-yuri-en-monterrey-fechas-y-boletos-1228.jpg",
+    "fecha": "2026-12-28T15:17:21.787320",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Conciertos",
+    "fecha_original": "2026-12-28T12:54:14.038022",
+    "ultima_actualizacion": "2026-12-28T15:17:21.787320",
+    "actualizada": true
+  },
+  {
+    "opinion": false,
     "tipo": "reportaje",
     "titulo": "Aleks Syntek aparece con la banda presidencial en redes",
     "artista": "Aleks Syntek",
@@ -88,20 +105,6 @@
     "fecha_original": "2026-12-28T10:16:25.670760",
     "ultima_actualizacion": "2026-12-28T13:25:28.132342",
     "actualizada": true
-  },
-  {
-    "opinion": false,
-    "tipo": "noticia",
-    "titulo": "Lucero y Yuri en Monterrey: Fechas y boletos",
-    "artista": "Yuri y Lucero",
-    "intro": "Lucero y Yuri anunciaron su gira conjunta Entre Amigas Tour con presentaciones en Monterrey, Ciudad de México y Querétaro para 2027.",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/lucero-y-yuri-en-monterrey-fechas-y-boletos-1228.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/lucero-y-yuri-en-monterrey-fechas-y-boletos-1228.jpg",
-    "fecha": "2026-12-28T12:54:14.038022",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Conciertos"
   },
   {
     "opinion": true,
