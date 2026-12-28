@@ -1,6 +1,20 @@
 [
   {
     "opinion": false,
+    "tipo": "reportaje",
+    "titulo": "NorthStar Games anuncia 'Ever Fables', juego de terror con animales encadenados",
+    "artista": "Ever Fables",
+    "intro": "NorthStar Games anunció 'Ever Fables', un juego de terror en 3D donde una niña intenta liberar animales encadenados en un mundo prohibido para crecer.",
+    "telegraph_url": "https://telegra.ph/NorthStar-Games-anuncia-Ever-Fables-juego-de-terror-con-animales-encadenados-12-28",
+    "url": "https://enelensayomedia.com/notas/northstar-games-anuncia-ever-fables-juego-de-terror-con-animales-encad-1228.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/northstar-games-anuncia-ever-fables-juego-de-terror-con-animales-encad-1228.jpg",
+    "fecha": "2026-12-28T16:12:55.600497",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Videojuegos"
+  },
+  {
+    "opinion": false,
     "tipo": "noticia",
     "titulo": "Valery responde a Fernando tras declaración en Exatlón México",
     "artista": "Valery",
@@ -5859,19 +5873,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Reality"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Capcom confirma doblaje en español para Dead Rising Wreckoning",
-    "artista": "Capcom Dead Rising",
-    "intro": "Capcom ha anunciado que la próxima entrega de la saga, Dead Rising Wreckoning, incluirá doblaje completo en español.",
-    "telegraph_url": "https://telegra.ph/Capcom-confirma-doblaje-en-español-para-Dead-Rising-Wreckoning-12-16",
-    "url": "https://enelensayomedia.com/notas/capcom-confirma-doblaje-en-espanol-para-dead-rising-wreckoning-1216.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/capcom-confirma-doblaje-en-espanol-para-dead-rising-wreckoning-1216.jpg",
-    "fecha": "2026-12-16T15:00:55.215492",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Doblaje"
   }
 ]
