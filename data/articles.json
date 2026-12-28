@@ -1,5 +1,19 @@
 [
   {
+    "opinion": true,
+    "tipo": "reportaje",
+    "titulo": "Rumor: Alan Ritchson enciende las redes con una batiseñal",
+    "artista": "Alan Ritchson",
+    "intro": "El actor Alan Ritchson, conocido por su trabajo en la serie Reacher, ha generado intensas especulaciones entre los seguidores del cine de superhéroes.",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/rumor-alan-ritchson-enciende-las-redes-con-una-batisenal-1228.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/rumor-alan-ritchson-enciende-las-redes-con-una-batisenal-1228.jpg",
+    "fecha": "2026-12-28T12:26:56.922999",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Marvel y DCU"
+  },
+  {
     "opinion": false,
     "tipo": "reportaje",
     "titulo": "El recorrido musical de Lemmy Kilmister y su legado",
@@ -5850,23 +5864,6 @@
     "categoria": "Videojuegos",
     "fecha_original": "2026-12-16T11:33:15.798150",
     "ultima_actualizacion": "2026-12-18T08:58:34.511402",
-    "actualizada": true
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Maná cierra 'Vivir sin Aire Tour' en Foro Sol este 16 y 17 de diciembre",
-    "artista": "Maná",
-    "intro": "Maná finaliza su gira 'Vivir sin Aire Tour' con dos conciertos en el Estadio GNP Seguros (Foro Sol) en la Ciudad de México, los días 16 y 17 de diciembre.",
-    "telegraph_url": "https://telegra.ph/Maná-cierra-Vivir-sin-Aire-Tour-en-Foro-Sol-este-16-y-17-de-diciembre-12-16",
-    "url": "https://enelensayomedia.com/notas/manna-cierra-vivir-sin-aire-tour-en-foro-sol-este-16-y-17-de-diciembre-1216.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/manna-cierra-vivir-sin-aire-tour-en-foro-sol-este-16-y-17-de-diciembre-1216.jpg",
-    "fecha": "2026-12-16T10:17:25.402439",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Conciertos",
-    "fecha_original": "2026-12-16T10:17:25.402439",
-    "ultima_actualizacion": "2026-12-19T11:11:07.402957",
     "actualizada": true
   }
 ]
