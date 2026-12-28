@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Freya Skye anuncia su primer concierto en México",
+    "artista": "Freya Skye",
+    "intro": "Freya Skye se presentará por primera vez en México como parte de la etapa latinoamericana de su gira internacional Stars Align Tour.",
+    "telegraph_url": "https://telegra.ph/Freya-Skye-anuncia-su-primer-concierto-en-México-12-28",
+    "url": "https://enelensayomedia.com/notas/freya-skye-anuncia-su-primer-concierto-en-mexico-1228.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/freya-skye-anuncia-su-primer-concierto-en-mexico-1228.jpg",
+    "fecha": "2026-12-28T17:23:34.048869",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Chisme"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Netflix exige consentimiento para clones de IA en doblaje alemán",
     "artista": "El acuerdo de doblaje alemán de Netflix",
     "intro": "Netflix y el sindicato alemán de actores (BFFS) llegaron a un acuerdo el 16 de noviembre de 2026 que establece el consentimiento obligatorio para crear clones de inteligencia artificial con voces…",
@@ -5859,19 +5873,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Reality"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Artistas mexicanos en 'La Odisea': núcleo de la producción rumbo a los Oscar 2027",
-    "artista": "Rumbo al Oscar 2027: Artistas de origen MEXICANO que trabajaron en “La Odisea”, una de las",
-    "intro": "Lupita Nyong'o, Jimmy Gonzales y Jesse Garcia forman parte del reparto de la adaptación de Christopher Nolan.",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/artistas-mexicanos-en-la-odisea-nucleo-de-la-produccion-rumbo-a-los-os-1216.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/artistas-mexicanos-en-la-odisea-nucleo-de-la-produccion-rumbo-a-los-os-1216.jpg",
-    "fecha": "2026-12-16T17:04:48.227617",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Chisme internacional"
   }
 ]
