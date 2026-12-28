@@ -1,4 +1,52 @@
 {
+ "Biografía": {
+  "shorts": [
+   {
+    "id": "dLO7EjP0NbU",
+    "titulo": "Pedro Armendáriz Jr.: 15 años de su muerte",
+    "fecha": "2026-12-26",
+    "nota": "https://enelensayomedia.com/notas/pedro-armendariz-jr-15-anos-de-su-muerte-1226.html"
+   },
+   {
+    "id": "d2D21Yao0xs",
+    "titulo": "El secreto detrás de la muerte de George Michael",
+    "fecha": "2026-12-25",
+    "nota": "https://enelensayomedia.com/notas/el-secreto-detras-de-la-muerte-de-george-michael-1225.html"
+   },
+   {
+    "id": "dkj7jYaKGLY",
+    "titulo": "María Félix: la boda que canceló y el hijo que perdió",
+    "fecha": "2026-12-20",
+    "nota": "https://enelensayomedia.com/notas/maria-felix-la-boda-que-cancelo-y-el-hijo-que-perdio-1220.html"
+   },
+   {
+    "id": "294LIPAaSrs",
+    "titulo": "El 29° aniversario de la muerte de Chris Farley y su conexión con John Belushi",
+    "fecha": "2026-12-18",
+    "nota": "https://enelensayomedia.com/notas/el-29-aniversario-de-la-muerte-de-chris-farley-y-su-conexion-con-john-1218.html"
+   }
+  ],
+  "longs": [
+   {
+    "id": "L008bcBwbt8",
+    "titulo": "Jenny Rivera: de tianguis a la última madrugada",
+    "fecha": "2026-12-27",
+    "nota": "https://enelensayomedia.com/notas/jenny-rivera-de-tianguis-a-la-ultima-madrugada-1227.html"
+   },
+   {
+    "id": "gyMapgFBvEE",
+    "titulo": "Clint Eastwood: el legado del actor y director estadounidense",
+    "fecha": "2026-12-23",
+    "nota": "https://enelensayomedia.com/notas/clint-eastwood-el-legado-del-actor-y-director-estadounidense-1223.html"
+   },
+   {
+    "id": "CM7LkPcUokQ",
+    "titulo": "Peter O'Toole: la vida y legado de un actor ícono del cine y el teatro",
+    "fecha": "2026-12-16",
+    "nota": "https://enelensayomedia.com/notas/peter-o-toole-la-vida-y-legado-de-un-actor-icono-del-cine-y-el-teatro-1216.html"
+   }
+  ]
+ },
  "Reportaje": {
   "shorts": [
    {
@@ -30,48 +78,6 @@
     "titulo": "Snape ya estaba escrito: HBO, Rowling y la agenda que corrige los libros",
     "fecha": "2026-12-27",
     "nota": "https://enelensayomedia.com/notas/snape-ya-estaba-escrito-hbo-rowling-y-la-agenda-que-corrige-los-libros-1227.html"
-   }
-  ]
- },
- "Biografía": {
-  "shorts": [
-   {
-    "id": "dLO7EjP0NbU",
-    "titulo": "Pedro Armendáriz Jr.: 15 años de su muerte",
-    "fecha": "2026-12-26",
-    "nota": "https://enelensayomedia.com/notas/pedro-armendariz-jr-15-anos-de-su-muerte-1226.html"
-   },
-   {
-    "id": "d2D21Yao0xs",
-    "titulo": "El secreto detrás de la muerte de George Michael",
-    "fecha": "2026-12-25",
-    "nota": "https://enelensayomedia.com/notas/el-secreto-detras-de-la-muerte-de-george-michael-1225.html"
-   },
-   {
-    "id": "dkj7jYaKGLY",
-    "titulo": "María Félix: la boda que canceló y el hijo que perdió",
-    "fecha": "2026-12-20",
-    "nota": "https://enelensayomedia.com/notas/maria-felix-la-boda-que-cancelo-y-el-hijo-que-perdio-1220.html"
-   },
-   {
-    "id": "294LIPAaSrs",
-    "titulo": "El 29° aniversario de la muerte de Chris Farley y su conexión con John Belushi",
-    "fecha": "2026-12-18",
-    "nota": "https://enelensayomedia.com/notas/el-29-aniversario-de-la-muerte-de-chris-farley-y-su-conexion-con-john-1218.html"
-   }
-  ],
-  "longs": [
-   {
-    "id": "gyMapgFBvEE",
-    "titulo": "Clint Eastwood: el legado del actor y director estadounidense",
-    "fecha": "2026-12-23",
-    "nota": "https://enelensayomedia.com/notas/clint-eastwood-el-legado-del-actor-y-director-estadounidense-1223.html"
-   },
-   {
-    "id": "CM7LkPcUokQ",
-    "titulo": "Peter O'Toole: la vida y legado de un actor ícono del cine y el teatro",
-    "fecha": "2026-12-16",
-    "nota": "https://enelensayomedia.com/notas/peter-o-toole-la-vida-y-legado-de-un-actor-icono-del-cine-y-el-teatro-1216.html"
    }
   ]
  },

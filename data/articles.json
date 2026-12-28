@@ -2,6 +2,21 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Jenny Rivera: de tianguis a la última madrugada",
+    "artista": "Jenni Rivera",
+    "intro": "El canal En el Ensayo Media presenta un video de 9 minutos que recorre la vida de Jenny Rivera, desde su infancia en Long Beach, California, hasta su último concierto y desaparición.",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/jenny-rivera-de-tianguis-a-la-ultima-madrugada-1227.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/jenny-rivera-de-tianguis-a-la-ultima-madrugada-1227.jpg",
+    "fecha": "2026-12-27T18:12:18.731284",
+    "author": "Oliver Ken",
+    "views": 0,
+    "archivo": true,
+    "categoria": "Biografía"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Tony Aguirre celebra su victoria en La Mansión VIP 2 con fiesta en Ciudad Obregón",
     "artista": "Tony Aguirre",
     "intro": "Tony Aguirre anunció un evento gratuito en Ciudad Obregón para celebrar su triunfo en La Mansión VIP 2.",
@@ -5852,19 +5867,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Conciertos"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Asesinan a Carlos Aguilar León 'El Seras' en transmisión en vivo",
-    "artista": "Eugenio Derbez",
-    "intro": "El domingo 13 de diciembre de 2026, el tiktoker Carlos Aguilar León, conocido como 'El Seras', fue asesinado a balazos mientras realizaba una transmisión en vivo desde su tienda de gorras…",
-    "telegraph_url": "https://telegra.ph/Asesinan-a-Carlos-Aguilar-León-El-Seras-en-transmisión-en-vivo-12-15",
-    "url": "https://enelensayomedia.com/notas/asesinan-a-carlos-aguilar-leon-el-seras-en-transmision-en-vivo-1215.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/asesinan-a-carlos-aguilar-leon-el-seras-en-transmision-en-vivo-1215.jpg",
-    "fecha": "2026-12-15T16:26:46.040559",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Cultura"
   }
 ]
