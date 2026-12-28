@@ -125,124 +125,124 @@
   {
    "n": 1,
    "nombre": "Fuerza Regida",
-   "valor": 7133363,
+   "valor": 7251324,
    "url": "https://open.spotify.com/artist/0ys2OFYzWYB5hRDLCsBqxt"
   },
   {
    "n": 2,
    "nombre": "Neton Vega",
-   "valor": 4611367,
+   "valor": 4626171,
    "url": "https://open.spotify.com/artist/6pV5zH2LzjOUHaAvENdMMa"
   },
   {
    "n": 3,
    "nombre": "Natanael Cano",
-   "valor": 2776979,
+   "valor": 2769374,
    "url": "https://open.spotify.com/artist/0elWFr7TW8piilVRYJUe4P"
   },
   {
    "n": 4,
    "nombre": "Omar Camacho",
-   "valor": 2487793,
+   "valor": 2506599,
    "url": "https://open.spotify.com/artist/0rUu2qzqezBrCddX1RuUyJ"
   },
   {
    "n": 5,
-   "nombre": "Victor Mendivil",
-   "valor": 2258239,
-   "url": "https://open.spotify.com/artist/5YqI7p8zYsOpKJtjxYdOce"
+   "nombre": "Junior H",
+   "valor": 2452201,
+   "url": "https://open.spotify.com/artist/7Gi6gjaWy3DxyilpF1a8Is"
   },
   {
    "n": 6,
-   "nombre": "Junior H",
-   "valor": 2206579,
-   "url": "https://open.spotify.com/artist/7Gi6gjaWy3DxyilpF1a8Is"
+   "nombre": "Victor Mendivil",
+   "valor": 2269716,
+   "url": "https://open.spotify.com/artist/5YqI7p8zYsOpKJtjxYdOce"
   },
   {
    "n": 7,
    "nombre": "Peso Pluma",
-   "valor": 1915093,
+   "valor": 1919506,
    "url": "https://open.spotify.com/artist/12GqGscKJx3aE4t07u7eVZ"
   },
   {
    "n": 8,
    "nombre": "Rey Quinto",
-   "valor": 1732901,
+   "valor": 1749131,
    "url": "https://open.spotify.com/artist/7EpdzasUopr1eDw9i66Of0"
   },
   {
    "n": 9,
    "nombre": "Moy Bobadilla",
-   "valor": 1539908,
+   "valor": 1433683,
    "url": "https://open.spotify.com/artist/6H8yLg2ml8H94LRjriezMR"
   },
   {
    "n": 10,
-   "nombre": "Cardenales De Nuevo León",
-   "valor": 1330706,
-   "url": "https://open.spotify.com/artist/0GpuSge5ffZ053NhXxgQkV"
-  },
-  {
-   "n": 11,
-   "nombre": "Valentín Elizalde",
-   "valor": 1328339,
-   "url": "https://open.spotify.com/artist/3CAhiUHkUYT1mFtVHM9SHA"
-  },
-  {
-   "n": 12,
    "nombre": "Calle 24",
-   "valor": 1265627,
+   "valor": 1267484,
    "url": "https://open.spotify.com/artist/6dLuQ5qXxIuWc5urxfIiZR"
   },
   {
-   "n": 13,
+   "n": 11,
+   "nombre": "Clave Especial",
+   "valor": 1227161,
+   "url": "https://open.spotify.com/artist/0NlNru2YcUz6RbnpYGQz26"
+  },
+  {
+   "n": 12,
    "nombre": "KAROL G",
-   "valor": 1184165,
+   "valor": 1182036,
    "url": "https://open.spotify.com/artist/790FomKkXshlbRYZFtlgla"
   },
   {
-   "n": 14,
+   "n": 13,
    "nombre": "La Arrolladora Banda El Limón De Rene Camacho",
-   "valor": 1183344,
+   "valor": 1155474,
    "url": "https://open.spotify.com/artist/5bSfBBCxY8QAk4Pifveisz"
   },
   {
-   "n": 15,
-   "nombre": "Tito Double P",
-   "valor": 1002483,
-   "url": "https://open.spotify.com/artist/5eumcnUkdmGvkvcsx1WFNG"
-  },
-  {
-   "n": 16,
-   "nombre": "Grupo Firme",
-   "valor": 989284,
-   "url": "https://open.spotify.com/artist/1dKdetem2xEmjgvyymzytS"
-  },
-  {
-   "n": 17,
-   "nombre": "El Rabbanito",
-   "valor": 899865,
-   "url": "https://open.spotify.com/artist/4VPLEp6rYxqpf6n0QEkS5z"
-  },
-  {
-   "n": 18,
+   "n": 14,
    "nombre": "LOS DOS DE TAMAULIPAS",
-   "valor": 887592,
+   "valor": 1087436,
    "url": "https://open.spotify.com/artist/77Zc5MMUIMJriEDAcaDspi"
   },
   {
+   "n": 15,
+   "nombre": "Valentín Elizalde",
+   "valor": 1069786,
+   "url": "https://open.spotify.com/artist/3CAhiUHkUYT1mFtVHM9SHA"
+  },
+  {
+   "n": 16,
+   "nombre": "Cardenales De Nuevo León",
+   "valor": 1047749,
+   "url": "https://open.spotify.com/artist/0GpuSge5ffZ053NhXxgQkV"
+  },
+  {
+   "n": 17,
+   "nombre": "Tito Double P",
+   "valor": 1011997,
+   "url": "https://open.spotify.com/artist/5eumcnUkdmGvkvcsx1WFNG"
+  },
+  {
+   "n": 18,
+   "nombre": "Grupo Firme",
+   "valor": 950039,
+   "url": "https://open.spotify.com/artist/1dKdetem2xEmjgvyymzytS"
+  },
+  {
    "n": 19,
-   "nombre": "Lenin Ramírez",
-   "valor": 875362,
-   "url": "https://open.spotify.com/artist/3hTffafUYLLgO4yuPAxb5U"
+   "nombre": "El Rabbanito",
+   "valor": 913193,
+   "url": "https://open.spotify.com/artist/4VPLEp6rYxqpf6n0QEkS5z"
   },
   {
    "n": 20,
-   "nombre": "Clave Especial",
-   "valor": 856159,
-   "url": "https://open.spotify.com/artist/0NlNru2YcUz6RbnpYGQz26"
+   "nombre": "Lenin Ramírez",
+   "valor": 866495,
+   "url": "https://open.spotify.com/artist/3hTffafUYLLgO4yuPAxb5U"
   }
  ],
  "fuente": "Spotify vía kworb.net",
- "actualizado": "2026-12-28 15:24"
+ "actualizado": "2026-12-28 17:25"
 }
