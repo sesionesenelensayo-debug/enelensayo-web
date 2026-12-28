@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Bautizo de Santiago, hijo de Yeison Jiménez, en Fusagasugá",
+    "artista": "Yeison Jiménez",
+    "intro": "La familia de Yeison Jiménez celebró el bautizo de su hijo menor, Santiago, el 26 de diciembre de 2026, en una capilla de la finca familiar en Fusagasugá, Cundinamarca.",
+    "telegraph_url": "https://telegra.ph/Bautizo-de-Santiago-hijo-de-Yeison-Jiménez-en-Fusagasugá-12-28",
+    "url": "https://enelensayomedia.com/notas/bautizo-de-santiago-hijo-de-yeison-jimenez-en-fusagasuga-1228.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/bautizo-de-santiago-hijo-de-yeison-jimenez-en-fusagasuga-1228.jpg",
+    "fecha": "2026-12-28T15:51:25.988738",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Chisme"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Christian Nodal de luto: falleció su abuelo Ramón Nodal Gil",
     "artista": "Christian Nodal",
     "intro": "Christian Nodal atraviesa un momento de luto tras el fallecimiento de su abuelo materno, Ramón Nodal Gil, ocurrido el 25 de diciembre de 2026, en plena celebración de Navidad, a los 70 años de edad.",
@@ -5859,19 +5873,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Televisión"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Lords of the Fallen II sale el 29 de abril de 2027 para múltiples plataformas",
-    "artista": "Lords of the Fallen II",
-    "intro": "Lords of the Fallen II llegará el 29 de abril de 2027 a Switch 2, PS5, Xbox Series y PC, anunciado con un tráiler de fecha de lanzamiento en The Game Awards del 10 de diciembre de 2026.",
-    "telegraph_url": "https://telegra.ph/Lords-of-the-Fallen-II-sale-el-29-de-abril-de-2027-para-múltiples-plataformas-12-16",
-    "url": "https://enelensayomedia.com/notas/lords-of-the-fallen-ii-sale-el-29-de-abril-de-2027-para-multiples-plat-1216.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/lords-of-the-fallen-ii-sale-el-29-de-abril-de-2027-para-multiples-plat-1216.jpg",
-    "fecha": "2026-12-16T14:44:13.827263",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Videojuegos"
   }
 ]
