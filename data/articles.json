@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Netflix cancela la serie Besos, Kitty y descarta película",
+    "artista": "Besos, Kitty",
+    "intro": "El 24 de diciembre de 2026 trascendió que la serie 'Besos, Kitty' fue cancelada por Netflix, terminando con tres temporadas y 26 episodios en total.",
+    "telegraph_url": "https://telegra.ph/Netflix-cancela-la-serie-Besos-Kitty-y-descarta-película-12-28",
+    "url": "https://enelensayomedia.com/notas/netflix-cancela-la-serie-besos-kitty-y-descarta-pelicula-1228.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/netflix-cancela-la-serie-besos-kitty-y-descarta-pelicula-1228.jpg",
+    "fecha": "2026-12-28T17:30:33.108076",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Televisión"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Accidente doméstico con Leo en Navidad: Mariana Echeverría salva a su hijo tras cordón en el cuello",
     "artista": "Mariana Echeverría",
     "intro": "El hijo menor de Mariana Echeverría y Óscar Jiménez, Leo, de aproximadamente un año y medio…",
@@ -5859,19 +5873,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Doblaje"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Ibai se ofrece a pelear con Broncano y Motos cada mes en El Hormiguero",
-    "artista": "Ibai",
-    "intro": "Ibai Llanos, el creador de contenido más influyente de España, se ofreció públicamente para aceptar un combate mensual con David Broncano y Pablo Motos en El Hormiguero…",
-    "telegraph_url": "https://telegra.ph/Ibai-se-ofrece-a-pelear-con-Broncano-y-Motos-cada-mes-en-El-Hormiguero-12-17",
-    "url": "https://enelensayomedia.com/notas/ibai-se-ofrece-a-pelear-con-broncano-y-motos-cada-mes-en-el-hormiguero-1216.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/ibai-se-ofrece-a-pelear-con-broncano-y-motos-cada-mes-en-el-hormiguero-1216.jpg",
-    "fecha": "2026-12-16T19:03:50.220933",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Streaming"
   }
 ]
