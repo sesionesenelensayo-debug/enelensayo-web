@@ -1,5 +1,19 @@
 [
   {
+    "opinion": false,
+    "tipo": "noticia",
+    "titulo": "Lucero y Yuri en Monterrey: Fechas y boletos",
+    "artista": "Yuri y Lucero",
+    "intro": "Lucero y Yuri anunciaron su gira conjunta Entre Amigas Tour con presentaciones en Monterrey, Ciudad de México y Querétaro para 2027.",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/lucero-y-yuri-en-monterrey-fechas-y-boletos-1228.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/lucero-y-yuri-en-monterrey-fechas-y-boletos-1228.jpg",
+    "fecha": "2026-12-28T12:54:14.038022",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Conciertos"
+  },
+  {
     "opinion": true,
     "tipo": "reportaje",
     "titulo": "Rumor: Alan Ritchson enciende las redes con una batiseñal",
@@ -5851,22 +5865,5 @@
     "views": 0,
     "archivo": true,
     "categoria": "Biografía"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "GTA 6 impone 'woke' y borra la identidad del canon para vender más",
-    "artista": "GTA 6",
-    "intro": "GTA 6 no es solo un videojuego; es el último escenario donde la agenda cultural progresista desborda la fidelidad al canon.",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/gta-6-impone-woke-y-borra-la-identidad-del-canon-para-vender-mas-1216.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/gta-6-impone-woke-y-borra-la-identidad-del-canon-para-vender-mas-1216.jpg",
-    "fecha": "2026-12-16T11:33:15.798150",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Videojuegos",
-    "fecha_original": "2026-12-16T11:33:15.798150",
-    "ultima_actualizacion": "2026-12-18T08:58:34.511402",
-    "actualizada": true
   }
 ]
