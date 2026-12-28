@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "J.K. Rowling califica con 10 la serie de Harry Potter de HBO",
+    "artista": "J.K. Rowling",
+    "intro": "J.K. Rowling otorgó una calificación perfecta de 10 a los primeros episodios de la nueva serie de Harry Potter de HBO tras verlos en compañía de su familia.",
+    "telegraph_url": "https://telegra.ph/JK-Rowling-califica-con-10-la-serie-de-Harry-Potter-de-HBO-12-28",
+    "url": "https://enelensayomedia.com/notas/j-k-rowling-califica-con-10-la-serie-de-harry-potter-de-hbo-1228.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/j-k-rowling-califica-con-10-la-serie-de-harry-potter-de-hbo-1228.jpg",
+    "fecha": "2026-12-28T17:27:07.069980",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Cine"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Freya Skye anuncia su primer concierto en México",
     "artista": "Freya Skye",
     "intro": "Freya Skye se presentará por primera vez en México como parte de la etapa latinoamericana de su gira internacional Stars Align Tour.",
@@ -5859,19 +5873,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Televisión"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Michelle Carvalho renuncia al panel de Gran Hermano horas antes del estreno",
-    "artista": "Michelle Carvalho en Gran Hermano Chile 3",
-    "intro": "Michelle Carvalho decidió desistir del panel de 'Gran Hermano Chile 3' a pocas horas del estreno programado para el martes 16 de diciembre.",
-    "telegraph_url": "https://telegra.ph/Michelle-Carvalho-renuncia-al-panel-de-Gran-Hermano-horas-antes-del-estreno-12-16",
-    "url": "https://enelensayomedia.com/notas/michelle-carvalho-renuncia-al-panel-de-gran-hermano-horas-antes-del-es-1216.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/michelle-carvalho-renuncia-al-panel-de-gran-hermano-horas-antes-del-es-1216.jpg",
-    "fecha": "2026-12-16T17:31:27.886938",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Reality"
   }
 ]
