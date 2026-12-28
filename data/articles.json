@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Myke Towers regresa al rap con el estreno de «El Padrino»",
+    "artista": "Myke Towers",
+    "intro": "El artista puertorriqueño Myke Towers ha estrenado el sencillo titulado «El Padrino», marcando su regreso formal al rap y al chanteo.",
+    "telegraph_url": "https://telegra.ph/Myke-Towers-regresa-al-rap-con-el-estreno-de-El-Padrino-12-28",
+    "url": "https://enelensayomedia.com/notas/myke-towers-regresa-al-rap-con-el-estreno-de-el-padrino-1227.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/myke-towers-regresa-al-rap-con-el-estreno-de-el-padrino-1227.jpg",
+    "fecha": "2026-12-27T20:20:16.648953",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Música"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "One Punch Man: doblaje y cierre de pelea contra Garou en febrero",
     "artista": "One Punch Man",
     "intro": "Los nuevos episodios de la serie de anime One Punch Man cerrarán el enfrentamiento contra Garou y llegarán con doblaje el próximo 27 de febrero de 2027.",
@@ -5853,19 +5867,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Esports"
-  },
-  {
-    "opinion": true,
-    "tipo": "reportaje",
-    "titulo": "Corenswet se subordina al capitalismo moribundo del DCU",
-    "artista": "David Corenswet",
-    "intro": "David Corenswet, el elegido para resucitar el Superman del pueblo, aseguró en una charla de 'Mr.",
-    "telegraph_url": "https://telegra.ph/Corenswet-se-subordina-al-capitalismo-moribundo-del-DCU-12-15",
-    "url": "https://enelensayomedia.com/notas/corenswet-se-subordina-al-capitalismo-moribundo-del-dcu-1215.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/corenswet-se-subordina-al-capitalismo-moribundo-del-dcu-1215.jpg",
-    "fecha": "2026-12-15T16:50:50.597461",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Marvel y DCU"
   }
 ]
