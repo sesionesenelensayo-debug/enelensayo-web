@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Accidente doméstico con Leo en Navidad: Mariana Echeverría salva a su hijo tras cordón en el cuello",
+    "artista": "Mariana Echeverría",
+    "intro": "El hijo menor de Mariana Echeverría y Óscar Jiménez, Leo, de aproximadamente un año y medio…",
+    "telegraph_url": "https://telegra.ph/Accidente-doméstico-con-Leo-en-Navidad-Mariana-Echeverría-salva-a-su-hijo-tras-cordón-en-el-cuello-12-28",
+    "url": "https://enelensayomedia.com/notas/accidente-domestico-con-leo-en-navidad-mariana-echeverria-salva-a-su-h-1228.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/accidente-domestico-con-leo-en-navidad-mariana-echeverria-salva-a-su-h-1228.jpg",
+    "fecha": "2026-12-28T17:29:52.097835",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reality"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "J.K. Rowling califica con 10 la serie de Harry Potter de HBO",
     "artista": "J.K. Rowling",
     "intro": "J.K. Rowling otorgó una calificación perfecta de 10 a los primeros episodios de la nueva serie de Harry Potter de HBO tras verlos en compañía de su familia.",
@@ -5859,19 +5873,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Streaming"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "El lista corta 'You Can See Everything' entra en la lista corta de Óscar.",
-    "artista": "You Can See Everything",
-    "intro": "El 15 de diciembre de 2026, la Academia de Artes y Ciencias incluyó a 'You Can See Everything'', documental de Nathan Fielder sobre Elizabeth Holmes…",
-    "telegraph_url": "https://telegra.ph/El-lista-corta-You-Can-See-Everything-entra-en-la-lista-corta-de-Óscar-12-17",
-    "url": "https://enelensayomedia.com/notas/el-lista-corta-you-can-see-everything-entra-en-la-lista-corta-de-oscar-1216.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/el-lista-corta-you-can-see-everything-entra-en-la-lista-corta-de-oscar-1216.jpg",
-    "fecha": "2026-12-16T18:00:44.955038",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Televisión"
   }
 ]
