@@ -11,7 +11,7 @@
     "fecha": "2026-12-27T21:21:53.091415",
     "author": "Oliver Ken",
     "views": 0,
-    "categoria": "Reportaje"
+    "categoria": "Doblaje"
   },
   {
     "opinion": false,
@@ -1517,7 +1517,10 @@
     "fecha": "2026-12-24T20:45:13.685825",
     "author": "Oliver Ken",
     "views": 0,
-    "categoria": "Música"
+    "categoria": "Música",
+    "fecha_original": "2026-12-24T20:45:13.685825",
+    "ultima_actualizacion": "2026-12-27T21:43:45.040048",
+    "actualizada": true
   },
   {
     "opinion": false,
