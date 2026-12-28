@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28 02:03",
+ "actualizado": "2026-12-28 08:11",
  "campeones": {
   "WWE": [
    {
@@ -372,7 +372,7 @@
    "nombre": "Lunes Clásico",
    "promocion": "CMLL",
    "fecha": "2026-12-28",
-   "lugar": "ARENA PUEBLA",
+   "lugar": "Arena Puebla",
    "ciudad": "",
    "precio": "",
    "campeonatos": [],
@@ -382,10 +382,33 @@
    "credito_url": "https://cmll.com/cartelera/"
   },
   {
+   "nombre": "Wrestlepalooza 2026",
+   "promocion": "WWE",
+   "fecha": "2026-12-28",
+   "lugar": "",
+   "ciudad": "",
+   "precio": "",
+   "campeonatos": [],
+   "fuente": "https://superluchas.com/aew/"
+  },
+  {
+   "nombre": "AEW Worlds End 2026",
+   "promocion": "AEW",
+   "fecha": "2026-12-28",
+   "lugar": "",
+   "ciudad": "",
+   "precio": "",
+   "campeonatos": [],
+   "fuente": "https://superluchas.com/aew/",
+   "img": "img/luchas/o-aew-aew-worlds-end-2026.jpg",
+   "credito": "Imagen: AEW · thesmackdownhotel.com (sitio oficial)",
+   "credito_url": "https://www.thesmackdownhotel.com/events-results/ppv-special/aew-worlds-end-2026"
+  },
+  {
    "nombre": "Martes",
    "promocion": "CMLL",
    "fecha": "2026-12-29",
-   "lugar": "ARENA MÉXICO",
+   "lugar": "Arena México",
    "ciudad": "",
    "precio": "",
    "campeonatos": [],
@@ -398,7 +421,7 @@
    "nombre": "Martes",
    "promocion": "CMLL",
    "fecha": "2026-12-29",
-   "lugar": "ARENA COLISEO DE OCCIDENTE",
+   "lugar": "Arena Coliseo de Occidente",
    "ciudad": "",
    "precio": "",
    "campeonatos": [],
@@ -406,6 +429,32 @@
    "img": "img/luchas/o-cmll-martes.jpg",
    "credito": "Imagen: CMLL · cmll.com (sitio oficial)",
    "credito_url": "https://cmll.com/cartelera/"
+  },
+  {
+   "nombre": "AEW Dynasty 2027",
+   "promocion": "AEW",
+   "fecha": "2027-01-01",
+   "lugar": "",
+   "ciudad": "",
+   "precio": "",
+   "campeonatos": [],
+   "fuente": "https://superluchas.com/aew/",
+   "img": "img/luchas/o-aew-aew-dynasty-2027.jpg",
+   "credito": "Imagen: AEW · superluchas.com (sitio oficial)",
+   "credito_url": "https://superluchas.com/aaa-llega-a-la-arena-ciudad-de-mexico-sin-evento-magno/"
+  },
+  {
+   "nombre": "WWE Royal Rumble 2027",
+   "promocion": "WWE",
+   "fecha": "2027-01-01",
+   "lugar": "",
+   "ciudad": "",
+   "precio": "",
+   "campeonatos": [],
+   "fuente": "https://superluchas.com/aew/",
+   "img": "img/luchas/o-wwe-wwe-royal-rumble-2027.jpg",
+   "credito": "Imagen: WWE · superluchas.com (sitio oficial)",
+   "credito_url": "https://superluchas.com/aaa-llega-a-la-arena-ciudad-de-mexico-sin-evento-magno/"
   },
   {
    "nombre": "AEW Dynamite",
@@ -434,22 +483,35 @@
    "credito_url": "https://www.allelitewrestling.com/"
   },
   {
-   "nombre": "WRESTLE KINGDOM 21",
+   "nombre": "NJPW Wrestle Kingdom 21",
    "promocion": "NJPW",
    "fecha": "2027-01-04",
-   "lugar": "TOKYO DOME",
-   "ciudad": "TOKYO",
+   "lugar": "Tokyo Dome",
+   "ciudad": "Tokyo",
    "precio": "",
    "campeonatos": [
     "IWGP Heavyweight Championship",
-    "IWGP Junior Heavyweight Championship",
     "IWGP Global Heavyweight Championship",
-    "CMLL World Heavyweight Championship"
+    "IWGP Junior Heavyweight Championship",
+    "IWGP Junior Heavyweight Tag Team Championships"
    ],
-   "fuente": "https://wrestlekingdom.njpw.co.jp/en/",
-   "img": "img/luchas/o-njpw-wrestle-kingdom-21.jpg",
-   "credito": "Imagen: NJPW · wrestlekingdom.njpw.co.jp (sitio oficial)",
-   "credito_url": "https://wrestlekingdom.njpw.co.jp/en/"
+   "fuente": "https://sports.yahoo.com/articles/njpw-wrestle-kingdom-matches-announced-152736575.html",
+   "img": "img/luchas/o-njpw-njpw-wrestle-kingdom-21.jpg",
+   "credito": "Imagen: NJPW · pwtorch.com (sitio oficial)",
+   "credito_url": "https://pwtorch.com/site/2026/12/15/new-japan-central-how-to-watch-new-japan-events-complete-list-of-upcoming-matches-and-lineups-english-and-japanese-commentary-availability"
+  },
+  {
+   "nombre": "Royal Rumble",
+   "promocion": "WWE",
+   "fecha": "2027-02-06",
+   "lugar": "State Farm Stadium",
+   "ciudad": "Glendale",
+   "precio": "",
+   "campeonatos": [],
+   "fuente": "https://ahoramismo.com/deportes/pro-wrestling/wwe-evalua-adelantar-summerslam-2027-por-aew-revolution/",
+   "img": "img/luchas/o-wwe-royal-rumble.jpg",
+   "credito": "Imagen: WWE · sportsbrackets.net (sitio oficial)",
+   "credito_url": "https://sportsbrackets.net/2026/07/29/2026-wwe-ppv-schedule/"
   }
  ],
  "fuentes": "Campeones: Wikipedia. Funciones: páginas oficiales y de boletos citadas en cada tarjeta. Fotos: Wikimedia Commons (licencias libres) y sitios oficiales, con crédito en cada imagen."
