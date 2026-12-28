@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Netflix exige consentimiento para clones de IA en doblaje alemán",
+    "artista": "El acuerdo de doblaje alemán de Netflix",
+    "intro": "Netflix y el sindicato alemán de actores (BFFS) llegaron a un acuerdo el 16 de noviembre de 2026 que establece el consentimiento obligatorio para crear clones de inteligencia artificial con voces…",
+    "telegraph_url": "https://telegra.ph/Netflix-exige-consentimiento-para-clones-de-IA-en-doblaje-alemán-12-28",
+    "url": "https://enelensayomedia.com/notas/netflix-exige-consentimiento-para-clones-de-ia-en-doblaje-aleman-1228.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/netflix-exige-consentimiento-para-clones-de-ia-en-doblaje-aleman-1228.jpg",
+    "fecha": "2026-12-28T17:02:18.081635",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reportaje"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Lily Collins y Sergio Pérez graban escenas juntos durante el GP de Mónaco",
     "artista": "Lily Collins y Sergio Pérez",
     "intro": "La actriz de Emily en París y el piloto de Cadillac compartieron momentos en el paddock del circuito monegasco.",
@@ -5859,19 +5873,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Chisme internacional"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Twitch Recap 2026 revela 17.000 millones de horas vistas y nuevas oportunidades para DJs",
-    "artista": "Twitch",
-    "intro": "Twitch publicó su Recap 2026 con datos de crecimiento en streaming y novedades para creadores.",
-    "telegraph_url": "https://telegra.ph/Twitch-Recap-2026-revela-17000-millones-de-horas-vistas-y-nuevas-oportunidades-para-DJs-12-16",
-    "url": "https://enelensayomedia.com/notas/twitch-recap-2026-revela-17-000-millones-de-horas-vistas-y-nuevas-opor-1216.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/twitch-recap-2026-revela-17-000-millones-de-horas-vistas-y-nuevas-opor-1216.jpg",
-    "fecha": "2026-12-16T16:59:16.045655",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Streaming"
   }
 ]
