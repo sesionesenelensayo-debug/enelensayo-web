@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27 13:51",
+ "actualizado": "2026-12-27 19:57",
  "campeones": {
   "WWE": [
    {
@@ -372,9 +372,9 @@
    "nombre": "Domingo Familiar",
    "promocion": "CMLL",
    "fecha": "2026-12-27",
-   "lugar": "ARENA MÉXICO",
-   "ciudad": "",
-   "precio": "",
+   "lugar": "Arena México",
+   "ciudad": "Ciudad de México",
+   "precio": "Boletos agotados",
    "campeonatos": [],
    "fuente": "https://cmll.com/cartelera/",
    "img": "img/luchas/o-cmll-domingo-familiar.jpg",
@@ -382,15 +382,15 @@
    "credito_url": "https://cmll.com/cartelera/"
   },
   {
-   "nombre": "Lunes Clásico",
+   "nombre": "Clásico",
    "promocion": "CMLL",
    "fecha": "2026-12-28",
-   "lugar": "ARENA PUEBLA",
-   "ciudad": "",
-   "precio": "",
+   "lugar": "Arena Puebla",
+   "ciudad": "Puebla",
+   "precio": "Boletos →",
    "campeonatos": [],
    "fuente": "https://cmll.com/cartelera/",
-   "img": "img/luchas/o-cmll-lunes-clasico.jpg",
+   "img": "img/luchas/o-cmll-clasico.jpg",
    "credito": "Imagen: CMLL · cmll.com (sitio oficial)",
    "credito_url": "https://cmll.com/cartelera/"
   },
@@ -398,9 +398,9 @@
    "nombre": "Martes",
    "promocion": "CMLL",
    "fecha": "2026-12-29",
-   "lugar": "ARENA COLISEO DE OCCIDENTE",
-   "ciudad": "",
-   "precio": "",
+   "lugar": "Arena México",
+   "ciudad": "Ciudad de México",
+   "precio": "Boletos →",
    "campeonatos": [],
    "fuente": "https://cmll.com/cartelera/",
    "img": "img/luchas/o-cmll-martes.jpg",
@@ -408,30 +408,17 @@
    "credito_url": "https://cmll.com/cartelera/"
   },
   {
-   "nombre": "AEW Dynamite: New Year's Smash",
-   "promocion": "AEW",
-   "fecha": "2027-01-01",
-   "lugar": "Gateway Arena",
-   "ciudad": "Atlanta, GA",
-   "precio": "",
+   "nombre": "Martes",
+   "promocion": "CMLL",
+   "fecha": "2026-12-29",
+   "lugar": "Arena Coliseo de Occidente",
+   "ciudad": "Occidente",
+   "precio": "Boletos →",
    "campeonatos": [],
-   "fuente": "https://www.allelitewrestling.com/",
-   "img": "img/luchas/o-aew-aew-dynamite-new-year-s-smash.jpg",
-   "credito": "Imagen: AEW · allelitewrestling.com (sitio oficial)",
-   "credito_url": "https://www.allelitewrestling.com/aew-events?lang=es"
-  },
-  {
-   "nombre": "AEW Collision: New Year's Smash",
-   "promocion": "AEW",
-   "fecha": "2027-01-02",
-   "lugar": "Gateway Arena",
-   "ciudad": "Atlanta, GA",
-   "precio": "",
-   "campeonatos": [],
-   "fuente": "https://www.allelitewrestling.com/",
-   "img": "img/luchas/o-aew-aew-collision-new-year-s-smash.jpg",
-   "credito": "Imagen: AEW · allelitewrestling.com (sitio oficial)",
-   "credito_url": "https://www.allelitewrestling.com/aew-events?lang=es"
+   "fuente": "https://cmll.com/cartelera/",
+   "img": "img/luchas/o-cmll-martes.jpg",
+   "credito": "Imagen: CMLL · cmll.com (sitio oficial)",
+   "credito_url": "https://cmll.com/cartelera/"
   },
   {
    "nombre": "NJPW Wrestle Kingdom 21",
@@ -440,12 +427,7 @@
    "lugar": "Tokyo Dome",
    "ciudad": "Tokyo",
    "precio": "$39.99",
-   "campeonatos": [
-    "IWGP Heavyweight Championship",
-    "IWGP Global Heavyweight Championship",
-    "IWGP Junior Heavyweight Championship",
-    "IWGP Junior Heavyweight Tag Team Championships"
-   ],
+   "campeonatos": [],
    "fuente": "https://www.allelitewrestling.com/",
    "img": "img/luchas/o-njpw-njpw-wrestle-kingdom-21.jpg",
    "credito": "Imagen: NJPW · pwtorch.com (sitio oficial)",
