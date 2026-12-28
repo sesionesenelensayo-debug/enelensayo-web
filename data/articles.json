@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "La trayectoria y legado de Lemmy Kilmister",
+    "artista": "Lemmy Kilmister",
+    "intro": "Ian Fraser Kilmister, conocido como Lemmy Kilmister, falleció el 28 de diciembre de 2015 en su hogar en Los Ángeles.",
+    "telegraph_url": "https://telegra.ph/La-trayectoria-y-legado-de-Lemmy-Kilmister-12-28",
+    "url": "https://enelensayomedia.com/notas/la-trayectoria-y-legado-de-lemmy-kilmister-1228.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/la-trayectoria-y-legado-de-lemmy-kilmister-1228.jpg",
+    "fecha": "2026-12-28T11:08:55.664700",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reportaje"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Dragon Ball Super: Beerus estrena el episodio 7 con doblaje latino; los seguidores encuentran tomas alternativas",
     "artista": "Dragon Ball Super",
     "intro": "¿Qué hay detrás del episodio 7 de Dragon Ball Super: Beerus? Un estreno con doblaje latino que ya generó reacciones entre los fans…",
@@ -5856,19 +5870,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Chisme internacional"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "El Equipo Rojo conquista la Batalla Colosal de Exatlón México con victoria 8-5 sobre los Azules",
-    "artista": "Exatlón México",
-    "intro": "El Equipo Rojo se coronó campeón de la Batalla Colosal de Exatlón México al vencer a los Azules por 8-5 en la prueba disputada el martes 15 de diciembre de 2026.",
-    "telegraph_url": "https://telegra.ph/El-Equipo-Rojo-conquista-la-Batalla-Colosal-de-Exatlón-México-con-victoria-8-5-sobre-los-Azules-12-16",
-    "url": "https://enelensayomedia.com/notas/el-equipo-rojo-conquista-la-batalla-colosal-de-exatlon-mexico-con-vict-1216.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/el-equipo-rojo-conquista-la-batalla-colosal-de-exatlon-mexico-con-vict-1216.jpg",
-    "fecha": "2026-12-16T09:08:53.598116",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Reality"
   }
 ]
