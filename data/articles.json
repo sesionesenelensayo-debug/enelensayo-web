@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Gabriel Soto y Geraldine Bazán piden ayuda por mochila de Miranda",
+    "artista": "Gabriel Soto",
+    "intro": "Gabriel Soto y su ex Geraldine Bazán se unieron en redes sociales para pedir ayuda tras la desaparición de una mochila con objetos de valor de su hija Miranda durante un servicio de transporte…",
+    "telegraph_url": "https://telegra.ph/Gabriel-Soto-y-Geraldine-Bazán-piden-ayuda-por-mochila-de-Miranda-12-28",
+    "url": "https://enelensayomedia.com/notas/gabriel-soto-y-geraldine-bazan-piden-ayuda-por-mochila-de-miranda-1228.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/gabriel-soto-y-geraldine-bazan-piden-ayuda-por-mochila-de-miranda-1228.jpg",
+    "fecha": "2026-12-28T12:00:40.341889",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Chisme"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "La trayectoria y legado de Lemmy Kilmister",
     "artista": "Lemmy Kilmister",
     "intro": "Ian Fraser Kilmister, conocido como Lemmy Kilmister, falleció el 28 de diciembre de 2015 en su hogar en Los Ángeles.",
@@ -5856,19 +5870,5 @@
     "fecha_original": "2026-12-15T10:10:24.696701",
     "ultima_actualizacion": "2026-12-16T10:03:54.269545",
     "actualizada": true
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Terrell Owens y DeMarcus Ware en 'The Voice'",
-    "artista": "Terrell Owens y DeMarcus Ware",
-    "intro": "Terrell Owens y DeMarcus Ware participarán en 'The Voice'",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/terrell-owens-y-demarcus-ware-en-the-voice-1216.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/terrell-owens-y-demarcus-ware-en-the-voice-1216.jpg",
-    "fecha": "2026-12-16T09:30:47.196695",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Chisme internacional"
   }
 ]
