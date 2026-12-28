@@ -1,23 +1,23 @@
 {
- "Reportaje": {
+ "Música": {
   "shorts": [
    {
     "id": "DjFNbi5rhAA",
-    "titulo": "La trayectoria y legado de Lemmy Kilmister",
+    "titulo": "El recorrido musical de Lemmy Kilmister y su legado",
     "fecha": "2026-12-28",
-    "nota": "https://enelensayomedia.com/notas/la-trayectoria-y-legado-de-lemmy-kilmister-1228.html"
+    "nota": "https://enelensayomedia.com/notas/el-recorrido-musical-de-lemmy-kilmister-y-su-legado-1228.html"
    },
    {
-    "id": "AhXEQvIGS2s",
-    "titulo": "Jenni Rivera: Lo confirmado de su último vuelo",
-    "fecha": "2026-12-27",
-    "nota": "https://enelensayomedia.com/notas/jenni-rivera-lo-confirmado-de-su-ultimo-vuelo-1227.html"
+    "id": "EC6jQGSbXl8",
+    "titulo": "Frankie Valli, voz de The Four Seasons, muere a los 92 años",
+    "fecha": "2026-12-21",
+    "nota": "https://enelensayomedia.com/notas/frankie-valli-voz-de-the-four-seasons-muere-a-los-92-anos-1221.html"
    },
    {
-    "id": "TaxEmHtUwbw",
-    "titulo": "«Enamorada de ti» de Selena: la fusión freestyle-tejana que marcó décadas",
-    "fecha": "2026-12-16",
-    "nota": "https://enelensayomedia.com/notas/enamorada-de-ti-de-selena-la-fusion-freestyle-tejana-que-marco-decadas-1216.html"
+    "id": "rOa_4eTAZpY",
+    "titulo": "Top 10 semanal: lo más escuchado en México y en el mundo (18 de diciembre)",
+    "fecha": "2026-12-18",
+    "nota": "https://enelensayomedia.com/notas/top-10-semanal-lo-mas-escuchado-en-mexico-y-en-el-mundo-18-de-diciembr-1218.html"
    }
   ],
   "longs": []
@@ -70,6 +70,23 @@
    }
   ]
  },
+ "Reportaje": {
+  "shorts": [
+   {
+    "id": "AhXEQvIGS2s",
+    "titulo": "Jenni Rivera: Lo confirmado de su último vuelo",
+    "fecha": "2026-12-27",
+    "nota": "https://enelensayomedia.com/notas/jenni-rivera-lo-confirmado-de-su-ultimo-vuelo-1227.html"
+   },
+   {
+    "id": "TaxEmHtUwbw",
+    "titulo": "«Enamorada de ti» de Selena: la fusión freestyle-tejana que marcó décadas",
+    "fecha": "2026-12-16",
+    "nota": "https://enelensayomedia.com/notas/enamorada-de-ti-de-selena-la-fusion-freestyle-tejana-que-marco-decadas-1216.html"
+   }
+  ],
+  "longs": []
+ },
  "Agenda woke": {
   "shorts": [],
   "longs": [
@@ -105,23 +122,6 @@
     "titulo": "Mito del 10% del cerebro: la evidencia muestra actividad casi total",
     "fecha": "2026-12-21",
     "nota": "https://enelensayomedia.com/notas/mito-del-10-del-cerebro-la-evidencia-muestra-actividad-casi-total-1221.html"
-   }
-  ],
-  "longs": []
- },
- "Música": {
-  "shorts": [
-   {
-    "id": "EC6jQGSbXl8",
-    "titulo": "Frankie Valli, voz de The Four Seasons, muere a los 92 años",
-    "fecha": "2026-12-21",
-    "nota": "https://enelensayomedia.com/notas/frankie-valli-voz-de-the-four-seasons-muere-a-los-92-anos-1221.html"
-   },
-   {
-    "id": "rOa_4eTAZpY",
-    "titulo": "Top 10 semanal: lo más escuchado en México y en el mundo (18 de diciembre)",
-    "fecha": "2026-12-18",
-    "nota": "https://enelensayomedia.com/notas/top-10-semanal-lo-mas-escuchado-en-mexico-y-en-el-mundo-18-de-diciembr-1218.html"
    }
   ],
   "longs": []
