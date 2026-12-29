@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Netflix estrena la versión extendida de 'Spider-Man: Brand New Day'",
+    "artista": "Spider-Man: Brand New Day",
+    "intro": "Netflix incorporó el martes 29 de diciembre de 2026 la versión extendida de 'Spider-Man: Brand New Day'…",
+    "telegraph_url": "https://telegra.ph/Netflix-estrena-la-versión-extendida-de-Spider-Man-Brand-New-Day-12-29",
+    "url": "https://enelensayomedia.com/notas/netflix-estrena-la-version-extendida-de-spider-man-brand-new-day-1229.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/netflix-estrena-la-version-extendida-de-spider-man-brand-new-day-1229.jpg",
+    "fecha": "2026-12-29T14:34:21.623707",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Marvel y DCU"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Tres anécdotas de Lemmy Kilmister",
     "artista": "Lemmy Kilmister",
     "intro": "El video de En el Ensayo Media recorre tres episodios de la vida de Lemmy Kilmister, líder de Motörhead…",
@@ -5866,19 +5880,5 @@
     "fecha_original": "2026-12-17T08:14:16.756542",
     "ultima_actualizacion": "2026-12-17T15:31:14.372660",
     "actualizada": true
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Makoto Shinkai revela el título de 'Window between us' en Tokio",
-    "artista": "Makoto Shinkai",
-    "intro": "Makoto Shinkai anunció el título de su próxima película, 'Window between us' ('Mado' en japonés), en una conferencia de prensa en Tokio el 17 de diciembre de 2026.",
-    "telegraph_url": "https://telegra.ph/Makoto-Shinkai-revela-el-título-de-Window-between-us-en-Tokio-12-17",
-    "url": "https://enelensayomedia.com/notas/makoto-shinkai-revela-el-titulo-de-window-between-us-en-tokio-1217.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/makoto-shinkai-revela-el-titulo-de-window-between-us-en-tokio-1217.jpg",
-    "fecha": "2026-12-17T15:29:20.805999",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Cultura"
   }
 ]
