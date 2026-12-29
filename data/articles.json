@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Sony frena película de Demon Slayer generada por inteligencia artificial",
+    "artista": "Demon Slayer",
+    "intro": "El pasado 26 de diciembre de 2026, una adaptación no oficial del arco Sunrise Countdown de Demon Slayer…",
+    "telegraph_url": "https://telegra.ph/Sony-frena-película-de-Demon-Slayer-generada-por-inteligencia-artificial-12-29",
+    "url": "https://enelensayomedia.com/notas/sony-frena-pelicula-de-demon-slayer-generada-por-inteligencia-artifici-1228.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/sony-frena-pelicula-de-demon-slayer-generada-por-inteligencia-artifici-1228.jpg",
+    "fecha": "2026-12-28T18:02:54.106727",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Cultura"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Netflix cancela la serie Besos, Kitty y descarta película",
     "artista": "Besos, Kitty",
     "intro": "El 24 de diciembre de 2026 trascendió que la serie 'Besos, Kitty' fue cancelada por Netflix, terminando con tres temporadas y 26 episodios en total.",
@@ -5859,19 +5873,5 @@
     "fecha_original": "2026-12-16T20:00:31.951724",
     "ultima_actualizacion": "2026-12-19T16:32:31.965980",
     "actualizada": true
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Remake de 'Hit & Run' confirma doblaje en español de España y Latinoamérica",
-    "artista": "Hit & Run (Nintenderos)",
-    "intro": "El 11 de diciembre de 2026, Vandal informó que The Simpsons: Hit & Run, remake anunciado en The Game Awards 2026, mantendrá doblajes en español de España y español latinoamericano.",
-    "telegraph_url": "https://telegra.ph/Remake-de-Hit--Run-confirma-doblaje-en-español-de-España-y-Latinoamérica-12-17",
-    "url": "https://enelensayomedia.com/notas/remake-de-hit-run-confirma-doblaje-en-espanol-de-espana-y-latinoameric-1216.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/remake-de-hit-run-confirma-doblaje-en-espanol-de-espana-y-latinoameric-1216.jpg",
-    "fecha": "2026-12-16T19:17:45.706602",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Doblaje"
   }
 ]
