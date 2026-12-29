@@ -1,23 +1,12 @@
 {
- "Música": {
-  "shorts": [
-   {
-    "id": "DjFNbi5rhAA",
-    "titulo": "El recorrido musical de Lemmy Kilmister y su legado",
-    "fecha": "2026-12-28",
-    "nota": "https://enelensayomedia.com/notas/el-recorrido-musical-de-lemmy-kilmister-y-su-legado-1228.html"
-   },
-   {
-    "id": "EC6jQGSbXl8",
-    "titulo": "Frankie Valli, voz de The Four Seasons, muere a los 92 años",
-    "fecha": "2026-12-21",
-    "nota": "https://enelensayomedia.com/notas/frankie-valli-voz-de-the-four-seasons-muere-a-los-92-anos-1221.html"
-   }
-  ],
-  "longs": []
- },
  "Biografía": {
   "shorts": [
+   {
+    "id": "5j-IFY57peM",
+    "titulo": "Tres anécdotas de Lemmy Kilmister",
+    "fecha": "2026-12-29",
+    "nota": "https://enelensayomedia.com/notas/tres-anecdotas-de-lemmy-kilmister-1229.html"
+   },
    {
     "id": "dLO7EjP0NbU",
     "titulo": "Pedro Armendáriz Jr.: 15 años de su muerte",
@@ -57,6 +46,23 @@
     "nota": "https://enelensayomedia.com/notas/clint-eastwood-el-legado-del-actor-y-director-estadounidense-1223.html"
    }
   ]
+ },
+ "Música": {
+  "shorts": [
+   {
+    "id": "DjFNbi5rhAA",
+    "titulo": "El recorrido musical de Lemmy Kilmister y su legado",
+    "fecha": "2026-12-28",
+    "nota": "https://enelensayomedia.com/notas/el-recorrido-musical-de-lemmy-kilmister-y-su-legado-1228.html"
+   },
+   {
+    "id": "EC6jQGSbXl8",
+    "titulo": "Frankie Valli, voz de The Four Seasons, muere a los 92 años",
+    "fecha": "2026-12-21",
+    "nota": "https://enelensayomedia.com/notas/frankie-valli-voz-de-the-four-seasons-muere-a-los-92-anos-1221.html"
+   }
+  ],
+  "longs": []
  },
  "Reportaje": {
   "shorts": [

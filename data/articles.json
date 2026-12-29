@@ -2,6 +2,21 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Tres anécdotas de Lemmy Kilmister",
+    "artista": "Lemmy Kilmister",
+    "intro": "El video de En el Ensayo Media recorre tres episodios de la vida de Lemmy Kilmister, líder de Motörhead…",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/tres-anecdotas-de-lemmy-kilmister-1229.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/tres-anecdotas-de-lemmy-kilmister-1229.jpg",
+    "fecha": "2026-12-29T13:09:37.553101",
+    "author": "Oliver Ken",
+    "views": 0,
+    "archivo": true,
+    "categoria": "Biografía"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "FTR encabeza el ranking PWI de parejas por tercera vez",
     "artista": "FTR",
     "intro": "FTR (Dax Harwood y Cash Wheeler) encabeza el Ranking PWI Tag Team 150 de 2026, logrando el primer puesto por tercera vez tras hacerlo en 2020 y 2023.",
@@ -11,7 +26,7 @@
     "fecha": "2026-12-29T13:06:20.036209",
     "author": "Oliver Ken",
     "views": 0,
-    "categoria": "Reportaje"
+    "categoria": "Luchas"
   },
   {
     "opinion": false,
@@ -5862,19 +5877,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Cultura"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Tom Hardy retrasa rodaje de Mobland por jugar GTA 6, según reporte anónimo",
-    "artista": "Tom Hardy",
-    "intro": "Un informante anónimo citado por Bang Showbiz y recogido por Dexerto afirma que Tom Hardy retrasó el rodaje de la tercera temporada de Mobland para jugar Grand Theft Auto 6.",
-    "telegraph_url": "https://telegra.ph/Tom-Hardy-retrasa-rodaje-de-Mobland-por-jugar-GTA-6-según-reporte-anónimo-12-17",
-    "url": "https://enelensayomedia.com/notas/tom-hardy-retrasa-rodaje-de-mobland-por-jugar-gta-6-segun-reporte-anon-1217.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/tom-hardy-retrasa-rodaje-de-mobland-por-jugar-gta-6-segun-reporte-anon-1217.jpg",
-    "fecha": "2026-12-17T15:25:52.501976",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Videojuegos"
   }
 ]
