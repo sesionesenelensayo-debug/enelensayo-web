@@ -1,6 +1,20 @@
 [
   {
     "opinion": false,
+    "tipo": "reportaje",
+    "titulo": "Robert Downey Jr. confiesa su depresión previa a Avengers: Doomsday",
+    "artista": "Robert Downey Jr.",
+    "intro": "El actor Robert Downey Jr. confesó que pasó siete años en una especie de depresión tras despedirse de su papel de Tony Stark en 2019.",
+    "telegraph_url": "https://telegra.ph/Robert-Downey-Jr-confiesa-su-depresión-previa-a-Avengers-Doomsday-12-29",
+    "url": "https://enelensayomedia.com/notas/robert-downey-jr-confiesa-su-depresion-previa-a-avengers-doomsday-1229.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/robert-downey-jr-confiesa-su-depresion-previa-a-avengers-doomsday-1229.jpg",
+    "fecha": "2026-12-29T12:26:14.069750",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Marvel y DCU"
+  },
+  {
+    "opinion": false,
     "tipo": "noticia",
     "titulo": "Caifanes anuncia fechas en el Auditorio Nacional para 2026",
     "artista": "Caifanes",
@@ -5856,19 +5870,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Marvel y DCU"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "La Catalina arriesgará el Reina de Reinas contra Flammer y La Hiedra",
-    "artista": "La Catalina",
-    "intro": "El combate por el Campeonato Reina de Reinas de AAA quedó anunciado formalmente en el episodio del 12 de diciembre de 2026 de Lucha Libre AAA.",
-    "telegraph_url": "https://telegra.ph/La-Catalina-arriesgará-el-Reina-de-Reinas-contra-Flammer-y-La-Hiedra-12-17",
-    "url": "https://enelensayomedia.com/notas/la-catalina-arriesgara-el-reina-de-reinas-contra-flammer-y-la-hiedra-1217.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/la-catalina-arriesgara-el-reina-de-reinas-contra-flammer-y-la-hiedra-1217.jpg",
-    "fecha": "2026-12-17T15:06:16.356000",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Luchas"
   }
 ]
