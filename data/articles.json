@@ -2,16 +2,16 @@
   {
     "opinion": false,
     "tipo": "reportaje",
-    "titulo": "Panteón Rococó cierra gira de 30 años en Estadio GNP Seguros",
-    "artista": "Panteón Rococó",
-    "intro": "Panteón Rococó presentará su concierto en el Estadio GNP Seguros el 26 de diciembre de 2026, marcando el cierre de su gira de 30 años.",
-    "telegraph_url": "https://telegra.ph/Panteón-Rococó-cierra-gira-de-30-años-en-Estadio-GNP-Seguros-12-29",
-    "url": "https://enelensayomedia.com/notas/panteon-rococo-cierra-gira-de-30-anos-en-estadio-gnp-seguros-1229.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/panteon-rococo-cierra-gira-de-30-anos-en-estadio-gnp-seguros-1229.jpg",
-    "fecha": "2026-12-29T10:14:18.840810",
+    "titulo": "Indonesia consigue oro en Dota 2 del WEC 2026",
+    "artista": "Dota 2 IESF WEC 2026",
+    "intro": "Indonesia se impuso en la final contra Bielorrusia y aseguró el oro en el WEC 2026.",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/indonesia-consigue-oro-en-dota-2-del-wec-2026-1229.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/indonesia-consigue-oro-en-dota-2-del-wec-2026-1229.jpg",
+    "fecha": "2026-12-29T10:20:05.156501",
     "author": "Oliver Ken",
     "views": 0,
-    "categoria": "Reportaje"
+    "categoria": "Esports"
   },
   {
     "opinion": false,
@@ -5847,19 +5847,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Streaming"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Trofeo de Campeones 2026: Fecha, sede y detalles del duelo River-Belgrano",
-    "artista": "River y Belgrano disputarán el Trofeo de Campeones 2026: fecha, sede y cuándo se juega",
-    "intro": "River Plate y Belgrano definirán el Trofeo de Campeones 2026 en Córdoba, en un partido único que cerrará la temporada y otorgará boletos a dos torneos.",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/trofeo-de-campeones-2026-fecha-sede-y-detalles-del-duelo-river-belgran-1217.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/trofeo-de-campeones-2026-fecha-sede-y-detalles-del-duelo-river-belgran-1217.jpg",
-    "fecha": "2026-12-17T11:02:04.679408",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Esports"
   }
 ]
