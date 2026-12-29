@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Ana Gabriela y Julián Quiñones: historia de amor y matrimonio",
+    "artista": "Ana Gabriela y Julián Quiñones: Así fue la historia de amor y lujosa boda entre el jugador",
+    "intro": "La trayectoria sentimental y familiar de Ana Gabriela y el futbolista Julián Quiñones abarcó distintos equipos, compromisos y una boda de gran relevancia.",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/ana-gabriela-y-julian-quinones-historia-de-amor-y-matrimonio-1229.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/ana-gabriela-y-julian-quinones-historia-de-amor-y-matrimonio-1229.jpg",
+    "fecha": "2026-12-29T09:17:10.164173",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Chisme internacional"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Fangoria llevará 'La verdad o la imaginación' al Auditorio Nacional en 2027",
     "artista": "Alaska",
     "intro": "El próximo 21 de enero de 2027 a las 20:30 horas, el Auditorio Nacional de la Ciudad de México abrirá sus puertas para recibir el primer concierto propio de Fangoria en este recinto.",
@@ -5850,19 +5864,5 @@
     "fecha_original": "2026-12-17T08:42:56.089249",
     "ultima_actualizacion": "2026-12-17T09:39:20.071946",
     "actualizada": true
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "El Vaquero de los Dólares: crónica de una leyenda y un cartelista capturado",
-    "artista": "el Vaquero de los Dólares… y otras apariciones de carretera en México",
-    "intro": "Una figura mítica de Tabasco se revela como un líder del Cártel del Golfo, capturado en 2021.",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/el-vaquero-de-los-dolares-cronica-de-una-leyenda-y-un-cartelista-captu-1217.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/el-vaquero-de-los-dolares-cronica-de-una-leyenda-y-un-cartelista-captu-1217.jpg",
-    "fecha": "2026-12-17T09:19:56.839687",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Historias de terror"
   }
 ]
