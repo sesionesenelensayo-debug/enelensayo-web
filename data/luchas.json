@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28 14:32",
+ "actualizado": "2026-12-28 20:55",
  "campeones": {
   "WWE": [
    {
@@ -29,7 +29,7 @@
    },
    {
     "titulo": "World Tag Team Championship",
-    "campeon": "Penta and Je'Von Evans"
+    "campeon": "The 946 ( Carmelo Hayes and Cruz Montana )"
    },
    {
     "titulo": "Undisputed WWE Championship",
@@ -369,29 +369,15 @@
  },
  "eventos": [
   {
-   "nombre": "Clásico",
+   "nombre": "Clásico lunes",
    "promocion": "CMLL",
    "fecha": "2026-12-28",
    "lugar": "ARENA PUEBLA",
-   "ciudad": "",
-   "precio": "desde $704",
+   "ciudad": "Puebla",
+   "precio": "Boletos agotados",
    "campeonatos": [],
    "fuente": "https://cmll.com/cartelera/",
-   "precio_fuente": "https://amp.milenio.com/futbol/liga-mx/boletos-para-el-clasico-nacional-2026-precio-y-donde-comprar-entradas",
-   "img": "img/luchas/o-cmll-clasico.jpg",
-   "credito": "Imagen: CMLL · cmll.com (sitio oficial)",
-   "credito_url": "https://cmll.com/cartelera/"
-  },
-  {
-   "nombre": "Martes",
-   "promocion": "CMLL",
-   "fecha": "2026-12-29",
-   "lugar": "ARENA MÉXICO",
-   "ciudad": "",
-   "precio": "",
-   "campeonatos": [],
-   "fuente": "https://cmll.com/cartelera/",
-   "img": "img/luchas/o-cmll-martes.jpg",
+   "img": "img/luchas/o-cmll-clasico-lunes.jpg",
    "credito": "Imagen: CMLL · cmll.com (sitio oficial)",
    "credito_url": "https://cmll.com/cartelera/"
   },
@@ -400,8 +386,8 @@
    "promocion": "CMLL",
    "fecha": "2026-12-29",
    "lugar": "ARENA COLISEO DE OCCIDENTE",
-   "ciudad": "",
-   "precio": "",
+   "ciudad": "Occidente",
+   "precio": "Boletos → Alianzas",
    "campeonatos": [],
    "fuente": "https://cmll.com/cartelera/",
    "img": "img/luchas/o-cmll-martes.jpg",
@@ -409,48 +395,35 @@
    "credito_url": "https://cmll.com/cartelera/"
   },
   {
-   "nombre": "New Year Party",
-   "promocion": "NJPW",
-   "fecha": "2027-01-02",
-   "lugar": "",
-   "ciudad": "",
-   "precio": "",
+   "nombre": "Martes",
+   "promocion": "CMLL",
+   "fecha": "2026-12-29",
+   "lugar": "ARENA MÉXICO",
+   "ciudad": "Ciudad de México",
+   "precio": "Boletos agotados",
    "campeonatos": [],
-   "fuente": "https://wrestlekingdom.njpw.co.jp/en/",
-   "img": "img/luchas/o-njpw-new-year-party.jpg",
-   "credito": "Imagen: NJPW · wrestlekingdom.njpw.co.jp (sitio oficial)",
-   "credito_url": "https://wrestlekingdom.njpw.co.jp/en/"
+   "fuente": "https://cmll.com/cartelera/",
+   "img": "img/luchas/o-cmll-martes.jpg",
+   "credito": "Imagen: CMLL · cmll.com (sitio oficial)",
+   "credito_url": "https://cmll.com/cartelera/"
   },
   {
-   "nombre": "NJPW Wrestle Kingdom 21",
+   "nombre": "Wrestle Kingdom 21",
    "promocion": "NJPW",
    "fecha": "2027-01-04",
    "lugar": "Tokyo Dome",
-   "ciudad": "Tokyo",
+   "ciudad": "",
    "precio": "",
    "campeonatos": [
     "IWGP Heavyweight Championship",
     "IWGP Global Heavyweight Championship",
-    "IWGP Junior Heavyweight Tag Team Championships",
-    "AEW World Championship"
+    "IWGP Junior Heavyweight Championship",
+    "IWGP Junior Heavyweight Tag Team Championship"
    ],
-   "fuente": "https://www.wrestlinginc.com/2310318/aew-njpw-wrestle-kingdom-21-dave-meltzer-breaks-down-backstage-politics-presence/",
-   "img": "img/luchas/o-njpw-njpw-wrestle-kingdom-21.jpg",
-   "credito": "Imagen: NJPW · pwtorch.com (sitio oficial)",
-   "credito_url": "https://pwtorch.com/site/2026/12/15/new-japan-central-how-to-watch-new-japan-events-complete-list-of-upcoming-matches-and-lineups-english-and-japanese-commentary-availability"
-  },
-  {
-   "nombre": "Lucha de retiro de Rey Mysterio",
-   "promocion": "AAA",
-   "fecha": "2027-06-12",
-   "lugar": "Estadio Banorte",
-   "ciudad": "",
-   "precio": "",
-   "campeonatos": [],
-   "fuente": "https://grupoanimal.mx/deportes/lucha-libre-aaa-puebla-hoy-horario-donde-ver",
-   "img": "img/luchas/o-aaa-lucha-de-retiro-de-rey-mysterio.jpg",
-   "credito": "Imagen: AAA · grupoanimal.mx (sitio oficial)",
-   "credito_url": "https://grupoanimal.mx/deportes/lucha-libre-aaa-puebla-hoy-horario-donde-ver"
+   "fuente": "https://sports.yahoo.com/articles/njpw-wrestle-kingdom-matches-announced-152736575.html",
+   "img": "img/luchas/o-njpw-wrestle-kingdom-21.jpg",
+   "credito": "Imagen: NJPW · wrestlekingdom.njpw.co.jp (sitio oficial)",
+   "credito_url": "https://wrestlekingdom.njpw.co.jp/en/"
   }
  ],
  "fuentes": "Campeones: Wikipedia. Funciones: páginas oficiales y de boletos citadas en cada tarjeta. Fotos: Wikimedia Commons (licencias libres) y sitios oficiales, con crédito en cada imagen."
