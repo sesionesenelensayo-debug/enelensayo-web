@@ -1,5 +1,19 @@
 [
   {
+    "opinion": true,
+    "tipo": "reportaje",
+    "titulo": "DC Studios abre oficina en Austin con asistente creativo: el eslabro más débil del caos institucional",
+    "artista": "DC Studios",
+    "intro": "Rumores de expansión creativa se confirman en forma de una oferta laboral para asistente del presidente y director creativo de DC Studios en Austin, Texas.",
+    "telegraph_url": "https://telegra.ph/DC-Studios-abre-oficina-en-Austin-con-asistente-creativo-el-eslabro-más-débil-del-caos-institucional-12-29",
+    "url": "https://enelensayomedia.com/notas/dc-studios-abre-oficina-en-austin-con-asistente-creativo-el-eslabro-ma-1229.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/dc-studios-abre-oficina-en-austin-con-asistente-creativo-el-eslabro-ma-1229.jpg",
+    "fecha": "2026-12-29T16:59:34.840926",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Marvel y DCU"
+  },
+  {
     "opinion": false,
     "tipo": "reportaje",
     "titulo": "The Heirloom abre lista de espera para su beta cerrada en PC",
@@ -5863,19 +5877,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Videojuegos"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "José Riaza presenta su libro 'Llanto de sirenas' con reflexión sobre el feminismo",
-    "artista": "José Riaza",
-    "intro": "José Riaza presentó en Guadalajara, Jalisco, su libro 'Llanto de sirenas, el que susurra en la noche', una reflexión sobre la posición de los hombres ante el feminismo.",
-    "telegraph_url": "https://telegra.ph/José-Riaza-presenta-su-libro-Llanto-de-sirenas-con-reflexión-sobre-el-feminismo-12-17",
-    "url": "https://enelensayomedia.com/notas/jose-riaza-presenta-su-libro-llanto-de-sirenas-con-reflexion-sobre-el-1217.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/jose-riaza-presenta-su-libro-llanto-de-sirenas-con-reflexion-sobre-el-1217.jpg",
-    "fecha": "2026-12-17T15:35:57.300929",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Cultura"
   }
 ]
