@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29 09:30",
+ "actualizado": "2026-12-29 15:41",
  "campeones": {
   "WWE": [
    {
@@ -369,48 +369,96 @@
  },
  "eventos": [
   {
-   "nombre": "ARENA MÉXICO",
+   "nombre": "Sin Salida",
    "promocion": "CMLL",
-   "fecha": "2026-12-29",
-   "lugar": "ARENA MÉXICO",
-   "ciudad": "",
+   "fecha": "2027-01-01",
+   "lugar": "Arena México",
+   "ciudad": "Ciudad de México",
    "precio": "",
    "campeonatos": [],
-   "fuente": "https://cmll.com/cartelera/",
-   "img": "img/luchas/o-cmll-arena-mexico.jpg",
-   "credito": "Imagen: CMLL · cmll.com (sitio oficial)",
-   "credito_url": "https://cmll.com/cartelera/"
+   "fuente": "https://www.record.com.mx/lucha-libre/cuales-cuando-seran-grandes-eventos-lucha-libre-2027-wwe-aew-2026122515312532684",
+   "img": "img/luchas/o-cmll-sin-salida.jpg",
+   "credito": "Imagen: CMLL · record.com.mx (sitio oficial)",
+   "credito_url": "https://www.record.com.mx/lucha-libre/cuales-cuando-seran-grandes-eventos-lucha-libre-2027-wwe-aew-2026122515312532684"
   },
   {
-   "nombre": "ARENA COLISEO DE OCCIDENTE",
-   "promocion": "CMLL",
-   "fecha": "2026-12-29",
-   "lugar": "ARENA COLISEO DE OCCIDENTE",
-   "ciudad": "",
+   "nombre": "Lucha especial de AAA",
+   "promocion": "AAA",
+   "fecha": "2027-01-02",
+   "lugar": "Arena GNP Seguros",
+   "ciudad": "Acapulco, Guerrero",
    "precio": "",
    "campeonatos": [],
-   "fuente": "https://cmll.com/cartelera/",
-   "img": "img/luchas/o-cmll-arena-coliseo-de-occidente.jpg",
-   "credito": "Imagen: CMLL · cmll.com (sitio oficial)",
-   "credito_url": "https://cmll.com/cartelera/"
+   "fuente": "https://www.record.com.mx/lucha-libre/cuales-cuando-seran-grandes-eventos-lucha-libre-2027-wwe-aew-2026122515312532684",
+   "img": "img/luchas/o-aaa-lucha-especial-de-aaa.jpg",
+   "credito": "Imagen: AAA · record.com.mx (sitio oficial)",
+   "credito_url": "https://www.record.com.mx/lucha-libre/cuales-cuando-seran-grandes-eventos-lucha-libre-2027-wwe-aew-2026122515312532684"
   },
   {
-   "nombre": "NJPW Wrestle Kingdom 21",
-   "promocion": "NJPW",
-   "fecha": "2027-01-04",
-   "lugar": "Tokyo Dome",
-   "ciudad": "Tokyo",
+   "nombre": "Road to Rey de Reyes",
+   "promocion": "AAA",
+   "fecha": "2027-02-05",
+   "lugar": "Desert Diamond Arena",
+   "ciudad": "Glendale, Arizona",
    "precio": "",
-   "campeonatos": [
-    "IWGP Heavyweight Championship",
-    "IWGP Global Heavyweight Championship",
-    "IWGP Junior Heavyweight Championship",
-    "IWGP Junior Heavyweight Tag Team Championships"
-   ],
-   "fuente": "https://sports.yahoo.com/articles/njpw-wrestle-kingdom-matches-announced-152736575.html",
-   "img": "img/luchas/o-njpw-njpw-wrestle-kingdom-21.jpg",
-   "credito": "Imagen: NJPW · pwtorch.com (sitio oficial)",
-   "credito_url": "https://pwtorch.com/site/2026/12/15/new-japan-central-how-to-watch-new-japan-events-complete-list-of-upcoming-matches-and-lineups-english-and-japanese-commentary-availability"
+   "campeonatos": [],
+   "fuente": "https://www.record.com.mx/lucha-libre/cuales-cuando-seran-grandes-eventos-lucha-libre-2027-wwe-aew-2026122515312532684",
+   "img": "img/luchas/o-aaa-road-to-rey-de-reyes.jpg",
+   "credito": "Imagen: AAA · record.com.mx (sitio oficial)",
+   "credito_url": "https://record.com.mx/lucha-libre/cuales-cuando-seran-grandes-eventos-lucha-libre-2027-wwe-aew-2026122515312532684"
+  },
+  {
+   "nombre": "Royal Rumble",
+   "promocion": "WWE",
+   "fecha": "2027-02-06",
+   "lugar": "State Farm Stadium",
+   "ciudad": "Glendale, Arizona",
+   "precio": "",
+   "campeonatos": [],
+   "fuente": "https://www.record.com.mx/lucha-libre/cuales-cuando-seran-grandes-eventos-lucha-libre-2027-wwe-aew-2026122515312532684",
+   "img": "img/luchas/o-wwe-royal-rumble.jpg",
+   "credito": "Imagen: WWE · sportsbrackets.net (sitio oficial)",
+   "credito_url": "https://sportsbrackets.net/2026/07/29/2026-wwe-ppv-schedule/"
+  },
+  {
+   "nombre": "Elimination Chamber",
+   "promocion": "WWE",
+   "fecha": "2027-02-27",
+   "lugar": "Prudential Center",
+   "ciudad": "Newark, New Jersey",
+   "precio": "",
+   "campeonatos": [],
+   "fuente": "https://www.record.com.mx/lucha-libre/cuales-cuando-seran-grandes-eventos-lucha-libre-2027-wwe-aew-2026122515312532684",
+   "img": "img/luchas/o-wwe-elimination-chamber.jpg",
+   "credito": "Imagen: WWE · sportsbrackets.net (sitio oficial)",
+   "credito_url": "https://sportsbrackets.net/2026/07/29/2026-wwe-ppv-schedule/"
+  },
+  {
+   "nombre": "WrestleMania 43 Noche 1 y 2",
+   "promocion": "WWE",
+   "fecha": "2027-04-10",
+   "lugar": "Estadio Saudí",
+   "ciudad": "Arabia Saudita",
+   "precio": "desde $206",
+   "campeonatos": [],
+   "fuente": "https://www.record.com.mx/lucha-libre/cuales-cuando-seran-grandes-eventos-lucha-libre-2027-wwe-aew-2026122515312532684",
+   "precio_fuente": "https://es.m.wikipedia.org/wiki/WrestleMania",
+   "img": "img/luchas/o-wwe-wrestlemania-43-noche-1-y-2.jpg",
+   "credito": "Imagen: WWE · record.com.mx (sitio oficial)",
+   "credito_url": "https://record.com.mx/lucha-libre/cuales-cuando-seran-grandes-eventos-lucha-libre-2027-wwe-aew-2026122515312532684"
+  },
+  {
+   "nombre": "AEW Revolution",
+   "promocion": "AEW",
+   "fecha": "2027-04-10",
+   "lugar": "SoFi Stadium",
+   "ciudad": "Los Ángeles, California",
+   "precio": "",
+   "campeonatos": [],
+   "fuente": "https://www.record.com.mx/lucha-libre/cuales-cuando-seran-grandes-eventos-lucha-libre-2027-wwe-aew-2026122515312532684",
+   "img": "img/luchas/o-aew-aew-revolution.jpg",
+   "credito": "Imagen: AEW · allelitewrestling.com (sitio oficial)",
+   "credito_url": "https://www.allelitewrestling.com/events"
   }
  ],
  "fuentes": "Campeones: Wikipedia. Funciones: páginas oficiales y de boletos citadas en cada tarjeta. Fotos: Wikimedia Commons (licencias libres) y sitios oficiales, con crédito en cada imagen."
