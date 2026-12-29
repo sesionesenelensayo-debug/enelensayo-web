@@ -2,6 +2,23 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Doris abandonó Exatlón México tras lesión en la rodilla",
+    "artista": "Doris (Exatlón México)",
+    "intro": "La atleta Doris Power, tercera mejor corredora del Equipo Azul con 170 carreras y 106 victorias…",
+    "telegraph_url": "https://telegra.ph/Doris-abandonó-Exatlón-México-tras-lesión-en-la-rodilla-12-29",
+    "url": "https://enelensayomedia.com/notas/doris-abandono-exatlon-mexico-tras-lesion-en-la-rodilla-1229.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/doris-abandono-exatlon-mexico-tras-lesion-en-la-rodilla-1229.jpg",
+    "fecha": "2026-12-29T12:35:05.389289",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reality",
+    "fecha_original": "2026-12-29T09:25:55.684280",
+    "ultima_actualizacion": "2026-12-29T12:35:05.389289",
+    "actualizada": true
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Robert Downey Jr. confiesa su depresión previa a Avengers: Doomsday",
     "artista": "Robert Downey Jr.",
     "intro": "El actor Robert Downey Jr. confesó que pasó siete años en una especie de depresión tras despedirse de su papel de Tony Stark en 2019.",
@@ -150,20 +167,6 @@
     "fecha_original": "2026-12-28T21:04:22.902449",
     "ultima_actualizacion": "2026-12-29T09:52:00.848750",
     "actualizada": true
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Doris abandonó Exatlón México tras lesión en la rodilla",
-    "artista": "Doris (Exatlón México)",
-    "intro": "La atleta Doris Power, tercera mejor corredora del Equipo Azul con 170 carreras y 106 victorias…",
-    "telegraph_url": "https://telegra.ph/Doris-abandonó-Exatlón-México-tras-lesión-en-la-rodilla-12-29",
-    "url": "https://enelensayomedia.com/notas/doris-abandono-exatlon-mexico-tras-lesion-en-la-rodilla-1229.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/doris-abandono-exatlon-mexico-tras-lesion-en-la-rodilla-1229.jpg",
-    "fecha": "2026-12-29T09:25:55.684280",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Reality"
   },
   {
     "opinion": false,
