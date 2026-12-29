@@ -1,6 +1,20 @@
 [
   {
     "opinion": false,
+    "tipo": "noticia",
+    "titulo": "Vilma Palma e Vampiros anuncia concierto en Monterrey en marzo",
+    "artista": "Vilma Palma e Vampiros",
+    "intro": "La banda argentina presentará tres conciertos en marzo de 2027 en tres ciudades mexicanas.",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/vilma-palma-e-vampiros-anuncia-concierto-en-monterrey-en-marzo-1229.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/vilma-palma-e-vampiros-anuncia-concierto-en-monterrey-en-marzo-1229.jpg",
+    "fecha": "2026-12-29T11:08:30.244675",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Conciertos"
+  },
+  {
+    "opinion": false,
     "tipo": "reportaje",
     "titulo": "Ignacio Lema es el segundo eliminado de Gran Hermano Chile con 86% de los votos",
     "artista": "Big Brother / Gran Hermano",
@@ -5847,19 +5861,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Cultura"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Grupo Bronco sufre ataque con piedras a su autobús en Monterrey",
-    "artista": "Grupo Bronco",
-    "intro": "El lunes 14 de diciembre de 2026, el autobús que transportaba al Grupo Bronco fue blanco de un ataque con piedras mientras circulaba por el Anillo Periférico de Monterrey…",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/grupo-bronco-sufre-ataque-con-piedras-a-su-autobus-en-monterrey-1217.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/grupo-bronco-sufre-ataque-con-piedras-a-su-autobus-en-monterrey-1217.jpg",
-    "fecha": "2026-12-17T14:14:02.532856",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Chisme"
   }
 ]
