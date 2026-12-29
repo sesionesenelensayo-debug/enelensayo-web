@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Panteón Rococó cierra gira de 30 años en Estadio GNP Seguros",
+    "artista": "Panteón Rococó",
+    "intro": "Panteón Rococó presentará su concierto en el Estadio GNP Seguros el 26 de diciembre de 2026, marcando el cierre de su gira de 30 años.",
+    "telegraph_url": "https://telegra.ph/Panteón-Rococó-cierra-gira-de-30-años-en-Estadio-GNP-Seguros-12-29",
+    "url": "https://enelensayomedia.com/notas/panteon-rococo-cierra-gira-de-30-anos-en-estadio-gnp-seguros-1229.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/panteon-rococo-cierra-gira-de-30-anos-en-estadio-gnp-seguros-1229.jpg",
+    "fecha": "2026-12-29T10:14:18.840810",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reportaje"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "CMLL presenta Martes Populares y cierra el año con lleno total",
     "artista": "CMLL",
     "intro": "El Consejo Mundial de Lucha Libre presenta este martes 29 de diciembre una función de Martes Populares en la Arena México.",
@@ -5847,19 +5861,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Esports"
-  },
-  {
-    "opinion": true,
-    "tipo": "reportaje",
-    "titulo": "Scarlett Johansson y The Batman 2: la deriva gris de un cine fallido",
-    "artista": "The Batman: Part II",
-    "intro": "La maquinaria fallida de DC Studios vuelve a dar de qué hablar con la incorporación de Scarlett Johansson al reparto de «The Batman: Part II».",
-    "telegraph_url": "https://telegra.ph/Scarlett-Johansson-y-The-Batman-2-la-deriva-gris-de-un-cine-fallido-12-17",
-    "url": "https://enelensayomedia.com/notas/scarlett-johansson-y-the-batman-2-la-deriva-gris-de-un-cine-fallido-1217.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/scarlett-johansson-y-the-batman-2-la-deriva-gris-de-un-cine-fallido-1217.jpg",
-    "fecha": "2026-12-17T10:34:16.572833",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Marvel y DCU"
   }
 ]
