@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29 06:17",
+ "actualizado": "2026-12-29 09:28",
  "general": [
   {
    "titulo": "El Equipo Azul gana la Villa 360 de Exatlón México 2026",
@@ -162,11 +162,26 @@
     "visitas": 4
    }
   ],
-  "televisión": [
+  "videojuegos": [
    {
-    "titulo": "Harry Potter estrena temporada en HBO Max esta navidad",
-    "url": "https://enelensayomedia.com/notas/harry-potter-estrena-temporada-en-hbo-max-esta-navidad-1224.html",
+    "titulo": "LEGO Los Increíbles desaparece de las tiendas digitales",
+    "url": "https://enelensayomedia.com/notas/lego-los-increibles-desaparece-de-las-tiendas-digitales-1224.html",
     "visitas": 6
+   },
+   {
+    "titulo": "Sony pierde demanda colectiva por subida de precios de PS5 en EE. UU.",
+    "url": "https://enelensayomedia.com/notas/sony-pierde-demanda-colectiva-por-subida-de-precios-de-ps5-en-ee-uu-1222.html",
+    "visitas": 6
+   },
+   {
+    "titulo": "Por qué 'Jurassic Park: Survival' sigue sin fecha de lanzamiento",
+    "url": "https://enelensayomedia.com/notas/por-que-jurassic-park-survival-sigue-sin-fecha-de-lanzamiento-1226.html",
+    "visitas": 5
+   },
+   {
+    "titulo": "Sonic Racing: CrossWorlds anuncia DLC oficial de Evangelion para enero 2027",
+    "url": "https://enelensayomedia.com/notas/sonic-racing-crossworlds-anuncia-dlc-oficial-de-evangelion-para-enero-1225.html",
+    "visitas": 5
    }
   ],
   "luchas": [
@@ -189,28 +204,6 @@
     "titulo": "Matt y Jeff Hardy renuevan con TNA para todo 2027",
     "url": "https://enelensayomedia.com/notas/matt-y-jeff-hardy-renuevan-con-tna-para-todo-2027-1223.html",
     "visitas": 4
-   }
-  ],
-  "videojuegos": [
-   {
-    "titulo": "Sony pierde demanda colectiva por subida de precios de PS5 en EE. UU.",
-    "url": "https://enelensayomedia.com/notas/sony-pierde-demanda-colectiva-por-subida-de-precios-de-ps5-en-ee-uu-1222.html",
-    "visitas": 6
-   },
-   {
-    "titulo": "Por qué 'Jurassic Park: Survival' sigue sin fecha de lanzamiento",
-    "url": "https://enelensayomedia.com/notas/por-que-jurassic-park-survival-sigue-sin-fecha-de-lanzamiento-1226.html",
-    "visitas": 5
-   },
-   {
-    "titulo": "Sonic Racing: CrossWorlds anuncia DLC oficial de Evangelion para enero 2027",
-    "url": "https://enelensayomedia.com/notas/sonic-racing-crossworlds-anuncia-dlc-oficial-de-evangelion-para-enero-1225.html",
-    "visitas": 5
-   },
-   {
-    "titulo": "PS5 sube precio",
-    "url": "https://enelensayomedia.com/notas/ps5-sube-precio-1222.html",
-    "visitas": 5
    }
   ],
   "música": [
@@ -273,6 +266,13 @@
    {
     "titulo": "Erik Rubín exhibe a falso valet parking tras incidente vial",
     "url": "https://enelensayomedia.com/notas/erik-rubin-exhibe-a-falso-valet-parking-tras-incidente-vial-1225.html",
+    "visitas": 4
+   }
+  ],
+  "biografía": [
+   {
+    "titulo": "Clint Eastwood: el legado del actor y director estadounidense",
+    "url": "https://enelensayomedia.com/notas/clint-eastwood-el-legado-del-actor-y-director-estadounidense-1223.html",
     "visitas": 4
    }
   ],
