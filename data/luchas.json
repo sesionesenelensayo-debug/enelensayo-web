@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29 03:24",
+ "actualizado": "2026-12-29 09:30",
  "campeones": {
   "WWE": [
    {
@@ -369,10 +369,10 @@
  },
  "eventos": [
   {
-   "nombre": "Arena México",
+   "nombre": "ARENA MÉXICO",
    "promocion": "CMLL",
    "fecha": "2026-12-29",
-   "lugar": "Arena México",
+   "lugar": "ARENA MÉXICO",
    "ciudad": "",
    "precio": "",
    "campeonatos": [],
@@ -382,10 +382,10 @@
    "credito_url": "https://cmll.com/cartelera/"
   },
   {
-   "nombre": "Arena Coliseo de Occidente",
+   "nombre": "ARENA COLISEO DE OCCIDENTE",
    "promocion": "CMLL",
    "fecha": "2026-12-29",
-   "lugar": "Coliseo de Occidente",
+   "lugar": "ARENA COLISEO DE OCCIDENTE",
    "ciudad": "",
    "precio": "",
    "campeonatos": [],
@@ -395,30 +395,22 @@
    "credito_url": "https://cmll.com/cartelera/"
   },
   {
-   "nombre": "AEW Dynamite: Cedar Park",
-   "promocion": "AEW",
-   "fecha": "2027-01-06",
-   "lugar": "H-E-B Center",
-   "ciudad": "Cedar Park, TX",
+   "nombre": "NJPW Wrestle Kingdom 21",
+   "promocion": "NJPW",
+   "fecha": "2027-01-04",
+   "lugar": "Tokyo Dome",
+   "ciudad": "Tokyo",
    "precio": "",
-   "campeonatos": [],
-   "fuente": "https://www.allelitewrestling.com/",
-   "img": "img/luchas/o-aew-aew-dynamite-cedar-park.jpg",
-   "credito": "Imagen: AEW · allelitewrestling.com (sitio oficial)",
-   "credito_url": "https://www.allelitewrestling.com/aew-events"
-  },
-  {
-   "nombre": "AEW Grand Slam: London",
-   "promocion": "AEW",
-   "fecha": "2027-02-10",
-   "lugar": "The O2 Arena",
-   "ciudad": "",
-   "precio": "",
-   "campeonatos": [],
-   "fuente": "https://www.allelitewrestling.com/",
-   "img": "img/luchas/o-aew-aew-grand-slam-london.jpg",
-   "credito": "Imagen: AEW · allelitewrestling.com (sitio oficial)",
-   "credito_url": "https://allelitewrestling.com/news/watch-njpw-wrestle-kingdom-21-live-on-myaew"
+   "campeonatos": [
+    "IWGP Heavyweight Championship",
+    "IWGP Global Heavyweight Championship",
+    "IWGP Junior Heavyweight Championship",
+    "IWGP Junior Heavyweight Tag Team Championships"
+   ],
+   "fuente": "https://sports.yahoo.com/articles/njpw-wrestle-kingdom-matches-announced-152736575.html",
+   "img": "img/luchas/o-njpw-njpw-wrestle-kingdom-21.jpg",
+   "credito": "Imagen: NJPW · pwtorch.com (sitio oficial)",
+   "credito_url": "https://pwtorch.com/site/2026/12/15/new-japan-central-how-to-watch-new-japan-events-complete-list-of-upcoming-matches-and-lineups-english-and-japanese-commentary-availability"
   }
  ],
  "fuentes": "Campeones: Wikipedia. Funciones: páginas oficiales y de boletos citadas en cada tarjeta. Fotos: Wikimedia Commons (licencias libres) y sitios oficiales, con crédito en cada imagen."
