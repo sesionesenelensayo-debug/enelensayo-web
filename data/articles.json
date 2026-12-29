@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "noticia",
+    "titulo": "Caifanes anuncia fechas en el Auditorio Nacional para 2026",
+    "artista": "Caifanes",
+    "intro": "La agrupación mexicana Caifanes confirmó presentaciones en el Auditorio Nacional para este 2026, con venta de entradas mediante Ticketmaster y preventa bancaria.",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/caifanes-anuncia-fechas-en-el-auditorio-nacional-para-2026-1229.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/caifanes-anuncia-fechas-en-el-auditorio-nacional-para-2026-1229.jpg",
+    "fecha": "2026-12-29T11:10:19.539957",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Conciertos"
+  },
+  {
+    "opinion": false,
+    "tipo": "noticia",
     "titulo": "Vilma Palma e Vampiros anuncia concierto en Monterrey en marzo",
     "artista": "Vilma Palma e Vampiros",
     "intro": "La banda argentina presentará tres conciertos en marzo de 2027 en tres ciudades mexicanas.",
@@ -5847,19 +5861,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Luchas"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Doctor Doom y el fenómeno cultural tras el tráiler",
-    "artista": "Doctor Doom",
-    "intro": "El villano de Marvel se consolida como un fenómeno viral y cultural que traspasa las pantallas de los cines.",
-    "telegraph_url": "https://telegra.ph/Doctor-Doom-y-el-fenómeno-cultural-tras-el-tráiler-12-17",
-    "url": "https://enelensayomedia.com/notas/doctor-doom-y-el-fenomeno-cultural-tras-el-trailer-1217.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/doctor-doom-y-el-fenomeno-cultural-tras-el-trailer-1217.jpg",
-    "fecha": "2026-12-17T14:58:37.683283",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Cultura"
   }
 ]
