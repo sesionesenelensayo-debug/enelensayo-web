@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Fallece Gilda Méndez, actriz de 'La Rosa de Guadalupe'",
+    "artista": "Actriz de 'La Rosa de Guadalupe'",
+    "intro": "La actriz Gilda Méndez, conocida por interpretar a Nicanora, Jacinta, Doña Sofía, Doña Candy, Socorro y Catalina en 'La Rosa de Guadalupe', falleció a los 75 años.",
+    "telegraph_url": "https://telegra.ph/Fallece-Gilda-Méndez-actriz-de-La-Rosa-de-Guadalupe-12-29",
+    "url": "https://enelensayomedia.com/notas/fallece-gilda-mendez-actriz-de-la-rosa-de-guadalupe-1228.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/fallece-gilda-mendez-actriz-de-la-rosa-de-guadalupe-1228.jpg",
+    "fecha": "2026-12-28T18:50:16.910516",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Cultura"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Game Freak confirma Pokémon Viento y Oleaje para 2027",
     "artista": "Game Freak",
     "intro": "Game Freak confirmó el lanzamiento de Pokémon Viento y Oleaje para 2027, manteniendo la ventana originalmente anunciada.",
@@ -5852,23 +5866,6 @@
     "categoria": "Videojuegos",
     "fecha_original": "2026-12-16T18:10:28.155018",
     "ultima_actualizacion": "2026-12-19T19:28:21.741085",
-    "actualizada": true
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "La supuesta maldición de Tutankamón: entre descubrimiento y mito",
-    "artista": "la maldición de la tumba de Tutankamón",
-    "intro": "Desde el hallazgo de la tumba en 1922 hasta la muerte de sus patrocinadores, la prensa alimentó una leyenda que la ciencia sigue desmintiendo todavía.",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/la-supuesta-maldicion-de-tutankamon-entre-descubrimiento-y-mito-1216.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/la-supuesta-maldicion-de-tutankamon-entre-descubrimiento-y-mito-1216.jpg",
-    "fecha": "2026-12-16T20:17:54.843531",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Historias de terror",
-    "fecha_original": "2026-12-16T08:30:12.692699",
-    "ultima_actualizacion": "2026-12-16T20:17:54.843531",
     "actualizada": true
   }
 ]
