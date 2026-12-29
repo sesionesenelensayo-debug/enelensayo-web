@@ -1,6 +1,23 @@
 [
   {
     "opinion": false,
+    "tipo": "reportaje",
+    "titulo": "Fallece Gilda Méndez, actriz de 'La Rosa de Guadalupe'",
+    "artista": "Actriz de 'La Rosa de Guadalupe'",
+    "intro": "La actriz Gilda Méndez, conocida por interpretar a Nicanora, Jacinta, Doña Sofía, Doña Candy, Socorro y Catalina en 'La Rosa de Guadalupe', falleció a los 75 años.",
+    "telegraph_url": "https://telegra.ph/Fallece-Gilda-Méndez-actriz-de-La-Rosa-de-Guadalupe-12-29",
+    "url": "https://enelensayomedia.com/notas/fallece-gilda-mendez-actriz-de-la-rosa-de-guadalupe-1228.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/fallece-gilda-mendez-actriz-de-la-rosa-de-guadalupe-1228.jpg",
+    "fecha": "2026-12-29T11:35:39.607576",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Cultura",
+    "fecha_original": "2026-12-28T18:50:16.910516",
+    "ultima_actualizacion": "2026-12-29T11:35:39.607576",
+    "actualizada": true
+  },
+  {
+    "opinion": false,
     "tipo": "noticia",
     "titulo": "Caifanes anuncia fechas en el Auditorio Nacional para 2026",
     "artista": "Caifanes",
@@ -259,20 +276,6 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Cine"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Fallece Gilda Méndez, actriz de 'La Rosa de Guadalupe'",
-    "artista": "Actriz de 'La Rosa de Guadalupe'",
-    "intro": "La actriz Gilda Méndez, conocida por interpretar a Nicanora, Jacinta, Doña Sofía, Doña Candy, Socorro y Catalina en 'La Rosa de Guadalupe', falleció a los 75 años.",
-    "telegraph_url": "https://telegra.ph/Fallece-Gilda-Méndez-actriz-de-La-Rosa-de-Guadalupe-12-29",
-    "url": "https://enelensayomedia.com/notas/fallece-gilda-mendez-actriz-de-la-rosa-de-guadalupe-1228.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/fallece-gilda-mendez-actriz-de-la-rosa-de-guadalupe-1228.jpg",
-    "fecha": "2026-12-28T18:50:16.910516",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Cultura"
   },
   {
     "opinion": false,
