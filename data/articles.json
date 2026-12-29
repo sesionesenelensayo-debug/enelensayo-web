@@ -1,6 +1,23 @@
 [
   {
     "opinion": false,
+    "tipo": "noticia",
+    "titulo": "Vilma Palma e Vampiros anuncia concierto en Monterrey en marzo",
+    "artista": "Vilma Palma e Vampiros",
+    "intro": "La banda argentina presentará tres conciertos en marzo de 2027 en tres ciudades mexicanas.",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/vilma-palma-e-vampiros-anuncia-concierto-en-monterrey-en-marzo-1229.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/vilma-palma-e-vampiros-anuncia-concierto-en-monterrey-en-marzo-1229.jpg",
+    "fecha": "2026-12-29T11:52:59.596958",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Conciertos",
+    "fecha_original": "2026-12-29T11:08:30.244675",
+    "ultima_actualizacion": "2026-12-29T11:52:59.596958",
+    "actualizada": true
+  },
+  {
+    "opinion": false,
     "tipo": "reportaje",
     "titulo": "Fallece Gilda Méndez, actriz de 'La Rosa de Guadalupe'",
     "artista": "Actriz de 'La Rosa de Guadalupe'",
@@ -26,20 +43,6 @@
     "url": "https://enelensayomedia.com/notas/caifanes-anuncia-fechas-en-el-auditorio-nacional-para-2026-1229.html",
     "imagen_url": "https://enelensayomedia.com/img/notas/caifanes-anuncia-fechas-en-el-auditorio-nacional-para-2026-1229.jpg",
     "fecha": "2026-12-29T11:10:19.539957",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Conciertos"
-  },
-  {
-    "opinion": false,
-    "tipo": "noticia",
-    "titulo": "Vilma Palma e Vampiros anuncia concierto en Monterrey en marzo",
-    "artista": "Vilma Palma e Vampiros",
-    "intro": "La banda argentina presentará tres conciertos en marzo de 2027 en tres ciudades mexicanas.",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/vilma-palma-e-vampiros-anuncia-concierto-en-monterrey-en-marzo-1229.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/vilma-palma-e-vampiros-anuncia-concierto-en-monterrey-en-marzo-1229.jpg",
-    "fecha": "2026-12-29T11:08:30.244675",
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Conciertos"
