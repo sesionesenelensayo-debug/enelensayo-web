@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28 22:18",
+ "actualizado": "2026-12-28 23:41",
  "eventos": [
   {
    "id": "will-of-one|san-luis-potosi||x",
@@ -27075,74 +27075,6 @@
    "fuente": "Sitio de Rock Son Bar",
    "tipo": "show",
    "fuente_url": "https://www.rockshop.com.mx/conciertos/"
-  },
-  {
-   "id": "tonal-street-bar--viernes-street-bar|ciudad-de-mexico|tonal|2027-01-01",
-   "banda": "TONAL STREET BAR: VIERNES STREET BAR",
-   "ciudad": "Ciudad de México",
-   "estado": "Distrito Federal",
-   "lat": null,
-   "lon": null,
-   "recinto": "Tonal",
-   "fecha": "2027-01-01",
-   "hora": "",
-   "boletos": "",
-   "precio": "ACCESSO GRATUITO",
-   "genero": "",
-   "fuente": "Sitio de Tonal",
-   "tipo": "show",
-   "fuente_url": "https://www.tonaltonal.com/agenda"
-  },
-  {
-   "id": "club-tonal-viernes-foro|ciudad-de-mexico|tonal|2027-01-01",
-   "banda": "CLUB TONAL VIERNES FORO",
-   "ciudad": "Ciudad de México",
-   "estado": "Distrito Federal",
-   "lat": null,
-   "lon": null,
-   "recinto": "Tonal",
-   "fecha": "2027-01-01",
-   "hora": "",
-   "boletos": "",
-   "precio": "ACCESSO GRATUITO",
-   "genero": "",
-   "fuente": "Sitio de Tonal",
-   "tipo": "show",
-   "fuente_url": "https://www.tonaltonal.com/agenda"
-  },
-  {
-   "id": "tonal-street-bar--sabado-street-bar|ciudad-de-mexico|tonal|2027-01-02",
-   "banda": "TONAL STREET BAR: SÁBADO STREET BAR",
-   "ciudad": "Ciudad de México",
-   "estado": "Distrito Federal",
-   "lat": null,
-   "lon": null,
-   "recinto": "Tonal",
-   "fecha": "2027-01-02",
-   "hora": "",
-   "boletos": "",
-   "precio": "ACCESSO GRATUITO",
-   "genero": "",
-   "fuente": "Sitio de Tonal",
-   "tipo": "show",
-   "fuente_url": "https://www.tonaltonal.com/agenda"
-  },
-  {
-   "id": "club-tonal-sabado-foro|ciudad-de-mexico|tonal|2027-01-02",
-   "banda": "CLUB TONAL SÁBADO FORO",
-   "ciudad": "Ciudad de México",
-   "estado": "Distrito Federal",
-   "lat": null,
-   "lon": null,
-   "recinto": "Tonal",
-   "fecha": "2027-01-02",
-   "hora": "",
-   "boletos": "",
-   "precio": "ACCESSO GRATUITO",
-   "genero": "",
-   "fuente": "Sitio de Tonal",
-   "tipo": "show",
-   "fuente_url": "https://www.tonaltonal.com/agenda"
   }
  ]
 }
