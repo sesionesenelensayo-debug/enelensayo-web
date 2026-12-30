@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29 22:32",
+ "actualizado": "2026-12-30 02:06",
  "general": [
   {
    "titulo": "El legado de George Michael en el pop",
@@ -22,13 +22,13 @@
    "visitas": 7
   },
   {
-   "titulo": "Robert Downey Jr. confiesa su depresión previa a Avengers: Doomsday",
-   "url": "https://enelensayomedia.com/notas/robert-downey-jr-confiesa-su-depresion-previa-a-avengers-doomsday-1229.html",
-   "visitas": 6
-  },
-  {
    "titulo": "Vuelven God of War, Final Fantasy y Kingdom Hearts con nuevos títulos para 2027",
    "url": "https://enelensayomedia.com/notas/vuelven-god-of-war-final-fantasy-y-kingdom-hearts-con-nuevos-titulos-p-1227.html",
+   "visitas": 7
+  },
+  {
+   "titulo": "Robert Downey Jr. confiesa su depresión previa a Avengers: Doomsday",
+   "url": "https://enelensayomedia.com/notas/robert-downey-jr-confiesa-su-depresion-previa-a-avengers-doomsday-1229.html",
    "visitas": 6
   }
  ],
@@ -91,6 +91,28 @@
     "visitas": 7
    }
   ],
+  "videojuegos": [
+   {
+    "titulo": "Vuelven God of War, Final Fantasy y Kingdom Hearts con nuevos títulos para 2027",
+    "url": "https://enelensayomedia.com/notas/vuelven-god-of-war-final-fantasy-y-kingdom-hearts-con-nuevos-titulos-p-1227.html",
+    "visitas": 7
+   },
+   {
+    "titulo": "LEGO Los Increíbles desaparece de las tiendas digitales",
+    "url": "https://enelensayomedia.com/notas/lego-los-increibles-desaparece-de-las-tiendas-digitales-1224.html",
+    "visitas": 6
+   },
+   {
+    "titulo": "Por qué 'Jurassic Park: Survival' sigue sin fecha de lanzamiento",
+    "url": "https://enelensayomedia.com/notas/por-que-jurassic-park-survival-sigue-sin-fecha-de-lanzamiento-1226.html",
+    "visitas": 5
+   },
+   {
+    "titulo": "Sonic Racing: CrossWorlds anuncia DLC oficial de Evangelion para enero 2027",
+    "url": "https://enelensayomedia.com/notas/sonic-racing-crossworlds-anuncia-dlc-oficial-de-evangelion-para-enero-1225.html",
+    "visitas": 5
+   }
+  ],
   "marvel y dcu": [
    {
     "titulo": "Robert Downey Jr. confiesa su depresión previa a Avengers: Doomsday",
@@ -113,28 +135,6 @@
     "visitas": 5
    }
   ],
-  "videojuegos": [
-   {
-    "titulo": "Vuelven God of War, Final Fantasy y Kingdom Hearts con nuevos títulos para 2027",
-    "url": "https://enelensayomedia.com/notas/vuelven-god-of-war-final-fantasy-y-kingdom-hearts-con-nuevos-titulos-p-1227.html",
-    "visitas": 6
-   },
-   {
-    "titulo": "LEGO Los Increíbles desaparece de las tiendas digitales",
-    "url": "https://enelensayomedia.com/notas/lego-los-increibles-desaparece-de-las-tiendas-digitales-1224.html",
-    "visitas": 6
-   },
-   {
-    "titulo": "Por qué 'Jurassic Park: Survival' sigue sin fecha de lanzamiento",
-    "url": "https://enelensayomedia.com/notas/por-que-jurassic-park-survival-sigue-sin-fecha-de-lanzamiento-1226.html",
-    "visitas": 5
-   },
-   {
-    "titulo": "Sonic Racing: CrossWorlds anuncia DLC oficial de Evangelion para enero 2027",
-    "url": "https://enelensayomedia.com/notas/sonic-racing-crossworlds-anuncia-dlc-oficial-de-evangelion-para-enero-1225.html",
-    "visitas": 5
-   }
-  ],
   "conciertos": [
    {
     "titulo": "El Cascanueces celebra 25 años en el Auditorio Nacional",
@@ -144,7 +144,7 @@
    {
     "titulo": "Panteón Rococó cierra su historia hoy en el Estadio GNP",
     "url": "https://enelensayomedia.com/notas/panteon-rococo-cierra-su-historia-hoy-en-el-estadio-gnp-1226.html",
-    "visitas": 4
+    "visitas": 5
    },
    {
     "titulo": "Álvaro Lozano inaugura el ciclo La Generación Ascendente en el Auditorio Nacional",
@@ -255,6 +255,11 @@
    }
   ],
   "chisme": [
+   {
+    "titulo": "Ángela Aguilar y Christian Nodal bromejan sobre 'divorcio' en vlog de Navidad",
+    "url": "https://enelensayomedia.com/notas/angela-aguilar-y-christian-nodal-bromejan-sobre-divorcio-en-vlog-de-na-1226.html",
+    "visitas": 4
+   },
    {
     "titulo": "Rumores de ruptura entre Danna Paola y Alex Hoyer en 2026",
     "url": "https://enelensayomedia.com/notas/rumores-de-ruptura-entre-danna-paola-y-alex-hoyer-en-2026-1225.html",
