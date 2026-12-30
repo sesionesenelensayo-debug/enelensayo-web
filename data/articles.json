@@ -2,12 +2,27 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Lecumberri: del penal más temido de México al archivo con actividad paranormal",
+    "artista": "Lecumberri",
+    "intro": "El canal En el Ensayo Media publica un video de aproximadamente diez minutos dedicado a la historia del Palacio de Lecumberri…",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/lecumberri-del-penal-mas-temido-de-mexico-al-archivo-con-actividad-par-1230.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/lecumberri-del-penal-mas-temido-de-mexico-al-archivo-con-actividad-par-1230.jpg",
+    "fecha": "2026-12-30T12:36:02.667083",
+    "author": "Oliver Ken",
+    "views": 0,
+    "archivo": true,
+    "categoria": "Misterio"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "En Lecumberri, un recluso se disfrazó de mujer para huir.",
     "artista": "Palacio de Lecumberri ('El Palacio Negro'), 1900-1976, Ciudad de México: cárcel porfiriana inaugurada por Porfirio Díaz, con fama de hacinamiento, torturas y reclusión de presos políticos y de criminales célebres como Goyo Cárdenas y Caro Quintero. Se cerró en 1976 y hoy alberga el Archivo General de la Nación. Tiene leyendas de fantasmas y mucha cobertura periodística.",
     "intro": "El 17 de diciembre de 1975, Dwight Worker, un narcotraficante estadounidense de cocaína, logró escapar del Palacio de Lecumberri disfrazado de mujer, con la ayuda de su esposa Barbara Worker.",
     "telegraph_url": "",
     "url": "https://enelensayomedia.com/notas/en-lecumberri-un-recluso-se-disfrazo-de-mujer-para-huir-1230.html",
-    "imagen_url": "",
+    "imagen_url": "https://enelensayomedia.com/img/og.jpg",
     "fecha": "2026-12-30T12:35:06.471393",
     "author": "Oliver Ken",
     "views": 0,
@@ -5858,19 +5873,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Chisme"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "El Tribunal de Bombay ordena detener la clonación de la voz de Shreya Ghoshal con IA",
-    "artista": "Tribunal IA",
-    "intro": "El Tribunal Superior de Bombay otorgó el 17 de diciembre una orden ad interim contra Starbar Corporation y otras cinco plataformas de IA que ofrecían modelos que replican la voz de Shreya Ghoshal…",
-    "telegraph_url": "https://telegra.ph/El-Tribunal-de-Bombay-ordena-detener-la-clonación-de-la-voz-de-Shreya-Ghoshal-con-IA-12-18",
-    "url": "https://enelensayomedia.com/notas/el-tribunal-de-bombay-ordena-detener-la-clonacion-de-la-voz-de-shreya-1218.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/el-tribunal-de-bombay-ordena-detener-la-clonacion-de-la-voz-de-shreya-1218.jpg",
-    "fecha": "2026-12-18T17:54:47.838259",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Doblaje"
   }
 ]
