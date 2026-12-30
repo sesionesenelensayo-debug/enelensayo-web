@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Fangoria promueve su álbum en primer concierto propio en Auditorio Nacional",
+    "artista": "Fangoria / Alaska",
+    "intro": "¿Por qué es un hito que Fangoria ofrezca su primer concierto propio en el Auditorio Nacional de la Ciudad de México?",
+    "telegraph_url": "https://telegra.ph/Fangoria-promueve-su-álbum-en-primer-concierto-propio-en-Auditorio-Nacional-12-30",
+    "url": "https://enelensayomedia.com/notas/fangoria-promueve-su-album-en-primer-concierto-propio-en-auditorio-nac-1230.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/fangoria-promueve-su-album-en-primer-concierto-propio-en-auditorio-nac-1230.jpg",
+    "fecha": "2026-12-30T16:47:01.131363",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reportaje"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Lee Jong-suk confirma fanmeetings en CDMX y Monterrey en 2027",
     "artista": "Lee Jong-suk",
     "intro": "El actor surcoreano Lee Jong-suk confirmó fanmeetings en Ciudad de México y Monterrey en 2027, dentro de su gira \"For My WITH: The Royal Invitation\".",
@@ -5859,23 +5873,6 @@
     "categoria": "Videojuegos",
     "fecha_original": "2026-12-19T07:55:58.401599",
     "ultima_actualizacion": "2026-12-22T09:40:08.929925",
-    "actualizada": true
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "El Xokas y Ibai se enfrentan en polémica pelea en redes: 'Eras más gracioso cuando estabas gordo'",
-    "artista": "ElXokas",
-    "intro": "El 17 de diciembre de 2026, tras publicarse las estadísticas anuales de Twitch, Ibai Llanos escribió en X dirigiéndose a El Xokas: 'Te triplico retirado, en serio'.",
-    "telegraph_url": "https://telegra.ph/El-Xokas-y-Ibai-se-enfrentan-en-polémica-pelea-en-redes-Eras-más-gracioso-cuando-estabas-gordo-12-18",
-    "url": "https://enelensayomedia.com/notas/el-xokas-y-ibai-se-enfrentan-en-polemica-pelea-en-redes-eras-mas-graci-1218.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/el-xokas-y-ibai-se-enfrentan-en-polemica-pelea-en-redes-eras-mas-graci-1218.jpg",
-    "fecha": "2026-12-18T22:15:42.441214",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Streaming",
-    "fecha_original": "2026-12-18T12:55:48.394960",
-    "ultima_actualizacion": "2026-12-19T14:08:24.567255",
     "actualizada": true
   }
 ]
