@@ -1,6 +1,20 @@
 [
   {
     "opinion": false,
+    "tipo": "reportaje",
+    "titulo": "Filtran video íntimo de Flor Vigna y trasciende promoción en redes",
+    "artista": "Flor Vigna",
+    "intro": "¿Cómo impacta la reciente filtración de un video íntimo en la estrategia de contenido exclusivo de Flor Vigna?",
+    "telegraph_url": "https://telegra.ph/Filtran-video-íntimo-de-Flor-Vigna-y-trasciende-promoción-en-redes-12-30",
+    "url": "https://enelensayomedia.com/notas/filtran-video-intimo-de-flor-vigna-y-trasciende-promocion-en-redes-1230.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/filtran-video-intimo-de-flor-vigna-y-trasciende-promocion-en-redes-1230.jpg",
+    "fecha": "2026-12-30T11:20:20.877100",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reality"
+  },
+  {
+    "opinion": false,
     "tipo": "noticia",
     "titulo": "Joy Huerta suma el 19 de febrero en el Auditorio Nacional con «El Amor de México",
     "artista": "Joy Huerta",
@@ -5857,19 +5871,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Marvel y DCU"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Roblox RIVALS debuta en la Esports Nations Cup",
-    "artista": "Roblox RIVALS",
-    "intro": "La Esports Foundation y Roblox concretaron una alianza para integrar a RIVALS en un torneo internacional por países.",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/roblox-rivals-debuta-en-la-esports-nations-cup-1218.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/roblox-rivals-debuta-en-la-esports-nations-cup-1218.jpg",
-    "fecha": "2026-12-18T10:23:53.075310",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Esports"
   }
 ]
