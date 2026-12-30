@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Fangoria anuncia su primer concierto en el Auditorio Nacional",
+    "artista": "Fangoria",
+    "intro": "El dúo español se prepara para ofrecer su primer concierto propio en el Auditorio Nacional de la Ciudad de México. El evento está programado para el 21 de enero de 2027 a las 20:30 horas.",
+    "telegraph_url": "https://telegra.ph/Fangoria-anuncia-su-primer-concierto-en-el-Auditorio-Nacional-12-30",
+    "url": "https://enelensayomedia.com/notas/fangoria-anuncia-su-primer-concierto-en-el-auditorio-nacional-1230.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/fangoria-anuncia-su-primer-concierto-en-el-auditorio-nacional-1230.jpg",
+    "fecha": "2026-12-30T10:29:23.917612",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reportaje"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Avengers: Doomsday cae más del 70% en su segundo fin de semana",
     "artista": "Avengers: Doomsday",
     "intro": "Avengers: Doomsday se desinfla en taquilla: la superproducción superó los 1,500 millones de dólares en taquilla…",
@@ -5857,22 +5871,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Chisme internacional"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "John Lithgow, de 81 años, será Dumbledore en la serie de HBO de Harry Potter.",
-    "artista": "John Lithgow",
-    "intro": "John Lithgow, actor de 81 años, ha sido confirmado como Albus Dumbledore en la nueva serie de HBO basada en Harry Potter..",
-    "telegraph_url": "https://telegra.ph/John-Lithgow-de-81-años-será-Dumbledore-en-la-serie-de-HBO-de-Harry-Potter-12-18",
-    "url": "https://enelensayomedia.com/notas/john-lithgow-de-81-anos-sera-dumbledore-en-la-serie-de-hbo-de-harry-po-1218.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/john-lithgow-de-81-anos-sera-dumbledore-en-la-serie-de-hbo-de-harry-po-1218.jpg",
-    "fecha": "2026-12-18T09:05:40.393463",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Cultura",
-    "fecha_original": "2026-12-18T09:05:40.393463",
-    "ultima_actualizacion": "2026-12-21T16:40:22.245506",
-    "actualizada": true
   }
 ]
