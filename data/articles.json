@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Telefe promociona Avenida Brasil 2 y el doblaje en español queda en el aire",
+    "artista": "Avenida Brasil 2",
+    "intro": "Telefe compartió en sus redes el primer tráiler de Avenida Brasil 2, la secuela brasileña que se estrena el 25 de enero de 2027, en portugués original y sin doblaje latino.",
+    "telegraph_url": "https://telegra.ph/Telefe-promociona-Avenida-Brasil-2-y-el-doblaje-en-español-queda-en-el-aire-12-30",
+    "url": "https://enelensayomedia.com/notas/telefe-promociona-avenida-brasil-2-y-el-doblaje-en-espanol-queda-en-el-1230.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/telefe-promociona-avenida-brasil-2-y-el-doblaje-en-espanol-queda-en-el-1230.jpg",
+    "fecha": "2026-12-30T10:37:41.627414",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reportaje"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Fangoria anuncia su primer concierto en el Auditorio Nacional",
     "artista": "Fangoria",
     "intro": "El dúo español se prepara para ofrecer su primer concierto propio en el Auditorio Nacional de la Ciudad de México. El evento está programado para el 21 de enero de 2027 a las 20:30 horas.",
@@ -5857,19 +5871,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Chisme"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Luke Wilson y Rebel Wilson competirán en carrera de esquí estilo Hollywood",
-    "artista": "Luke Wilson y Rebel Wilson",
-    "intro": "Actores protagonizarán una carrera de esquí benéfica en Utah con otros famosos y atletas olímpicos.",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/luke-wilson-y-rebel-wilson-competiran-en-carrera-de-esqui-estilo-holly-1218.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/luke-wilson-y-rebel-wilson-competiran-en-carrera-de-esqui-estilo-holly-1218.jpg",
-    "fecha": "2026-12-18T09:24:11.646229",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Chisme internacional"
   }
 ]
