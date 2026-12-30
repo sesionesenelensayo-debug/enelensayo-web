@@ -1,6 +1,23 @@
 [
   {
     "opinion": false,
+    "tipo": "noticia",
+    "titulo": "Camilo anuncia concierto en Arena CDMX: fecha reprogramada para 2027",
+    "artista": "Camilo",
+    "intro": "Camilo presentará su gira 2027 por México; la Arena CDMX será sede de una presentación reprogramada, con boletos disponibles en Superboletos, según Milenio.",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/camilo-anuncia-concierto-en-arena-cdmx-fecha-reprogramada-para-2027-1230.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/camilo-anuncia-concierto-en-arena-cdmx-fecha-reprogramada-para-2027-1230.jpg",
+    "fecha": "2026-12-30T12:04:27.641743",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Conciertos",
+    "fecha_original": "2026-12-30T11:13:22.349079",
+    "ultima_actualizacion": "2026-12-30T12:04:27.641743",
+    "actualizada": true
+  },
+  {
+    "opinion": false,
     "tipo": "reportaje",
     "titulo": "La Rosa de Guadalupe llegará a los cines de Cinemex en enero",
     "artista": "La Rosa de Guadalupe",
@@ -37,20 +54,6 @@
     "url": "https://enelensayomedia.com/notas/joy-huerta-suma-el-19-de-febrero-en-el-auditorio-nacional-con-el-amor-1230.html",
     "imagen_url": "https://enelensayomedia.com/img/notas/joy-huerta-suma-el-19-de-febrero-en-el-auditorio-nacional-con-el-amor-1230.jpg",
     "fecha": "2026-12-30T11:15:02.421437",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Conciertos"
-  },
-  {
-    "opinion": false,
-    "tipo": "noticia",
-    "titulo": "Camilo anuncia concierto en Arena CDMX: fecha reprogramada para 2027",
-    "artista": "Camilo",
-    "intro": "Camilo presentará su gira 2027 por México; la Arena CDMX será sede de una presentación reprogramada, con boletos disponibles en Superboletos, según Milenio.",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/camilo-anuncia-concierto-en-arena-cdmx-fecha-reprogramada-para-2027-1230.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/camilo-anuncia-concierto-en-arena-cdmx-fecha-reprogramada-para-2027-1230.jpg",
-    "fecha": "2026-12-30T11:13:22.349079",
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Conciertos"
