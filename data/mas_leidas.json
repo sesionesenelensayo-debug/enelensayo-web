@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29 19:22",
+ "actualizado": "2026-12-29 22:32",
  "general": [
   {
    "titulo": "El legado de George Michael en el pop",
@@ -22,13 +22,13 @@
    "visitas": 7
   },
   {
-   "titulo": "Rumor: Superman Arkham y la decepción que hereda el DCU de Gunn",
-   "url": "https://enelensayomedia.com/notas/rumor-superman-arkham-y-la-decepcion-que-hereda-el-dcu-de-gunn-1226.html",
-   "visitas": 7
-  },
-  {
    "titulo": "Robert Downey Jr. confiesa su depresión previa a Avengers: Doomsday",
    "url": "https://enelensayomedia.com/notas/robert-downey-jr-confiesa-su-depresion-previa-a-avengers-doomsday-1229.html",
+   "visitas": 6
+  },
+  {
+   "titulo": "Vuelven God of War, Final Fantasy y Kingdom Hearts con nuevos títulos para 2027",
+   "url": "https://enelensayomedia.com/notas/vuelven-god-of-war-final-fantasy-y-kingdom-hearts-con-nuevos-titulos-p-1227.html",
    "visitas": 6
   }
  ],
@@ -60,11 +60,6 @@
     "titulo": "Vegetta777 cobraría 7.777.777 € a Ibai para La Velada VII",
     "url": "https://enelensayomedia.com/notas/vegetta777-cobraria-7-777-777-a-ibai-para-la-velada-vii-1223.html",
     "visitas": 9
-   },
-   {
-    "titulo": "El millonario caché que Vegetta pediría para La Velada del Año VII",
-    "url": "https://enelensayomedia.com/notas/el-millonario-cache-que-vegetta-pediria-para-la-velada-del-ano-vii-1224.html",
-    "visitas": 4
    }
   ],
   "doblaje": [
@@ -98,11 +93,6 @@
   ],
   "marvel y dcu": [
    {
-    "titulo": "Rumor: Superman Arkham y la decepción que hereda el DCU de Gunn",
-    "url": "https://enelensayomedia.com/notas/rumor-superman-arkham-y-la-decepcion-que-hereda-el-dcu-de-gunn-1226.html",
-    "visitas": 7
-   },
-   {
     "titulo": "Robert Downey Jr. confiesa su depresión previa a Avengers: Doomsday",
     "url": "https://enelensayomedia.com/notas/robert-downey-jr-confiesa-su-depresion-previa-a-avengers-doomsday-1229.html",
     "visitas": 6
@@ -115,6 +105,11 @@
    {
     "titulo": "Avengers: Doomsday supera los 1.540 mdd en dos fines de semana",
     "url": "https://enelensayomedia.com/notas/avengers-doomsday-supera-los-1-540-mdd-en-dos-fines-de-semana-1228.html",
+    "visitas": 5
+   },
+   {
+    "titulo": "Rumor: Secret Wars contemplaría Maestro, simbiontes y Miles Morales",
+    "url": "https://enelensayomedia.com/notas/rumor-secret-wars-contemplaria-maestro-simbiontes-y-miles-morales-1227.html",
     "visitas": 5
    }
   ],
@@ -147,11 +142,6 @@
     "visitas": 6
    },
    {
-    "titulo": "Pim Pau celebra diez años de Recreo en el Teatro Cantoral",
-    "url": "https://enelensayomedia.com/notas/pim-pau-celebra-diez-anos-de-recreo-en-el-teatro-cantoral-1225.html",
-    "visitas": 5
-   },
-   {
     "titulo": "Panteón Rococó cierra su historia hoy en el Estadio GNP",
     "url": "https://enelensayomedia.com/notas/panteon-rococo-cierra-su-historia-hoy-en-el-estadio-gnp-1226.html",
     "visitas": 4
@@ -177,6 +167,11 @@
     "titulo": "Fernando Lozada revela el futuro de Tlacoyo",
     "url": "https://enelensayomedia.com/notas/fernando-lozada-revela-el-futuro-de-tlacoyo-1224.html",
     "visitas": 4
+   },
+   {
+    "titulo": "Ignacio Lema es el segundo eliminado de Gran Hermano Chile con 86% de los votos",
+    "url": "https://enelensayomedia.com/notas/ignacio-lema-es-el-segundo-eliminado-de-gran-hermano-chile-con-86-de-l-1229.html",
+    "visitas": 3
    }
   ],
   "televisión": [
@@ -208,6 +203,28 @@
     "visitas": 4
    }
   ],
+  "luchas": [
+   {
+    "titulo": "Mustafa Ali deja TNA y es contratado oficialmente por AEW",
+    "url": "https://enelensayomedia.com/notas/mustafa-ali-deja-tna-y-es-contratado-oficialmente-por-aew-1224.html",
+    "visitas": 5
+   },
+   {
+    "titulo": "CMLL Cierra 2026: Místico y Templario Triunfan en Navidad",
+    "url": "https://enelensayomedia.com/notas/cmll-cierra-2026-mistico-y-templario-triunfan-en-navidad-1226.html",
+    "visitas": 4
+   },
+   {
+    "titulo": "Matt y Jeff Hardy renuevan con TNA para todo 2027",
+    "url": "https://enelensayomedia.com/notas/matt-y-jeff-hardy-renuevan-con-tna-para-todo-2027-1223.html",
+    "visitas": 4
+   },
+   {
+    "titulo": "FTR encabeza el ranking PWI de parejas por tercera vez",
+    "url": "https://enelensayomedia.com/notas/ftr-encabeza-el-ranking-pwi-de-parejas-por-tercera-vez-1229.html",
+    "visitas": 3
+   }
+  ],
   "cine": [
    {
     "titulo": "Joe Russo defiende las críticas a Avengers: Doomsday",
@@ -223,29 +240,17 @@
     "titulo": "Fallece el actor Horacio Beamonte a los 49 años",
     "url": "https://enelensayomedia.com/notas/fallece-el-actor-horacio-beamonte-a-los-49-anos-1225.html",
     "visitas": 4
+   },
+   {
+    "titulo": "J.K. Rowling califica con 10 la serie de Harry Potter de HBO",
+    "url": "https://enelensayomedia.com/notas/j-k-rowling-califica-con-10-la-serie-de-harry-potter-de-hbo-1228.html",
+    "visitas": 3
    }
   ],
   "cultura": [
    {
     "titulo": "Paapa Essiedu y la controversia por Severus Snape",
     "url": "https://enelensayomedia.com/notas/paapa-essiedu-y-la-controversia-por-severus-snape-1227.html",
-    "visitas": 4
-   }
-  ],
-  "luchas": [
-   {
-    "titulo": "CMLL Cierra 2026: Místico y Templario Triunfan en Navidad",
-    "url": "https://enelensayomedia.com/notas/cmll-cierra-2026-mistico-y-templario-triunfan-en-navidad-1226.html",
-    "visitas": 4
-   },
-   {
-    "titulo": "Mustafa Ali deja TNA y es contratado oficialmente por AEW",
-    "url": "https://enelensayomedia.com/notas/mustafa-ali-deja-tna-y-es-contratado-oficialmente-por-aew-1224.html",
-    "visitas": 4
-   },
-   {
-    "titulo": "Matt y Jeff Hardy renuevan con TNA para todo 2027",
-    "url": "https://enelensayomedia.com/notas/matt-y-jeff-hardy-renuevan-con-tna-para-todo-2027-1223.html",
     "visitas": 4
    }
   ],
@@ -265,13 +270,6 @@
    {
     "titulo": "Clint Eastwood: el legado del actor y director estadounidense",
     "url": "https://enelensayomedia.com/notas/clint-eastwood-el-legado-del-actor-y-director-estadounidense-1223.html",
-    "visitas": 4
-   }
-  ],
-  "in memoriam": [
-   {
-    "titulo": "Clint Eastwood fallece a los 96 años en su casa de Carmel, California",
-    "url": "https://enelensayomedia.com/notas/clint-eastwood-fallece-a-los-96-anos-en-su-casa-de-carmel-california-1222.html",
     "visitas": 4
    }
   ]
