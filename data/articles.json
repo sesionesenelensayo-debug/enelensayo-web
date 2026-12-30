@@ -1,6 +1,20 @@
 [
   {
     "opinion": false,
+    "tipo": "noticia",
+    "titulo": "Camilo anuncia concierto en Arena CDMX: fecha reprogramada para 2027",
+    "artista": "Camilo",
+    "intro": "Camilo presentará su gira 2027 por México; la Arena CDMX será sede de una presentación reprogramada, con boletos disponibles en Superboletos, según Milenio.",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/camilo-anuncia-concierto-en-arena-cdmx-fecha-reprogramada-para-2027-1230.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/camilo-anuncia-concierto-en-arena-cdmx-fecha-reprogramada-para-2027-1230.jpg",
+    "fecha": "2026-12-30T11:13:22.349079",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Conciertos"
+  },
+  {
+    "opinion": false,
     "tipo": "reportaje",
     "titulo": "Telefe promociona Avenida Brasil 2 y el doblaje en español queda en el aire",
     "artista": "Avenida Brasil 2",
@@ -5857,19 +5871,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Marvel y DCU"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Estefanía Villarreal denuncia presunta violencia física, verbal y sexual",
-    "artista": "Estefanía Villarreal",
-    "intro": "El 17 de diciembre de 2026, la actriz Estefanía Villarreal, conocida por su papel de Celina Ferrer en \"Rebelde\"…",
-    "telegraph_url": "https://telegra.ph/Estefanía-Villarreal-denuncia-presunta-violencia-física-verbal-y-sexual-12-18",
-    "url": "https://enelensayomedia.com/notas/estefania-villarreal-denuncia-presunta-violencia-fisica-verbal-y-sexua-1218.html",
-    "imagen_url": "https://enelensayomedia.com/img/prensa/cara_453f46373260.jpg",
-    "fecha": "2026-12-18T09:33:06.500666",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Chisme"
   }
 ]
