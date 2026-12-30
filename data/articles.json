@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "El Callejón del Beso: historia trágica y misterio de Guanajuato",
+    "artista": "el Callejón del Beso y otras leyendas de Guanajuato",
+    "intro": "Un estrecho pasaje del centro histórico alberga una leyenda de amor y muerte que atrae a visitantes curiosos.",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/el-callejon-del-beso-historia-tragica-y-misterio-de-guanajuato-1229.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/el-callejon-del-beso-historia-tragica-y-misterio-de-guanajuato-1229.jpg",
+    "fecha": "2026-12-29T21:09:13.910434",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Historias de terror"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Gobierno de CDMX desmiente concierto de Manu Chao",
     "artista": "Manu Chao",
     "intro": "La Secretaría de Cultura de la Ciudad de México desmintió de manera oficial un supuesto concierto gratuito de Manu Chao en el Zócalo para este 31 de diciembre de 2026.",
@@ -5863,19 +5877,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Marvel y DCU"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "La Cukis suspende actividades y cancela evento por accidente de su mamá en La Mansión VIP 2",
-    "artista": "La Cukis",
-    "intro": "La Cukis anunció la suspensión de sus actividades y la cancelación de un evento en Isabella Club, Guadalajara, tras revelar que su madre sufrió un accidente.",
-    "telegraph_url": "https://telegra.ph/La-Cukis-suspende-actividades-y-cancela-evento-por-accidente-de-su-mamá-en-La-Mansión-VIP-2-12-18",
-    "url": "https://enelensayomedia.com/notas/la-cukis-suspende-actividades-y-cancela-evento-por-accidente-de-su-mam-1217.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/la-cukis-suspende-actividades-y-cancela-evento-por-accidente-de-su-mam-1217.jpg",
-    "fecha": "2026-12-17T20:39:59.722164",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Reality"
   }
 ]
