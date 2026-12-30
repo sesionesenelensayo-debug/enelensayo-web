@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "noticia",
+    "titulo": "Joy Huerta suma el 19 de febrero en el Auditorio Nacional con «El Amor de México",
+    "artista": "Joy Huerta",
+    "intro": "La cantante, que se presenta como &Joy tras cerrar su etapa con su hermano Jesse, agregó una segunda función en el Auditorio Nacional de la capital.",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/joy-huerta-suma-el-19-de-febrero-en-el-auditorio-nacional-con-el-amor-1230.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/joy-huerta-suma-el-19-de-febrero-en-el-auditorio-nacional-con-el-amor-1230.jpg",
+    "fecha": "2026-12-30T11:15:02.421437",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Conciertos"
+  },
+  {
+    "opinion": false,
+    "tipo": "noticia",
     "titulo": "Camilo anuncia concierto en Arena CDMX: fecha reprogramada para 2027",
     "artista": "Camilo",
     "intro": "Camilo presentará su gira 2027 por México; la Arena CDMX será sede de una presentación reprogramada, con boletos disponibles en Superboletos, según Milenio.",
@@ -5857,19 +5871,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Esports"
-  },
-  {
-    "opinion": true,
-    "tipo": "reportaje",
-    "titulo": "Supergirl gana protagonismo en 'Man of Tomorrow' mientras el DCU se tambalea",
-    "artista": "Supergirl",
-    "intro": "La noticia de que Milly Alcock volverá como Supergirl con un papel más relevante en la próxima película 'Man of Tomorrow' no es un simple anuncio de casting…",
-    "telegraph_url": "https://telegra.ph/Supergirl-gana-protagonismo-en-Man-of-Tomorrow-mientras-el-DCU-se-tambalea-12-18",
-    "url": "https://enelensayomedia.com/notas/supergirl-gana-protagonismo-en-man-of-tomorrow-mientras-el-dcu-se-tamb-1218.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/supergirl-gana-protagonismo-en-man-of-tomorrow-mientras-el-dcu-se-tamb-1218.jpg",
-    "fecha": "2026-12-18T10:19:22.334296",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Marvel y DCU"
   }
 ]
