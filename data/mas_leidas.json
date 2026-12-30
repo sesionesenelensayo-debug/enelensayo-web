@@ -1,25 +1,20 @@
 {
- "actualizado": "2026-12-30 08:27",
+ "actualizado": "2026-12-30 12:21",
  "general": [
-  {
-   "titulo": "El legado de George Michael en el pop",
-   "url": "https://enelensayomedia.com/notas/el-legado-de-george-michael-en-el-pop-1225.html",
-   "visitas": 9
-  },
   {
    "titulo": "Vegetta777 cobraría 7.777.777 € a Ibai para La Velada VII",
    "url": "https://enelensayomedia.com/notas/vegetta777-cobraria-7-777-777-a-ibai-para-la-velada-vii-1223.html",
    "visitas": 9
   },
   {
+   "titulo": "María Antonieta de las Nieves celebra sus 80 años con trayectoria en El Chavo del 8",
+   "url": "https://enelensayomedia.com/notas/maria-antonieta-de-las-nieves-celebra-sus-80-anos-con-trayectoria-en-e-1223.html",
+   "visitas": 9
+  },
+  {
    "titulo": "Rumor: Superman Arkham y la decepción que hereda el DCU de Gunn",
    "url": "https://enelensayomedia.com/notas/rumor-superman-arkham-y-la-decepcion-que-hereda-el-dcu-de-gunn-1226.html",
    "visitas": 8
-  },
-  {
-   "titulo": "Snape ya estaba escrito: HBO, Rowling y la agenda que corrige los libros",
-   "url": "https://enelensayomedia.com/notas/snape-ya-estaba-escrito-hbo-rowling-y-la-agenda-que-corrige-los-libros-1227.html",
-   "visitas": 7
   },
   {
    "titulo": "Vuelven God of War, Final Fantasy y Kingdom Hearts con nuevos títulos para 2027",
@@ -30,31 +25,14 @@
    "titulo": "Robert Downey Jr. confiesa su depresión previa a Avengers: Doomsday",
    "url": "https://enelensayomedia.com/notas/robert-downey-jr-confiesa-su-depresion-previa-a-avengers-doomsday-1229.html",
    "visitas": 6
+  },
+  {
+   "titulo": "Jenni Rivera: Lo confirmado de su último vuelo",
+   "url": "https://enelensayomedia.com/notas/jenni-rivera-lo-confirmado-de-su-ultimo-vuelo-1227.html",
+   "visitas": 6
   }
  ],
  "categorias": {
-  "reportaje": [
-   {
-    "titulo": "El legado de George Michael en el pop",
-    "url": "https://enelensayomedia.com/notas/el-legado-de-george-michael-en-el-pop-1225.html",
-    "visitas": 9
-   },
-   {
-    "titulo": "El fallecimiento de Pedro Armendáriz Jr. en Nueva York",
-    "url": "https://enelensayomedia.com/notas/el-fallecimiento-de-pedro-armendariz-jr-en-nueva-york-1226.html",
-    "visitas": 6
-   },
-   {
-    "titulo": "Amy Winehouse: la voz que definió el soul británico y su legado en 2026",
-    "url": "https://enelensayomedia.com/notas/amy-winehouse-la-voz-que-definio-el-soul-britanico-y-su-legado-en-2026-1223.html",
-    "visitas": 5
-   },
-   {
-    "titulo": "La trayectoria y legado de Lemmy Kilmister",
-    "url": "https://enelensayomedia.com/notas/la-trayectoria-y-legado-de-lemmy-kilmister-1228.html",
-    "visitas": 4
-   }
-  ],
   "streaming": [
    {
     "titulo": "Vegetta777 cobraría 7.777.777 € a Ibai para La Velada VII",
@@ -62,8 +40,35 @@
     "visitas": 9
    },
    {
+    "titulo": "¡Blueface arma otro escándalo en Kick y se vuelve viral!",
+    "url": "https://enelensayomedia.com/notas/blueface-arma-otro-escandalo-en-kick-y-se-vuelve-viral-1224.html",
+    "visitas": 4
+   },
+   {
     "titulo": "El millonario caché que Vegetta pediría para La Velada del Año VII",
     "url": "https://enelensayomedia.com/notas/el-millonario-cache-que-vegetta-pediria-para-la-velada-del-ano-vii-1224.html",
+    "visitas": 4
+   }
+  ],
+  "doblaje": [
+   {
+    "titulo": "María Antonieta de las Nieves celebra sus 80 años con trayectoria en El Chavo del 8",
+    "url": "https://enelensayomedia.com/notas/maria-antonieta-de-las-nieves-celebra-sus-80-anos-con-trayectoria-en-e-1223.html",
+    "visitas": 9
+   },
+   {
+    "titulo": "Hit & Run remaster llega con doblaje al español latino y castellano en 2027",
+    "url": "https://enelensayomedia.com/notas/hit-run-remaster-llega-con-doblaje-al-espanol-latino-y-castellano-en-2-1224.html",
+    "visitas": 5
+   },
+   {
+    "titulo": "Psyren episodio 11: nuevos capítulos llegan el 28 de marzo de 2027",
+    "url": "https://enelensayomedia.com/notas/psyren-episodio-11-nuevos-capitulos-llegan-el-28-de-marzo-de-2027-1228.html",
+    "visitas": 4
+   },
+   {
+    "titulo": "Dragon Ball Super: Beerus estrena el episodio 7 con doblaje latino; los seguidores encuentran tomas alternativas",
+    "url": "https://enelensayomedia.com/notas/dragon-ball-super-beerus-estrena-el-episodio-7-con-doblaje-latino-los-1228.html",
     "visitas": 4
    }
   ],
@@ -79,21 +84,14 @@
     "visitas": 6
    },
    {
-    "titulo": "Kevin Feige confirma el reinicio del UCM tras Avengers: Secret Wars",
-    "url": "https://enelensayomedia.com/notas/kevin-feige-confirma-el-reinicio-del-ucm-tras-avengers-secret-wars-1226.html",
+    "titulo": "Kevin Feige confirma que 'Avengers: Secret Wars' será el único estreno de MCU en cines en 2027",
+    "url": "https://enelensayomedia.com/notas/kevin-feige-confirma-que-avengers-secret-wars-sera-el-unico-estreno-de-1227.html",
     "visitas": 6
    },
    {
-    "titulo": "Kevin Feige confirma un solo universo en el UCM tras Secret Wars",
-    "url": "https://enelensayomedia.com/notas/kevin-feige-confirma-un-solo-universo-en-el-ucm-tras-secret-wars-1226.html",
+    "titulo": "Kevin Feige confirma el reinicio del UCM tras Avengers: Secret Wars",
+    "url": "https://enelensayomedia.com/notas/kevin-feige-confirma-el-reinicio-del-ucm-tras-avengers-secret-wars-1226.html",
     "visitas": 6
-   }
-  ],
-  "agenda woke": [
-   {
-    "titulo": "Snape ya estaba escrito: HBO, Rowling y la agenda que corrige los libros",
-    "url": "https://enelensayomedia.com/notas/snape-ya-estaba-escrito-hbo-rowling-y-la-agenda-que-corrige-los-libros-1227.html",
-    "visitas": 7
    }
   ],
   "videojuegos": [
@@ -113,9 +111,26 @@
     "visitas": 6
    },
    {
-    "titulo": "Por qué 'Jurassic Park: Survival' sigue sin fecha de lanzamiento",
-    "url": "https://enelensayomedia.com/notas/por-que-jurassic-park-survival-sigue-sin-fecha-de-lanzamiento-1226.html",
+    "titulo": "Katsura Hashino confirma un nuevo RPG de Atlus y propone JRPG 3.0",
+    "url": "https://enelensayomedia.com/notas/katsura-hashino-confirma-un-nuevo-rpg-de-atlus-y-propone-jrpg-3-0-1228.html",
     "visitas": 5
+   }
+  ],
+  "reportaje": [
+   {
+    "titulo": "Jenni Rivera: Lo confirmado de su último vuelo",
+    "url": "https://enelensayomedia.com/notas/jenni-rivera-lo-confirmado-de-su-ultimo-vuelo-1227.html",
+    "visitas": 6
+   },
+   {
+    "titulo": "El fallecimiento de Pedro Armendáriz Jr. en Nueva York",
+    "url": "https://enelensayomedia.com/notas/el-fallecimiento-de-pedro-armendariz-jr-en-nueva-york-1226.html",
+    "visitas": 6
+   },
+   {
+    "titulo": "La trayectoria y legado de Lemmy Kilmister",
+    "url": "https://enelensayomedia.com/notas/la-trayectoria-y-legado-de-lemmy-kilmister-1228.html",
+    "visitas": 4
    }
   ],
   "conciertos": [
@@ -135,8 +150,8 @@
     "visitas": 5
    },
    {
-    "titulo": "Álvaro Lozano inaugura el ciclo La Generación Ascendente en el Auditorio Nacional",
-    "url": "https://enelensayomedia.com/notas/alvaro-lozano-inaugura-el-ciclo-la-generacion-ascendente-en-el-auditor-1224.html",
+    "titulo": "The Warning en el Estadio GNP Seguros: 5 de febrero de 2027",
+    "url": "https://enelensayomedia.com/notas/the-warning-en-el-estadio-gnp-seguros-5-de-febrero-de-2027-1230.html",
     "visitas": 4
    }
   ],
@@ -162,33 +177,23 @@
     "visitas": 4
    }
   ],
-  "reality": [
-   {
-    "titulo": "Exatlón México 2026: Rojos vs Azules en duelo decisivo por La Villa 360",
-    "url": "https://enelensayomedia.com/notas/exatlon-mexico-2026-rojos-vs-azules-en-duelo-decisivo-por-la-villa-360-1224.html",
-    "visitas": 6
-   },
-   {
-    "titulo": "Exatlón México: Equipo Azul gana Villa 360",
-    "url": "https://enelensayomedia.com/notas/exatlon-mexico-equipo-azul-gana-villa-360-1225.html",
-    "visitas": 4
-   },
-   {
-    "titulo": "Fernando Lozada revela el futuro de Tlacoyo",
-    "url": "https://enelensayomedia.com/notas/fernando-lozada-revela-el-futuro-de-tlacoyo-1224.html",
-    "visitas": 4
-   },
-   {
-    "titulo": "Ignacio Lema es el segundo eliminado de Gran Hermano Chile con 86% de los votos",
-    "url": "https://enelensayomedia.com/notas/ignacio-lema-es-el-segundo-eliminado-de-gran-hermano-chile-con-86-de-l-1229.html",
-    "visitas": 3
-   }
-  ],
   "televisión": [
    {
     "titulo": "Harry Potter estrena temporada en HBO Max esta navidad",
     "url": "https://enelensayomedia.com/notas/harry-potter-estrena-temporada-en-hbo-max-esta-navidad-1224.html",
     "visitas": 6
+   }
+  ],
+  "cultura": [
+   {
+    "titulo": "Paapa Essiedu y la controversia por Severus Snape",
+    "url": "https://enelensayomedia.com/notas/paapa-essiedu-y-la-controversia-por-severus-snape-1227.html",
+    "visitas": 5
+   },
+   {
+    "titulo": "Lugares para apreciar la obra de David Manzur tras su partida",
+    "url": "https://enelensayomedia.com/notas/lugares-para-apreciar-la-obra-de-david-manzur-tras-su-partida-1226.html",
+    "visitas": 4
    }
   ],
   "luchas": [
@@ -203,9 +208,9 @@
     "visitas": 4
    },
    {
-    "titulo": "Matt y Jeff Hardy renuevan con TNA para todo 2027",
-    "url": "https://enelensayomedia.com/notas/matt-y-jeff-hardy-renuevan-con-tna-para-todo-2027-1223.html",
-    "visitas": 4
+    "titulo": "FTR encabeza el ranking PWI de parejas por tercera vez",
+    "url": "https://enelensayomedia.com/notas/ftr-encabeza-el-ranking-pwi-de-parejas-por-tercera-vez-1229.html",
+    "visitas": 3
    }
   ],
   "cine": [
@@ -223,40 +228,33 @@
     "titulo": "Fallece el actor Horacio Beamonte a los 49 años",
     "url": "https://enelensayomedia.com/notas/fallece-el-actor-horacio-beamonte-a-los-49-anos-1225.html",
     "visitas": 4
+   },
+   {
+    "titulo": "J.K. Rowling califica con 10 la serie de Harry Potter de HBO",
+    "url": "https://enelensayomedia.com/notas/j-k-rowling-califica-con-10-la-serie-de-harry-potter-de-hbo-1228.html",
+    "visitas": 3
    }
   ],
-  "doblaje": [
+  "reality": [
    {
-    "titulo": "Hit & Run remaster llega con doblaje al español latino y castellano en 2027",
-    "url": "https://enelensayomedia.com/notas/hit-run-remaster-llega-con-doblaje-al-espanol-latino-y-castellano-en-2-1224.html",
-    "visitas": 5
-   },
-   {
-    "titulo": "Polémica por voz masculina al doblar a Paolita Suárez en 'Secreto Millonario'",
-    "url": "https://enelensayomedia.com/notas/polemica-por-voz-masculina-al-doblar-a-paolita-suarez-en-secreto-millo-1223.html",
-    "visitas": 5
-   },
-   {
-    "titulo": "Psyren episodio 11: nuevos capítulos llegan el 28 de marzo de 2027",
-    "url": "https://enelensayomedia.com/notas/psyren-episodio-11-nuevos-capitulos-llegan-el-28-de-marzo-de-2027-1228.html",
+    "titulo": "Manelyk mostró enojo tras la final de La Granja VIP, dice su hija",
+    "url": "https://enelensayomedia.com/notas/manelyk-mostro-enojo-tras-la-final-de-la-granja-vip-dice-su-hija-1230.html",
     "visitas": 4
    },
    {
-    "titulo": "Dragon Ball Super: Beerus estrena el episodio 7 con doblaje latino; los seguidores encuentran tomas alternativas",
-    "url": "https://enelensayomedia.com/notas/dragon-ball-super-beerus-estrena-el-episodio-7-con-doblaje-latino-los-1228.html",
-    "visitas": 4
-   }
-  ],
-  "cultura": [
-   {
-    "titulo": "Paapa Essiedu y la controversia por Severus Snape",
-    "url": "https://enelensayomedia.com/notas/paapa-essiedu-y-la-controversia-por-severus-snape-1227.html",
+    "titulo": "Exatlón México: Equipo Azul gana Villa 360",
+    "url": "https://enelensayomedia.com/notas/exatlon-mexico-equipo-azul-gana-villa-360-1225.html",
     "visitas": 4
    },
    {
-    "titulo": "Lugares para apreciar la obra de David Manzur tras su partida",
-    "url": "https://enelensayomedia.com/notas/lugares-para-apreciar-la-obra-de-david-manzur-tras-su-partida-1226.html",
+    "titulo": "Fernando Lozada revela el futuro de Tlacoyo",
+    "url": "https://enelensayomedia.com/notas/fernando-lozada-revela-el-futuro-de-tlacoyo-1224.html",
     "visitas": 4
+   },
+   {
+    "titulo": "Filtran video íntimo de Flor Vigna y trasciende promoción en redes",
+    "url": "https://enelensayomedia.com/notas/filtran-video-intimo-de-flor-vigna-y-trasciende-promocion-en-redes-1230.html",
+    "visitas": 3
    }
   ],
   "chisme": [
@@ -273,20 +271,6 @@
    {
     "titulo": "Erik Rubín exhibe a falso valet parking tras incidente vial",
     "url": "https://enelensayomedia.com/notas/erik-rubin-exhibe-a-falso-valet-parking-tras-incidente-vial-1225.html",
-    "visitas": 4
-   }
-  ],
-  "biografía": [
-   {
-    "titulo": "Clint Eastwood: el legado del actor y director estadounidense",
-    "url": "https://enelensayomedia.com/notas/clint-eastwood-el-legado-del-actor-y-director-estadounidense-1223.html",
-    "visitas": 4
-   }
-  ],
-  "in memoriam": [
-   {
-    "titulo": "Clint Eastwood fallece a los 96 años en su casa de Carmel, California",
-    "url": "https://enelensayomedia.com/notas/clint-eastwood-fallece-a-los-96-anos-en-su-casa-de-carmel-california-1222.html",
     "visitas": 4
    }
   ]
