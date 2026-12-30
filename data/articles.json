@@ -1,6 +1,20 @@
 [
   {
     "opinion": false,
+    "tipo": "reportaje",
+    "titulo": "Homenajean al influencer Gaspi en el que habría sido el día de su cumpleaños",
+    "artista": "Gaspi",
+    "intro": "¿Cómo se recuerda a una de las figuras más disruptivas del streaming en el día en que habría cumplido 24 años?",
+    "telegraph_url": "https://telegra.ph/Homenajean-al-influencer-Gaspi-en-el-que-habría-sido-el-día-de-su-cumpleaños-12-30",
+    "url": "https://enelensayomedia.com/notas/homenajean-al-influencer-gaspi-en-el-que-habria-sido-el-dia-de-su-cump-1230.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/homenajean-al-influencer-gaspi-en-el-que-habria-sido-el-dia-de-su-cump-1230.jpg",
+    "fecha": "2026-12-30T12:11:44.778035",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Live Streaming"
+  },
+  {
+    "opinion": false,
     "tipo": "noticia",
     "titulo": "Camilo anuncia concierto en Arena CDMX: fecha reprogramada para 2027",
     "artista": "Camilo",
@@ -5859,20 +5873,5 @@
     "views": 0,
     "archivo": true,
     "categoria": "Biografía"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Charli XCX y John Cale en shortlist de Oscar 2027 por 'House'",
-    "artista": "Charli XCX",
-    "intro": "La canción, lanzada el 10 de noviembre de 2025, forma parte de las 15 preseleccionadas en la categoría.",
-    "telegraph_url": "https://telegra.ph/Charli-XCX-y-John-Cale-en-shortlist-de-Oscar-2027-por-House-12-18",
-    "url": "https://enelensayomedia.com/notas/charli-xcx-y-john-cale-en-shortlist-de-oscar-2027-por-house-1218.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/charli-xcx-y-john-cale-en-shortlist-de-oscar-2027-por-house-1218.jpg",
-    "fecha": "2026-12-18T13:05:57.399607",
-    "author": "Oliver Ken",
-    "views": 0,
-    "nota_dia": true,
-    "categoria": "Internacional"
   }
 ]
