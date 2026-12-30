@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "La Rosa de Guadalupe llegará a los cines de Cinemex en enero",
+    "artista": "La Rosa de Guadalupe",
+    "intro": "El fenómeno televisivo de 'La Rosa de Guadalupe' dará el salto a la gran pantalla gracias a una proyección especial en salas de Cinemex programada del 7 al 10 de enero de 2027.",
+    "telegraph_url": "https://telegra.ph/La-Rosa-de-Guadalupe-llegará-a-los-cines-de-Cinemex-en-enero-12-30",
+    "url": "https://enelensayomedia.com/notas/la-rosa-de-guadalupe-llegara-a-los-cines-de-cinemex-en-enero-1230.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/la-rosa-de-guadalupe-llegara-a-los-cines-de-cinemex-en-enero-1230.jpg",
+    "fecha": "2026-12-30T11:39:19.744304",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Cine"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Filtran video íntimo de Flor Vigna y trasciende promoción en redes",
     "artista": "Flor Vigna",
     "intro": "¿Cómo impacta la reciente filtración de un video íntimo en la estrategia de contenido exclusivo de Flor Vigna?",
@@ -5857,19 +5871,5 @@
     "views": 0,
     "nota_dia": true,
     "categoria": "Internacional"
-  },
-  {
-    "opinion": true,
-    "tipo": "reportaje",
-    "titulo": "Rumor: Feige abriría la puerta a Gunn y el DCU queda en evidencia",
-    "artista": "James Gunn",
-    "intro": "Rumor: de acuerdo con reportes no confirmados, Kevin Feige respondió «Yeah, of course» cuando le preguntaron si Marvel querría a James Gunn de vuelta.",
-    "telegraph_url": "https://telegra.ph/Rumor-Feige-abriría-la-puerta-a-Gunn-y-el-DCU-queda-en-evidencia-12-18",
-    "url": "https://enelensayomedia.com/notas/rumor-feige-abriria-la-puerta-a-gunn-y-el-dcu-queda-en-evidencia-1218.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/rumor-feige-abriria-la-puerta-a-gunn-y-el-dcu-queda-en-evidencia-1218.jpg",
-    "fecha": "2026-12-18T12:28:43.226466",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Marvel y DCU"
   }
 ]
