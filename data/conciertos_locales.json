@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29 21:50",
+ "actualizado": "2026-12-30 05:01",
  "eventos": [
   {
    "id": "will-of-one|san-luis-potosi||x",
@@ -20326,23 +20326,6 @@
    "tipo": "banda"
   },
   {
-   "id": "danzonera-felipe-urban--orlando-y-su-gente--real-danzonera|ciudad-de-mexico|salon-los-angeles|2026-12-29",
-   "banda": "Danzonera Felipe Urban, Orlando y su gente, Real Danzonera",
-   "ciudad": "Ciudad de México",
-   "estado": "Distrito Federal",
-   "lat": null,
-   "lon": null,
-   "recinto": "Salón Los Ángeles",
-   "fecha": "2026-12-29",
-   "hora": "17:00",
-   "boletos": "",
-   "precio": "",
-   "genero": "",
-   "fuente": "Sitio de Salón Los Ángeles",
-   "tipo": "show",
-   "fuente_url": "https://salonlosangeles.mx/cartelera-2026/"
-  },
-  {
    "id": "gabo-pena|chihuahua||x",
    "banda": "Gabo peña",
    "ciudad": "Chihuahua",
@@ -25763,23 +25746,6 @@
    "fuente_url": "https://www.bajocircuito.com/eventos"
   },
   {
-   "id": "el-ultimo-show-del-ano|toluca|lando-foro-cultural|2026-12-29",
-   "banda": "EL ULTIMO SHOW DEL AÑO",
-   "ciudad": "Toluca",
-   "estado": "Estado de México",
-   "lat": 19.301128,
-   "lon": -99.65933,
-   "recinto": "Landó Foro Cultural",
-   "fecha": "2026-12-29",
-   "hora": "",
-   "boletos": "",
-   "precio": "",
-   "genero": "",
-   "fuente": "Sitio de Landó Foro Cultural",
-   "tipo": "show",
-   "fuente_url": "https://landoforo.myportfolio.com/cartelera-y-boletos"
-  },
-  {
    "id": "la-liga-del-rock|toluca|lando-foro-cultural|2027-01-08",
    "banda": "LA LIGA DEL ROCK",
    "ciudad": "Toluca",
@@ -26016,23 +25982,6 @@
    "fuente": "Sitio de Landó Foro Cultural",
    "tipo": "show",
    "fuente_url": "https://landoforo.myportfolio.com/cartelera-y-boletos"
-  },
-  {
-   "id": "martes-de-danzon|ciudad-de-mexico|salon-los-angeles|2026-12-29",
-   "banda": "Martes de danzón",
-   "ciudad": "Ciudad de México",
-   "estado": "Distrito Federal",
-   "lat": null,
-   "lon": null,
-   "recinto": "Salón Los Ángeles",
-   "fecha": "2026-12-29",
-   "hora": "17:00",
-   "boletos": "",
-   "precio": "",
-   "genero": "",
-   "fuente": "Sitio de Salón Los Ángeles",
-   "tipo": "show",
-   "fuente_url": "https://salonlosangeles.mx/cartelera-2026/"
   },
   {
    "id": "sesiones-estudio-diana-temporada-4--timoti-la-motocasco|guadalajara|teatro-diana|2027-01-28",
@@ -26754,60 +26703,6 @@
    "genero": "",
    "fuente": "búsqueda de bandas EEM",
    "tipo": "banda"
-  },
-  {
-   "id": "paula-y-paulitos---paula-chacon--daniel-vadillo--invitado-en-las-percusiones|ciudad-de-mexico|jazzatlan-capital|2026-12-29",
-   "banda": "Paula y Paulitos · Paula Chacón, Daniel Vadillo, Invitado en las Percusiones",
-   "ciudad": "Ciudad de México",
-   "estado": "Distrito Federal",
-   "lat": 19.4158966,
-   "lon": -99.1649284,
-   "recinto": "Jazzatlán Capital",
-   "fecha": "2026-12-29",
-   "hora": "",
-   "boletos": "",
-   "precio": "",
-   "genero": "Música en vivo",
-   "fuente": "Multiforo Digital",
-   "tipo": "show",
-   "fuente_url": "https://www.facebook.com/jazzatlancapital/posts/pfbid0KiLT8j7HqntixoyJRY4NqEnd3qZa3hqwL9EFoCYFNbi27mB4xKV6anpjFxodvgGUl",
-   "zona": "Roma Norte, Cuauhtémoc"
-  },
-  {
-   "id": "open-mic|ciudad-de-mexico|maestro-maguey|2026-12-29",
-   "banda": "OPEN MIC",
-   "ciudad": "Ciudad de México",
-   "estado": "Distrito Federal",
-   "lat": null,
-   "lon": null,
-   "recinto": "Maestro maguey",
-   "fecha": "2026-12-29",
-   "hora": "",
-   "boletos": "",
-   "precio": "",
-   "genero": "Música en vivo",
-   "fuente": "Multiforo Digital",
-   "tipo": "show",
-   "fuente_url": "https://www.instagram.com/p/DgiNr6bRDtq",
-   "zona": "San José Insurgentes, Benito Juárez"
-  },
-  {
-   "id": "jazz-romance---daniel-parker|metepec|parker-jazz-kitchen|2026-12-29",
-   "banda": "JAZZ Romance · Daniel Parker",
-   "ciudad": "Metepec",
-   "estado": "Estado de México",
-   "lat": null,
-   "lon": null,
-   "recinto": "Parker Jazz-Kitchen",
-   "fecha": "2026-12-29",
-   "hora": "09:00",
-   "boletos": "",
-   "precio": "Cover: $100",
-   "genero": "Música en vivo",
-   "fuente": "Multiforo Digital",
-   "tipo": "show",
-   "fuente_url": "https://www.instagram.com/p/DfsmLMfmEP_",
-   "zona": "San Francisco Coaxusco, Metepec"
   },
   {
    "id": "concierto-de-diego-ojeda|ciudad-de-mexico|el-breve-espacio|2026-12-30",
