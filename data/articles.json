@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Avengers: Doomsday cae más del 70% en su segundo fin de semana",
+    "artista": "Avengers: Doomsday",
+    "intro": "Avengers: Doomsday se desinfla en taquilla: la superproducción superó los 1,500 millones de dólares en taquilla…",
+    "telegraph_url": "https://telegra.ph/Avengers-Doomsday-cae-más-del-70-en-su-segundo-fin-de-semana-12-30",
+    "url": "https://enelensayomedia.com/notas/avengers-doomsday-cae-mas-del-70-en-su-segundo-fin-de-semana-1230.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/avengers-doomsday-cae-mas-del-70-en-su-segundo-fin-de-semana-1230.jpg",
+    "fecha": "2026-12-30T10:17:19.153625",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Marvel y DCU"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Zac Brown y Kendra Scott se separan siete meses después de su boda",
     "artista": "Zac Brown y Kendra Scott",
     "intro": "La pareja confirmó su separación a través de su representante, tras un matrimonio de siete meses en Santorini, Grecia, en medio de agendas exigentes y diferencias de residencia.",
@@ -5860,19 +5874,5 @@
     "fecha_original": "2026-12-18T09:05:40.393463",
     "ultima_actualizacion": "2026-12-21T16:40:22.245506",
     "actualizada": true
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Benidorm Fest 2027",
-    "artista": "Benidorm Fest 2027",
-    "intro": "El 15 de diciembre de 2026, RTVE publicó los adelantos de las 18 canciones a concurso de la sexta edición del Benidorm Fest.",
-    "telegraph_url": "https://telegra.ph/Benidorm-Fest-2027-12-18",
-    "url": "https://enelensayomedia.com/notas/benidorm-fest-2027-1218.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/benidorm-fest-2027-1218.jpg",
-    "fecha": "2026-12-18T08:48:25.265706",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Cultura"
   }
 ]
