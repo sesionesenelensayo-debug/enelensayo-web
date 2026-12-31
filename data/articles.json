@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "El Equipo Azul gana el Duelo de los Enigmas de Exatlón México 2026",
+    "artista": "Exatlón México 2026",
+    "intro": "El Equipo Azul se coronó vencedor del Duelo de los Enigmas de Exatlón México 2026 el martes 29 de diciembre, al superar al Equipo Rojo en una definición por relevos.",
+    "telegraph_url": "https://telegra.ph/El-Equipo-Azul-gana-el-Duelo-de-los-Enigmas-de-Exatlón-México-2026-12-31",
+    "url": "https://enelensayomedia.com/notas/el-equipo-azul-gana-el-duelo-de-los-enigmas-de-exatlon-mexico-2026-1230.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/el-equipo-azul-gana-el-duelo-de-los-enigmas-de-exatlon-mexico-2026-1230.jpg",
+    "fecha": "2026-12-30T19:22:22.141206",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reality"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Fuerza Regida anuncia residencia histórica en Palacio de los Deportes 2027",
     "artista": "Fuerza Regida",
     "intro": "Fuerza Regida realizará una residencia histórica en el Palacio de los Deportes de la Ciudad de México del 28 de enero al 7 de febrero de 2027…",
@@ -5860,19 +5874,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Escena local"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Equipo Rojo triunfa en la Batalla por la Supervivencia de Exatlón México",
-    "artista": "Exatlón México",
-    "intro": "El Equipo Rojo se impuso en la Batalla por la Supervivencia de Exatlón México el viernes 18 de diciembre, consolidando su desempeño tras la victoria anunciada el 13 de diciembre contra el Equipo Azul.",
-    "telegraph_url": "https://telegra.ph/Equipo-Rojo-triunfa-en-la-Batalla-por-la-Supervivencia-de-Exatlón-México-12-19",
-    "url": "https://enelensayomedia.com/notas/equipo-rojo-triunfa-en-la-batalla-por-la-supervivencia-de-exatlon-mexi-1219.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/equipo-rojo-triunfa-en-la-batalla-por-la-supervivencia-de-exatlon-mexi-1219.jpg",
-    "fecha": "2026-12-19T09:29:53.267288",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Reality"
   }
 ]
