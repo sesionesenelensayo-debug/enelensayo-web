@@ -2,6 +2,21 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "3 anécdotas locas de Val Kilmer: tumba, Batman y hombre perro",
+    "artista": "Val Kilmer",
+    "intro": "En el video publicado por el canal En el Ensayo Media se comparten tres anécdotas inusuales del actor Val Kilmer.",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/3-anecdotas-locas-de-val-kilmer-tumba-batman-y-hombre-perro-1231.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/3-anecdotas-locas-de-val-kilmer-tumba-batman-y-hombre-perro-1231.jpg",
+    "fecha": "2026-12-31T16:46:18.554015",
+    "author": "Oliver Ken",
+    "views": 0,
+    "archivo": true,
+    "categoria": "Cine"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "DragonSword: Awakening supera 500,000 copias y confirma Switch 2",
     "artista": "DragonSword: Awakening",
     "intro": "DragonSword: Awakening superó las 500,000 copias vendidas desde su lanzamiento en julio de 2026, consolidándose como un RPG de acción y aventura con mundo abierto…",
@@ -5853,19 +5868,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Chisme internacional"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Polémicas y romances sacuden La Granja VIP",
-    "artista": "Participantes de La Granja VIP",
-    "intro": "El reality show La Granja VIP concentra la atención tras revelarse una serie de enfrentamientos, romances y controversias entre sus participantes.",
-    "telegraph_url": "https://telegra.ph/Polémicas-y-romances-sacuden-La-Granja-VIP-12-20",
-    "url": "https://enelensayomedia.com/notas/polemicas-y-romances-sacuden-la-granja-vip-1220.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/polemicas-y-romances-sacuden-la-granja-vip-1220.jpg",
-    "fecha": "2026-12-20T09:09:58.229718",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Reality"
   }
 ]

@@ -125,124 +125,124 @@
   {
    "n": 1,
    "nombre": "Fuerza Regida",
-   "valor": 7275645,
+   "valor": 7790459,
    "url": "https://open.spotify.com/artist/0ys2OFYzWYB5hRDLCsBqxt"
   },
   {
    "n": 2,
    "nombre": "Neton Vega",
-   "valor": 5137258,
+   "valor": 5316444,
    "url": "https://open.spotify.com/artist/6pV5zH2LzjOUHaAvENdMMa"
   },
   {
    "n": 3,
-   "nombre": "Omar Camacho",
-   "valor": 3034726,
-   "url": "https://open.spotify.com/artist/0rUu2qzqezBrCddX1RuUyJ"
+   "nombre": "Junior H",
+   "valor": 3237443,
+   "url": "https://open.spotify.com/artist/7Gi6gjaWy3DxyilpF1a8Is"
   },
   {
    "n": 4,
-   "nombre": "Natanael Cano",
-   "valor": 2935659,
-   "url": "https://open.spotify.com/artist/0elWFr7TW8piilVRYJUe4P"
+   "nombre": "Omar Camacho",
+   "valor": 2874646,
+   "url": "https://open.spotify.com/artist/0rUu2qzqezBrCddX1RuUyJ"
   },
   {
    "n": 5,
-   "nombre": "Junior H",
-   "valor": 2756519,
-   "url": "https://open.spotify.com/artist/7Gi6gjaWy3DxyilpF1a8Is"
+   "nombre": "Natanael Cano",
+   "valor": 2760403,
+   "url": "https://open.spotify.com/artist/0elWFr7TW8piilVRYJUe4P"
   },
   {
    "n": 6,
    "nombre": "Victor Mendivil",
-   "valor": 2463090,
+   "valor": 2489535,
    "url": "https://open.spotify.com/artist/5YqI7p8zYsOpKJtjxYdOce"
   },
   {
    "n": 7,
    "nombre": "Peso Pluma",
-   "valor": 2174875,
+   "valor": 2237412,
    "url": "https://open.spotify.com/artist/12GqGscKJx3aE4t07u7eVZ"
   },
   {
    "n": 8,
    "nombre": "Rey Quinto",
-   "valor": 2016862,
+   "valor": 1998472,
    "url": "https://open.spotify.com/artist/7EpdzasUopr1eDw9i66Of0"
   },
   {
    "n": 9,
-   "nombre": "Calle 24",
-   "valor": 1616396,
-   "url": "https://open.spotify.com/artist/6dLuQ5qXxIuWc5urxfIiZR"
-  },
-  {
-   "n": 10,
-   "nombre": "Moy Bobadilla",
-   "valor": 1608085,
-   "url": "https://open.spotify.com/artist/6H8yLg2ml8H94LRjriezMR"
-  },
-  {
-   "n": 11,
-   "nombre": "KAROL G",
-   "valor": 1331625,
-   "url": "https://open.spotify.com/artist/790FomKkXshlbRYZFtlgla"
-  },
-  {
-   "n": 12,
-   "nombre": "Herencia De Grandes",
-   "valor": 1288394,
-   "url": "https://open.spotify.com/artist/0ocHleb3SllGNQQcDH35Xz"
-  },
-  {
-   "n": 13,
-   "nombre": "LOS DOS DE TAMAULIPAS",
-   "valor": 1200616,
-   "url": "https://open.spotify.com/artist/77Zc5MMUIMJriEDAcaDspi"
-  },
-  {
-   "n": 14,
-   "nombre": "Clave Especial",
-   "valor": 1185207,
-   "url": "https://open.spotify.com/artist/0NlNru2YcUz6RbnpYGQz26"
-  },
-  {
-   "n": 15,
-   "nombre": "La Arrolladora Banda El Limón De Rene Camacho",
-   "valor": 1172790,
-   "url": "https://open.spotify.com/artist/5bSfBBCxY8QAk4Pifveisz"
-  },
-  {
-   "n": 16,
    "nombre": "Tito Double P",
-   "valor": 1166046,
+   "valor": 1718377,
    "url": "https://open.spotify.com/artist/5eumcnUkdmGvkvcsx1WFNG"
   },
   {
-   "n": 17,
+   "n": 10,
+   "nombre": "Calle 24",
+   "valor": 1691256,
+   "url": "https://open.spotify.com/artist/6dLuQ5qXxIuWc5urxfIiZR"
+  },
+  {
+   "n": 11,
+   "nombre": "Clave Especial",
+   "valor": 1591056,
+   "url": "https://open.spotify.com/artist/0NlNru2YcUz6RbnpYGQz26"
+  },
+  {
+   "n": 12,
    "nombre": "Bad Bunny",
-   "valor": 1142929,
+   "valor": 1484336,
    "url": "https://open.spotify.com/artist/4q3ewBCX7sLwd24euuV69X"
   },
   {
+   "n": 13,
+   "nombre": "Moy Bobadilla",
+   "valor": 1473952,
+   "url": "https://open.spotify.com/artist/6H8yLg2ml8H94LRjriezMR"
+  },
+  {
+   "n": 14,
+   "nombre": "KAROL G",
+   "valor": 1434844,
+   "url": "https://open.spotify.com/artist/790FomKkXshlbRYZFtlgla"
+  },
+  {
+   "n": 15,
+   "nombre": "Herencia De Grandes",
+   "valor": 1382035,
+   "url": "https://open.spotify.com/artist/0ocHleb3SllGNQQcDH35Xz"
+  },
+  {
+   "n": 16,
+   "nombre": "LOS DOS DE TAMAULIPAS",
+   "valor": 1357305,
+   "url": "https://open.spotify.com/artist/77Zc5MMUIMJriEDAcaDspi"
+  },
+  {
+   "n": 17,
+   "nombre": "La Arrolladora Banda El Limón De Rene Camacho",
+   "valor": 1346193,
+   "url": "https://open.spotify.com/artist/5bSfBBCxY8QAk4Pifveisz"
+  },
+  {
    "n": 18,
-   "nombre": "Grupo Firme",
-   "valor": 1001769,
-   "url": "https://open.spotify.com/artist/1dKdetem2xEmjgvyymzytS"
+   "nombre": "Cardenales De Nuevo León",
+   "valor": 1113664,
+   "url": "https://open.spotify.com/artist/0GpuSge5ffZ053NhXxgQkV"
   },
   {
    "n": 19,
-   "nombre": "Valentín Elizalde",
-   "valor": 975425,
-   "url": "https://open.spotify.com/artist/3CAhiUHkUYT1mFtVHM9SHA"
+   "nombre": "Lenin Ramírez",
+   "valor": 1102888,
+   "url": "https://open.spotify.com/artist/3hTffafUYLLgO4yuPAxb5U"
   },
   {
    "n": 20,
-   "nombre": "Lenin Ramírez",
-   "valor": 915147,
-   "url": "https://open.spotify.com/artist/3hTffafUYLLgO4yuPAxb5U"
+   "nombre": "Valentín Elizalde",
+   "valor": 1097955,
+   "url": "https://open.spotify.com/artist/3CAhiUHkUYT1mFtVHM9SHA"
   }
  ],
  "fuente": "Spotify vía kworb.net",
- "actualizado": "2026-12-31 14:45"
+ "actualizado": "2026-12-31 16:47"
 }
