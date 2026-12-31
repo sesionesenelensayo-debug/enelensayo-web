@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Lara Álvarez y Francisco Cacho rompen tres semanas después de revelar su romance",
+    "artista": "Lara Álvarez",
+    "intro": "Lara Álvarez y Francisco Cacho, conocido como el 'chico del tiempo' de La Sexta, pusieron fin a su relación apenas tres semanas después de que ésta se hiciera pública.",
+    "telegraph_url": "https://telegra.ph/Lara-Álvarez-y-Francisco-Cacho-rompen-tres-semanas-después-de-revelar-su-romance-12-31",
+    "url": "https://enelensayomedia.com/notas/lara-alvarez-y-francisco-cacho-rompen-tres-semanas-despues-de-revelar-1230.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/lara-alvarez-y-francisco-cacho-rompen-tres-semanas-despues-de-revelar-1230.jpg",
+    "fecha": "2026-12-30T20:03:37.218717",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Chisme"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "HBO Max anuncia aumento de tarifas en 2027; Netflix, Disney+ y Prime revelan sus precios",
     "artista": "Netflix, HBO Max, Disney+, Prime Video",
     "intro": "A partir del 8 de enero de 2027 HBO Max actualizará sus tarifas en México, mientras que Netflix, Disney+ y Amazon Prime ya publicaron los precios que cobrarán a partir del 1 de enero.",
@@ -5863,19 +5877,5 @@
     "fecha_original": "2026-12-18T19:05:22.249089",
     "ultima_actualizacion": "2026-12-20T10:13:15.073000",
     "actualizada": true
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Cuatro gladiadores van por la Gran Alternativa",
-    "artista": "Gran Alternativa",
-    "intro": "La Arena Puebla se prepara para albergar la gran final de la Gran Alternativa 2026 del Consejo Mundial de Lucha Libre, programada para llevarse a cabo el 25 de diciembre de 2026.",
-    "telegraph_url": "https://telegra.ph/Cuatro-gladiadores-van-por-la-Gran-Alternativa-12-19",
-    "url": "https://enelensayomedia.com/notas/cuatro-gladiadores-van-por-la-gran-alternativa-1219.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/cuatro-gladiadores-van-por-la-gran-alternativa-1219.jpg",
-    "fecha": "2026-12-19T10:15:21.678858",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Luchas"
   }
 ]
