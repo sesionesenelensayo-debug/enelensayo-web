@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Tres anécdotas de Val Kilmer: una tumba de regalo, Batman y el hombre perro",
+    "artista": "Val Kilmer",
+    "intro": "Kurt Russell le regaló una tumba a Val Kilmer cuando terminaron de filmar Tombstone, y Kilmer le contestó con otro regalo: un terreno con vista al mismo cementerio.",
+    "telegraph_url": "https://telegra.ph/Tres-anécdotas-de-Val-Kilmer-una-tumba-de-regalo-Batman-y-el-hombre-perro-12-31",
+    "url": "https://enelensayomedia.com/notas/tres-anecdotas-de-val-kilmer-una-tumba-de-regalo-batman-y-el-hombre-pe-1231.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/tres-anecdotas-de-val-kilmer-una-tumba-de-regalo-batman-y-el-hombre-pe-1231.jpg",
+    "fecha": "2026-12-31T15:02:00.621017",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Cine"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "En enero de 2027 HBO Max estrena 13 películas y nuevas temporadas",
     "artista": "HBO Max",
     "intro": "Enero de 2027 llega a la plataforma con la temporada 3 de 'The Pitt', la película 'Amarga Navidad' de Pedro Almodóvar y series documentales como 'El gurú influencer'.",
@@ -5859,19 +5873,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Cine"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Niños de Ojos Negros",
-    "artista": "los Niños de Ojos Negros",
-    "intro": "Leyenda urbana sobre niños con ojos negros que piden entrar",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/ninos-de-ojos-negros-1220.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/ninos-de-ojos-negros-1220.jpg",
-    "fecha": "2026-12-20T08:21:57.266648",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Historias de terror"
   }
 ]
