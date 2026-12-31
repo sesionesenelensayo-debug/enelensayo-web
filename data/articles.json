@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Actores de doblaje exigen protección frente al uso de IA en Netflix",
+    "artista": "Actores de doblaje",
+    "intro": "Actores de doblaje alemán se negaron a trabajar para Netflix en enero de 2026 al descubrir que los nuevos contratos permitían entrenar IA con sus voces.",
+    "telegraph_url": "https://telegra.ph/Actores-de-doblaje-exigen-protección-frente-al-uso-de-IA-en-Netflix-12-31",
+    "url": "https://enelensayomedia.com/notas/actores-de-doblaje-exigen-proteccion-frente-al-uso-de-ia-en-netflix-1231.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/actores-de-doblaje-exigen-proteccion-frente-al-uso-de-ia-en-netflix-1231.jpg",
+    "fecha": "2026-12-31T13:12:40.995459",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reportaje"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Macky González busca diputación local en Coyoacán con MC",
     "artista": "Macky González",
     "intro": "Amancay \"Macky\" González Franco, conocida exfigura del programa televisivo Exatlón y actual diputada federal…",
@@ -5865,19 +5879,5 @@
     "fecha_original": "2026-12-19T21:09:00.704224",
     "ultima_actualizacion": "2026-12-23T11:00:52.569341",
     "actualizada": true
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "El Callejón del Beso: historia, leyenda y atractivo turístico de Guanajuato",
-    "artista": "el Callejón del Beso y otras leyendas de Guanajuato",
-    "intro": "Descubre la ubicación, la tradición y la leyenda no confirmada del famoso callejón del centro histórico.",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/el-callejon-del-beso-historia-leyenda-y-atractivo-turistico-de-guanaju-1219.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/el-callejon-del-beso-historia-leyenda-y-atractivo-turistico-de-guanaju-1219.jpg",
-    "fecha": "2026-12-19T20:17:25.124676",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Historias de terror"
   }
 ]
