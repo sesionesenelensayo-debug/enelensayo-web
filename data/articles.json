@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Sabrina Anriquez dará voz a Emergencias en Carlos Paz",
+    "artista": "Sabrina Anriquez",
+    "intro": "Sabrina Anriquez será la voz principal de Emergencias, la primera revista de Termas que llega a Carlos Paz.",
+    "telegraph_url": "https://telegra.ph/Sabrina-Anriquez-dará-voz-a-Emergencias-en-Carlos-Paz-12-31",
+    "url": "https://enelensayomedia.com/notas/sabrina-anriquez-dara-voz-a-emergencias-en-carlos-paz-1231.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/sabrina-anriquez-dara-voz-a-emergencias-en-carlos-paz-1231.jpg",
+    "fecha": "2026-12-31T15:48:39.324982",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reportaje"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Violencia contra corridos tumbados marca 2026 en México",
     "artista": "corridos tumbados",
     "intro": "Durante 2026, al menos 42 agresiones contra artistas de corridos tumbados se registraron en 16 estados mexicanos, incluyendo ataques armados y homicidios.",
@@ -5856,19 +5870,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Cultura"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Jason Momoa sufre desgarro de tendón durante rodaje de Dune 3",
-    "artista": "Jason Momoa",
-    "intro": "El actor Jason Momoa sufrió un desgarro en el tendón de la corva mientras realizaba una escena de combate en el rodaje de 'Dune: Parte Tres'.",
-    "telegraph_url": "https://telegra.ph/Jason-Momoa-sufre-desgarro-de-tendón-durante-rodaje-de-Dune-3-12-20",
-    "url": "https://enelensayomedia.com/notas/jason-momoa-sufre-desgarro-de-tendon-durante-rodaje-de-dune-3-1220.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/jason-momoa-sufre-desgarro-de-tendon-durante-rodaje-de-dune-3-1220.jpg",
-    "fecha": "2026-12-20T08:22:40.942015",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Cine"
   }
 ]
