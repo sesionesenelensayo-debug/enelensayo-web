@@ -1,6 +1,20 @@
 [
   {
     "opinion": false,
+    "tipo": "reportaje",
+    "titulo": "Bruno Mars rompe récord histórico en Billboard",
+    "artista": "Bruno Mars",
+    "intro": "Bruno Mars ha alcanzado un hito histórico en las listas de popularidad al sumar 49 semanas en el primer lugar del ranking Hot R&B Songs con su sencillo \"I Just Might\".",
+    "telegraph_url": "https://telegra.ph/Bruno-Mars-rompe-récord-histórico-en-Billboard-12-31",
+    "url": "https://enelensayomedia.com/notas/bruno-mars-rompe-record-historico-en-billboard-1231.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/bruno-mars-rompe-record-historico-en-billboard-1231.jpg",
+    "fecha": "2026-12-31T11:17:20.877077",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Música"
+  },
+  {
+    "opinion": false,
     "tipo": "noticia",
     "titulo": "Joy Huerta suma el 19 de febrero en el Auditorio Nacional con «El Amor de México",
     "artista": "Joy Huerta",
@@ -5719,20 +5733,6 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Historias de terror"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Luck Ra estrena Bombón junto a los productores de Despacito",
-    "artista": "Luck Ra",
-    "intro": "El artista cordobés Luck Ra presenta «Bombón», su nueva canción disponible en todas las plataformas digitales.",
-    "telegraph_url": "https://telegra.ph/Luck-Ra-estrena-Bombón-junto-a-los-productores-de-Despacito-12-20",
-    "url": "https://enelensayomedia.com/notas/luck-ra-estrena-bombon-junto-a-los-productores-de-despacito-1220.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/luck-ra-estrena-bombon-junto-a-los-productores-de-despacito-1220.jpg",
-    "fecha": "2026-12-20T08:21:01.519206",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Música"
   },
   {
     "opinion": false,
