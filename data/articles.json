@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Joy Huerta confirma segunda fecha en el Auditorio Nacional",
+    "artista": "Joy Huerta",
+    "intro": "La artista conocida como &Joy confirma una segunda fecha para su gira \"El Amor de México\" en el Auditorio Nacional de la Ciudad de México.",
+    "telegraph_url": "https://telegra.ph/Joy-Huerta-confirma-segunda-fecha-en-el-Auditorio-Nacional-12-31",
+    "url": "https://enelensayomedia.com/notas/joy-huerta-confirma-segunda-fecha-en-el-auditorio-nacional-1231.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/joy-huerta-confirma-segunda-fecha-en-el-auditorio-nacional-1231.jpg",
+    "fecha": "2026-12-31T08:34:21.357799",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reportaje"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Salem 1692: El juicio que marcó la historia de Massachusetts",
     "artista": "la Casa de las Brujas de Salem y los juicios de 1692",
     "intro": "En el invierno de 1692, una pequeña aldea puritana en la colonia de Massachusetts se convirtió en el escenario del episodio más célebre de persecución por brujería en América del Norte.",
@@ -5868,19 +5882,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Doblaje"
-  },
-  {
-    "opinion": true,
-    "tipo": "reportaje",
-    "titulo": "Man of Tomorrow: un logotipo y la desesperación de DC",
-    "artista": "Man of Tomorrow",
-    "intro": "El universo cinematográfico que heredamos de la desastrosa gestión anterior sigue dando tumbos en su intento por encontrar una identidad que jamás tendrá.",
-    "telegraph_url": "https://telegra.ph/Man-of-Tomorrow-un-logotipo-y-la-desesperación-de-DC-12-19",
-    "url": "https://enelensayomedia.com/notas/man-of-tomorrow-un-logotipo-y-la-desesperacion-de-dc-1219.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/man-of-tomorrow-un-logotipo-y-la-desesperacion-de-dc-1219.jpg",
-    "fecha": "2026-12-19T12:09:52.704433",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Marvel y DCU"
   }
 ]
