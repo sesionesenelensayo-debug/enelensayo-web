@@ -1,6 +1,20 @@
 [
   {
     "opinion": false,
+    "tipo": "reportaje",
+    "titulo": "Shangri-La Frontier temporada 3 estrena el 10 de enero de 2027 en Crunchyroll México",
+    "artista": "Shangri-La Frontier",
+    "intro": "La tercera temporada de Shangri-La Frontier llega a México el domingo 10 de enero de 2027 en Crunchyroll, con doblaje al español latino confirmado para el invierno 2027.",
+    "telegraph_url": "https://telegra.ph/Shangri-La-Frontier-temporada-3-estrena-el-10-de-enero-de-2027-en-Crunchyroll-México-12-31",
+    "url": "https://enelensayomedia.com/notas/shangri-la-frontier-temporada-3-estrena-el-10-de-enero-de-2027-en-crun-1230.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/shangri-la-frontier-temporada-3-estrena-el-10-de-enero-de-2027-en-crun-1230.jpg",
+    "fecha": "2026-12-30T22:57:01.406968",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reportaje"
+  },
+  {
+    "opinion": false,
     "tipo": "noticia",
     "titulo": "Joy Huerta suma el 19 de febrero en el Auditorio Nacional con «El Amor de México",
     "artista": "Joy Huerta",
@@ -5866,19 +5880,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Televisión"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "WestCOL domina Kick: el rey del streaming suma más seguidores",
-    "artista": "WestCOL",
-    "intro": "¡Puro fuego en el streaming latino! Mientras la batalla por la cima digital arde en las plataformas, el parcero colombiano Luis Fernando Villa Álvarez, mejor conocido como WestCOL…",
-    "telegraph_url": "https://telegra.ph/WestCOL-domina-Kick-el-rey-del-streaming-suma-más-seguidores-12-19",
-    "url": "https://enelensayomedia.com/notas/westcol-domina-kick-el-rey-del-streaming-suma-mas-seguidores-1219.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/westcol-domina-kick-el-rey-del-streaming-suma-mas-seguidores-1219.jpg",
-    "fecha": "2026-12-19T11:29:01.652602",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Streaming"
   }
 ]
