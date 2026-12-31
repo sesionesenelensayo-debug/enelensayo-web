@@ -1,11 +1,6 @@
 {
- "actualizado": "2026-12-31 01:28",
+ "actualizado": "2026-12-31 04:35",
  "general": [
-  {
-   "titulo": "El legado de George Michael en el pop",
-   "url": "https://enelensayomedia.com/notas/el-legado-de-george-michael-en-el-pop-1225.html",
-   "visitas": 9
-  },
   {
    "titulo": "Snape ya estaba escrito: HBO, Rowling y la agenda que corrige los libros",
    "url": "https://enelensayomedia.com/notas/snape-ya-estaba-escrito-hbo-rowling-y-la-agenda-que-corrige-los-libros-1227.html",
@@ -17,9 +12,9 @@
    "visitas": 8
   },
   {
-   "titulo": "Rumor: Superman Arkham y la decepción que hereda el DCU de Gunn",
-   "url": "https://enelensayomedia.com/notas/rumor-superman-arkham-y-la-decepcion-que-hereda-el-dcu-de-gunn-1226.html",
-   "visitas": 8
+   "titulo": "Jenni Rivera: Lo confirmado de su último vuelo",
+   "url": "https://enelensayomedia.com/notas/jenni-rivera-lo-confirmado-de-su-ultimo-vuelo-1227.html",
+   "visitas": 7
   },
   {
    "titulo": "Robert Downey Jr. confiesa su depresión previa a Avengers: Doomsday",
@@ -27,34 +22,17 @@
    "visitas": 6
   },
   {
-   "titulo": "Jenni Rivera: Lo confirmado de su último vuelo",
-   "url": "https://enelensayomedia.com/notas/jenni-rivera-lo-confirmado-de-su-ultimo-vuelo-1227.html",
+   "titulo": "Rumor: Secret Wars contemplaría Maestro, simbiontes y Miles Morales",
+   "url": "https://enelensayomedia.com/notas/rumor-secret-wars-contemplaria-maestro-simbiontes-y-miles-morales-1227.html",
+   "visitas": 6
+  },
+  {
+   "titulo": "El Cascanueces celebra 25 años en el Auditorio Nacional",
+   "url": "https://enelensayomedia.com/notas/el-cascanueces-celebra-25-anos-en-el-auditorio-nacional-1227.html",
    "visitas": 6
   }
  ],
  "categorias": {
-  "reportaje": [
-   {
-    "titulo": "El legado de George Michael en el pop",
-    "url": "https://enelensayomedia.com/notas/el-legado-de-george-michael-en-el-pop-1225.html",
-    "visitas": 9
-   },
-   {
-    "titulo": "Jenni Rivera: Lo confirmado de su último vuelo",
-    "url": "https://enelensayomedia.com/notas/jenni-rivera-lo-confirmado-de-su-ultimo-vuelo-1227.html",
-    "visitas": 6
-   },
-   {
-    "titulo": "El fallecimiento de Pedro Armendáriz Jr. en Nueva York",
-    "url": "https://enelensayomedia.com/notas/el-fallecimiento-de-pedro-armendariz-jr-en-nueva-york-1226.html",
-    "visitas": 6
-   },
-   {
-    "titulo": "La trayectoria y legado de Lemmy Kilmister",
-    "url": "https://enelensayomedia.com/notas/la-trayectoria-y-legado-de-lemmy-kilmister-1228.html",
-    "visitas": 4
-   }
-  ],
   "agenda woke": [
    {
     "titulo": "Snape ya estaba escrito: HBO, Rowling y la agenda que corrige los libros",
@@ -74,22 +52,29 @@
     "visitas": 6
    },
    {
-    "titulo": "LEGO Los Increíbles desaparece de las tiendas digitales",
-    "url": "https://enelensayomedia.com/notas/lego-los-increibles-desaparece-de-las-tiendas-digitales-1224.html",
-    "visitas": 6
-   },
-   {
     "titulo": "Katsura Hashino confirma un nuevo RPG de Atlus y propone JRPG 3.0",
     "url": "https://enelensayomedia.com/notas/katsura-hashino-confirma-un-nuevo-rpg-de-atlus-y-propone-jrpg-3-0-1228.html",
     "visitas": 5
+   },
+   {
+    "titulo": "Game Freak confirma Pokémon Viento y Oleaje para 2027",
+    "url": "https://enelensayomedia.com/notas/game-freak-confirma-pokemon-viento-y-oleaje-para-2027-1228.html",
+    "visitas": 4
+   }
+  ],
+  "reportaje": [
+   {
+    "titulo": "Jenni Rivera: Lo confirmado de su último vuelo",
+    "url": "https://enelensayomedia.com/notas/jenni-rivera-lo-confirmado-de-su-ultimo-vuelo-1227.html",
+    "visitas": 7
+   },
+   {
+    "titulo": "La trayectoria y legado de Lemmy Kilmister",
+    "url": "https://enelensayomedia.com/notas/la-trayectoria-y-legado-de-lemmy-kilmister-1228.html",
+    "visitas": 4
    }
   ],
   "marvel y dcu": [
-   {
-    "titulo": "Rumor: Superman Arkham y la decepción que hereda el DCU de Gunn",
-    "url": "https://enelensayomedia.com/notas/rumor-superman-arkham-y-la-decepcion-que-hereda-el-dcu-de-gunn-1226.html",
-    "visitas": 8
-   },
    {
     "titulo": "Robert Downey Jr. confiesa su depresión previa a Avengers: Doomsday",
     "url": "https://enelensayomedia.com/notas/robert-downey-jr-confiesa-su-depresion-previa-a-avengers-doomsday-1229.html",
@@ -104,6 +89,11 @@
     "titulo": "Kevin Feige confirma que 'Avengers: Secret Wars' será el único estreno de MCU en cines en 2027",
     "url": "https://enelensayomedia.com/notas/kevin-feige-confirma-que-avengers-secret-wars-sera-el-unico-estreno-de-1227.html",
     "visitas": 6
+   },
+   {
+    "titulo": "Avengers: Doomsday cae más del 70% en su segundo fin de semana",
+    "url": "https://enelensayomedia.com/notas/avengers-doomsday-cae-mas-del-70-en-su-segundo-fin-de-semana-1230.html",
+    "visitas": 5
    }
   ],
   "conciertos": [
@@ -113,65 +103,14 @@
     "visitas": 6
    },
    {
-    "titulo": "Panteón Rococó cierra su historia hoy en el Estadio GNP",
-    "url": "https://enelensayomedia.com/notas/panteon-rococo-cierra-su-historia-hoy-en-el-estadio-gnp-1226.html",
-    "visitas": 5
-   },
-   {
-    "titulo": "Pim Pau celebra diez años de Recreo en el Teatro Cantoral",
-    "url": "https://enelensayomedia.com/notas/pim-pau-celebra-diez-anos-de-recreo-en-el-teatro-cantoral-1225.html",
-    "visitas": 5
-   },
-   {
     "titulo": "The Warning en el Estadio GNP Seguros: 5 de febrero de 2027",
     "url": "https://enelensayomedia.com/notas/the-warning-en-el-estadio-gnp-seguros-5-de-febrero-de-2027-1230.html",
     "visitas": 4
-   }
-  ],
-  "música": [
-   {
-    "titulo": "Rodrigo habría liderado 2026 con seis semanas en el #1 de Billboard 200",
-    "url": "https://enelensayomedia.com/notas/rodrigo-habria-liderado-2026-con-seis-semanas-en-el-1-de-billboard-200-1227.html",
-    "visitas": 6
    },
    {
-    "titulo": "Jisoo anuncia 'blur', su primer álbum solista, para abril de 2027",
-    "url": "https://enelensayomedia.com/notas/jisoo-anuncia-blur-su-primer-album-solista-para-abril-de-2027-1227.html",
-    "visitas": 5
-   },
-   {
-    "titulo": "Jorge Drexler habla de Taracá y sus Grammy 2027 desde el estudio",
-    "url": "https://enelensayomedia.com/notas/jorge-drexler-habla-de-taraca-y-sus-grammy-2027-desde-el-estudio-1230.html",
-    "visitas": 4
-   }
-  ],
-  "reality": [
-   {
-    "titulo": "Exatlón México 2026: Rojos vs Azules en duelo decisivo por La Villa 360",
-    "url": "https://enelensayomedia.com/notas/exatlon-mexico-2026-rojos-vs-azules-en-duelo-decisivo-por-la-villa-360-1224.html",
-    "visitas": 6
-   },
-   {
-    "titulo": "Manelyk mostró enojo tras la final de La Granja VIP, dice su hija",
-    "url": "https://enelensayomedia.com/notas/manelyk-mostro-enojo-tras-la-final-de-la-granja-vip-dice-su-hija-1230.html",
-    "visitas": 4
-   },
-   {
-    "titulo": "Exatlón México: Equipo Azul gana Villa 360",
-    "url": "https://enelensayomedia.com/notas/exatlon-mexico-equipo-azul-gana-villa-360-1225.html",
-    "visitas": 4
-   }
-  ],
-  "televisión": [
-   {
-    "titulo": "Harry Potter estrena temporada en HBO Max esta navidad",
-    "url": "https://enelensayomedia.com/notas/harry-potter-estrena-temporada-en-hbo-max-esta-navidad-1224.html",
-    "visitas": 6
-   },
-   {
-    "titulo": "Una familia de diez cierra su historia: último capítulo hoy a las 20:00 por Las Estrellas",
-    "url": "https://enelensayomedia.com/notas/una-familia-de-diez-cierra-su-historia-ultimo-capitulo-hoy-a-las-20-00-1227.html",
-    "visitas": 4
+    "titulo": "Fangoria anuncia su primer concierto en el Auditorio Nacional",
+    "url": "https://enelensayomedia.com/notas/fangoria-anuncia-su-primer-concierto-en-el-auditorio-nacional-1230.html",
+    "visitas": 2
    }
   ],
   "cultura": [
@@ -186,22 +125,17 @@
     "visitas": 5
    },
    {
-    "titulo": "Lugares para apreciar la obra de David Manzur tras su partida",
-    "url": "https://enelensayomedia.com/notas/lugares-para-apreciar-la-obra-de-david-manzur-tras-su-partida-1226.html",
-    "visitas": 4
+    "titulo": "Actividades en CDMX por el cumpleaños de V de BTS",
+    "url": "https://enelensayomedia.com/notas/actividades-en-cdmx-por-el-cumpleanos-de-v-de-bts-1230.html",
+    "visitas": 3
+   },
+   {
+    "titulo": "Claudia Sheinbaum corre al ritmo de Maná en video publicado en redes",
+    "url": "https://enelensayomedia.com/notas/claudia-sheinbaum-corre-al-ritmo-de-mana-en-video-publicado-en-redes-1227.html",
+    "visitas": 3
    }
   ],
   "doblaje": [
-   {
-    "titulo": "Cristian Franco da voz a James Potter en la serie de HBO",
-    "url": "https://enelensayomedia.com/notas/cristian-franco-da-voz-a-james-potter-en-la-serie-de-hbo-1226.html",
-    "visitas": 5
-   },
-   {
-    "titulo": "Hit & Run remaster llega con doblaje al español latino y castellano en 2027",
-    "url": "https://enelensayomedia.com/notas/hit-run-remaster-llega-con-doblaje-al-espanol-latino-y-castellano-en-2-1224.html",
-    "visitas": 5
-   },
    {
     "titulo": "Shangri-La Frontier temporada 3 estrena el 10 de enero de 2027 en Crunchyroll México",
     "url": "https://enelensayomedia.com/notas/shangri-la-frontier-temporada-3-estrena-el-10-de-enero-de-2027-en-crun-1230.html",
@@ -211,45 +145,77 @@
     "titulo": "Psyren episodio 11: nuevos capítulos llegan el 28 de marzo de 2027",
     "url": "https://enelensayomedia.com/notas/psyren-episodio-11-nuevos-capitulos-llegan-el-28-de-marzo-de-2027-1228.html",
     "visitas": 4
+   },
+   {
+    "titulo": "Dragon Ball Super: Beerus estrena el episodio 7 con doblaje latino; los seguidores encuentran tomas alternativas",
+    "url": "https://enelensayomedia.com/notas/dragon-ball-super-beerus-estrena-el-episodio-7-con-doblaje-latino-los-1228.html",
+    "visitas": 4
+   },
+   {
+    "titulo": "One Punch Man: doblaje y cierre de pelea contra Garou en febrero",
+    "url": "https://enelensayomedia.com/notas/one-punch-man-doblaje-y-cierre-de-pelea-contra-garou-en-febrero-1227.html",
+    "visitas": 4
    }
   ],
-  "luchas": [
+  "música": [
    {
-    "titulo": "Mustafa Ali deja TNA y es contratado oficialmente por AEW",
-    "url": "https://enelensayomedia.com/notas/mustafa-ali-deja-tna-y-es-contratado-oficialmente-por-aew-1224.html",
-    "visitas": 5
-   },
-   {
-    "titulo": "Guerra de Titanes 2026: Resultados de la segunda noche",
-    "url": "https://enelensayomedia.com/notas/guerra-de-titanes-2026-resultados-de-la-segunda-noche-1227.html",
+    "titulo": "Jorge Drexler habla de Taracá y sus Grammy 2027 desde el estudio",
+    "url": "https://enelensayomedia.com/notas/jorge-drexler-habla-de-taraca-y-sus-grammy-2027-desde-el-estudio-1230.html",
     "visitas": 4
    },
    {
-    "titulo": "CMLL Cierra 2026: Místico y Templario Triunfan en Navidad",
-    "url": "https://enelensayomedia.com/notas/cmll-cierra-2026-mistico-y-templario-triunfan-en-navidad-1226.html",
+    "titulo": "Olivia Rodrigo firma un récord histórico con su sencillo navideño en Billboard",
+    "url": "https://enelensayomedia.com/notas/olivia-rodrigo-firma-un-record-historico-con-su-sencillo-navideno-en-b-1230.html",
+    "visitas": 3
+   },
+   {
+    "titulo": "Dany Villarreal de The Warning entre los 20 mejores guitarristas de 2026",
+    "url": "https://enelensayomedia.com/notas/dany-villarreal-de-the-warning-entre-los-20-mejores-guitarristas-de-20-1229.html",
+    "visitas": 2
+   }
+  ],
+  "reality": [
+   {
+    "titulo": "Manelyk mostró enojo tras la final de La Granja VIP, dice su hija",
+    "url": "https://enelensayomedia.com/notas/manelyk-mostro-enojo-tras-la-final-de-la-granja-vip-dice-su-hija-1230.html",
     "visitas": 4
+   },
+   {
+    "titulo": "Filtran video íntimo de Flor Vigna y trasciende promoción en redes",
+    "url": "https://enelensayomedia.com/notas/filtran-video-intimo-de-flor-vigna-y-trasciende-promocion-en-redes-1230.html",
+    "visitas": 4
+   },
+   {
+    "titulo": "El Equipo Azul gana el Duelo de los Enigmas de Exatlón México 2026",
+    "url": "https://enelensayomedia.com/notas/el-equipo-azul-gana-el-duelo-de-los-enigmas-de-exatlon-mexico-2026-1230.html",
+    "visitas": 3
+   },
+   {
+    "titulo": "Ignacio Lema es el segundo eliminado de Gran Hermano Chile con 86% de los votos",
+    "url": "https://enelensayomedia.com/notas/ignacio-lema-es-el-segundo-eliminado-de-gran-hermano-chile-con-86-de-l-1229.html",
+    "visitas": 3
    }
   ],
   "cine": [
-   {
-    "titulo": "Joe Russo defiende las críticas a Avengers: Doomsday",
-    "url": "https://enelensayomedia.com/notas/joe-russo-defiende-las-criticas-a-avengers-doomsday-1224.html",
-    "visitas": 5
-   },
    {
     "titulo": "Jack Black pide el Oscar a Inde Navarrette por 'Obsesión'",
     "url": "https://enelensayomedia.com/notas/jack-black-pide-el-oscar-a-inde-navarrette-por-obsesion-1228.html",
     "visitas": 4
    },
    {
-    "titulo": "Avengers: Doomsday recauda 975 millones en su estreno mundial",
-    "url": "https://enelensayomedia.com/notas/avengers-doomsday-recauda-975-millones-en-su-estreno-mundial-1225.html",
-    "visitas": 4
+    "titulo": "J.K. Rowling califica con 10 la serie de Harry Potter de HBO",
+    "url": "https://enelensayomedia.com/notas/j-k-rowling-califica-con-10-la-serie-de-harry-potter-de-hbo-1228.html",
+    "visitas": 3
    },
    {
-    "titulo": "Fallece el actor Horacio Beamonte a los 49 años",
-    "url": "https://enelensayomedia.com/notas/fallece-el-actor-horacio-beamonte-a-los-49-anos-1225.html",
-    "visitas": 4
+    "titulo": "Dune: Parte tres acumula cerca de 350 millones y rompe récord IMAX",
+    "url": "https://enelensayomedia.com/notas/dune-parte-tres-acumula-cerca-de-350-millones-y-rompe-record-imax-1228.html",
+    "visitas": 3
+   },
+   {
+    "titulo": "Robert Pattinson protagoniza 'Primetime', thriller de hechos reales en streaming",
+    "url": "https://enelensayomedia.com/notas/robert-pattinson-protagoniza-primetime-thriller-de-hechos-reales-en-st-1230.html",
+    "visitas": 2
    }
   ],
   "chisme": [
@@ -264,14 +230,45 @@
     "visitas": 4
    },
    {
-    "titulo": "Rumores de ruptura entre Danna Paola y Alex Hoyer en 2026",
-    "url": "https://enelensayomedia.com/notas/rumores-de-ruptura-entre-danna-paola-y-alex-hoyer-en-2026-1225.html",
+    "titulo": "Consuelo Duval frena ataques a su físico en redes sociales",
+    "url": "https://enelensayomedia.com/notas/consuelo-duval-frena-ataques-a-su-fisico-en-redes-sociales-1230.html",
+    "visitas": 3
+   },
+   {
+    "titulo": "Emilio Osorio etiqueta a Diego Marín y desata rumores de romance",
+    "url": "https://enelensayomedia.com/notas/emilio-osorio-etiqueta-a-diego-marin-y-desata-rumores-de-romance-1229.html",
+    "visitas": 2
+   }
+  ],
+  "televisión": [
+   {
+    "titulo": "Una familia de diez cierra su historia: último capítulo hoy a las 20:00 por Las Estrellas",
+    "url": "https://enelensayomedia.com/notas/una-familia-de-diez-cierra-su-historia-ultimo-capitulo-hoy-a-las-20-00-1227.html",
+    "visitas": 4
+   }
+  ],
+  "luchas": [
+   {
+    "titulo": "Guerra de Titanes 2026: Resultados de la segunda noche",
+    "url": "https://enelensayomedia.com/notas/guerra-de-titanes-2026-resultados-de-la-segunda-noche-1227.html",
     "visitas": 4
    },
    {
-    "titulo": "Erik Rubín exhibe a falso valet parking tras incidente vial",
-    "url": "https://enelensayomedia.com/notas/erik-rubin-exhibe-a-falso-valet-parking-tras-incidente-vial-1225.html",
-    "visitas": 4
+    "titulo": "FTR encabeza el ranking PWI de parejas por tercera vez",
+    "url": "https://enelensayomedia.com/notas/ftr-encabeza-el-ranking-pwi-de-parejas-por-tercera-vez-1229.html",
+    "visitas": 3
+   },
+   {
+    "titulo": "Tessa Blanchard y Esfinge se casan en secreto en Las Vegas",
+    "url": "https://enelensayomedia.com/notas/tessa-blanchard-y-esfinge-se-casan-en-secreto-en-las-vegas-1228.html",
+    "visitas": 3
+   }
+  ],
+  "streaming": [
+   {
+    "titulo": "Homenajean al influencer Gaspi en el que habría sido el día de su cumpleaños",
+    "url": "https://enelensayomedia.com/notas/homenajean-al-influencer-gaspi-en-el-que-habria-sido-el-dia-de-su-cump-1230.html",
+    "visitas": 2
    }
   ]
  }
