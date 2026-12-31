@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31 06:21",
+ "actualizado": "2026-12-31 12:29",
  "campeones": {
   "WWE": [
    {
@@ -369,38 +369,7 @@
  },
  "eventos": [
   {
-   "nombre": "The New Year Eve 2026",
-   "promocion": "NOAH",
-   "fecha": "2026-12-31",
-   "lugar": "Yokohama BUNTAI",
-   "ciudad": "Kanagawa",
-   "precio": "",
-   "campeonatos": [
-    "Campeonato de Parejas GHC",
-    "Campeonato G-REX de GLEAT",
-    "Campeonato GHC200",
-    "Campeonato de Peso Jr. GHC"
-   ],
-   "fuente": "https://superluchas.com/noah-cartel-the-new-year-eve-2026-tetsuya-naito-vs-kaito-kiyomiya/",
-   "img": "img/luchas/o-noah-the-new-year-eve-2026.jpg",
-   "credito": "Imagen: NOAH · superluchas.com (sitio oficial)",
-   "credito_url": "https://superluchas.com/noah-cartel-the-new-year-eve-2026-tetsuya-naito-vs-kaito-kiyomiya/"
-  },
-  {
-   "nombre": "Wrestlepalozza 2026",
-   "promocion": "WWE",
-   "fecha": "2026-12-31",
-   "lugar": "",
-   "ciudad": "",
-   "precio": "",
-   "campeonatos": [],
-   "fuente": "https://superluchas.com/dragon-gate/",
-   "img": "img/luchas/o-wwe-wrestlepalozza-2026.jpg",
-   "credito": "Imagen: WWE · superluchas.com (sitio oficial)",
-   "credito_url": "https://superluchas.com/njpw-resultados-road-to-tokyo-dome-ultimo-evento-de-2026/"
-  },
-  {
-   "nombre": "Worlds End 2026",
+   "nombre": "AEW Worlds End 2026",
    "promocion": "AEW",
    "fecha": "2026-12-31",
    "lugar": "",
@@ -408,28 +377,77 @@
    "precio": "",
    "campeonatos": [],
    "fuente": "https://superluchas.com/dragon-gate/",
-   "img": "img/luchas/o-promo-aew.jpg",
+   "img": "img/luchas/o-aew-aew-worlds-end-2026.jpg",
+   "credito": "Imagen: AEW · thesmackdownhotel.com (sitio oficial)",
+   "credito_url": "https://www.thesmackdownhotel.com/events-results/ppv-special/aew-worlds-end-2026"
+  },
+  {
+   "nombre": "Sin Salida",
+   "promocion": "CMLL",
+   "fecha": "2027-01-01",
+   "lugar": "Arena México",
+   "ciudad": "",
+   "precio": "",
+   "campeonatos": [],
+   "fuente": "https://www.record.com.mx/lucha-libre/cuales-cuando-seran-grandes-eventos-lucha-libre-2027-wwe-aew-2026122515312532684",
+   "img": "img/luchas/o-cmll-sin-salida.jpg",
+   "credito": "Imagen: CMLL · record.com.mx (sitio oficial)",
+   "credito_url": "https://www.record.com.mx/lucha-libre/cuales-cuando-seran-grandes-eventos-lucha-libre-2027-wwe-aew-2026122515312532684"
+  },
+  {
+   "nombre": "AEW x Cascade Skating",
+   "promocion": "AEW",
+   "fecha": "2027-01-01",
+   "lugar": "Cascade Skating",
+   "ciudad": "Atlanta, GA",
+   "precio": "",
+   "campeonatos": [],
+   "fuente": "https://www.allelitewrestling.com/",
+   "img": "img/luchas/o-aew-aew-x-cascade-skating.jpg",
    "credito": "Imagen: AEW · allelitewrestling.com (sitio oficial)",
    "credito_url": "https://www.allelitewrestling.com/"
   },
   {
-   "nombre": "Especial viernes",
-   "promocion": "CMLL",
+   "nombre": "WWE Royal Rumble 2027",
+   "promocion": "WWE",
    "fecha": "2027-01-01",
-   "lugar": "ARENA MÉXICO",
-   "ciudad": "Ciudad de México",
-   "precio": "Boletos agotados",
+   "lugar": "",
+   "ciudad": "",
+   "precio": "",
    "campeonatos": [],
-   "fuente": "https://cmll.com/cartelera/",
-   "img": "img/luchas/o-cmll-especial-viernes.jpg",
-   "credito": "Imagen: CMLL · cmll.com (sitio oficial)",
-   "credito_url": "https://cmll.com/cartelera/"
+   "fuente": "https://superluchas.com/dragon-gate/",
+   "img": "img/luchas/o-wwe-wwe-royal-rumble-2027.jpg",
+   "credito": "Imagen: WWE · superluchas.com (sitio oficial)",
+   "credito_url": "https://superluchas.com/aaa-llega-a-la-arena-ciudad-de-mexico-sin-evento-magno/"
+  },
+  {
+   "nombre": "AEW Dynasty 2027",
+   "promocion": "AEW",
+   "fecha": "2027-01-01",
+   "lugar": "",
+   "ciudad": "",
+   "precio": "",
+   "campeonatos": [],
+   "fuente": "https://superluchas.com/dragon-gate/",
+   "img": "img/luchas/o-aew-aew-dynasty-2027.jpg",
+   "credito": "Imagen: AEW · superluchas.com (sitio oficial)",
+   "credito_url": "https://superluchas.com/aaa-llega-a-la-arena-ciudad-de-mexico-sin-evento-magno/"
+  },
+  {
+   "nombre": "Episodio de Lucha Libre AAA",
+   "promocion": "AAA",
+   "fecha": "2027-01-02",
+   "lugar": "Auditorio GNP Seguros",
+   "ciudad": "Puebla de Zaragoza, Puebla, México",
+   "precio": "",
+   "campeonatos": [],
+   "fuente": "https://superluchas.com/lucha-libre/aaa/"
   },
   {
    "nombre": "Función especial",
    "promocion": "AAA",
    "fecha": "2027-01-02",
-   "lugar": "Arena GNP Seguros",
+   "lugar": "Arena GNP Seguros de Acapulco",
    "ciudad": "Acapulco",
    "precio": "",
    "campeonatos": [],
@@ -457,30 +475,17 @@
    "credito_url": "https://pwtorch.com/site/2026/12/15/new-japan-central-how-to-watch-new-japan-events-complete-list-of-upcoming-matches-and-lineups-english-and-japanese-commentary-availability"
   },
   {
-   "nombre": "AEW Dynamite: Cedar Park",
-   "promocion": "AEW",
-   "fecha": "2027-01-06",
-   "lugar": "H-E-B Center",
-   "ciudad": "Cedar Park, TX",
-   "precio": "",
-   "campeonatos": [],
-   "fuente": "https://www.allelitewrestling.com/",
-   "img": "img/luchas/o-aew-aew-dynamite-cedar-park.jpg",
-   "credito": "Imagen: AEW · allelitewrestling.com (sitio oficial)",
-   "credito_url": "https://www.allelitewrestling.com/aew-events"
-  },
-  {
-   "nombre": "Royal Rumble 2027",
+   "nombre": "Raw",
    "promocion": "WWE",
-   "fecha": "2027-01-31",
+   "fecha": "2027-01-11",
    "lugar": "",
    "ciudad": "",
    "precio": "",
    "campeonatos": [],
-   "fuente": "https://superluchas.com/dragon-gate/",
-   "img": "img/luchas/o-wwe-royal-rumble-2027.jpg",
-   "credito": "Imagen: WWE · wrestleseek.com (sitio oficial)",
-   "credito_url": "https://wrestleseek.com/upcoming-ples/"
+   "fuente": "https://www.wwe.com/",
+   "img": "img/luchas/o-wwe-raw.jpg",
+   "credito": "Imagen: WWE · wwe.com (sitio oficial)",
+   "credito_url": "https://www.wwe.com/shows/aaa"
   },
   {
    "nombre": "Road to Rey de Reyes",
@@ -499,6 +504,19 @@
    "nombre": "Royal Rumble",
    "promocion": "WWE",
    "fecha": "2027-02-06",
+   "lugar": "",
+   "ciudad": "",
+   "precio": "",
+   "campeonatos": [],
+   "fuente": "https://www.wwe.com/shows",
+   "img": "img/luchas/o-wwe-royal-rumble.jpg",
+   "credito": "Imagen: WWE · sportsbrackets.net (sitio oficial)",
+   "credito_url": "https://sportsbrackets.net/2026/07/29/2026-wwe-ppv-schedule/"
+  },
+  {
+   "nombre": "Royal Rumble",
+   "promocion": "WWE",
+   "fecha": "2027-02-06",
    "lugar": "State Farm Stadium",
    "ciudad": "Glendale",
    "precio": "",
@@ -509,11 +527,24 @@
    "credito_url": "https://sportsbrackets.net/2026/07/29/2026-wwe-ppv-schedule/"
   },
   {
+   "nombre": "AEW Dynasty",
+   "promocion": "AEW",
+   "fecha": "2027-02-07",
+   "lugar": "",
+   "ciudad": "Liverpool",
+   "precio": "",
+   "campeonatos": [],
+   "fuente": "https://www.allelitewrestling.com/",
+   "img": "img/luchas/o-aew-aew-dynasty.jpg",
+   "credito": "Imagen: AEW · sacnilk.com (sitio oficial)",
+   "credito_url": "https://www.sacnilk.com/news/AEW_Upcoming_PPV_Schedule_2021_List_Dates_Locations_Venue"
+  },
+  {
    "nombre": "AEW Grand Slam: London",
    "promocion": "AEW",
    "fecha": "2027-02-10",
    "lugar": "The O2 Arena",
-   "ciudad": "London",
+   "ciudad": "",
    "precio": "",
    "campeonatos": [],
    "fuente": "https://www.allelitewrestling.com/",
@@ -535,20 +566,20 @@
    "credito_url": "https://sportsbrackets.net/2026/07/29/2026-wwe-ppv-schedule/"
   },
   {
-   "nombre": "WrestleMania 43 Noche 1 y 2",
+   "nombre": "WrestleMania 43",
    "promocion": "WWE",
    "fecha": "2027-04-10",
    "lugar": "",
-   "ciudad": "Arabia Saudita",
+   "ciudad": "",
    "precio": "",
    "campeonatos": [],
-   "fuente": "https://www.record.com.mx/lucha-libre/cuales-cuando-seran-grandes-eventos-lucha-libre-2027-wwe-aew-2026122515312532684",
-   "img": "img/luchas/o-wwe-wrestlemania-43-noche-1-y-2.jpg",
-   "credito": "Imagen: WWE · record.com.mx (sitio oficial)",
-   "credito_url": "https://record.com.mx/lucha-libre/cuales-cuando-seran-grandes-eventos-lucha-libre-2027-wwe-aew-2026122515312532684"
+   "fuente": "https://www.wwe.com/",
+   "img": "img/luchas/o-wwe-wrestlemania-43.jpg",
+   "credito": "Imagen: WWE · sportsbrackets.net (sitio oficial)",
+   "credito_url": "https://sportsbrackets.net/2026/07/29/2026-wwe-ppv-schedule/"
   },
   {
-   "nombre": "AEW Revolution",
+   "nombre": "Revolution",
    "promocion": "AEW",
    "fecha": "2027-04-10",
    "lugar": "SoFi Stadium",
@@ -556,12 +587,25 @@
    "precio": "",
    "campeonatos": [],
    "fuente": "https://www.record.com.mx/lucha-libre/cuales-cuando-seran-grandes-eventos-lucha-libre-2027-wwe-aew-2026122515312532684",
-   "img": "img/luchas/o-aew-aew-revolution.jpg",
-   "credito": "Imagen: AEW · allelitewrestling.com (sitio oficial)",
-   "credito_url": "https://www.allelitewrestling.com/events"
+   "img": "img/luchas/o-aew-revolution.jpg",
+   "credito": "Imagen: AEW · record.com.mx (sitio oficial)",
+   "credito_url": "https://www.record.com.mx/lucha-libre/cuales-cuando-seran-grandes-eventos-lucha-libre-2027-wwe-aew-2026122515312532684"
   },
   {
-   "nombre": "Última lucha de Rey Mysterio",
+   "nombre": "WrestleMania 43",
+   "promocion": "WWE",
+   "fecha": "2027-04-11",
+   "lugar": "",
+   "ciudad": "",
+   "precio": "",
+   "campeonatos": [],
+   "fuente": "https://www.wwe.com/",
+   "img": "img/luchas/o-wwe-wrestlemania-43.jpg",
+   "credito": "Imagen: WWE · sportsbrackets.net (sitio oficial)",
+   "credito_url": "https://sportsbrackets.net/2026/07/29/2026-wwe-ppv-schedule/"
+  },
+  {
+   "nombre": "Última lucha profesional de Rey Mysterio en México",
    "promocion": "Otras",
    "fecha": "2027-06-12",
    "lugar": "Estadio Banorte",
@@ -569,22 +613,19 @@
    "precio": "",
    "campeonatos": [],
    "fuente": "https://www.record.com.mx/lucha-libre/cuales-cuando-seran-grandes-eventos-lucha-libre-2027-wwe-aew-2026122515312532684",
-   "img": "img/luchas/o-otras-ultima-lucha-de-rey-mysterio.jpg",
+   "img": "img/luchas/o-otras-ultima-lucha-profesional-de-rey-mysterio-en-.jpg",
    "credito": "Imagen: Otras · record.com.mx (sitio oficial)",
    "credito_url": "https://www.record.com.mx/lucha-libre/cuales-cuando-seran-grandes-eventos-lucha-libre-2027-wwe-aew-2026122515312532684"
   },
   {
-   "nombre": "Dynasty 2027",
-   "promocion": "AEW",
-   "fecha": "2027-12-31",
+   "nombre": "The John Cena Classic",
+   "promocion": "WWE",
+   "fecha": "2027-12-14",
    "lugar": "",
    "ciudad": "",
    "precio": "",
    "campeonatos": [],
-   "fuente": "https://superluchas.com/dragon-gate/",
-   "img": "img/luchas/o-aew-dynasty-2027.jpg",
-   "credito": "Imagen: AEW · superluchas.com (sitio oficial)",
-   "credito_url": "https://superluchas.com/njpw-resultados-road-to-tokyo-dome-ultimo-evento-de-2026/"
+   "fuente": "https://www.wwe.com/shows"
   }
  ],
  "fuentes": "Campeones: Wikipedia. Funciones: páginas oficiales y de boletos citadas en cada tarjeta. Fotos: Wikimedia Commons (licencias libres) y sitios oficiales, con crédito en cada imagen."
