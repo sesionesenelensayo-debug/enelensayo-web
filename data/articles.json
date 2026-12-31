@@ -1,6 +1,20 @@
 [
   {
     "opinion": false,
+    "tipo": "noticia",
+    "titulo": "El nuevo filme de Henry Cavill triunfa en streaming tras taquilla",
+    "artista": "Henry Cavill",
+    "intro": "La película 'En la zona gris', protagonizada por Henry Cavill, Jake Gyllenhaal y Carlos Bardem, se sitúa actualmente entre las producciones más vistas de Amazon Prime Video en España.",
+    "telegraph_url": "https://telegra.ph/El-nuevo-filme-de-Henry-Cavill-triunfa-en-streaming-tras-taquilla-12-31",
+    "url": "https://enelensayomedia.com/notas/el-nuevo-filme-de-henry-cavill-triunfa-en-streaming-tras-taquilla-1231.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/el-nuevo-filme-de-henry-cavill-triunfa-en-streaming-tras-taquilla-1231.jpg",
+    "fecha": "2026-12-31T11:41:46.270743",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Cine"
+  },
+  {
+    "opinion": false,
     "tipo": "reportaje",
     "titulo": "¡Puro amor! Ibai, El Rubius y Dillom rindieron épico homenaje a Gaspi",
     "artista": "Ibai",
@@ -5868,19 +5882,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Esports"
-  },
-  {
-    "opinion": true,
-    "tipo": "reportaje",
-    "titulo": "Pattinson y Reeves rescatan 'The Hidden', el fracaso del DCU se multiplica",
-    "artista": "Robert Pattinson y Matt Reeves",
-    "intro": "Robert Pattinson y Matt Reeves anuncian el 17 de diciembre de 2026 un remake de 'The Hidden' (1987)…",
-    "telegraph_url": "https://telegra.ph/Pattinson-y-Reeves-rescatan-The-Hidden-el-fracaso-del-DCU-se-multiplica-12-20",
-    "url": "https://enelensayomedia.com/notas/pattinson-y-reeves-rescatan-the-hidden-el-fracaso-del-dcu-se-multiplic-1219.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/pattinson-y-reeves-rescatan-the-hidden-el-fracaso-del-dcu-se-multiplic-1219.jpg",
-    "fecha": "2026-12-19T18:39:31.814262",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Marvel y DCU"
   }
 ]
