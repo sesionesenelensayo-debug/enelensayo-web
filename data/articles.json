@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Fallece Diógenes Vinícius, portero del Santos FC",
+    "artista": "Diógenes Vinícius",
+    "intro": "Diógenes Vinícius da Silva, portero del Santos FC, falleció a los 25 años tras un accidente registrado en Praia dos Ossos, Armação dos Búzios, Río de Janeiro.",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/fallece-diogenes-vinicius-portero-del-santos-fc-1231.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/fallece-diogenes-vinicius-portero-del-santos-fc-1231.jpg",
+    "fecha": "2026-12-31T09:04:16.829543",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Chisme"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Avengers: Doomsday supera a Titanic y rompe récord del segundo lunes más rentable",
     "artista": "Avengers: Doomsday",
     "intro": "El viernes 29 de diciembre de 2026, \"Avengers: Doomsday\" batió a \"Titanic\" en la lista de los segundos lunes más rentables de la historia del cine, destruyendo un récord que había perdurado 29 años.",
@@ -5871,19 +5885,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Reality"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "One Piece y más anime llegan a Claro video en México",
-    "artista": "One Piece",
-    "intro": "Toei Animation Latinoamérica anunció la llegada de producciones de anime a Claro video en México, incluyendo doblaje al español latino y subtítulos.",
-    "telegraph_url": "https://telegra.ph/One-Piece-y-más-anime-llegan-a-Claro-video-en-México-12-19",
-    "url": "https://enelensayomedia.com/notas/one-piece-y-mas-anime-llegan-a-claro-video-en-mexico-1219.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/one-piece-y-mas-anime-llegan-a-claro-video-en-mexico-1219.jpg",
-    "fecha": "2026-12-19T13:41:53.254144",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Doblaje"
   }
 ]

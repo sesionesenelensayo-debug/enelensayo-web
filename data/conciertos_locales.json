@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31 05:00",
+ "actualizado": "2026-12-31 09:00",
  "eventos": [
   {
    "id": "will-of-one|san-luis-potosi||x",
@@ -27524,6 +27524,22 @@
    "tipo": "show",
    "fuente_url": "https://www.facebook.com/permalink.php",
    "zona": "Zona Sur, Tlalpan"
+  },
+  {
+   "id": "gera-mx|ciudad-de-mexico||x",
+   "banda": "Gera MX",
+   "ciudad": "Ciudad de México",
+   "estado": "CDMX",
+   "lat": 19.4326,
+   "lon": -99.1332,
+   "recinto": "",
+   "fecha": "",
+   "hora": "",
+   "boletos": "",
+   "precio": "",
+   "genero": "",
+   "fuente": "búsqueda de bandas EEM",
+   "tipo": "banda"
   }
  ]
 }
