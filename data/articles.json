@@ -2,6 +2,37 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Bellakath viaja a Dubái en primera clase para recibir el Año Nuevo",
+    "artista": "Bellakath y Deiby",
+    "intro": "Medio millón de pesos costó el boleto de primera clase con el que Bellakath viajó a Dubái, destino donde recibirá el Año Nuevo 2027.",
+    "telegraph_url": "https://telegra.ph/Bellakath-viaja-a-Dubái-en-primera-clase-para-recibir-el-Año-Nuevo-12-31",
+    "url": "https://enelensayomedia.com/notas/bellakath-viaja-a-dubai-en-primera-clase-para-recibir-el-ano-nuevo-1231.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/bellakath-viaja-a-dubai-en-primera-clase-para-recibir-el-ano-nuevo-1231.jpg",
+    "fecha": "2026-12-31T11:08:39.949665",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reality"
+  },
+  {
+    "opinion": false,
+    "tipo": "noticia",
+    "titulo": "Camilo anuncia concierto en Arena CDMX: fecha reprogramada para 2027",
+    "artista": "Camilo",
+    "intro": "Camilo presentará su gira 2027 por México; la Arena CDMX será sede de una presentación reprogramada, con boletos disponibles en Superboletos, según Milenio.",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/camilo-anuncia-concierto-en-arena-cdmx-fecha-reprogramada-para-2027-1230.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/camilo-anuncia-concierto-en-arena-cdmx-fecha-reprogramada-para-2027-1230.jpg",
+    "fecha": "2026-12-31T11:08:18.583777",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Conciertos",
+    "fecha_original": "2026-12-30T11:13:22.349079",
+    "ultima_actualizacion": "2026-12-31T11:08:18.583777",
+    "actualizada": true
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Miriam Ficher notifica a Meta por la voz en un anuncio de Muse",
     "artista": "Miriam Ficher",
     "intro": "La reconocida actriz de doblaje Miriam Ficher envió un aviso extrajudicial a Meta y a la influencer Maria Braz debido al uso no autorizado de su voz en una campaña publicitaria para el asistente…",
@@ -552,23 +583,6 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Marvel y DCU"
-  },
-  {
-    "opinion": false,
-    "tipo": "noticia",
-    "titulo": "Camilo anuncia concierto en Arena CDMX: fecha reprogramada para 2027",
-    "artista": "Camilo",
-    "intro": "Camilo presentará su gira 2027 por México; la Arena CDMX será sede de una presentación reprogramada, con boletos disponibles en Superboletos, según Milenio.",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/camilo-anuncia-concierto-en-arena-cdmx-fecha-reprogramada-para-2027-1230.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/camilo-anuncia-concierto-en-arena-cdmx-fecha-reprogramada-para-2027-1230.jpg",
-    "fecha": "2026-12-30T12:04:27.641743",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Conciertos",
-    "fecha_original": "2026-12-30T11:13:22.349079",
-    "ultima_actualizacion": "2026-12-30T12:04:27.641743",
-    "actualizada": true
   },
   {
     "opinion": false,
@@ -5868,19 +5882,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Cultura"
-  },
-  {
-    "opinion": true,
-    "tipo": "reportaje",
-    "titulo": "Man of Tomorrow: la nueva decepción plástica del fallido DCU",
-    "artista": "Man of Tomorrow",
-    "intro": "La maquinaria de relaciones públicas intenta sostener un barco que hace agua por todos lados.",
-    "telegraph_url": "https://telegra.ph/Man-of-Tomorrow-la-nueva-decepción-plástica-del-fallido-DCU-12-19",
-    "url": "https://enelensayomedia.com/notas/man-of-tomorrow-la-nueva-decepcion-plastica-del-fallido-dcu-1219.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/man-of-tomorrow-la-nueva-decepcion-plastica-del-fallido-dcu-1219.jpg",
-    "fecha": "2026-12-19T16:32:14.313262",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Marvel y DCU"
   }
 ]
