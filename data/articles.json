@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "KRÜ VISA presenta su nueva alineación de VALORANT para VCT 2027",
+    "artista": "KRÜ VISA",
+    "intro": "El quinteto conformado por jugadores de Chile, Colombia y Brasil debuta en el Kickoff de Sao Paulo entre el 14 de enero y el 7 de febrero.",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/kru-visa-presenta-su-nueva-alineacion-de-valorant-para-vct-2027-1231.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/kru-visa-presenta-su-nueva-alineacion-de-valorant-para-vct-2027-1231.jpg",
+    "fecha": "2026-12-31T10:35:30.533868",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Esports"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "CMLL anuncia cartelera de Sin Salida 2027 con ocho máscaras en juego",
     "artista": "CMLL",
     "intro": "El Consejo Mundial de Lucha Libre (CMLL) anuncia los detalles para el evento Sin Salida 2027, el cual se celebrará el viernes 1 de enero de 2027 en la Arena México.",
@@ -11,7 +25,7 @@
     "fecha": "2026-12-31T10:23:27.584434",
     "author": "Oliver Ken",
     "views": 0,
-    "categoria": "Reportaje"
+    "categoria": "Luchas"
   },
   {
     "opinion": false,
@@ -5868,22 +5882,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Doblaje"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Jujutsu Kaisen temporada 4: revelan fecha de estreno",
-    "artista": "Jujutsu Kaisen",
-    "intro": "El universo de la animación japonesa confirma su siguiente gran paso con el anuncio oficial de la ventana de estreno de la cuarta temporada de ‘Jujutsu Kaisen’.",
-    "telegraph_url": "https://telegra.ph/Jujutsu-Kaisen-temporada-4-revelan-fecha-de-estreno-12-19",
-    "url": "https://enelensayomedia.com/notas/jujutsu-kaisen-temporada-4-revelan-fecha-de-estreno-1219.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/jujutsu-kaisen-temporada-4-revelan-fecha-de-estreno-1219.jpg",
-    "fecha": "2026-12-19T14:49:03.162887",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Cultura",
-    "fecha_original": "2026-12-19T14:36:20.325760",
-    "ultima_actualizacion": "2026-12-19T14:49:03.162887",
-    "actualizada": true
   }
 ]
