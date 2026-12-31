@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Jodie Foster: trayectoria, cine en francés y sus decisiones actuales",
+    "artista": "Jodie Foster",
+    "intro": "La destacada actriz repasó su extensa carrera artística, su reciente protagónico rodado en el idioma francés y su postura frente al paso del tiempo.",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/jodie-foster-trayectoria-cine-en-frances-y-sus-decisiones-actuales-1231.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/jodie-foster-trayectoria-cine-en-frances-y-sus-decisiones-actuales-1231.jpg",
+    "fecha": "2026-12-31T11:01:57.747368",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Chisme internacional"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "KRÜ VISA presenta su nueva alineación de VALORANT para VCT 2027",
     "artista": "KRÜ VISA",
     "intro": "El quinteto conformado por jugadores de Chile, Colombia y Brasil debuta en el Kickoff de Sao Paulo entre el 14 de enero y el 7 de febrero.",
@@ -5868,19 +5882,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Chisme"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "It Takes Another Two confirma voces y textos en español latino",
-    "artista": "It Takes Another Two",
-    "intro": "Hazelight Studios confirmó de manera oficial que el título It Takes Another Two contará con voces y subtítulos en español latinoamericano, además de la versión para España.",
-    "telegraph_url": "https://telegra.ph/It-Takes-Another-Two-confirma-voces-y-textos-en-español-latino-12-19",
-    "url": "https://enelensayomedia.com/notas/it-takes-another-two-confirma-voces-y-textos-en-espanol-latino-1219.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/it-takes-another-two-confirma-voces-y-textos-en-espanol-latino-1219.jpg",
-    "fecha": "2026-12-19T15:15:46.218214",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Doblaje"
   }
 ]
