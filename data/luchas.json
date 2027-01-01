@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31 18:50",
+ "actualizado": "2027-01-01 00:54",
  "campeones": {
   "WWE": [
    {
@@ -369,47 +369,46 @@
  },
  "eventos": [
   {
-   "nombre": "AEW Presents The Onion Holiday Bash: Halftime Havoc",
-   "promocion": "AEW",
-   "fecha": "2026-12-31",
+   "nombre": "Dragon Gate Live",
+   "promocion": "Dragon Gate",
+   "fecha": "2027-01-01",
    "lugar": "",
    "ciudad": "",
-   "precio": "",
+   "precio": "Nivel de 1,000 yenes para el archivo con programas actuales ",
    "campeonatos": [],
-   "fuente": "https://www.allelitewrestling.com/",
-   "img": "img/luchas/o-aew-aew-presents-the-onion-holiday-bash-halftime-h.jpg",
-   "credito": "Imagen: AEW · allelitewrestling.com (sitio oficial)",
-   "credito_url": "https://www.allelitewrestling.com/"
+   "fuente": "https://superluchas.com/dragon-gate/"
   },
   {
    "nombre": "Especial",
    "promocion": "CMLL",
    "fecha": "2027-01-01",
-   "lugar": "ARENA MÉXICO",
+   "lugar": "Arena México",
    "ciudad": "Ciudad de México",
-   "precio": "desde $885",
-   "campeonatos": [],
+   "precio": "Boletos agotados",
+   "campeonatos": [
+    "máscaras",
+    "cabelleras"
+   ],
    "fuente": "https://cmll.com/cartelera/",
-   "precio_fuente": "https://www.reporteindigo.com/entretenimiento/conciertos-cdmx-enero-2027-que-artistas-vienen-fechas-recintos-y-precio-de-los-boletos-20261219-0003.html",
    "img": "img/luchas/o-cmll-especial.jpg",
    "credito": "Imagen: CMLL · cmll.com (sitio oficial)",
    "credito_url": "https://cmll.com/cartelera/"
   },
   {
-   "nombre": "Sábado",
+   "nombre": "Sin especificar",
    "promocion": "CMLL",
    "fecha": "2027-01-02",
-   "lugar": "ARENA COLISEO",
-   "ciudad": "",
-   "precio": "",
+   "lugar": "Arena Coliseo",
+   "ciudad": "Ciudad de México",
+   "precio": "Boletos agotados",
    "campeonatos": [],
    "fuente": "https://cmll.com/cartelera/",
-   "img": "img/luchas/o-cmll-sabado.jpg",
+   "img": "img/luchas/o-cmll-sin-especificar.jpg",
    "credito": "Imagen: CMLL · cmll.com (sitio oficial)",
    "credito_url": "https://cmll.com/cartelera/"
   },
   {
-   "nombre": "AAA Arena GNP Seguros de Acapulco",
+   "nombre": "función especial de AAA",
    "promocion": "AAA",
    "fecha": "2027-01-02",
    "lugar": "Arena GNP Seguros",
@@ -417,7 +416,7 @@
    "precio": "",
    "campeonatos": [],
    "fuente": "https://www.record.com.mx/lucha-libre/cuales-cuando-seran-grandes-eventos-lucha-libre-2027-wwe-aew-2026122515312532684",
-   "img": "img/luchas/o-aaa-aaa-arena-gnp-seguros-de-acapulco.jpg",
+   "img": "img/luchas/o-aaa-funcion-especial-de-aaa.jpg",
    "credito": "Imagen: AAA · record.com.mx (sitio oficial)",
    "credito_url": "https://www.record.com.mx/lucha-libre/cuales-cuando-seran-grandes-eventos-lucha-libre-2027-wwe-aew-2026122515312532684"
   },
@@ -425,9 +424,9 @@
    "nombre": "Domingo Familiar",
    "promocion": "CMLL",
    "fecha": "2027-01-03",
-   "lugar": "ARENA MÉXICO",
-   "ciudad": "",
-   "precio": "",
+   "lugar": "Arena México",
+   "ciudad": "Ciudad de México",
+   "precio": "Boletos →",
    "campeonatos": [],
    "fuente": "https://cmll.com/cartelera/",
    "img": "img/luchas/o-cmll-domingo-familiar.jpg",
@@ -438,9 +437,9 @@
    "nombre": "Clásico",
    "promocion": "CMLL",
    "fecha": "2027-01-04",
-   "lugar": "ARENA PUEBLA",
-   "ciudad": "",
-   "precio": "",
+   "lugar": "Arena Puebla",
+   "ciudad": "Puebla",
+   "precio": "Boletos →",
    "campeonatos": [],
    "fuente": "https://cmll.com/cartelera/",
    "img": "img/luchas/o-cmll-clasico.jpg",
@@ -448,15 +447,30 @@
    "credito_url": "https://cmll.com/cartelera/"
   },
   {
-   "nombre": "Martes",
+   "nombre": "Wrestle Kingdom",
+   "promocion": "NJPW",
+   "fecha": "2027-01-04",
+   "lugar": "Tokyo Dome",
+   "ciudad": "Tokyo",
+   "precio": "",
+   "campeonatos": [
+    "IWGP World Heavyweight Championship"
+   ],
+   "fuente": "https://sports.yahoo.com/wrestling/articles/aews-kenny-omega-surprised-njpw-194301661.html",
+   "img": "img/luchas/o-njpw-wrestle-kingdom.jpg",
+   "credito": "Imagen: NJPW · sports.yahoo.com (sitio oficial)",
+   "credito_url": "https://sports.yahoo.com/wrestling/articles/aews-kenny-omega-surprised-njpw-194301661.html"
+  },
+  {
+   "nombre": "Sin especificar",
    "promocion": "CMLL",
    "fecha": "2027-01-05",
-   "lugar": "ARENA COLISEO DE OCCIDENTE",
-   "ciudad": "",
-   "precio": "",
+   "lugar": "Arena Coliseo de Occidente",
+   "ciudad": "Ciudad de México",
+   "precio": "Boletos →",
    "campeonatos": [],
    "fuente": "https://cmll.com/cartelera/",
-   "img": "img/luchas/o-cmll-martes.jpg",
+   "img": "img/luchas/o-cmll-sin-especificar.jpg",
    "credito": "Imagen: CMLL · cmll.com (sitio oficial)",
    "credito_url": "https://cmll.com/cartelera/"
   },
@@ -500,10 +514,37 @@
    "credito_url": "https://sportsbrackets.net/2026/07/29/2026-wwe-ppv-schedule/"
   },
   {
+   "nombre": "AEW Revolution",
+   "promocion": "AEW",
+   "fecha": "2027-04-10",
+   "lugar": "SoFi Stadium",
+   "ciudad": "Inglewood, California",
+   "precio": "desde $388",
+   "campeonatos": [],
+   "fuente": "https://ahoramismo.com/deportes/pro-wrestling/wwe-evalua-adelantar-summerslam-2027-por-aew-revolution/",
+   "precio_fuente": "https://www.prwrestling.com/nw/aew-supera-los-18000-boletos-para-el-evento-que-enfrentara-a-wrestlemania-43/",
+   "img": "img/luchas/o-aew-aew-revolution.jpg",
+   "credito": "Imagen: AEW · allelitewrestling.com (sitio oficial)",
+   "credito_url": "https://www.allelitewrestling.com/events"
+  },
+  {
+   "nombre": "WrestleMania 43 Noche 1 y 2",
+   "promocion": "WWE",
+   "fecha": "2027-04-10",
+   "lugar": "Estadio Saudí",
+   "ciudad": "Arabia Saudita",
+   "precio": "",
+   "campeonatos": [],
+   "fuente": "https://www.record.com.mx/lucha-libre/cuales-cuando-seran-grandes-eventos-lucha-libre-2027-wwe-aew-2026122515312532684",
+   "img": "img/luchas/o-wwe-wrestlemania-43-noche-1-y-2.jpg",
+   "credito": "Imagen: WWE · record.com.mx (sitio oficial)",
+   "credito_url": "https://record.com.mx/lucha-libre/cuales-cuando-seran-grandes-eventos-lucha-libre-2027-wwe-aew-2026122515312532684"
+  },
+  {
    "nombre": "WrestleMania 43",
    "promocion": "WWE",
-   "fecha": "2027-04-05",
-   "lugar": "",
+   "fecha": "2027-04-11",
+   "lugar": "Riad, Arabia Saudita",
    "ciudad": "Riad, Arabia Saudita",
    "precio": "",
    "campeonatos": [],
@@ -515,7 +556,7 @@
   {
    "nombre": "NXT Stand & Deliver",
    "promocion": "WWE",
-   "fecha": "2027-04-05",
+   "fecha": "2027-04-20",
    "lugar": "Infosys Theater at Madison Square Garden",
    "ciudad": "Nueva York",
    "precio": "",
@@ -525,7 +566,7 @@
   {
    "nombre": "AAA Eternal Glory",
    "promocion": "AAA",
-   "fecha": "2027-04-05",
+   "fecha": "2027-04-20",
    "lugar": "Infosys Theater at Madison Square Garden",
    "ciudad": "Nueva York",
    "precio": "",
@@ -534,42 +575,6 @@
    "img": "img/luchas/o-aaa-aaa-eternal-glory.jpg",
    "credito": "Imagen: AAA · superluchas.com (sitio oficial)",
    "credito_url": "https://superluchas.com/jbl-moveria-wrestlemania-43-y-usaria-a-aaa-contra-aew-revolution"
-  },
-  {
-   "nombre": "AEW Revolution",
-   "promocion": "AEW",
-   "fecha": "2027-04-10",
-   "lugar": "SoFi Stadium",
-   "ciudad": "Inglewood, California",
-   "precio": "",
-   "campeonatos": [],
-   "fuente": "https://ahoramismo.com/deportes/pro-wrestling/wwe-evalua-adelantar-summerslam-2027-por-aew-revolution/",
-   "img": "img/luchas/o-aew-aew-revolution.jpg",
-   "credito": "Imagen: AEW · allelitewrestling.com (sitio oficial)",
-   "credito_url": "https://www.allelitewrestling.com/events"
-  },
-  {
-   "nombre": "WrestleMania 43 Noche 1 y 2",
-   "promocion": "WWE",
-   "fecha": "2027-04-10",
-   "lugar": "Arabia Saudita",
-   "ciudad": "Arabia Saudita",
-   "precio": "",
-   "campeonatos": [],
-   "fuente": "https://www.record.com.mx/lucha-libre/cuales-cuando-seran-grandes-eventos-lucha-libre-2027-wwe-aew-2026122515312532684",
-   "img": "img/luchas/o-wwe-wrestlemania-43-noche-1-y-2.jpg",
-   "credito": "Imagen: WWE · record.com.mx (sitio oficial)",
-   "credito_url": "https://record.com.mx/lucha-libre/cuales-cuando-seran-grandes-eventos-lucha-libre-2027-wwe-aew-2026122515312532684"
-  },
-  {
-   "nombre": "SummerSlam 2027",
-   "promocion": "WWE",
-   "fecha": "2027-08-01",
-   "lugar": "",
-   "ciudad": "",
-   "precio": "",
-   "campeonatos": [],
-   "fuente": "https://ahoramismo.com/deportes/pro-wrestling/wwe-evalua-adelantar-summerslam-2027-por-aew-revolution/"
   }
  ],
  "fuentes": "Campeones: Wikipedia. Funciones: páginas oficiales y de boletos citadas en cada tarjeta. Fotos: Wikimedia Commons (licencias libres) y sitios oficiales, con crédito en cada imagen."
