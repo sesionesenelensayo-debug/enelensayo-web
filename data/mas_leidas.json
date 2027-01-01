@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01 06:14",
+ "actualizado": "2027-01-01 09:22",
  "general": [
   {
    "titulo": "One Piece anuncia su final: Oda confirma el cierre de Elbaf y la última etapa",
@@ -113,6 +113,11 @@
     "visitas": 7
    },
    {
+    "titulo": "The Warning en el Estadio GNP Seguros: 5 de febrero de 2027",
+    "url": "https://enelensayomedia.com/notas/the-warning-en-el-estadio-gnp-seguros-5-de-febrero-de-2027-1230.html",
+    "visitas": 5
+   },
+   {
     "titulo": "Panteón Rococó cierra su historia hoy en el Estadio GNP",
     "url": "https://enelensayomedia.com/notas/panteon-rococo-cierra-su-historia-hoy-en-el-estadio-gnp-1226.html",
     "visitas": 5
@@ -121,11 +126,6 @@
     "titulo": "Pim Pau celebra diez años de Recreo en el Teatro Cantoral",
     "url": "https://enelensayomedia.com/notas/pim-pau-celebra-diez-anos-de-recreo-en-el-teatro-cantoral-1225.html",
     "visitas": 5
-   },
-   {
-    "titulo": "Joy Huerta confirma segunda fecha en el Auditorio Nacional",
-    "url": "https://enelensayomedia.com/notas/joy-huerta-confirma-segunda-fecha-en-el-auditorio-nacional-1231.html",
-    "visitas": 4
    }
   ],
   "música": [
@@ -218,28 +218,6 @@
     "visitas": 4
    }
   ],
-  "cine": [
-   {
-    "titulo": "Joe Russo defiende las críticas a Avengers: Doomsday",
-    "url": "https://enelensayomedia.com/notas/joe-russo-defiende-las-criticas-a-avengers-doomsday-1224.html",
-    "visitas": 5
-   },
-   {
-    "titulo": "J.K. Rowling califica con 10 la serie de Harry Potter de HBO",
-    "url": "https://enelensayomedia.com/notas/j-k-rowling-califica-con-10-la-serie-de-harry-potter-de-hbo-1228.html",
-    "visitas": 4
-   },
-   {
-    "titulo": "Jack Black pide el Oscar a Inde Navarrette por 'Obsesión'",
-    "url": "https://enelensayomedia.com/notas/jack-black-pide-el-oscar-a-inde-navarrette-por-obsesion-1228.html",
-    "visitas": 4
-   },
-   {
-    "titulo": "Avengers: Doomsday recauda 975 millones en su estreno mundial",
-    "url": "https://enelensayomedia.com/notas/avengers-doomsday-recauda-975-millones-en-su-estreno-mundial-1225.html",
-    "visitas": 4
-   }
-  ],
   "streaming": [
    {
     "titulo": "¡Puro amor! Ibai, El Rubius y Dillom rindieron épico homenaje a Gaspi",
@@ -269,6 +247,23 @@
     "visitas": 4
    }
   ],
+  "cine": [
+   {
+    "titulo": "J.K. Rowling califica con 10 la serie de Harry Potter de HBO",
+    "url": "https://enelensayomedia.com/notas/j-k-rowling-califica-con-10-la-serie-de-harry-potter-de-hbo-1228.html",
+    "visitas": 4
+   },
+   {
+    "titulo": "Jack Black pide el Oscar a Inde Navarrette por 'Obsesión'",
+    "url": "https://enelensayomedia.com/notas/jack-black-pide-el-oscar-a-inde-navarrette-por-obsesion-1228.html",
+    "visitas": 4
+   },
+   {
+    "titulo": "Avengers: Doomsday recauda 975 millones en su estreno mundial",
+    "url": "https://enelensayomedia.com/notas/avengers-doomsday-recauda-975-millones-en-su-estreno-mundial-1225.html",
+    "visitas": 4
+   }
+  ],
   "chisme": [
    {
     "titulo": "Yolanda Andrade y Thalía se reencuentran en la temporada navideña",
@@ -283,6 +278,11 @@
    {
     "titulo": "Rumores de ruptura entre Danna Paola y Alex Hoyer en 2026",
     "url": "https://enelensayomedia.com/notas/rumores-de-ruptura-entre-danna-paola-y-alex-hoyer-en-2026-1225.html",
+    "visitas": 4
+   },
+   {
+    "titulo": "Erik Rubín exhibe a falso valet parking tras incidente vial",
+    "url": "https://enelensayomedia.com/notas/erik-rubin-exhibe-a-falso-valet-parking-tras-incidente-vial-1225.html",
     "visitas": 4
    }
   ]
