@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01 05:00",
+ "actualizado": "2027-01-01 09:01",
  "eventos": [
   {
    "id": "will-of-one|san-luis-potosi||x",
@@ -27287,6 +27287,86 @@
    "tipo": "show",
    "fuente_url": "https://www.facebook.com/permalink.php",
    "zona": "Zona Sur, Tlalpan"
+  },
+  {
+   "id": "estilo-explosivo|tijuana||x",
+   "banda": "ESTILO EXPLOSIVO",
+   "ciudad": "Tijuana",
+   "estado": "Baja California",
+   "lat": 32.5149,
+   "lon": -117.0382,
+   "recinto": "",
+   "fecha": "",
+   "hora": "",
+   "boletos": "",
+   "precio": "",
+   "genero": "",
+   "fuente": "búsqueda de bandas EEM",
+   "tipo": "banda"
+  },
+  {
+   "id": "alamo-pintado|tijuana||x",
+   "banda": "ÁLAMO PINTADO",
+   "ciudad": "Tijuana",
+   "estado": "Baja California",
+   "lat": 32.5149,
+   "lon": -117.0382,
+   "recinto": "",
+   "fecha": "",
+   "hora": "",
+   "boletos": "",
+   "precio": "",
+   "genero": "",
+   "fuente": "búsqueda de bandas EEM",
+   "tipo": "banda"
+  },
+  {
+   "id": "viejas-memorias-by-tijuana|tijuana||x",
+   "banda": "VIEJAS MEMORIAS by TIJUANA",
+   "ciudad": "Tijuana",
+   "estado": "Baja California",
+   "lat": 32.5149,
+   "lon": -117.0382,
+   "recinto": "",
+   "fecha": "",
+   "hora": "",
+   "boletos": "",
+   "precio": "",
+   "genero": "",
+   "fuente": "búsqueda de bandas EEM",
+   "tipo": "banda"
+  },
+  {
+   "id": "vaips|leon||x",
+   "banda": "VAIPS ϟ",
+   "ciudad": "León",
+   "estado": "Guanajuato",
+   "lat": 21.125,
+   "lon": -101.686,
+   "recinto": "",
+   "fecha": "",
+   "hora": "",
+   "boletos": "",
+   "precio": "",
+   "genero": "",
+   "fuente": "búsqueda de bandas EEM",
+   "tipo": "banda"
+  },
+  {
+   "id": "leones|leon||x",
+   "banda": "LEONES",
+   "ciudad": "León",
+   "estado": "Guanajuato",
+   "lat": 21.125,
+   "lon": -101.686,
+   "recinto": "",
+   "fecha": "",
+   "hora": "",
+   "boletos": "",
+   "precio": "",
+   "genero": "",
+   "fuente": "búsqueda de bandas EEM",
+   "tipo": "banda"
   }
  ]
 }
