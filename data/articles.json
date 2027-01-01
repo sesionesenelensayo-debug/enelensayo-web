@@ -1,6 +1,20 @@
 [
   {
     "opinion": false,
+    "tipo": "noticia",
+    "titulo": "Apocalyptica anuncia concierto en Ciudad de México para enero de 2027",
+    "artista": "Apocalyptica",
+    "intro": "La banda finlandesa de metal con violonchelos visita El Club Del Rock el 16 de enero de 2027.",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/apocalyptica-anuncia-concierto-en-ciudad-de-mexico-para-enero-de-2027-0101.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/apocalyptica-anuncia-concierto-en-ciudad-de-mexico-para-enero-de-2027-0101.jpg",
+    "fecha": "2027-01-01T12:00:48.530874",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Conciertos"
+  },
+  {
+    "opinion": false,
     "tipo": "reportaje",
     "titulo": "Llega a México 'Werwulf', la película de terror medieval de Robert Eggers",
     "artista": "Robert Eggers",
@@ -5851,23 +5865,6 @@
     "categoria": "Reality",
     "fecha_original": "2026-12-20T14:01:36.295590",
     "ultima_actualizacion": "2026-12-23T09:11:43.015801",
-    "actualizada": true
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Avengers: Secret Wars confirma fecha de estreno tras Doomsday",
-    "artista": "Avengers: Secret Wars",
-    "intro": "El Universo Cinematográfico Marvel avanza hacia su futuro con el anuncio oficial de la fecha de estreno de Avengers: Secret Wars, programada para el 17 de diciembre de 2027.",
-    "telegraph_url": "https://telegra.ph/Avengers-Secret-Wars-confirma-fecha-de-estreno-tras-Doomsday-12-21",
-    "url": "https://enelensayomedia.com/notas/avengers-secret-wars-confirma-fecha-de-estreno-tras-doomsday-1220.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/avengers-secret-wars-confirma-fecha-de-estreno-tras-doomsday-1220.jpg",
-    "fecha": "2026-12-20T18:42:00.864298",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Marvel y DCU",
-    "fecha_original": "2026-12-20T18:42:00.864298",
-    "ultima_actualizacion": "2026-12-22T09:41:37.633820",
     "actualizada": true
   }
 ]
