@@ -1,5 +1,19 @@
 [
   {
+    "opinion": true,
+    "tipo": "reportaje",
+    "titulo": "Rumor: ¿última película de Faría en un DCU que ya se desinfla?",
+    "artista": "María Gabriela de Faría",
+    "intro": "El 26 de diciembre de 2026, María Gabriela de Faría compartió en Instagram fotos detrás de cámaras de Superman y…",
+    "telegraph_url": "https://telegra.ph/Rumor-última-película-de-Faría-en-un-DCU-que-ya-se-desinfla-01-01",
+    "url": "https://enelensayomedia.com/notas/rumor-ultima-pelicula-de-faria-en-un-dcu-que-ya-se-desinfla-0101.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/rumor-ultima-pelicula-de-faria-en-un-dcu-que-ya-se-desinfla-0101.jpg",
+    "fecha": "2027-01-01T12:47:53.517019",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Marvel y DCU"
+  },
+  {
     "opinion": false,
     "tipo": "reportaje",
     "titulo": "Top 10 semanal: lo más escuchado en México y en el mundo (1 de enero)",
@@ -5852,22 +5866,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Videojuegos"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "La Granja VIP 2026: final hoy a las 20:00 y premio de 2 millones",
-    "artista": "La Granja VIP 2026",
-    "intro": "La Granja VIP 2026 llega hoy a su cierre: la Gran Final se llevará a cabo el domingo 20 de diciembre de 2026 a las 20:00 horas, tiempo del centro de México…",
-    "telegraph_url": "https://telegra.ph/La-Granja-VIP-2026-final-hoy-a-las-2000-y-premio-de-2-millones-12-20",
-    "url": "https://enelensayomedia.com/notas/la-granja-vip-2026-final-hoy-a-las-20-00-y-premio-de-2-millones-1220.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/la-granja-vip-2026-final-hoy-a-las-20-00-y-premio-de-2-millones-1220.jpg",
-    "fecha": "2026-12-20T18:45:48.017600",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Reality",
-    "fecha_original": "2026-12-20T14:01:36.295590",
-    "ultima_actualizacion": "2026-12-23T09:11:43.015801",
-    "actualizada": true
   }
 ]
