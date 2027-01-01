@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31 14:01",
+ "actualizado": "2026-12-31 19:01",
  "eventos": [
   {
    "id": "will-of-one|san-luis-potosi||x",
@@ -27693,6 +27693,22 @@
    "lat": 25.6866,
    "lon": -100.3161,
    "recinto": "Aula Magna del Colegio Civil Centro Cultural Universitario",
+   "fecha": "",
+   "hora": "",
+   "boletos": "",
+   "precio": "",
+   "genero": "",
+   "fuente": "búsqueda de bandas EEM",
+   "tipo": "banda"
+  },
+  {
+   "id": "eadv|puebla||x",
+   "banda": "EADV",
+   "ciudad": "Puebla",
+   "estado": "Puebla",
+   "lat": 19.0414,
+   "lon": -98.2063,
+   "recinto": "",
    "fecha": "",
    "hora": "",
    "boletos": "",
