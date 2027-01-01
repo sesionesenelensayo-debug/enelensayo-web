@@ -1,6 +1,20 @@
 [
   {
     "opinion": false,
+    "tipo": "reportaje",
+    "titulo": "Gomita cancela viaje a Israel tras polémica por deseo de Año Nuevo",
+    "artista": "Gomita",
+    "intro": "Gomita canceló su viaje a Israel programado para 2027 tras recibir críticas en redes sociales por revelar que visitar el país es uno de sus deseos para el Año Nuevo.",
+    "telegraph_url": "https://telegra.ph/Gomita-cancela-viaje-a-Israel-tras-polémica-por-deseo-de-Año-Nuevo-01-01",
+    "url": "https://enelensayomedia.com/notas/gomita-cancela-viaje-a-israel-tras-polemica-por-deseo-de-ano-nuevo-0101.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/gomita-cancela-viaje-a-israel-tras-polemica-por-deseo-de-ano-nuevo-0101.jpg",
+    "fecha": "2027-01-01T08:39:19.126476",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Chisme"
+  },
+  {
+    "opinion": false,
     "tipo": "noticia",
     "titulo": "Final Fantasy cumple 40 años en 2027; llega 'Revelation' el 8 de abril",
     "artista": "Final Fantasy",
@@ -5856,19 +5870,5 @@
     "fecha_original": "2026-12-20T15:03:54.662229",
     "ultima_actualizacion": "2026-12-21T15:59:23.673301",
     "actualizada": true
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Sueños de libertad supera a La Voz; Jhon Azuero en Murcia",
-    "artista": "La semana en la voz",
-    "intro": "El viernes 18 de diciembre de 2026, La Voz (Antena 3) lidera las audiencias con un 14,2%, su mejor dato de la decimotercera edición, aunque el cierre fue agridulce…",
-    "telegraph_url": "https://telegra.ph/Sueños-de-libertad-supera-a-La-Voz-Jhon-Azuero-en-Murcia-12-20",
-    "url": "https://enelensayomedia.com/notas/suenos-de-libertad-supera-a-la-voz-jhon-azuero-en-murcia-1220.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/suenos-de-libertad-supera-a-la-voz-jhon-azuero-en-murcia-1220.jpg",
-    "fecha": "2026-12-20T14:39:03.572361",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Doblaje"
   }
 ]
