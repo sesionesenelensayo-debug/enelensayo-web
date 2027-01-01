@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Shakira celebra 2026 con balance y propone 2027: 'Valentía y alegría'",
+    "artista": "Shakira",
+    "intro": "Shakira cerró 2026 con un mensaje de Año Nuevo en el que recordó logros como 14 conciertos en la Ciudad de México, 2,5 millones en Río de Janeiro y el número uno de 'Dai Dai' en Billboard.",
+    "telegraph_url": "https://telegra.ph/Shakira-celebra-2026-con-balance-y-propone-2027-Valentía-y-alegría-01-01",
+    "url": "https://enelensayomedia.com/notas/shakira-celebra-2026-con-balance-y-propone-2027-valentia-y-alegria-1231.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/shakira-celebra-2026-con-balance-y-propone-2027-valentia-y-alegria-1231.jpg",
+    "fecha": "2026-12-31T20:47:32.795301",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Música"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "La Nahuala: la leyenda de la bruja que viste la Casa del Alfeñique",
     "artista": "la Nahuala y las leyendas de los nahuales",
     "intro": "Una historia de misterio y folklore poblano que fusiona historia, cultura y cine animado.",
@@ -5857,19 +5871,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Televisión"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "DFernandes se proclama campeón de la SuperCup de LALIGA FC Pro",
-    "artista": "DFernandes y la SuperCup de LALIGA FC Pro",
-    "intro": "DFernandes se proclama campeón de la SuperCup de LALIGA FC Pro en GAMERGY Madrid, competición que reunirá a cuatro clubes y abrirá la temporada 2025/26.",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/dfernandes-se-proclama-campeon-de-la-supercup-de-laliga-fc-pro-1220.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/dfernandes-se-proclama-campeon-de-la-supercup-de-laliga-fc-pro-1220.jpg",
-    "fecha": "2026-12-20T10:32:21.607441",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Esports"
   }
 ]
