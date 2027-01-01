@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "El Equipo Rojo conquista la Villa 360 de Exatlón México con victoria en el minijuego",
+    "artista": "Exatlón México (Villa 360)",
+    "intro": "El 31 de diciembre de 2026, el Equipo Rojo se alzó con la Villa 360 de Exatlón México al vencer en el minijuego con un marcador de 8 a 4.",
+    "telegraph_url": "https://telegra.ph/El-Equipo-Rojo-conquista-la-Villa-360-de-Exatlón-México-con-victoria-en-el-minijuego-01-01",
+    "url": "https://enelensayomedia.com/notas/el-equipo-rojo-conquista-la-villa-360-de-exatlon-mexico-con-victoria-e-0101.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/el-equipo-rojo-conquista-la-villa-360-de-exatlon-mexico-con-victoria-e-0101.jpg",
+    "fecha": "2027-01-01T16:03:47.875960",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reality"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Filtran en internet copia 4K de 'Avengers: Doomsday' a dos semanas del estreno",
     "artista": "Avengers: Doomsday",
     "intro": "Una copia pirata de alta definición de 'Avengers: Doomsday' apareció en internet apenas dos semanas después de su estreno en cines el 18 de diciembre de 2026…",
@@ -5846,22 +5860,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Doblaje"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Vicente García Plana en Cuenca",
-    "artista": "Vicente García Plana",
-    "intro": "Vicente García Plana presenta 'La Biblioteca Interior' en el Museo Casa Zavala de Cuenca. La exposición reúne más de nueve toneladas de libros y objetos hasta el 28 de marzo de 2027.",
-    "telegraph_url": "https://telegra.ph/Vicente-García-Plana-en-Cuenca-12-20",
-    "url": "https://enelensayomedia.com/notas/vicente-garcia-plana-en-cuenca-1220.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/vicente-garcia-plana-en-cuenca-1220.jpg",
-    "fecha": "2026-12-20T22:19:14.514066",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Cultura",
-    "fecha_original": "2026-12-20T07:52:18.483434",
-    "ultima_actualizacion": "2026-12-20T22:19:14.514066",
-    "actualizada": true
   }
 ]
