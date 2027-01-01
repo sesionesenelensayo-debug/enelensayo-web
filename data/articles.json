@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Mérida Fest 2027: 88 proyectos, 882 artistas y 82 sedes en enero",
+    "artista": "Mérida Fest",
+    "intro": "El Ayuntamiento de Mérida inaugura el Mérida Fest 2027, una programación de 88 proyectos que se extiende del 5 al 24 de enero para conmemorar el 485 aniversario de la fundación de la ciudad.",
+    "telegraph_url": "https://telegra.ph/Mérida-Fest-2027-88-proyectos-882-artistas-y-82-sedes-en-enero-01-01",
+    "url": "https://enelensayomedia.com/notas/merida-fest-2027-88-proyectos-882-artistas-y-82-sedes-en-enero-0101.html",
+    "imagen_url": "https://enelensayomedia.com/img/prensa/cara_20ee8231f7ce.jpg",
+    "fecha": "2027-01-01T07:35:36.547388",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Cultura"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "EMEZINHO revela cómo un encuentro con LucasMDQ impulsó su canal",
     "artista": "EMEZINHO",
     "intro": "El creador de contenido argentino conocido como EMEZINHO, Manuel de Venado Tuerto, ha convertido sus videos de Counter‑Strike en un fenómeno de la comunidad.",
@@ -5856,19 +5870,5 @@
     "fecha_original": "2026-12-20T14:26:08.559743",
     "ultima_actualizacion": "2026-12-22T11:11:53.668240",
     "actualizada": true
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Jack Black sugiere su retiro de la actuación tras Minecraft 2",
-    "artista": "Jack Black",
-    "intro": "Jack Black sugirió que podría retirarse de la actuación y dejar Hollywood tras su participación en la secuela 'A Minecraft Movie Squared'.",
-    "telegraph_url": "https://telegra.ph/Jack-Black-sugiere-su-retiro-de-la-actuación-tras-Minecraft-2-12-20",
-    "url": "https://enelensayomedia.com/notas/jack-black-sugiere-su-retiro-de-la-actuacion-tras-minecraft-2-1220.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/jack-black-sugiere-su-retiro-de-la-actuacion-tras-minecraft-2-1220.jpg",
-    "fecha": "2026-12-20T14:14:53.909174",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Cine"
   }
 ]
