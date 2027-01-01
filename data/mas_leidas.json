@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01 12:32",
+ "actualizado": "2027-01-01 17:33",
  "general": [
   {
    "titulo": "One Piece anuncia su final: Oda confirma el cierre de Elbaf y la última etapa",
@@ -118,12 +118,17 @@
     "visitas": 5
    },
    {
-    "titulo": "Pim Pau celebra diez años de Recreo en el Teatro Cantoral",
-    "url": "https://enelensayomedia.com/notas/pim-pau-celebra-diez-anos-de-recreo-en-el-teatro-cantoral-1225.html",
-    "visitas": 5
+    "titulo": "Joy Huerta confirma segunda fecha en el Auditorio Nacional",
+    "url": "https://enelensayomedia.com/notas/joy-huerta-confirma-segunda-fecha-en-el-auditorio-nacional-1231.html",
+    "visitas": 4
    }
   ],
   "música": [
+   {
+    "titulo": "Top 10 semanal: lo más escuchado en México y en el mundo (1 de enero)",
+    "url": "https://enelensayomedia.com/notas/top-10-semanal-lo-mas-escuchado-en-mexico-y-en-el-mundo-1-de-enero-0101.html",
+    "visitas": 6
+   },
    {
     "titulo": "Rodrigo habría liderado 2026 con seis semanas en el #1 de Billboard 200",
     "url": "https://enelensayomedia.com/notas/rodrigo-habria-liderado-2026-con-seis-semanas-en-el-1-de-billboard-200-1227.html",
@@ -135,8 +140,8 @@
     "visitas": 5
    },
    {
-    "titulo": "Jorge Drexler habla de Taracá y sus Grammy 2027 desde el estudio",
-    "url": "https://enelensayomedia.com/notas/jorge-drexler-habla-de-taraca-y-sus-grammy-2027-desde-el-estudio-1230.html",
+    "titulo": "EMEZINHO revela cómo un encuentro con LucasMDQ impulsó su canal",
+    "url": "https://enelensayomedia.com/notas/emezinho-revela-como-un-encuentro-con-lucasmdq-impulso-su-canal-0101.html",
     "visitas": 4
    }
   ],
@@ -162,11 +167,6 @@
     "titulo": "Paapa Essiedu y la controversia por Severus Snape",
     "url": "https://enelensayomedia.com/notas/paapa-essiedu-y-la-controversia-por-severus-snape-1227.html",
     "visitas": 5
-   },
-   {
-    "titulo": "Lugares para apreciar la obra de David Manzur tras su partida",
-    "url": "https://enelensayomedia.com/notas/lugares-para-apreciar-la-obra-de-david-manzur-tras-su-partida-1226.html",
-    "visitas": 4
    }
   ],
   "doblaje": [
@@ -220,29 +220,12 @@
     "visitas": 4
    }
   ],
-  "cine": [
-   {
-    "titulo": "J.K. Rowling califica con 10 la serie de Harry Potter de HBO",
-    "url": "https://enelensayomedia.com/notas/j-k-rowling-califica-con-10-la-serie-de-harry-potter-de-hbo-1228.html",
-    "visitas": 4
-   },
-   {
-    "titulo": "Jack Black pide el Oscar a Inde Navarrette por 'Obsesión'",
-    "url": "https://enelensayomedia.com/notas/jack-black-pide-el-oscar-a-inde-navarrette-por-obsesion-1228.html",
-    "visitas": 4
-   },
-   {
-    "titulo": "Avengers: Doomsday recauda 975 millones en su estreno mundial",
-    "url": "https://enelensayomedia.com/notas/avengers-doomsday-recauda-975-millones-en-su-estreno-mundial-1225.html",
-    "visitas": 4
-   },
-   {
-    "titulo": "Llega a México 'Werwulf', la película de terror medieval de Robert Eggers",
-    "url": "https://enelensayomedia.com/notas/llega-a-mexico-werwulf-la-pelicula-de-terror-medieval-de-robert-eggers-0101.html",
-    "visitas": 3
-   }
-  ],
   "luchas": [
+   {
+    "titulo": "FTR encabeza el ranking PWI de parejas por tercera vez",
+    "url": "https://enelensayomedia.com/notas/ftr-encabeza-el-ranking-pwi-de-parejas-por-tercera-vez-1229.html",
+    "visitas": 4
+   },
    {
     "titulo": "Tessa Blanchard y Esfinge se casan en secreto en Las Vegas",
     "url": "https://enelensayomedia.com/notas/tessa-blanchard-y-esfinge-se-casan-en-secreto-en-las-vegas-1228.html",
@@ -259,6 +242,18 @@
     "visitas": 4
    }
   ],
+  "cine": [
+   {
+    "titulo": "J.K. Rowling califica con 10 la serie de Harry Potter de HBO",
+    "url": "https://enelensayomedia.com/notas/j-k-rowling-califica-con-10-la-serie-de-harry-potter-de-hbo-1228.html",
+    "visitas": 4
+   },
+   {
+    "titulo": "Jack Black pide el Oscar a Inde Navarrette por 'Obsesión'",
+    "url": "https://enelensayomedia.com/notas/jack-black-pide-el-oscar-a-inde-navarrette-por-obsesion-1228.html",
+    "visitas": 4
+   }
+  ],
   "chisme": [
    {
     "titulo": "Yolanda Andrade y Thalía se reencuentran en la temporada navideña",
@@ -269,16 +264,6 @@
     "titulo": "Ángela Aguilar y Christian Nodal bromejan sobre 'divorcio' en vlog de Navidad",
     "url": "https://enelensayomedia.com/notas/angela-aguilar-y-christian-nodal-bromejan-sobre-divorcio-en-vlog-de-na-1226.html",
     "visitas": 4
-   },
-   {
-    "titulo": "Rumores de ruptura entre Danna Paola y Alex Hoyer en 2026",
-    "url": "https://enelensayomedia.com/notas/rumores-de-ruptura-entre-danna-paola-y-alex-hoyer-en-2026-1225.html",
-    "visitas": 4
-   },
-   {
-    "titulo": "Gomita cancela viaje a Israel tras polémica por deseo de Año Nuevo",
-    "url": "https://enelensayomedia.com/notas/gomita-cancela-viaje-a-israel-tras-polemica-por-deseo-de-ano-nuevo-0101.html",
-    "visitas": 3
    }
   ]
  }
