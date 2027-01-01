@@ -1,6 +1,20 @@
 [
   {
     "opinion": false,
+    "tipo": "reportaje",
+    "titulo": "La Nahuala: la leyenda de la bruja que viste la Casa del Alfeñique",
+    "artista": "la Nahuala y las leyendas de los nahuales",
+    "intro": "Una historia de misterio y folklore poblano que fusiona historia, cultura y cine animado.",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/la-nahuala-la-leyenda-de-la-bruja-que-viste-la-casa-del-alfenique-1231.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/la-nahuala-la-leyenda-de-la-bruja-que-viste-la-casa-del-alfenique-1231.jpg",
+    "fecha": "2026-12-31T20:16:24.497416",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Historias de terror"
+  },
+  {
+    "opinion": false,
     "tipo": "noticia",
     "titulo": "Dónde ver Naruto, Shippuden y Boruto",
     "artista": "Naruto, Shippuden y Boruto",
@@ -11,7 +25,7 @@
     "fecha": "2026-12-31T19:53:45.815526",
     "author": "Oliver Ken",
     "views": 0,
-    "categoria": "Música"
+    "categoria": "Doblaje"
   },
   {
     "opinion": false,
@@ -5857,19 +5871,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Esports"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Molinette Cinema alista nueva música y disco inédito para 2027",
-    "artista": "Molinette Cinema",
-    "intro": "Molinette Cinema atraviesa su mejor momento dentro de la escena musical independiente en México.",
-    "telegraph_url": "https://telegra.ph/Molinette-Cinema-alista-nueva-música-y-disco-inédito-para-2027-12-20",
-    "url": "https://enelensayomedia.com/notas/molinette-cinema-alista-nueva-musica-y-disco-inedito-para-2027-1220.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/molinette-cinema-alista-nueva-musica-y-disco-inedito-para-2027-1220.jpg",
-    "fecha": "2026-12-20T10:28:16.434296",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Escena local"
   }
 ]
