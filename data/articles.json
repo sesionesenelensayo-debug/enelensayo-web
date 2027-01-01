@@ -11,7 +11,7 @@
     "fecha": "2027-01-01T10:16:26.632189",
     "author": "Oliver Ken",
     "views": 0,
-    "categoria": "Reportaje"
+    "categoria": "Conciertos"
   },
   {
     "opinion": false,
@@ -1879,7 +1879,10 @@
     "fecha": "2026-12-28T18:53:34.042093",
     "author": "Oliver Ken",
     "views": 0,
-    "categoria": "Cine"
+    "categoria": "Cine",
+    "fecha_original": "2026-12-28T18:53:34.042093",
+    "ultima_actualizacion": "2027-01-01T10:24:38.578289",
+    "actualizada": true
   },
   {
     "opinion": false,
