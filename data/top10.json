@@ -1,7 +1,7 @@
 {
- "semana": "2026-W52",
- "rango": "Del 18 al 24 de diciembre",
- "url_nota": "https://enelensayomedia.com/notas/top-10-semanal-lo-mas-escuchado-en-mexico-y-en-el-mundo-25-de-diciembr-1225.html",
+ "semana": "2026-W53",
+ "rango": "Del 25 al 31 de diciembre",
+ "url_nota": "https://enelensayomedia.com/notas/top-10-semanal-lo-mas-escuchado-en-mexico-y-en-el-mundo-1-de-enero-0101.html",
  "mx": [
   {
    "pos": 1,
@@ -9,9 +9,9 @@
    "artista": "Neton Vega",
    "cancion": "Olimpo",
    "extra": "Fuerza Regida",
-   "semanas": 8,
+   "semanas": 9,
    "pico": 1,
-   "streams": "12,438,043"
+   "streams": "11,954,896"
   },
   {
    "pos": 2,
@@ -19,9 +19,9 @@
    "artista": "Rey Quinto",
    "cancion": "ATRAVESAO",
    "extra": "Peso Pluma",
-   "semanas": 4,
+   "semanas": 5,
    "pico": 2,
-   "streams": "11,241,400"
+   "streams": "10,368,946"
   },
   {
    "pos": 3,
@@ -29,79 +29,79 @@
    "artista": "Fuerza Regida",
    "cancion": "Suzuki (from GTAVI: The Album)",
    "extra": "Grand Theft Auto VI",
-   "semanas": 10,
+   "semanas": 11,
    "pico": 1,
-   "streams": "9,150,641"
+   "streams": "8,737,927"
   },
   {
    "pos": 4,
-   "mov": "+2",
-   "artista": "Fuerza Regida",
-   "cancion": "La Noche Perfecta",
-   "extra": "Neton Vega",
-   "semanas": 2,
+   "mov": "NEW",
+   "artista": "Natanael Cano",
+   "cancion": "DMX - Olivia La Flaka 2",
+   "extra": "Tito Double P, Victor Mendivil, Ovi",
+   "semanas": 1,
    "pico": 4,
-   "streams": "8,421,056"
+   "streams": "8,117,346"
   },
   {
    "pos": 5,
-   "mov": "+8",
+   "mov": "=",
    "artista": "Fuerza Regida",
    "cancion": "Es de Tejas",
    "extra": "",
-   "semanas": 2,
+   "semanas": 3,
    "pico": 5,
-   "streams": "7,065,014"
+   "streams": "7,860,376"
   },
   {
    "pos": 6,
    "mov": "-2",
-   "artista": "KAROL G",
-   "cancion": "BbY WOW",
-   "extra": "Judeline, rusowsky",
-   "semanas": 19,
-   "pico": 1,
-   "streams": "6,061,648"
+   "artista": "Fuerza Regida",
+   "cancion": "La Noche Perfecta",
+   "extra": "Neton Vega",
+   "semanas": 3,
+   "pico": 4,
+   "streams": "7,537,260"
   },
   {
    "pos": 7,
-   "mov": "-2",
-   "artista": "Omar Camacho",
-   "cancion": "King of Watches",
-   "extra": "",
-   "semanas": 28,
-   "pico": 5,
-   "streams": "5,993,697"
+   "mov": "+2",
+   "artista": "Natanael Cano",
+   "cancion": "OLIVIA LA FLAKA",
+   "extra": "Tito Double P, Victor Mendivil, Ovi",
+   "semanas": 13,
+   "pico": 2,
+   "streams": "6,601,458"
   },
   {
    "pos": 8,
    "mov": "-1",
-   "artista": "Neton Vega",
-   "cancion": "RIKI",
+   "artista": "Omar Camacho",
+   "cancion": "King of Watches",
    "extra": "",
-   "semanas": 19,
-   "pico": 1,
-   "streams": "5,987,901"
+   "semanas": 29,
+   "pico": 5,
+   "streams": "6,256,388"
   },
   {
    "pos": 9,
-   "mov": "+1",
-   "artista": "Natanael Cano",
-   "cancion": "OLIVIA LA FLAKA",
-   "extra": "Tito Double P, Victor Mendivil, Ovi",
-   "semanas": 12,
-   "pico": 2,
-   "streams": "5,667,216"
+   "mov": "-3",
+   "artista": "KAROL G",
+   "cancion": "BbY WOW",
+   "extra": "Judeline, rusowsky",
+   "semanas": 20,
+   "pico": 1,
+   "streams": "5,962,700"
   },
   {
    "pos": 10,
-   "mov": "+5",
-   "artista": "Rey Quinto",
-   "cancion": "INCREIBLE",
-   "extra": "Tito Double P",
-   "semanas": 3,
-   "pico": 10,
-   "streams": "5,273,702"
+   "mov": "-2",
+   "artista": "Neton Vega",
+   "cancion": "RIKI",
+   "extra": "",
+   "semanas": 20,
+   "pico": 1,
+   "streams": "5,481,521"
   }
  ],
  "int": [
@@ -111,9 +111,9 @@
    "artista": "Wham!",
    "cancion": "Last Christmas",
    "extra": "",
-   "semanas": 94,
+   "semanas": 95,
    "pico": 1,
-   "streams": "47,660,861"
+   "streams": "78,746,859"
   },
   {
    "pos": 2,
@@ -121,95 +121,95 @@
    "artista": "Mariah Carey",
    "cancion": "All I Want for Christmas Is You",
    "extra": "",
-   "semanas": 99,
+   "semanas": 100,
    "pico": 1,
-   "streams": "45,426,347"
+   "streams": "74,404,577"
   },
   {
    "pos": 3,
    "mov": "+1",
-   "artista": "Bobby Helms",
-   "cancion": "Jingle Bell Rock",
+   "artista": "Brenda Lee",
+   "cancion": "Rockin' Around The Christmas Tree",
    "extra": "",
    "semanas": 70,
    "pico": 3,
-   "streams": "35,983,379"
+   "streams": "59,921,301"
   },
   {
    "pos": 4,
    "mov": "-1",
-   "artista": "Brenda Lee",
-   "cancion": "Rockin' Around The Christmas Tree",
+   "artista": "Bobby Helms",
+   "cancion": "Jingle Bell Rock",
    "extra": "",
-   "semanas": 69,
+   "semanas": 71,
    "pico": 3,
-   "streams": "35,899,403"
+   "streams": "56,828,834"
   },
   {
    "pos": 5,
-   "mov": "=",
-   "artista": "Ariana Grande",
-   "cancion": "Santa Tell Me",
-   "extra": "",
-   "semanas": 79,
-   "pico": 3,
-   "streams": "31,513,818"
-  },
-  {
-   "pos": 6,
    "mov": "+1",
    "artista": "Sia",
    "cancion": "Snowman",
    "extra": "",
-   "semanas": 53,
-   "pico": 6,
-   "streams": "31,290,488"
+   "semanas": 54,
+   "pico": 5,
+   "streams": "50,493,266"
+  },
+  {
+   "pos": 6,
+   "mov": "-1",
+   "artista": "Ariana Grande",
+   "cancion": "Santa Tell Me",
+   "extra": "",
+   "semanas": 80,
+   "pico": 3,
+   "streams": "50,457,004"
   },
   {
    "pos": 7,
-   "mov": "+1",
+   "mov": "=",
    "artista": "Kelly Clarkson",
    "cancion": "Underneath the Tree",
    "extra": "",
-   "semanas": 52,
+   "semanas": 53,
    "pico": 7,
-   "streams": "29,727,359"
+   "streams": "48,724,442"
   },
   {
    "pos": 8,
-   "mov": "-2",
-   "artista": "Ashe",
-   "cancion": "Stop The Wedding!",
+   "mov": "+3",
+   "artista": "Andy Williams",
+   "cancion": "It's the Most Wonderful Time of the Year",
    "extra": "",
-   "semanas": 14,
-   "pico": 2,
-   "streams": "29,505,172"
+   "semanas": 67,
+   "pico": 7,
+   "streams": "45,729,173"
   },
   {
    "pos": 9,
-   "mov": "=",
-   "artista": "KAROL G",
-   "cancion": "BbY WOW",
-   "extra": "Judeline, rusowsky",
-   "semanas": 18,
-   "pico": 1,
-   "streams": "26,379,677"
-  },
-  {
-   "pos": 10,
-   "mov": "+5",
+   "mov": "+1",
    "artista": "José Feliciano",
    "cancion": "Feliz Navidad",
    "extra": "",
-   "semanas": 54,
+   "semanas": 55,
    "pico": 8,
-   "streams": "26,177,924"
+   "streams": "44,871,047"
+  },
+  {
+   "pos": 10,
+   "mov": "+2",
+   "artista": "Dean Martin",
+   "cancion": "Let It Snow! Let It Snow! Let It Snow!",
+   "extra": "",
+   "semanas": 51,
+   "pico": 6,
+   "streams": "40,826,004"
   }
  ],
  "verif": {
   "mx": 5,
-  "int": 9,
+  "int": 0,
   "mx_dia": 10
  },
- "video": "https://www.youtube.com/shorts/u40IgXji6BE"
+ "video": ""
 }
