@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01 09:22",
+ "actualizado": "2027-01-01 12:32",
  "general": [
   {
    "titulo": "One Piece anuncia su final: Oda confirma el cierre de Elbaf y la última etapa",
@@ -12,11 +12,6 @@
    "visitas": 9
   },
   {
-   "titulo": "El legado de George Michael en el pop",
-   "url": "https://enelensayomedia.com/notas/el-legado-de-george-michael-en-el-pop-1225.html",
-   "visitas": 9
-  },
-  {
    "titulo": "Snape ya estaba escrito: HBO, Rowling y la agenda que corrige los libros",
    "url": "https://enelensayomedia.com/notas/snape-ya-estaba-escrito-hbo-rowling-y-la-agenda-que-corrige-los-libros-1227.html",
    "visitas": 8
@@ -25,6 +20,11 @@
    "titulo": "Rumor: Superman Arkham y la decepción que hereda el DCU de Gunn",
    "url": "https://enelensayomedia.com/notas/rumor-superman-arkham-y-la-decepcion-que-hereda-el-dcu-de-gunn-1226.html",
    "visitas": 8
+  },
+  {
+   "titulo": "Robert Downey Jr. confiesa su depresión previa a Avengers: Doomsday",
+   "url": "https://enelensayomedia.com/notas/robert-downey-jr-confiesa-su-depresion-previa-a-avengers-doomsday-1229.html",
+   "visitas": 7
   },
   {
    "titulo": "Jenni Rivera: Lo confirmado de su último vuelo",
@@ -55,28 +55,6 @@
     "visitas": 5
    }
   ],
-  "reportaje": [
-   {
-    "titulo": "El legado de George Michael en el pop",
-    "url": "https://enelensayomedia.com/notas/el-legado-de-george-michael-en-el-pop-1225.html",
-    "visitas": 9
-   },
-   {
-    "titulo": "Jenni Rivera: Lo confirmado de su último vuelo",
-    "url": "https://enelensayomedia.com/notas/jenni-rivera-lo-confirmado-de-su-ultimo-vuelo-1227.html",
-    "visitas": 7
-   },
-   {
-    "titulo": "La trayectoria y legado de Lemmy Kilmister",
-    "url": "https://enelensayomedia.com/notas/la-trayectoria-y-legado-de-lemmy-kilmister-1228.html",
-    "visitas": 6
-   },
-   {
-    "titulo": "El fallecimiento de Pedro Armendáriz Jr. en Nueva York",
-    "url": "https://enelensayomedia.com/notas/el-fallecimiento-de-pedro-armendariz-jr-en-nueva-york-1226.html",
-    "visitas": 6
-   }
-  ],
   "agenda woke": [
    {
     "titulo": "Snape ya estaba escrito: HBO, Rowling y la agenda que corrige los libros",
@@ -93,7 +71,7 @@
    {
     "titulo": "Robert Downey Jr. confiesa su depresión previa a Avengers: Doomsday",
     "url": "https://enelensayomedia.com/notas/robert-downey-jr-confiesa-su-depresion-previa-a-avengers-doomsday-1229.html",
-    "visitas": 6
+    "visitas": 7
    },
    {
     "titulo": "Avengers: Doomsday supera los 1.540 mdd en dos fines de semana",
@@ -106,6 +84,23 @@
     "visitas": 6
    }
   ],
+  "reportaje": [
+   {
+    "titulo": "Jenni Rivera: Lo confirmado de su último vuelo",
+    "url": "https://enelensayomedia.com/notas/jenni-rivera-lo-confirmado-de-su-ultimo-vuelo-1227.html",
+    "visitas": 7
+   },
+   {
+    "titulo": "La trayectoria y legado de Lemmy Kilmister",
+    "url": "https://enelensayomedia.com/notas/la-trayectoria-y-legado-de-lemmy-kilmister-1228.html",
+    "visitas": 6
+   },
+   {
+    "titulo": "El fallecimiento de Pedro Armendáriz Jr. en Nueva York",
+    "url": "https://enelensayomedia.com/notas/el-fallecimiento-de-pedro-armendariz-jr-en-nueva-york-1226.html",
+    "visitas": 6
+   }
+  ],
   "conciertos": [
    {
     "titulo": "El Cascanueces celebra 25 años en el Auditorio Nacional",
@@ -115,7 +110,7 @@
    {
     "titulo": "The Warning en el Estadio GNP Seguros: 5 de febrero de 2027",
     "url": "https://enelensayomedia.com/notas/the-warning-en-el-estadio-gnp-seguros-5-de-febrero-de-2027-1230.html",
-    "visitas": 5
+    "visitas": 6
    },
    {
     "titulo": "Panteón Rococó cierra su historia hoy en el Estadio GNP",
@@ -196,36 +191,12 @@
     "visitas": 4
    }
   ],
-  "luchas": [
-   {
-    "titulo": "Mustafa Ali deja TNA y es contratado oficialmente por AEW",
-    "url": "https://enelensayomedia.com/notas/mustafa-ali-deja-tna-y-es-contratado-oficialmente-por-aew-1224.html",
-    "visitas": 5
-   },
-   {
-    "titulo": "Tessa Blanchard y Esfinge se casan en secreto en Las Vegas",
-    "url": "https://enelensayomedia.com/notas/tessa-blanchard-y-esfinge-se-casan-en-secreto-en-las-vegas-1228.html",
-    "visitas": 4
-   },
-   {
-    "titulo": "Guerra de Titanes 2026: Resultados de la segunda noche",
-    "url": "https://enelensayomedia.com/notas/guerra-de-titanes-2026-resultados-de-la-segunda-noche-1227.html",
-    "visitas": 4
-   },
-   {
-    "titulo": "CMLL Cierra 2026: Místico y Templario Triunfan en Navidad",
-    "url": "https://enelensayomedia.com/notas/cmll-cierra-2026-mistico-y-templario-triunfan-en-navidad-1226.html",
-    "visitas": 4
-   }
-  ],
-  "streaming": [
-   {
-    "titulo": "¡Puro amor! Ibai, El Rubius y Dillom rindieron épico homenaje a Gaspi",
-    "url": "https://enelensayomedia.com/notas/puro-amor-ibai-el-rubius-y-dillom-rindieron-epico-homenaje-a-gaspi-1231.html",
-    "visitas": 4
-   }
-  ],
   "reality": [
+   {
+    "titulo": "Niurka Marcos alista su cuarta boda civil para iniciar 2027",
+    "url": "https://enelensayomedia.com/notas/niurka-marcos-alista-su-cuarta-boda-civil-para-iniciar-2027-0101.html",
+    "visitas": 4
+   },
    {
     "titulo": "Filtran video íntimo de Flor Vigna y trasciende promoción en redes",
     "url": "https://enelensayomedia.com/notas/filtran-video-intimo-de-flor-vigna-y-trasciende-promocion-en-redes-1230.html",
@@ -240,10 +211,12 @@
     "titulo": "Manelyk mostró enojo tras la final de La Granja VIP, dice su hija",
     "url": "https://enelensayomedia.com/notas/manelyk-mostro-enojo-tras-la-final-de-la-granja-vip-dice-su-hija-1230.html",
     "visitas": 4
-   },
+   }
+  ],
+  "streaming": [
    {
-    "titulo": "Valery responde a Fernando tras declaración en Exatlón México",
-    "url": "https://enelensayomedia.com/notas/valery-responde-a-fernando-tras-declaracion-en-exatlon-mexico-1228.html",
+    "titulo": "¡Puro amor! Ibai, El Rubius y Dillom rindieron épico homenaje a Gaspi",
+    "url": "https://enelensayomedia.com/notas/puro-amor-ibai-el-rubius-y-dillom-rindieron-epico-homenaje-a-gaspi-1231.html",
     "visitas": 4
    }
   ],
@@ -261,6 +234,28 @@
    {
     "titulo": "Avengers: Doomsday recauda 975 millones en su estreno mundial",
     "url": "https://enelensayomedia.com/notas/avengers-doomsday-recauda-975-millones-en-su-estreno-mundial-1225.html",
+    "visitas": 4
+   },
+   {
+    "titulo": "Llega a México 'Werwulf', la película de terror medieval de Robert Eggers",
+    "url": "https://enelensayomedia.com/notas/llega-a-mexico-werwulf-la-pelicula-de-terror-medieval-de-robert-eggers-0101.html",
+    "visitas": 3
+   }
+  ],
+  "luchas": [
+   {
+    "titulo": "Tessa Blanchard y Esfinge se casan en secreto en Las Vegas",
+    "url": "https://enelensayomedia.com/notas/tessa-blanchard-y-esfinge-se-casan-en-secreto-en-las-vegas-1228.html",
+    "visitas": 4
+   },
+   {
+    "titulo": "Guerra de Titanes 2026: Resultados de la segunda noche",
+    "url": "https://enelensayomedia.com/notas/guerra-de-titanes-2026-resultados-de-la-segunda-noche-1227.html",
+    "visitas": 4
+   },
+   {
+    "titulo": "CMLL Cierra 2026: Místico y Templario Triunfan en Navidad",
+    "url": "https://enelensayomedia.com/notas/cmll-cierra-2026-mistico-y-templario-triunfan-en-navidad-1226.html",
     "visitas": 4
    }
   ],
@@ -281,9 +276,9 @@
     "visitas": 4
    },
    {
-    "titulo": "Erik Rubín exhibe a falso valet parking tras incidente vial",
-    "url": "https://enelensayomedia.com/notas/erik-rubin-exhibe-a-falso-valet-parking-tras-incidente-vial-1225.html",
-    "visitas": 4
+    "titulo": "Gomita cancela viaje a Israel tras polémica por deseo de Año Nuevo",
+    "url": "https://enelensayomedia.com/notas/gomita-cancela-viaje-a-israel-tras-polemica-por-deseo-de-ano-nuevo-0101.html",
+    "visitas": 3
    }
   ]
  }
