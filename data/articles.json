@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "El Hospital Psiquiátrico de Waverly Hills: Una historia de terror y leyenda en Kentucky",
+    "artista": "el Hospital Psiquiátrico de Waverly Hills",
+    "intro": "Descubre los hechos históricos y las historias no confirmadas del famoso sanatorio de Louisville.",
+    "telegraph_url": "",
+    "url": "https://enelensayomedia.com/notas/el-hospital-psiquiatrico-de-waverly-hills-una-historia-de-terror-y-ley-0101.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/el-hospital-psiquiatrico-de-waverly-hills-una-historia-de-terror-y-ley-0101.jpg",
+    "fecha": "2027-01-01T08:15:19.590784",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Historias de terror"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Últimos días de la exposición 'Tras la casa del artista' en el Museo Sorolla",
     "artista": "Museo Sorolla",
     "intro": "La exposición 'Tras la casa del artista. Arquitecturas del Museo Sorolla (1905-2026)' finaliza el 10 de enero de 2027 en el Museo Sorolla de Madrid.",
@@ -5853,19 +5867,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Doblaje"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "María Félix: la boda cancelada y el hijo perdido",
-    "artista": "María Félix",
-    "intro": "María Félix sigue siendo hoy una referencia del cine mexicano por su trayectoria, su imagen de diva y sus episodios personales que marcaron su historia.",
-    "telegraph_url": "https://telegra.ph/María-Félix-la-boda-cancelada-y-el-hijo-perdido-12-20",
-    "url": "https://enelensayomedia.com/notas/maria-felix-la-boda-cancelada-y-el-hijo-perdido-1220.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/maria-felix-la-boda-cancelada-y-el-hijo-perdido-1220.jpg",
-    "fecha": "2026-12-20T14:34:06.839080",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Reportaje"
   }
 ]
