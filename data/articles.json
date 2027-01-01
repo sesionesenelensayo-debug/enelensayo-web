@@ -1,5 +1,19 @@
 [
   {
+    "opinion": false,
+    "tipo": "reportaje",
+    "titulo": "Bit Reactor insinúa regreso de Star Wars Zero Company en 2027",
+    "artista": "Star Wars Zero Company",
+    "intro": "Bit Reactor publicó un mensaje en X el 25 de diciembre insinuando un regreso de Star Wars Zero Company en 2027 tras meses de silencio.",
+    "telegraph_url": "https://telegra.ph/Bit-Reactor-insinúa-regreso-de-Star-Wars-Zero-Company-en-2027-01-01",
+    "url": "https://enelensayomedia.com/notas/bit-reactor-insinua-regreso-de-star-wars-zero-company-en-2027-0101.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/bit-reactor-insinua-regreso-de-star-wars-zero-company-en-2027-0101.jpg",
+    "fecha": "2027-01-01T13:05:11.100970",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Videojuegos"
+  },
+  {
     "opinion": true,
     "tipo": "reportaje",
     "titulo": "Cuatro países boicotean el Concierto de Año Nuevo de Viena por su director ruso",
@@ -5852,19 +5866,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Reportaje"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Aokigahara: el bosque del silencio y la desorientación",
-    "artista": "el bosque Aokigahara y sus leyendas",
-    "intro": "Una crónica sobre el lugar donde la historia, la leyenda y la tragedia se entrelazan en la base del Monte Fuji.",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/aokigahara-el-bosque-del-silencio-y-la-desorientacion-1220.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/aokigahara-el-bosque-del-silencio-y-la-desorientacion-1220.jpg",
-    "fecha": "2026-12-20T20:20:09.440294",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Historias de terror"
   }
 ]
