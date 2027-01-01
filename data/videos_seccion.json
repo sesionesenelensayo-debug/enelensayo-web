@@ -1,20 +1,20 @@
 {
- "Reportaje": {
-  "shorts": [
+ "Chisme": {
+  "shorts": [],
+  "longs": [
    {
     "id": "JrR85DkDplE",
-    "titulo": "Gabriel Soto: lo que dicen Geraldine Bazán, Irina Baeva y Ana Carla Sinclair",
+    "titulo": "Tres ex de Gabriel Soto denuncian infidelidades y mentiras en video de En el Ensayo Media",
     "fecha": "2027-01-01",
-    "nota": "https://enelensayomedia.com/notas/gabriel-soto-lo-que-dicen-geraldine-bazan-irina-baeva-y-ana-carla-sinc-0101.html"
+    "nota": "https://enelensayomedia.com/notas/tres-ex-de-gabriel-soto-denuncian-infidelidades-y-mentiras-en-video-de-0101.html"
    },
    {
-    "id": "AhXEQvIGS2s",
-    "titulo": "Jenni Rivera: Lo confirmado de su último vuelo",
-    "fecha": "2026-12-27",
-    "nota": "https://enelensayomedia.com/notas/jenni-rivera-lo-confirmado-de-su-ultimo-vuelo-1227.html"
+    "id": "Ot5AuRH9uwM",
+    "titulo": "Shakira, Piqué y Clara Chía: la polémica ruptura y sus repercusiones",
+    "fecha": "2026-12-25",
+    "nota": "https://enelensayomedia.com/notas/shakira-pique-y-clara-chia-la-polemica-ruptura-y-sus-repercusiones-1225.html"
    }
-  ],
-  "longs": []
+  ]
  },
  "Música": {
   "shorts": [
@@ -103,6 +103,17 @@
    }
   ]
  },
+ "Reportaje": {
+  "shorts": [
+   {
+    "id": "AhXEQvIGS2s",
+    "titulo": "Jenni Rivera: Lo confirmado de su último vuelo",
+    "fecha": "2026-12-27",
+    "nota": "https://enelensayomedia.com/notas/jenni-rivera-lo-confirmado-de-su-ultimo-vuelo-1227.html"
+   }
+  ],
+  "longs": []
+ },
  "Agenda woke": {
   "shorts": [],
   "longs": [
@@ -111,17 +122,6 @@
     "titulo": "Snape ya estaba escrito: HBO, Rowling y la agenda que corrige los libros",
     "fecha": "2026-12-27",
     "nota": "https://enelensayomedia.com/notas/snape-ya-estaba-escrito-hbo-rowling-y-la-agenda-que-corrige-los-libros-1227.html"
-   }
-  ]
- },
- "Chisme": {
-  "shorts": [],
-  "longs": [
-   {
-    "id": "Ot5AuRH9uwM",
-    "titulo": "Shakira, Piqué y Clara Chía: la polémica ruptura y sus repercusiones",
-    "fecha": "2026-12-25",
-    "nota": "https://enelensayomedia.com/notas/shakira-pique-y-clara-chia-la-polemica-ruptura-y-sus-repercusiones-1225.html"
    }
   ]
  },
