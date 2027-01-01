@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01 00:54",
+ "actualizado": "2027-01-01 07:00",
  "campeones": {
   "WWE": [
    {
@@ -369,25 +369,15 @@
  },
  "eventos": [
   {
-   "nombre": "Dragon Gate Live",
-   "promocion": "Dragon Gate",
-   "fecha": "2027-01-01",
-   "lugar": "",
-   "ciudad": "",
-   "precio": "Nivel de 1,000 yenes para el archivo con programas actuales ",
-   "campeonatos": [],
-   "fuente": "https://superluchas.com/dragon-gate/"
-  },
-  {
    "nombre": "Especial",
    "promocion": "CMLL",
    "fecha": "2027-01-01",
-   "lugar": "Arena México",
+   "lugar": "ARENA MÉXICO",
    "ciudad": "Ciudad de México",
    "precio": "Boletos agotados",
    "campeonatos": [
-    "máscaras",
-    "cabelleras"
+    "8 máscaras",
+    "4 cabelleras"
    ],
    "fuente": "https://cmll.com/cartelera/",
    "img": "img/luchas/o-cmll-especial.jpg",
@@ -395,15 +385,15 @@
    "credito_url": "https://cmll.com/cartelera/"
   },
   {
-   "nombre": "Sin especificar",
+   "nombre": "Sábado",
    "promocion": "CMLL",
    "fecha": "2027-01-02",
-   "lugar": "Arena Coliseo",
+   "lugar": "ARENA COLISEO",
    "ciudad": "Ciudad de México",
    "precio": "Boletos agotados",
    "campeonatos": [],
    "fuente": "https://cmll.com/cartelera/",
-   "img": "img/luchas/o-cmll-sin-especificar.jpg",
+   "img": "img/luchas/o-cmll-sabado.jpg",
    "credito": "Imagen: CMLL · cmll.com (sitio oficial)",
    "credito_url": "https://cmll.com/cartelera/"
   },
@@ -424,7 +414,7 @@
    "nombre": "Domingo Familiar",
    "promocion": "CMLL",
    "fecha": "2027-01-03",
-   "lugar": "Arena México",
+   "lugar": "ARENA MÉXICO",
    "ciudad": "Ciudad de México",
    "precio": "Boletos →",
    "campeonatos": [],
@@ -437,7 +427,7 @@
    "nombre": "Clásico",
    "promocion": "CMLL",
    "fecha": "2027-01-04",
-   "lugar": "Arena Puebla",
+   "lugar": "ARENA PUEBLA",
    "ciudad": "Puebla",
    "precio": "Boletos →",
    "campeonatos": [],
@@ -462,15 +452,28 @@
    "credito_url": "https://sports.yahoo.com/wrestling/articles/aews-kenny-omega-surprised-njpw-194301661.html"
   },
   {
-   "nombre": "Sin especificar",
+   "nombre": "Sábado de Coliseo CMLL",
+   "promocion": "CMLL",
+   "fecha": "2027-01-04",
+   "lugar": "Arena Coliseo",
+   "ciudad": "Ciudad de México",
+   "precio": "",
+   "campeonatos": [],
+   "fuente": "https://futbol.radioformula.com.mx/otros-deportes/de-visita-o-sin-saber-que-hacer-este-fin-de-semana-en-la-cdmx-el-cmll-tiene-grandes-funciones-en-las-arenas-mexico-y-coliseo-20261204-0001.html",
+   "img": "img/luchas/o-cmll-sabado-de-coliseo-cmll.jpg",
+   "credito": "Imagen: CMLL · futbol.radioformula.com.mx (sitio oficial)",
+   "credito_url": "https://futbol.radioformula.com.mx/otros-deportes/de-visita-o-sin-saber-que-hacer-este-fin-de-semana-en-la-cdmx-el-cmll-tiene-grandes-funciones-en-las-arenas-mexico-y-coliseo-20261204-0001.html"
+  },
+  {
+   "nombre": "Martes",
    "promocion": "CMLL",
    "fecha": "2027-01-05",
-   "lugar": "Arena Coliseo de Occidente",
+   "lugar": "ARENA COLISEO DE OCCIDENTE",
    "ciudad": "Ciudad de México",
    "precio": "Boletos →",
    "campeonatos": [],
    "fuente": "https://cmll.com/cartelera/",
-   "img": "img/luchas/o-cmll-sin-especificar.jpg",
+   "img": "img/luchas/o-cmll-martes.jpg",
    "credito": "Imagen: CMLL · cmll.com (sitio oficial)",
    "credito_url": "https://cmll.com/cartelera/"
   },
@@ -514,67 +517,64 @@
    "credito_url": "https://sportsbrackets.net/2026/07/29/2026-wwe-ppv-schedule/"
   },
   {
-   "nombre": "AEW Revolution",
-   "promocion": "AEW",
-   "fecha": "2027-04-10",
-   "lugar": "SoFi Stadium",
-   "ciudad": "Inglewood, California",
-   "precio": "desde $388",
-   "campeonatos": [],
-   "fuente": "https://ahoramismo.com/deportes/pro-wrestling/wwe-evalua-adelantar-summerslam-2027-por-aew-revolution/",
-   "precio_fuente": "https://www.prwrestling.com/nw/aew-supera-los-18000-boletos-para-el-evento-que-enfrentara-a-wrestlemania-43/",
-   "img": "img/luchas/o-aew-aew-revolution.jpg",
-   "credito": "Imagen: AEW · allelitewrestling.com (sitio oficial)",
-   "credito_url": "https://www.allelitewrestling.com/events"
-  },
-  {
    "nombre": "WrestleMania 43 Noche 1 y 2",
    "promocion": "WWE",
    "fecha": "2027-04-10",
    "lugar": "Estadio Saudí",
    "ciudad": "Arabia Saudita",
-   "precio": "",
+   "precio": "desde $206",
    "campeonatos": [],
    "fuente": "https://www.record.com.mx/lucha-libre/cuales-cuando-seran-grandes-eventos-lucha-libre-2027-wwe-aew-2026122515312532684",
+   "precio_fuente": "https://es.m.wikipedia.org/wiki/WrestleMania",
    "img": "img/luchas/o-wwe-wrestlemania-43-noche-1-y-2.jpg",
    "credito": "Imagen: WWE · record.com.mx (sitio oficial)",
    "credito_url": "https://record.com.mx/lucha-libre/cuales-cuando-seran-grandes-eventos-lucha-libre-2027-wwe-aew-2026122515312532684"
   },
   {
-   "nombre": "WrestleMania 43",
-   "promocion": "WWE",
-   "fecha": "2027-04-11",
-   "lugar": "Riad, Arabia Saudita",
-   "ciudad": "Riad, Arabia Saudita",
+   "nombre": "AEW Revolution",
+   "promocion": "AEW",
+   "fecha": "2027-04-10",
+   "lugar": "SoFi Stadium",
+   "ciudad": "Los Ángeles, California",
    "precio": "",
    "campeonatos": [],
-   "fuente": "https://ahoramismo.com/deportes/pro-wrestling/wwe-evalua-adelantar-summerslam-2027-por-aew-revolution/",
-   "img": "img/luchas/o-wwe-wrestlemania-43.jpg",
-   "credito": "Imagen: WWE · sportsbrackets.net (sitio oficial)",
-   "credito_url": "https://sportsbrackets.net/2026/07/29/2026-wwe-ppv-schedule/"
+   "fuente": "https://www.record.com.mx/lucha-libre/cuales-cuando-seran-grandes-eventos-lucha-libre-2027-wwe-aew-2026122515312532684",
+   "img": "img/luchas/o-aew-aew-revolution.jpg",
+   "credito": "Imagen: AEW · allelitewrestling.com (sitio oficial)",
+   "credito_url": "https://www.allelitewrestling.com/events"
   },
   {
-   "nombre": "NXT Stand & Deliver",
+   "nombre": "SmackDown",
    "promocion": "WWE",
-   "fecha": "2027-04-20",
-   "lugar": "Infosys Theater at Madison Square Garden",
-   "ciudad": "Nueva York",
-   "precio": "",
-   "campeonatos": [],
-   "fuente": "https://ahoramismo.com/deportes/pro-wrestling/wwe-evalua-adelantar-summerslam-2027-por-aew-revolution/"
+   "fecha": "2027-09-11",
+   "lugar": "Arena Ciudad de México",
+   "ciudad": "Ciudad de México",
+   "precio": "desde $1,255 a $34,880",
+   "campeonatos": [
+    "Campeón indiscutible de la WWE: CM Punk",
+    "Campeones en parejas de la WWE: Damian Priest y R-Truth"
+   ],
+   "fuente": "https://www.cronica.com.mx/deportes/2026/08/17/wwe-en-mexico-2026-luchadores-confirmados-para-smackdown-y-raw/",
+   "img": "img/luchas/o-wwe-smackdown.jpg",
+   "credito": "Imagen: WWE · milenio.com (sitio oficial)",
+   "credito_url": "https://www.milenio.com/deportes/lucha-libre/boletos-de-wwe-raw-arena-cdmx-precio-donde-comprar"
   },
   {
-   "nombre": "AAA Eternal Glory",
-   "promocion": "AAA",
-   "fecha": "2027-04-20",
-   "lugar": "Infosys Theater at Madison Square Garden",
-   "ciudad": "Nueva York",
-   "precio": "",
-   "campeonatos": [],
-   "fuente": "https://ahoramismo.com/deportes/pro-wrestling/wwe-evalua-adelantar-summerslam-2027-por-aew-revolution/",
-   "img": "img/luchas/o-aaa-aaa-eternal-glory.jpg",
-   "credito": "Imagen: AAA · superluchas.com (sitio oficial)",
-   "credito_url": "https://superluchas.com/jbl-moveria-wrestlemania-43-y-usaria-a-aaa-contra-aew-revolution"
+   "nombre": "Raw",
+   "promocion": "WWE",
+   "fecha": "2027-09-14",
+   "lugar": "Arena Ciudad de México",
+   "ciudad": "Ciudad de México",
+   "precio": "desde $1,255 a $34,880",
+   "campeonatos": [
+    "Campeón mundial de peso pesado: Roman Reigns",
+    "Campeona mundial femenil: Liv Morgan",
+    "Campeón intercontinental: Chad Gable"
+   ],
+   "fuente": "https://www.cronica.com.mx/deportes/2026/08/17/wwe-en-mexico-2026-luchadores-confirmados-para-smackdown-y-raw/",
+   "img": "img/luchas/o-wwe-raw.jpg",
+   "credito": "Imagen: WWE · wwe.com (sitio oficial)",
+   "credito_url": "https://www.wwe.com/shows/aaa"
   }
  ],
  "fuentes": "Campeones: Wikipedia. Funciones: páginas oficiales y de boletos citadas en cada tarjeta. Fotos: Wikimedia Commons (licencias libres) y sitios oficiales, con crédito en cada imagen."
