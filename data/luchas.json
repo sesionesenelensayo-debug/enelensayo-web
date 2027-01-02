@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01 19:23",
+ "actualizado": "2027-01-02 01:27",
  "campeones": {
   "WWE": [
    {
@@ -369,77 +369,28 @@
  },
  "eventos": [
   {
-   "nombre": "Especial",
+   "nombre": "ARENA COLISEO",
    "promocion": "CMLL",
-   "fecha": "2027-01-01",
-   "lugar": "ARENA MÉXICO",
+   "fecha": "2027-01-02",
+   "lugar": "ARENA COLISEO",
    "ciudad": "",
    "precio": "Boletos agotados",
    "campeonatos": [],
    "fuente": "https://cmll.com/cartelera/",
-   "img": "img/luchas/o-cmll-especial.jpg",
+   "img": "img/luchas/o-cmll-arena-coliseo.jpg",
    "credito": "Imagen: CMLL · cmll.com (sitio oficial)",
    "credito_url": "https://cmll.com/cartelera/"
   },
   {
-   "nombre": "AEW Presents The Onion Holiday Bash: Halftime Havoc",
-   "promocion": "AEW",
-   "fecha": "2027-01-01",
-   "lugar": "",
-   "ciudad": "",
-   "precio": "",
-   "campeonatos": [],
-   "fuente": "https://www.allelitewrestling.com/",
-   "img": "img/luchas/o-aew-aew-presents-the-onion-holiday-bash-halftime-h.jpg",
-   "credito": "Imagen: AEW · allelitewrestling.com (sitio oficial)",
-   "credito_url": "https://www.allelitewrestling.com/"
-  },
-  {
-   "nombre": "Alianza con DXCN Pro-Wrestling",
-   "promocion": "Dragon Gate",
-   "fecha": "2027-01-01",
-   "lugar": "",
-   "ciudad": "",
-   "precio": "",
-   "campeonatos": [],
-   "fuente": "https://superluchas.com/dragon-gate/"
-  },
-  {
-   "nombre": "AEW Collision: New Year's Smash",
-   "promocion": "AEW",
-   "fecha": "2027-01-02",
-   "lugar": "Gateway Arena",
-   "ciudad": "Atlanta",
-   "precio": "",
-   "campeonatos": [],
-   "fuente": "https://www.allelitewrestling.com/",
-   "img": "img/luchas/o-aew-aew-collision-new-year-s-smash.jpg",
-   "credito": "Imagen: AEW · allelitewrestling.com (sitio oficial)",
-   "credito_url": "https://www.allelitewrestling.com/aew-events?lang=es"
-  },
-  {
-   "nombre": "Domingo Familiar",
+   "nombre": "ARENA MÉXICO",
    "promocion": "CMLL",
    "fecha": "2027-01-03",
    "lugar": "ARENA MÉXICO",
    "ciudad": "",
-   "precio": "Boletos →",
+   "precio": "",
    "campeonatos": [],
    "fuente": "https://cmll.com/cartelera/",
-   "img": "img/luchas/o-cmll-domingo-familiar.jpg",
-   "credito": "Imagen: CMLL · cmll.com (sitio oficial)",
-   "credito_url": "https://cmll.com/cartelera/"
-  },
-  {
-   "nombre": "Lunes Clásico",
-   "promocion": "CMLL",
-   "fecha": "2027-01-04",
-   "lugar": "ARENA PUEBLA",
-   "ciudad": "",
-   "precio": "Boletos →",
-   "campeonatos": [],
-   "fuente": "https://cmll.com/cartelera/",
-   "img": "img/luchas/o-cmll-lunes-clasico.jpg",
+   "img": "img/luchas/o-cmll-arena-mexico.jpg",
    "credito": "Imagen: CMLL · cmll.com (sitio oficial)",
    "credito_url": "https://cmll.com/cartelera/"
   },
@@ -453,12 +404,39 @@
    "campeonatos": [
     "IWGP Heavyweight Championship",
     "IWGP Global Heavyweight Championship",
-    "IWGP Junior Heavyweight Tag Team Championships"
+    "IWGP Junior Heavyweight Tag Team Championships",
+    "Real AEW World Championship"
    ],
-   "fuente": "https://www.wrestlinginc.com/2310318/aew-njpw-wrestle-kingdom-21-dave-meltzer-breaks-down-backstage-politics-presence/",
+   "fuente": "https://sports.yahoo.com/articles/dave-meltzer-breaks-down-backstage-195721150.html",
    "img": "img/luchas/o-njpw-njpw-wrestle-kingdom-21.jpg",
    "credito": "Imagen: NJPW · pwtorch.com (sitio oficial)",
    "credito_url": "https://pwtorch.com/site/2026/12/15/new-japan-central-how-to-watch-new-japan-events-complete-list-of-upcoming-matches-and-lineups-english-and-japanese-commentary-availability"
+  },
+  {
+   "nombre": "ARENA PUEBLA",
+   "promocion": "CMLL",
+   "fecha": "2027-01-04",
+   "lugar": "ARENA PUEBLA",
+   "ciudad": "",
+   "precio": "",
+   "campeonatos": [],
+   "fuente": "https://cmll.com/cartelera/",
+   "img": "img/luchas/o-cmll-arena-puebla.jpg",
+   "credito": "Imagen: CMLL · cmll.com (sitio oficial)",
+   "credito_url": "https://cmll.com/cartelera"
+  },
+  {
+   "nombre": "ARENA COLISEO DE OCCIDENTE",
+   "promocion": "CMLL",
+   "fecha": "2027-01-05",
+   "lugar": "ARENA COLISEO DE OCCIDENTE",
+   "ciudad": "",
+   "precio": "",
+   "campeonatos": [],
+   "fuente": "https://cmll.com/cartelera/",
+   "img": "img/luchas/o-cmll-arena-coliseo-de-occidente.jpg",
+   "credito": "Imagen: CMLL · cmll.com (sitio oficial)",
+   "credito_url": "https://cmll.com/cartelera/"
   },
   {
    "nombre": "AEW Dynamite: Cedar Park",
@@ -487,7 +465,21 @@
    "credito_url": "https://www.allelitewrestling.com/aew-events"
   },
   {
-   "nombre": "AEW Revolution",
+   "nombre": "WrestleMania 43",
+   "promocion": "WWE",
+   "fecha": "2027-04-10",
+   "lugar": "",
+   "ciudad": "Riad",
+   "precio": "desde $206",
+   "campeonatos": [],
+   "fuente": "https://superluchas.com/wrestlemania-43-vs-aew-revolution-vince-russo-ya-tiene-favorito/",
+   "precio_fuente": "https://es.m.wikipedia.org/wiki/WrestleMania",
+   "img": "img/luchas/o-wwe-wrestlemania-43.jpg",
+   "credito": "Imagen: WWE · sportsbrackets.net (sitio oficial)",
+   "credito_url": "https://sportsbrackets.net/2026/07/29/2026-wwe-ppv-schedule/"
+  },
+  {
+   "nombre": "AEW Revolution 2027",
    "promocion": "AEW",
    "fecha": "2027-04-10",
    "lugar": "SoFi Stadium",
@@ -496,42 +488,22 @@
    "campeonatos": [],
    "fuente": "https://superluchas.com/wrestlemania-43-vs-aew-revolution-vince-russo-ya-tiene-favorito/",
    "precio_fuente": "https://www.prwrestling.com/nw/aew-supera-los-18000-boletos-para-el-evento-que-enfrentara-a-wrestlemania-43/",
-   "img": "img/luchas/o-aew-aew-revolution.jpg",
+   "img": "img/luchas/o-promo-aew.jpg",
    "credito": "Imagen: AEW · allelitewrestling.com (sitio oficial)",
-   "credito_url": "https://www.allelitewrestling.com/events"
+   "credito_url": "https://www.allelitewrestling.com/"
   },
   {
-   "nombre": "SmackDown",
-   "promocion": "WWE",
-   "fecha": "2027-09-11",
-   "lugar": "Arena Ciudad de México",
-   "ciudad": "Ciudad de México",
-   "precio": "desde $1,255 a $34,880",
-   "campeonatos": [
-    "Campeón indiscutible de la WWE: CM Punk",
-    "Campeones en parejas de la WWE: Damian Priest y R-Truth"
-   ],
-   "fuente": "https://www.cronica.com.mx/deportes/2026/08/17/wwe-en-mexico-2026-luchadores-confirmados-para-smackdown-y-raw/",
-   "img": "img/luchas/o-wwe-smackdown.jpg",
-   "credito": "Imagen: WWE · milenio.com (sitio oficial)",
-   "credito_url": "https://www.milenio.com/deportes/lucha-libre/boletos-de-wwe-raw-arena-cdmx-precio-donde-comprar"
-  },
-  {
-   "nombre": "Raw",
-   "promocion": "WWE",
-   "fecha": "2027-09-14",
-   "lugar": "Arena Ciudad de México",
-   "ciudad": "Ciudad de México",
-   "precio": "desde $1,255 a $34,880",
-   "campeonatos": [
-    "Campeón mundial de peso pesado: Roman Reigns",
-    "Campeona mundial femenil: Liv Morgan",
-    "Campeón intercontinental: Chad Gable"
-   ],
-   "fuente": "https://www.cronica.com.mx/deportes/2026/08/17/wwe-en-mexico-2026-luchadores-confirmados-para-smackdown-y-raw/",
-   "img": "img/luchas/o-wwe-raw.jpg",
-   "credito": "Imagen: WWE · wwe.com (sitio oficial)",
-   "credito_url": "https://www.wwe.com/shows/aaa"
+   "nombre": "Conciertos en Monterrey del 1 al 15 de octubre: Maroon 5, Bronco, Pablo Alborán y más",
+   "promocion": "Otras",
+   "fecha": "2027-10-01",
+   "lugar": "",
+   "ciudad": "Monterrey",
+   "precio": "",
+   "campeonatos": [],
+   "fuente": "https://mvsnoticias.com/nuevo-leon/2026/11/10/aew-winter-is-coming-en-monterrey-fecha-horarios-y-precios-de-los-boletos-en-la-arena-monterrey-752987.html",
+   "img": "img/luchas/o-otras-conciertos-en-monterrey-del-1-al-15-de-octub.jpg",
+   "credito": "Imagen: Otras · mvsnoticias.com (sitio oficial)",
+   "credito_url": "https://mvsnoticias.com/nuevo-leon/2026/11/10/aew-winter-is-coming-en-monterrey-fecha-horarios-y-precios-de-los-boletos-en-la-arena-monterrey-752987.html"
   }
  ],
  "fuentes": "Campeones: Wikipedia. Funciones: páginas oficiales y de boletos citadas en cada tarjeta. Fotos: Wikimedia Commons (licencias libres) y sitios oficiales, con crédito en cada imagen."
