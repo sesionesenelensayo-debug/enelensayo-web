@@ -13,6 +13,12 @@
    "fecha": "2027-01-01 18:34"
   },
   {
+   "titulo": "Personajes de la farándula y autoridades están afiliados al SIS",
+   "fuente": "tvperu.gob.pe",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTFR4NFdyNTI5VVVSOGg1M0tXa3IteF9WMmREYWVXMnVuREstMDZBX3JXX3pKQnJ6aXQ4LWlpeHQzdlJwcnpRemc0c0NMdHJvb1JMdHlEazY4aEpITm1sMmVhem9ZOC1rSWNsc09pR0llUXRqOG9VeXVkRkd5bU5aVjVMbmZ4X2VLX2VSbTBjcWhEN2dpaVNsYXhQajRBRFNRNWt1c2xLYzBjZmQ5RGxvQw?oc=5",
+   "fecha": "2027-01-01 16:07"
+  },
+  {
    "titulo": "Caso Hermanos Guerrero: dictan cadena perpetua a dos implicados en el asesinato de la cantante Thalía Manrique",
    "fuente": "RPP Noticias",
    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNMXVqM3dUZ3pTTTFCTE1MT0tFdXMza1BrMmg5bTZsSFNDUXBhRDVfMnlOSU9wVlNQT25hN1pZZjQtbDBTMHIza2FSNE1vdWJDY3AwQ016dzYwZGdxZk11X0hES1pBZEliWGxGUEtVZnNrc2JKdEUxM05xWnZqa0NFdHk5LUVSdUdZWnNLLWdrT1doYWtHNlI1R0dNS0xvOWVHRDFWZGxqVDB3Wjd1dTJEOG1lRDdFZnlNYW5jVEhlbjZlT1J6c3Facy1oNjJvRXJudDF1SDRoMFoyMlozRmRF?oc=5",
@@ -101,12 +107,6 @@
    "fuente": "El mundo de Regina",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaExMTW5yTHI5VVhRY2RubHRxWDFyWHZ6enVPSnBucWE4RF9iSlJjTzNmUHZJTDdtMTN3X21TQVVEWlQ2UTBmSEQtM0NXWEw4cm5rQWVFdXFRbjRxblZUSnZ3U3BSYkp6aEdKcFZINmJoRWx6aTh2ZjUxSkktam5RUjd3UHFoUHJKTENiOTBpeHVTeVB1d08ySHJaWlczWWxTTDZweEdidTM?oc=5",
    "fecha": "2026-12-31 13:32"
-  },
-  {
-   "titulo": "\"Duna\" se estrena en China pese a la polémica sobre el dalái lama",
-   "fuente": "Yahoo",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOd0t0eDR0LXFZb0JRMnI1c0Z0cHlpLUtXWUVrcnJaYTJnNllWOEJlVlZweEc3Y3NSZkhyYjFjdmQ5NEVnZnc5RV96UjV5Y21iQm0tWXpxXzNDNVhQUm11c1k4MXhzdEh0R3VZNldBWVN0UEo2Q3dhQXJhOGdxbGdLWlIwb3ZxY3dPNWsyVUln?oc=5",
-   "fecha": "2026-12-31 13:13"
   }
  ],
  "deporte": [
@@ -123,12 +123,6 @@
    "fecha": "2026-12-31 13:30"
   },
   {
-   "titulo": "México Conquista el Mundo de los Conciertos! El Estadio GNP es el Más Taquillero de 2026",
-   "fuente": "Diario CAMBIO22",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxON1ppaVFraWtqRTNXS1RCaWhPWUs3VmhpRFZ5dmNReDRCM01kd1h5Mk9jTnB0QzRxOW5nUHI5QVVDM0ZnYmVsbGNSeGI1dlRuSHhGS1FEU2w5RmlTRFRwSnF2QWtNcE4zQXZoUzFaMmJZRU9lNVBMS3dzakJMX25tRi1FVENWQ2hNMmdxR0pJMFlVckt6VFZXdHJueVVJV1lOWUU0MEJUel96SGdnU3RPU2JUODA?oc=5",
-   "fecha": "2026-12-29 20:15"
-  },
-  {
    "titulo": "Super Bowl 2027: cuándo será, dónde se jugará y qué se sabe del espectáculo musical",
    "fuente": "Diario Extra",
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxORzNtTGhsVW51N0oyZVhsMWRMN0prMjdFZEg5TS1hb1JDMmNiOVl5dDVOWU9PVUNfSXVfRmkySk5WUzczc011QnlpNFRUbEstc0hzeS1USFhrMF8tQUF3b3dYME9ZcTE3SzRtZGxOeGVmMU94WkNaQVc1V18zRUlNUFlxTjRhbENlQlh6Y1gxeWozNnQxMVpPSnlQREVTd9IBowFBVV95cUxPZHpVU2M0aE1QUlVmN1pVT3FXUmpSODAtV1hQYTViUmx2NVZzcjBHWmplUU9rQlNpYmg5TU05T0p5dnQtS2JIVkFnNkJUTXNDQVNTWDhXQldaZHlqdG96LXFlMzFzd1U3X1ozcGNDcnQ1NFJ6ZVN6emJGa203T05oSU9ZZ2hpQ2NHbjdWSkVNT0NaMEprUlM2SUw5NzAtb2FqNUJz?oc=5",
@@ -141,12 +135,6 @@
    "fecha": "2026-12-29 00:32"
   },
   {
-   "titulo": "Panteón Rococó se despide de los escenarios en el Estadio GNP, así cerró su gira en México",
-   "fuente": "CineMedios",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5UUjQ3NWU5QWRneXQ4dHRudUF6clVEZ2ZtdEJyQ1RJS1ZoeTcxZGtUcG9KMGY5SnYzWW9QQVc0WmN5bWpJbEo0UFpzTm5hOFZQZk1HSW9QWk5lNlJXQlVYYWljOUlQTWhSeTBfSjlfdEtGZkZ6OGRRWXh1Zmdsdnc?oc=5",
-   "fecha": "2026-12-27 17:35"
-  },
-  {
    "titulo": "¿Qué artistas se presentarán en los shows musicales del Super Bowl LXI?",
    "fuente": "TUDN",
    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNRE9tWk9na01QN3ktVUU3OGpaUWxBbzZoVzBGUWhXR0ZadWdFOWJqZkpWbWxRejBjeGF1R0VfY2Vib1FqODh2OTJWTHBRUXRyNnFSZVJBOHo4UWtkQ0U5WUkxdXNRYS1hQXFubElFTWw0MmFWd2wxby1DbnlvVTFqMFBVRTY2Z2MwcmVhS1dFcUFtSGp3NDB0TFl4NHR6Qy0teVdMenhMOC1QUUJ5dURnY3E0V2EzRUJBQ0R0VnFHOWFCcE9haTluTDNnX1E0UnM?oc=5",
@@ -157,12 +145,6 @@
    "fuente": "LatinUS",
    "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOWnFETUd5bjQ1WjFza01vR3BDeE5ZRlV6UnpGQ1AyRG5LT2EzN1kzYW9hYlYybFlTT0ZwdGYtLTdPb3NZRVFibm1NQ3NXN2ktRDF3d0lncjRrZm9QQ0tQajFNclpzaGppVFhTWWJuZUpYRzZSUDZWbEpGTGl6dGhXMEtheWJ4OEp5aFlsSzRKbC1hOUxmUlhhbjRSQzZtNm5IdmpWMGFsOFBVR0t6ZzFCbmg2WTdnLW9wbERWRE1xeVdVTTBhYzZhTUpoQXd4NjRkUDN5WDl1Q1NNdUNSOVRRY2N6MXFyUEFQVGh4S0JXbw?oc=5",
    "fecha": "2026-12-26 18:30"
-  },
-  {
-   "titulo": "Panteón Rococó cierra hoy más de 30 años de trayectoria con concierto en el Estadio GNP: horario, setlist y quién abrirá",
-   "fuente": "Infobae",
-   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNVFVYOGkxZ1NjUzRQeDVuRUJHZzJoLWo1UVZPcWt6eEJ4dGdkSUNUdmQ5bmlvbF9uaFRJQzhPWDVEM1hBTldkd3RxX0hRcHI1aDV6NzJZV2ZZQW13dFNVTmx1bmpmYkh0Y0lqTjNjSzRtNnQxRU4xRExpYWNFekFiNmU4T3RkR1lKa09WZzFLSXRWa3ljMmo0Q0JrZFF3b3AwbEhZbDQwTlZuV1o4a1ZJVWVVUUU2dmFRdS1iOUZMMXhWTEVjV2E3RDgxQ3VUVTV2VHlBM2J0eGt3bXRJSER6WTh6Ym5QeFpXeFBGRkF2M0N0V3fSAY4CQVVfeXFMUHpjcVA0VTkwNFhPTmNGMFhySnVLZlVxa0Q0cjBOZGpCWTQ4ZENacjFOTFo4bWdEYTFka0g2cDYwOVdCdTBwendiWVJTZVJ2RW5wZjR4bW1vMk1LZlh0MS1ORHA5X19qcW9xYTBadkRXaGdlMmZObk51V1lHOWoydWMyWFRZNXBpbU5YZkZZU1kxVzMxeTAwdkc4cXFJQVktZkhJTDR5NWhzVlNtWTR6MWxHeEV6VDhZYjJPZVpUV052X3ljSF84Vmtrc2ZBaG9ZcnFyNDdRbjY3dWtDRGJCWHR6c1dPX1ZLQzNlbkhfY0pmQVdUSGNQME9vNEx5TmtCQ3dydmVpNmVVak5yQ1VB?oc=5",
-   "fecha": "2026-12-26 14:12"
   }
  ],
  "misterio": [
@@ -213,6 +195,12 @@
    "fuente": "Independent en Español",
    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNdDQyTjB2clk3QUVQcDAtdVV4NENXN3NtMjdMMzl6OWQ5Z0tNX1Q1SFZhd2EtLUhrSjhyWUtXNHVxWnVod2ZoZzVyZWVhNTVxRkJWVmdMVVVsdTQ5Z19tOWlHUHpaZmdXRG41SF9JcXhrUDZlVTZFbHFBeEJkQTZyRm9UT2dMdzZTOGNqMTY1cXpkNEN3Rm40YTRWWDZJUjVqbFhya2huTHoxdlI0VjUwdkRPWmt3TkZxbHpEM2xvU0VqaTg?oc=5",
    "fecha": "2026-12-30 19:56"
+  },
+  {
+   "titulo": "El crimen se convierte en espectáculo: los límites éticos del 'true crime'",
+   "fuente": "El Debate",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMnJHLTJqSWlhQ0pWNmZ2ZDZyaHhyamt2V0NaUmJmYWxCUWFwQXplbmQ5a19HZ0FmSmlCOFY1dHBrNXJYazRLbFRIdWdlZU03ZGR5ZVd3M21FeXJpY2s0WDljZnJqTE9IWHlBRlVPSE50MkxGcjNucTEwdHNBcjBWNmVRRHJGWGpuVnBHcHpMT216cWtzYmdlMV94bFRvOXVKZ0lOdHQtdlhiZVpOdWlOZm1XbGNKd9IBuwFBVV95cUxQUHhKaEc4QlR3cGhfVjI1UndPVENGOHZsLVdGZUpISnFCVjhDUTJSVXhLN2hsbU5xR0VzVF9iMGUwaXluRmxCbGI0Q0NVSDRCbzRMNmVHMnVPeEJwdVd5TmFGSV93Yml2MU5odzNqaUpvSVBXXzNqcktvTE9TcHFhVkJsNUR6dngzaVFVMmpvTVlKUlY1TUZySUNWd1lWelZ5OXByVDY0LUJoNjhCd0FMOEJzbFJHU2dVeDNZ?oc=5",
+   "fecha": "2026-12-30 03:25"
   },
   {
    "titulo": "¡Fantasmas, Misterios y Leyendas de México! “Luis y Caro”, Libro Inspirado en Harry Potter",
@@ -267,12 +255,6 @@
    "fuente": "El Informador",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNkMyODhtQklfTmNjYTMzVURmUG50U2FfZHh6UDYyOVFUQmJCWnhWcWJuOFZnXzRvcWJJaXh2OU1EYUh3cnRPS0ZfUFg0UW5udlJncjdCeF95d0kwQllLOEMwYmU0NzJiTHh4Y05ya2gySXpsN0g2M0o0UmlTUEh3b2pfdGFHclFjRTNvUmZKeTR0MFJNN3ljczA5OG1iWEdEb05ZZGNoOENyc0s1b0NCa09hOVbSAboBQVVfeXFMT3N5TlBtXzJabU80b3FnamhZVExDMlpzRF9INGt2Rl9LemZBaXhSVmRGVGlHTmRGOVdyZjcwTWltdU1MdTlVc2I1S25xTmx0eGNjQ2ZuZ3czdGpkYmY2a2xjRnJfRHp2OTFPV2pHNHNVRDlGY1dUaTRsN3M0YTJZSFRlZ3JvcEl5eWdKOUVZUUw2ZlJJanNpV0dIMmt2cDlEX2w3c0ZqWU9fdkFjcXJFT3VKWHdMeG9DdGRR?oc=5",
    "fecha": "2026-12-26 14:18"
-  },
-  {
-   "titulo": "Ha pasado más de un mes desde el lanzamiento de GTA VI, pero estos 5 misterios siguen sin resolverse",
-   "fuente": "Areajugones",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPemxqcm90Q012RlFQREN3NjVlZDJ4RHM3aXppVGJqVTBUdHRqekxWMWlSMG1xOHRFaDlkdkRWZ0t3Vy03U1d5djB6RUZBbWRMc0dINmx3WkQzNkZ4NmtQWGZaeC04Z2RkeXh6RmZIY1BheTMxUE45M3F0djU2LURqZ01tSWxLOF9HckJjLU9OcG42c3N1WjNacTJFUEwyakNscDlqLXpTcEhobmpxeUZ0UzdYSWczdXl1cHlXeENJMERIaEZiU21uZWVndU81WDlrYlcwM19FZnnSAd4BQVVfeXFMTUp2UHhjTGpfeHpjWnFWQTRINElhR0dkUEZkQTZHVUJJTVl5dmFXRW5OTzZXNWtqT1RNRy1LUG5fX1VtTmttS2pFMVJpNHI5YXRxWkRkSDI2dm1FSWEyb2habmM3NDBmbVo3TjlKQUZsUVk0OC1GMVZFVXd4dE4wU0dmUjhVbExwaWxxWXRxYXdqU0JUWGJWVUdsa08xSWVDLUZmMFY2MXZnWGNOV2NzY0J0MWJUdW8tNS1XZWRtejd2QVFUWDRBY3ZlUEItUTI2a0E5Y2JZOFQybzUwUFRn?oc=5",
-   "fecha": "2026-12-26 09:43"
   }
  ],
  "misterio_propio": [
@@ -283,5 +265,5 @@
    "tipo": "shorts"
   }
  ],
- "actualizado": "2027-01-02 03:10"
+ "actualizado": "2027-01-02 05:40"
 }
