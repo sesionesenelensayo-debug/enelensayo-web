@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Amanda Seyfried casi rechaza Mamma Mia 2",
+    "artista": "Amanda Seyfried",
+    "intro": "Amanda Seyfried reveló que estuvo a punto de rechazar su participación en la secuela «Mamma Mia! Una y otra vez».",
+    "telegraph_url": "https://telegra.ph/Amanda-Seyfried-casi-rechaza-Mamma-Mia-2-01-02",
+    "url": "https://enelensayomedia.com/notas/amanda-seyfried-casi-rechaza-mamma-mia-2-0101.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/amanda-seyfried-casi-rechaza-mamma-mia-2-0101.jpg",
+    "fecha": "2027-01-01T19:14:28.973985",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Cine"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Jack Black revela que confunde a Kate Winslet con Cate Blanchett",
     "artista": "Jack Black",
     "intro": "Jack Black confesó durante una entrevista en el pódcast Hey Jonas que suele confundir el nombre de Kate Winslet con el de Cate Blanchett, lo que podría haberle molestado a la actriz.",
@@ -5841,19 +5855,5 @@
     "views": 0,
     "archivo": true,
     "categoria": "Biografía"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "¡Ibai arrasa! Supera a Rubius en Twitch este 2026",
-    "artista": "Ibai Llanos",
-    "intro": "¡Puro fuego en el streaming! Ibai Llanos acaba de romperla toda y se corona en la cima de Twitch este 2026.",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/ibai-arrasa-supera-a-rubius-en-twitch-este-2026-1221.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/ibai-arrasa-supera-a-rubius-en-twitch-este-2026-1221.jpg",
-    "fecha": "2026-12-21T10:49:37.931770",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Streaming"
   }
 ]
