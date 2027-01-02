@@ -1,5 +1,19 @@
 [
   {
+    "opinion": true,
+    "tipo": "reportaje",
+    "titulo": "Lanterns se hunde: el desastre del DCU sin rumbo fijo",
+    "artista": "Lanterns",
+    "intro": "El fallido universo de superhéroes concebido bajo la desastrosa gestión anterior se desmorona de manera inevitable…",
+    "telegraph_url": "https://telegra.ph/Lanterns-se-hunde-el-desastre-del-DCU-sin-rumbo-fijo-01-02",
+    "url": "https://enelensayomedia.com/notas/lanterns-se-hunde-el-desastre-del-dcu-sin-rumbo-fijo-0101.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/lanterns-se-hunde-el-desastre-del-dcu-sin-rumbo-fijo-0101.jpg",
+    "fecha": "2027-01-01T21:44:00.284518",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Marvel y DCU"
+  },
+  {
     "opinion": false,
     "tipo": "noticia",
     "titulo": "Yaya Muñoz responde a críticas por sus relaciones privadas",
@@ -5837,19 +5851,5 @@
     "views": 0,
     "archivo": true,
     "categoria": "Datos curiosos"
-  },
-  {
-    "opinion": false,
-    "tipo": "noticia",
-    "titulo": "Avengers: Doomsday recauda 975 mdd en su estreno",
-    "artista": "Avengers: Doomsday",
-    "intro": "Con una recaudación mundial de 975 millones de dólares durante su primer fin de semana en cines, la película de Marvel se convierte en el segundo mayor estreno de la historia.",
-    "telegraph_url": "https://telegra.ph/Avengers-Doomsday-recauda-975-mdd-en-su-estreno-12-21",
-    "url": "https://enelensayomedia.com/notas/avengers-doomsday-recauda-975-mdd-en-su-estreno-1221.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/avengers-doomsday-recauda-975-mdd-en-su-estreno-1221.jpg",
-    "fecha": "2026-12-21T12:07:48.652708",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Marvel y DCU"
   }
 ]
