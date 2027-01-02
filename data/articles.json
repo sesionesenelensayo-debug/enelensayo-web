@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Jack Black revela que confunde a Kate Winslet con Cate Blanchett",
+    "artista": "Jack Black",
+    "intro": "Jack Black confesó durante una entrevista en el pódcast Hey Jonas que suele confundir el nombre de Kate Winslet con el de Cate Blanchett, lo que podría haberle molestado a la actriz.",
+    "telegraph_url": "https://telegra.ph/Jack-Black-revela-que-confunde-a-Kate-Winslet-con-Cate-Blanchett-01-02",
+    "url": "https://enelensayomedia.com/notas/jack-black-revela-que-confunde-a-kate-winslet-con-cate-blanchett-0101.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/jack-black-revela-que-confunde-a-kate-winslet-con-cate-blanchett-0101.jpg",
+    "fecha": "2027-01-01T18:51:39.288617",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Cine"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Look Back llega a los cines de México",
     "artista": "Hirokazu Kore-eda",
     "intro": "El director Hirokazu Kore-eda llega a los cines de México con la adaptación en acción real del manga de Tatsuki Fujimoto, titulada Look Back. La cinta se estrena este 1 de enero de 2027.",
@@ -5841,19 +5855,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Streaming"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Ubisoft recorta premios y formato de Rainbow Six Siege para 2027",
-    "artista": "Ubisoft y Rainbow Six Siege",
-    "intro": "La compañía reduce los fondos de premios y cambia el formato de los Majors para la temporada 2027, con impactos en equipos, jugadores y regiones.",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/ubisoft-recorta-premios-y-formato-de-rainbow-six-siege-para-2027-1221.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/ubisoft-recorta-premios-y-formato-de-rainbow-six-siege-para-2027-1221.jpg",
-    "fecha": "2026-12-21T10:26:05.336131",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Esports"
   }
 ]
