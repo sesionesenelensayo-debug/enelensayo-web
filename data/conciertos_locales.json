@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01 20:15",
+ "actualizado": "2027-01-02 05:00",
  "eventos": [
   {
    "id": "will-of-one|san-luis-potosi||x",
@@ -26773,59 +26773,6 @@
    "genero": "",
    "fuente": "búsqueda de bandas EEM",
    "tipo": "banda"
-  },
-  {
-   "id": "80-s--90-s---2miles|ciudad-de-mexico|mixer-dance---music-hall|2027-01-01",
-   "banda": "80'S, 90'S & 2MILES",
-   "ciudad": "Ciudad de México",
-   "estado": "Distrito Federal",
-   "lat": null,
-   "lon": null,
-   "recinto": "MIXER Dance & Music Hall",
-   "fecha": "2027-01-01",
-   "hora": "09:30",
-   "boletos": "",
-   "precio": "",
-   "genero": "Música en vivo",
-   "fuente": "Multiforo Digital",
-   "tipo": "show",
-   "fuente_url": "https://www.facebook.com/PatrickMillerMX/posts/2145437032718215:2145437032718215"
-  },
-  {
-   "id": "hola-2027|teotihuacan|foro-nahual|2027-01-01",
-   "banda": "HOLA 2027",
-   "ciudad": "Teotihuacán",
-   "estado": "Estado de México",
-   "lat": null,
-   "lon": null,
-   "recinto": "Foro Nahual",
-   "fecha": "2027-01-01",
-   "hora": "14:00",
-   "boletos": "",
-   "precio": "NO COVER",
-   "genero": "Música en vivo",
-   "fuente": "Multiforo Digital",
-   "tipo": "show",
-   "fuente_url": "https://www.instagram.com/p/DgvCFnBkTd7",
-   "zona": "San Martín Centro, Teotihuacán"
-  },
-  {
-   "id": "la-fiesta-continua-en-after|teotihuacan|foro-nahual|2027-01-01",
-   "banda": "La Fiesta Continúa en AFTER",
-   "ciudad": "Teotihuacán",
-   "estado": "Estado de México",
-   "lat": null,
-   "lon": null,
-   "recinto": "Foro Nahual",
-   "fecha": "2027-01-01",
-   "hora": "15:00",
-   "boletos": "",
-   "precio": "NO COVER",
-   "genero": "Música en vivo",
-   "fuente": "Multiforo Digital",
-   "tipo": "show",
-   "fuente_url": "https://www.instagram.com/p/DgvCFnBkTd7",
-   "zona": "San Martín Centro, Teotihuacán"
   },
   {
    "id": "saul-mtz--swing-verguenza|ciudad-de-mexico|maestro-maguey|2027-01-02",
