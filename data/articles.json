@@ -1,6 +1,20 @@
 [
   {
     "opinion": false,
+    "tipo": "noticia",
+    "titulo": "Yaya Muñoz responde a críticas por sus relaciones privadas",
+    "artista": "Yaya Muñoz",
+    "intro": "Antes, la vida privada de las figuras públicas se exponía sin filtros en los medios.",
+    "telegraph_url": "https://telegra.ph/Yaya-Muñoz-responde-a-críticas-por-sus-relaciones-privadas-01-02",
+    "url": "https://enelensayomedia.com/notas/yaya-munoz-responde-a-criticas-por-sus-relaciones-privadas-0101.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/yaya-munoz-responde-a-criticas-por-sus-relaciones-privadas-0101.jpg",
+    "fecha": "2027-01-01T20:23:08.113284",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Chisme"
+  },
+  {
+    "opinion": false,
     "tipo": "reportaje",
     "titulo": "Cinépolis y Cinemex operan con horarios especiales en apertura 2027",
     "artista": "Cinépolis",
@@ -5837,22 +5851,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Marvel y DCU"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Maná despide el año con dos conciertos en la Ciudad de México",
-    "artista": "Maná",
-    "intro": "Los días 16 y 17 de diciembre de 2026, la banda mexicana Maná ofreció dos presentaciones en el Estadio GNP Seguros de la Ciudad de México para cerrar el año como parte del Vivir Sin Aire Tour.",
-    "telegraph_url": "https://telegra.ph/Maná-despide-el-año-con-dos-conciertos-en-la-Ciudad-de-México-12-21",
-    "url": "https://enelensayomedia.com/notas/mana-despide-el-ano-con-dos-conciertos-en-la-ciudad-de-mexico-1221.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/mana-despide-el-ano-con-dos-conciertos-en-la-ciudad-de-mexico-1221.jpg",
-    "fecha": "2026-12-21T12:05:03.877295",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Conciertos",
-    "fecha_original": "2026-12-21T11:44:29.901169",
-    "ultima_actualizacion": "2026-12-22T11:55:34.615889",
-    "actualizada": true
   }
 ]
