@@ -2,6 +2,20 @@
   {
     "opinion": false,
     "tipo": "reportaje",
+    "titulo": "Entra en vigor en Dinamarca la ley contra copias falsas de voz sin consentimiento",
+    "artista": "Ley danesa",
+    "intro": "Desde el 1 de enero de 2027 es ilegal en Dinamarca compartir públicamente una imitación digital realista de la voz o la cara de alguien sin su consentimiento.",
+    "telegraph_url": "https://telegra.ph/Entra-en-vigor-en-Dinamarca-la-ley-contra-copias-falsas-de-voz-sin-consentimiento-01-02",
+    "url": "https://enelensayomedia.com/notas/entra-en-vigor-en-dinamarca-la-ley-contra-copias-falsas-de-voz-sin-con-0101.html",
+    "imagen_url": "https://enelensayomedia.com/img/notas/entra-en-vigor-en-dinamarca-la-ley-contra-copias-falsas-de-voz-sin-con-0101.jpg",
+    "fecha": "2027-01-01T18:24:07.833509",
+    "author": "Oliver Ken",
+    "views": 0,
+    "categoria": "Reportaje"
+  },
+  {
+    "opinion": false,
+    "tipo": "reportaje",
     "titulo": "Los creadores de From revelan que el primer episodio responde al misterio de la serie",
     "artista": "From",
     "intro": "Los creadores de la serie From confirmaron que el primer episodio esconde respuestas al misterio de la serie, al ser consultados por los fans.",
@@ -5841,19 +5855,5 @@
     "author": "Oliver Ken",
     "views": 0,
     "categoria": "Escena local"
-  },
-  {
-    "opinion": false,
-    "tipo": "reportaje",
-    "titulo": "Descubrió una cueva con cristales de 13 metros… y nadie salió vivo 10 minutos después",
-    "artista": "Mina de Naica, Chihuahua (2000-2015): la 'Cueva de los Cristales' a 58 °C y 90 % de humedad donde se podía sobrevivir minutos, las inundaciones de la mina y los mineros que murieron en el calor.",
-    "intro": "En la población de Naica, municipio de Saucillo, en el estado de Chihuahua, México, se localiza la mina de Naica, un yacimiento productor de plomo…",
-    "telegraph_url": "",
-    "url": "https://enelensayomedia.com/notas/descubrio-una-cueva-con-cristales-de-13-metros-y-nadie-salio-vivo-10-m-1221.html",
-    "imagen_url": "https://enelensayomedia.com/img/notas/descubrio-una-cueva-con-cristales-de-13-metros-y-nadie-salio-vivo-10-m-1221.jpg",
-    "fecha": "2026-12-21T08:17:29.987055",
-    "author": "Oliver Ken",
-    "views": 0,
-    "categoria": "Terror y misterio"
   }
 ]
